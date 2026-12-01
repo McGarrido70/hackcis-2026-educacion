@@ -1,0 +1,17 @@
+{
+  "name": "Rumbo — Orientador Vocacional",
+  "short_name": "Rumbo",
+  "description": "Orientador vocacional explicable para estudiantes de 4.° y 5.° de secundaria y sus familias.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f3f2",
+  "theme_color": "#9e1b24",
+  "lang": "es-PE",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='44' fill='%239e1b24'/%3E%3Ctext x='96' y='132' font-family='Arial,sans-serif' font-size='112' font-weight='800' fill='white' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
