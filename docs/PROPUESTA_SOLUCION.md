@@ -52,7 +52,7 @@ Manantial es una consultora peruana de tecnología (partner de **AWS, Google Clo
 
 ## 3. Análisis de los Datos del Reto
 
-Los archivos oficiales se encuentran en el repositorio bajo [`data/manantial-carreras.csv`](../data/manantial-carreras.csv) y [`data/manantial-perfiles.csv`](../data/manantial-perfiles.csv).
+Los archivos oficiales se encuentran en el repositorio bajo [`data/manantial-carreras.csv`](../data/manantial-carreras.csv) y [`data/manantial-perfiles.csv`](../data/manantial-perfiles.csv), junto con el video oficial de presentación del reto ([`docs/media/manantial-reto.mp4`](./media/manantial-reto.mp4), 2:47 min), donde Manantial Tecnológico refuerza sus pilares de *"Tecnología con propósito"*, *"¿Se entiende por qué?"*, *"Claridad y utilidad para jóvenes y familias"*, *"La herramienta orienta, no decide"* y la oportunidad de aprender sobre IA y nube.
 
 ### 3.1 Hallazgos sobre el Catálogo de Carreras (`manantial-carreras.csv`)
 - **Total de opciones:** **40** (`C01` a `C40`).
