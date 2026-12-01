@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rumbo — Orientador Vocacional Explicable con IA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./data.js" defer></script>
+    <script src="./scoring.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">R</div>
+          <div>
+            <h1 class="brand-title">Rumbo</h1>
+            <p class="brand-sub">Orientador vocacional explicable · HACK[CIS] UNI 2026 · Track Manantial</p>
+          </div>
+        </div>
+        <div class="topbar-controls">
+          <span class="ethics-pill">Orienta, no decide · Sin datos reales de menores</span>
+          <div class="segmented" role="group" aria-label="Cambiar vista">
+            <button id="btnViewYouth" type="button" aria-pressed="true">Vista Joven</button>
+            <button id="btnViewFamily" type="button" aria-pressed="false">Vista Familia</button>
+          </div>
+          <button id="btnOpenAiModal" type="button" class="btn-outline">IA en vivo (opcional)</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="rail">
+        <section class="panel">
+          <div class="mode-tabs" role="tablist">
+            <button id="tabDemo" class="mode-tab" role="tab" aria-selected="true" type="button">
+              Perfiles Demo (P01–P10)
+            </button>
+            <button id="tabGuided" class="mode-tab" role="tab" aria-selected="false" type="button">
+              Explorar desde cero
+            </button>
+          </div>
+
+          <div id="demoPane">
+            <p style="margin: 0 0 10px; font-size: 12.5px; color: var(--ink-muted)">
+              Elige uno de los 10 perfiles ficticios del reto para comprobar cómo se cruzan intereses, notas, presupuesto y preocupaciones.
+            </p>
+            <div id="profileList" class="profile-list"></div>
+          </div>
+
+          <div id="guidedPane" class="hidden">
+            <form id="guidedForm" class="guided-step">
+              <div>
+                <span class="field-label">1. ¿Qué te gusta hacer? (elige o escribe)</span>
+                <div id="interestChips" class="chip-grid"></div>
+                <input
+                  id="customInterest"
+                  class="input-text"
+                  style="margin-top: 8px"
+                  type="text"
+                  placeholder="Ej. videojuegos, robots, enseñar, leyes..."
+                />
+              </div>
+
+              <div>
+                <span class="field-label">2. Tus notas referenciales (AD, A, B, C)</span>
+                <div id="gradesGrid" class="grades-grid"></div>
+              </div>
+
+              <div>
+                <span class="field-label">3. Presupuesto mensual familiar (S/)</span>
+                <input id="inputBudget" class="input-text" type="number" min="0" max="5000" step="50" value="600" />
+              </div>
+
+              <div>
+                <span class="field-label">4. ¿Qué camino prefieres hoy?</span>
+                <select id="inputPref" class="select-input">
+                  <option value="todavía no sabe">Todavía no lo sé (muéstrame variedad)</option>
+                  <option value="carrera corta para trabajar pronto">Carrera corta / técnica para trabajar pronto</option>
+                  <option value="programa técnico">Programa técnico (3 años)</option>
+                  <option value="universidad pública">Universidad pública (S/ 0 pensión)</option>
+                  <option value="universidad">Universidad (5 años)</option>
+                </select>
+              </div>
+
+              <div>
+                <span class="field-label">5. Tu mayor duda o preocupación (opcional)</span>
+                <input
+                  id="inputWorry"
+                  class="input-text"
+                  type="text"
+                  placeholder="Ej. no poder pagar pensión, presión familiar..."
+                />
+              </div>
+
+              <button type="submit" class="btn-primary">Ver mis 3 caminos recomendados</button>
+            </form>
+          </div>
+        </section>
+
+        <section class="panel chat-box">
+          <div>
+            <span class="field-label" style="margin-bottom: 2px">Chat de seguimiento ("¿Y si...?")</span>
+            <p style="margin: 0; font-size: 12px; color: var(--ink-muted)">
+              Compara opciones o simula cambios manteniendo los datos reales del catálogo.
+            </p>
+          </div>
+          <div class="chip-grid" id="chatQuickChips">
+            <button type="button" class="chip" data-q="¿Y si solo busco opción pública (S/ 0)?">¿Solo pública S/ 0?</button>
+            <button type="button" class="chip" data-q="¿Cuál es más rápida para trabajar?">¿Más rápida para trabajar?</button>
+            <button type="button" class="chip" data-q="¿Cómo hablo de esto con mis papás?">Hablar en familia</button>
+            <button type="button" class="chip" data-q="Compara las 3 opciones">Comparar Top 3</button>
+          </div>
+          <div id="chatLog" class="chat-log" aria-live="polite"></div>
+          <form id="chatForm" class="chat-form">
+            <input id="chatInput" class="input-text" type="text" placeholder="Escribe tu duda (sin datos personales)..." />
+            <button type="submit" class="btn-primary">Enviar</button>
+          </form>
+        </section>
+      </aside>
+
+      <section class="stage">
+        <div id="profileSummary" class="panel profile-summary"></div>
+        <div id="guidanceBanner" class="panel banner"></div>
+
+        <div id="youthView">
+          <div id="cardsGrid" class="cards-grid"></div>
+          <div id="extraCards" class="extra-grid" style="margin-top: 14px"></div>
+        </div>
+
+        <div id="familyView" class="hidden"></div>
+      </section>
+    </main>
+
+    <dialog id="aiModal">
+      <h3 style="margin: 0 0 6px">Conectar Gemini API (Opcional)</h3>
+      <p style="margin: 0 0 12px; font-size: 13px; color: var(--ink-muted)">
+        El prototipo funciona al 100 % sin clave gracias al motor determinista explicable. Si deseas probar respuestas conversacionales con Google Gemini Free Tier en vivo, pega tu API key (solo vive en esta pestaña).
+      </p>
+      <input id="geminiKeyInput" class="input-text" type="password" placeholder="AIza..." />
+      <div style="display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px">
+        <button id="btnClearKey" type="button" class="btn-outline">Usar solo motor local</button>
+        <button id="btnSaveKey" type="button" class="btn-primary">Guardar en sesión</button>
+      </div>
+    </dialog>
+  </body>
+</html>

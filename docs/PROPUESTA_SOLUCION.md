@@ -54,6 +54,17 @@ Manantial es una consultora peruana de tecnología (partner de **AWS, Google Clo
 
 Los archivos oficiales se encuentran en el repositorio bajo [`data/manantial-carreras.csv`](../data/manantial-carreras.csv) y [`data/manantial-perfiles.csv`](../data/manantial-perfiles.csv), junto con el video oficial de presentación del reto ([`docs/media/manantial-reto.mp4`](./media/manantial-reto.mp4), 2:47 min), donde Manantial Tecnológico refuerza sus pilares de *"Tecnología con propósito"*, *"¿Se entiende por qué?"*, *"Claridad y utilidad para jóvenes y familias"*, *"La herramienta orienta, no decide"* y la oportunidad de aprender sobre IA y nube.
 
+### 3.0 Evidencia Visual del Video Oficial del Reto
+
+| Captura (timestamp) | Mensaje clave de Manantial | Cómo responde **Rumbo** |
+| :--- | :--- | :--- |
+| ![Tecnología con propósito](./media/frames/01-tecnologia-con-proposito.png)<br>`00:23` | **Tecnología con propósito** | IA aplicada a reducir deserción vocacional y dar visibilidad financiera real a jóvenes peruanos. |
+| ![Recomendaciones que expliquen por qué](./media/frames/02-recomendaciones-por-que.png)<br>`00:57` | **Recomendaciones que expliquen por qué** | Desglose visual de puntaje (Intereses, Cursos, Presupuesto, Modalidad) y bloque *"¿Por qué encaja contigo?"*. |
+| ![Al menos 3 caminos posibles](./media/frames/03-tres-caminos-posibles.png)<br>`01:22` | **Al menos 3 caminos posibles** | Siempre entrega Top 3 diversificado (universitarias + técnicas) más un *Camino Puente* cuando aplica. |
+| ![Requisitos, duración y salidas laborales](./media/frames/04-requisitos-duracion-salidas.png)<br>`01:29` | **Requisitos · duración · salidas laborales** | Tarjetas con pensión en `S/`, badge *"Oferta pública S/ 0"*, requisitos exactos y alertas de costos ocultos. |
+| ![La herramienta orienta, no decide](./media/frames/05-orienta-no-decide.png)<br>`02:17` | **La herramienta orienta, no decide** | Pill ético permanente, tono no prescriptivo y alertas honestas para decidir con criterio propio. |
+| ![Claridad y utilidad para jóvenes y familias](./media/frames/06-claridad-jovenes-familias.png)<br>`02:26` | **Claridad y utilidad para jóvenes y familias** | Doble vista **Vista Joven** / **Vista Familia** con ficha imprimible/PDF pensada para padres. |
+
 ### 3.1 Hallazgos sobre el Catálogo de Carreras (`manantial-carreras.csv`)
 - **Total de opciones:** **40** (`C01` a `C40`).
   - **26 Carreras universitarias** (5 a 7 años: 24 de 5 años, `C21 Derecho` de 6 años y `C11 Medicina Humana` de 7 años).
@@ -239,3 +250,15 @@ hackcis-2026-educacion/
 2. **Caso 1 — Perfil `P03` (Trujillo, 17 años, Arte `AD`, Mat `C`, S/ 600):** Mostrar cómo **Rumbo** descarta Arquitectura, propone 3 caminos digitales empleables (`C39`, `C30`, `C26`) explicando el *por qué* en lenguaje simple, y abrir **1 clic en "Resumen para conversar en familia"** para mostrarle al jurado cómo se resuelve la preocupación de los padres con costos y salidas claras.
 3. **Caso 2 — Perfil `P08` (Chiclayo, presión familiar por Medicina) o exploración en vivo del jurado:** Mostrar cómo el chat maneja la presión familiar sin confrontación, o pedirle al jurado que responda 4 clics en vivo para demostrar que no recolecta datos personales, recomienda al instante y permite preguntar *"¿y si prefiero opción pública?"*.
 4. **Cierre (15 s):** Resumir cumplimiento estricto (100 % gratis, español, 0 datos de menores, grounded a las 40 carreras, puente a habilidades reales cuando aplica TI) y recordar que **Rumbo orienta, el estudiante y su familia deciden**.
+
+---
+
+## 9. Demo Interactiva del Prototipo (`demo/index.html`)
+
+En la carpeta [`demo/`](../demo/index.html) se incluye un prototipo funcional **zero-build** (sin dependencias ni servidor obligatorio) listo para probar ahora mismo y validar las reglas de negocio de esta propuesta sobre los **40 programas reales** y los **10 perfiles ficticios**:
+
+- **Cómo abrirlo al instante:** hacer doble clic en [`demo/index.html`](../demo/index.html) (funciona directo vía `file://`) o servir la raíz con `npx serve .` / `python -m http.server` y abrir `/demo/`.
+- **Qué incluye:**
+  - [`demo/data.js`](../demo/data.js): catálogo exacto de las 40 carreras (`C01–C40`) y los 10 perfiles (`P01–P10`) generados desde los CSV oficiales.
+  - [`demo/scoring.js`](../demo/scoring.js): motor determinista explicable (100 pts en 4 ejes + guardrails), generador de ficha familiar, asistente de seguimiento (`"¿Y si solo busco opción pública?"`, `"¿Cuál es más rápida para trabajar?"`, `"¿Cómo hablo con mis papás?"`) y soporte opcional para **Google Gemini API Free Tier** con fallback automático local.
+  - [`demo/index.html`](../demo/index.html), [`demo/styles.css`](../demo/styles.css) y [`demo/app.js`](../demo/app.js): interfaz completa en español con **Perfiles Demo (`P01–P10`)**, **Explorar desde cero** (anónimo, sin PII), **Vista Joven**, **Vista Familia** imprimible (`window.print()`), **Camino Puente** y **Referencia del mercado TI (Manantial)** cuando corresponde.
