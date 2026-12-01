@@ -1,0 +1,11 @@
+﻿id,edad,grado,ciudad,intereses,fortalezas,nota_Matemática,nota_Comunicación,nota_Ciencia y Tecnología,nota_Ciencias Sociales,nota_Inglés,nota_Arte y Cultura,nota_Educación para el Trabajo,presupuesto_mensual_soles,preferencia,preocupacion
+P01,16,5.° de secundaria,Lima,tecnología; programar; videojuegos,lógica; paciencia,AD,A,A,B,A,B,B,800,carrera corta para trabajar pronto,que la universidad sea muy cara
+P02,15,4.° de secundaria,Arequipa,salud; ayudar a personas; deporte,empatía; constancia,B,A,AD,A,B,B,A,1500,universidad,no saber si aguantará una carrera larga
+P03,17,5.° de secundaria,Trujillo,dibujar; diseño; redes sociales,creatividad; comunicación visual,C,A,B,A,B,AD,A,600,algo creativo con salida laboral,que en casa piensen que el arte no da trabajo
+P04,16,5.° de secundaria,Cusco,idiomas; viajar; atender personas,sociabilidad; inglés,B,A,B,AD,AD,A,B,500,estudiar cerca de casa,el costo de mudarse
+P05,16,5.° de secundaria,Piura,negocios; emprender; liderar,organización; iniciativa,A,A,B,A,B,B,AD,1200,trabajar y estudiar a la vez,elegir mal y perder dinero
+P06,15,4.° de secundaria,Huancayo,máquinas; reparar equipos; autos,trabajo manual; resolver problemas,B,C,B,B,C,B,AD,400,programa técnico,que su rendimiento en letras no alcance
+P07,17,5.° de secundaria,Iquitos,medio ambiente; naturaleza; investigar,curiosidad; observación,A,A,AD,A,B,B,B,900,universidad pública,que no haya la carrera en su ciudad
+P08,16,5.° de secundaria,Chiclayo,debatir; leer; sociedad,argumentación; redacción,B,AD,B,AD,A,B,B,1800,universidad,la presión familiar por estudiar medicina
+P09,17,5.° de secundaria,Puno,números; orden; analizar,cálculo; responsabilidad,AD,B,A,A,C,C,A,300,opción pública o con beca,no poder pagar pensión
+P10,15,4.° de secundaria,Lima,música; videos; varias cosas,creatividad; curiosidad,B,B,B,B,B,A,B,1000,todavía no sabe,sentir que todos ya decidieron menos él o ella
