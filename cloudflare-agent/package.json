@@ -1,0 +1,19 @@
+{
+  "name": "rumbo-cloudflare-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplicacion web y orientador vocacional Rumbo.",
+  "scripts": {
+    "dev": "wrangler dev --port 1441",
+    "deploy": "wrangler deploy",
+    "dry-run": "wrangler deploy --dry-run",
+    "typecheck": "tsc --noEmit",
+    "test:guardrails": "node tests/guardrails.test.mjs",
+    "verify": "npm run typecheck && npm run test:guardrails && npm run dry-run"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261127.1",
+    "typescript": "^5.8.3",
+    "wrangler": "^4.14.0"
+  }
+}
