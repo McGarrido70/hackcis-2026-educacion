@@ -1,0 +1,891 @@
+{
+  "id": "pacientes-habitacion-siete",
+  "title": "Los pacientes de la habitación siete",
+  "profession": "Enfermería Técnica",
+  "city": "Ciudad Horizonte",
+  "intro": "Primer turno supervisado en el Centro Médico Horizonte.",
+  "guest": "elena",
+  "care": true,
+  "characters": {
+    "rosa": {
+      "name": "Rosa",
+      "role": "Comerciante y representante vecinal",
+      "jacket": "#c18152",
+      "hair": "#392b32",
+      "skin": "#a8674b",
+      "long": true
+    },
+    "mariana": {
+      "name": "Mariana Torres",
+      "role": "Supervisora de Trabajo Social",
+      "jacket": "#247c68",
+      "hair": "#3b2936",
+      "skin": "#b57957",
+      "long": true
+    },
+    "miguel": {
+      "name": "Miguel",
+      "role": "Vecino y padre de familia",
+      "jacket": "#437c9c",
+      "hair": "#32272e",
+      "skin": "#99654e",
+      "long": false
+    },
+    "carmen": {
+      "name": "Carmen",
+      "role": "Habitación 101",
+      "jacket": "#b77e73",
+      "hair": "#bbb0ba",
+      "skin": "#be8865",
+      "long": true
+    },
+    "elena": {
+      "name": "Elena Morales",
+      "role": "Enfermera supervisora",
+      "jacket": "#61c9bd",
+      "hair": "#422c3d",
+      "skin": "#bd8562",
+      "long": true
+    },
+    "camila": {
+      "name": "Dra. Camila Torres",
+      "role": "Médica supervisora",
+      "jacket": "#d4ece9",
+      "hair": "#432d48",
+      "skin": "#ae725c",
+      "long": true
+    },
+    "valeria": {
+      "name": "Valeria",
+      "role": "Materiales asistenciales",
+      "jacket": "#a888bd",
+      "hair": "#422f38",
+      "skin": "#b47e61",
+      "long": true
+    },
+    "daniela": {
+      "name": "Daniela",
+      "role": "Representante comercial",
+      "jacket": "#d08058",
+      "hair": "#503545",
+      "skin": "#b87e60",
+      "long": true
+    },
+    "nicolas": {
+      "name": "Nicolás",
+      "role": "Comunicación publicitaria",
+      "jacket": "#648dab",
+      "hair": "#382c38",
+      "skin": "#c08b65",
+      "long": false
+    },
+    "lucia": {
+      "name": "Lucía Mendoza",
+      "role": "Técnica de enfermería",
+      "jacket": "#549d98",
+      "hair": "#422f38",
+      "skin": "#b47e61",
+      "long": true
+    },
+    "andres": {
+      "name": "Andrés",
+      "role": "Turno anterior",
+      "jacket": "#447d8c",
+      "hair": "#46382c",
+      "skin": "#bf8d68",
+      "long": false
+    },
+    "mateo": {
+      "name": "Mateo",
+      "role": "Habitación 102",
+      "jacket": "#6793ae",
+      "hair": "#3f2d39",
+      "skin": "#9e694f",
+      "long": false
+    },
+    "isabel": {
+      "name": "Isabel",
+      "role": "Habitación 103",
+      "jacket": "#a488af",
+      "hair": "#4d353b",
+      "skin": "#c38d72",
+      "long": true
+    },
+    "daniel": {
+      "name": "Daniel",
+      "role": "Registros",
+      "jacket": "#7d9d91",
+      "hair": "#372b2d",
+      "skin": "#a86d54",
+      "long": false
+    },
+    "gabriel": {
+      "name": "Gabriel",
+      "role": "Familiar de Daniel",
+      "jacket": "#b48662",
+      "hair": "#42333b",
+      "skin": "#a86d54",
+      "long": false
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Elena en la estación de enfermería.",
+      "description": "Habla con Elena en la estación de enfermería.",
+      "objective": "Habla con Elena en la estación de enfermería.",
+      "event": "inicio",
+      "items": [
+        "inicio"
+      ]
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Escucha a Mateo, Isabel, Carmen, Gabriel y Lucía.",
+      "description": "Escucha a Mateo, Isabel, Carmen, Gabriel y Lucía.",
+      "objective": "Escucha a Mateo, Isabel, Carmen, Gabriel y Lucía.",
+      "event": "fuentes",
+      "items": [
+        "mateo",
+        "isabel",
+        "carmen",
+        "gabriel",
+        "lucia"
+      ]
+    },
+    {
+      "id": "materiales",
+      "chapter": "2",
+      "title": "Clasifica los materiales en el almacén.",
+      "description": "Clasifica los materiales en el almacén.",
+      "objective": "Clasifica los materiales en el almacén.",
+      "event": "materiales",
+      "items": [
+        "materiales"
+      ]
+    },
+    {
+      "id": "habitacion",
+      "chapter": "2",
+      "title": "Prepara la HABITACIÓN 07.",
+      "description": "Prepara la HABITACIÓN 07.",
+      "objective": "Prepara la HABITACIÓN 07.",
+      "event": "habitacion",
+      "items": [
+        "habitacion"
+      ]
+    },
+    {
+      "id": "archivo",
+      "chapter": "3",
+      "title": "Revisa los cinco documentos en el repositorio.",
+      "description": "Revisa los cinco documentos en el repositorio.",
+      "objective": "Revisa los cinco documentos en el repositorio.",
+      "event": "archivo",
+      "items": [
+        "archivo"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Compara los registros con Elena.",
+      "description": "Compara los registros con Elena.",
+      "objective": "Compara los registros con Elena.",
+      "event": "giro"
+    },
+    {
+      "id": "necesidades",
+      "chapter": "3",
+      "title": "Clasifica las solicitudes en coordinación.",
+      "description": "Clasifica las solicitudes en coordinación.",
+      "objective": "Clasifica las solicitudes en coordinación.",
+      "event": "necesidades",
+      "items": [
+        "necesidades"
+      ]
+    },
+    {
+      "id": "turno",
+      "chapter": "4",
+      "title": "Planifica el turno en la estación.",
+      "description": "Planifica el turno en la estación.",
+      "objective": "Planifica el turno en la estación.",
+      "event": "turno",
+      "items": [
+        "turno"
+      ]
+    },
+    {
+      "id": "atencion",
+      "chapter": "4",
+      "title": "Practica tres conversaciones en acompañamiento.",
+      "description": "Practica tres conversaciones en acompañamiento.",
+      "objective": "Practica tres conversaciones en acompañamiento.",
+      "event": "atencion",
+      "items": [
+        "atencion"
+      ]
+    },
+    {
+      "id": "relevo",
+      "chapter": "4",
+      "title": "Organiza el registro del próximo turno.",
+      "description": "Organiza el registro del próximo turno.",
+      "objective": "Organiza el registro del próximo turno.",
+      "event": "relevo",
+      "items": [
+        "relevo"
+      ]
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Regresa a la HABITACIÓN 07 y conversa con Carmen.",
+      "description": "Regresa a la HABITACIÓN 07 y conversa con Carmen.",
+      "objective": "Regresa a la HABITACIÓN 07 y conversa con Carmen.",
+      "event": "decision"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "elena",
+      "text": "Hoy apoyamos 4 habitaciones y 6 pacientes. Hay 5 solicitudes de orientación, 8 actividades pendientes y 3 registros por revisar. Trabajarás bajo supervisión. Si algo requiere evaluación clínica, avísame de inmediato.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Consultar actividades pendientes",
+          "reply": "El equipo conserva lo que la persona compartió y verifica qué información está autorizada.",
+          "event": "inicio",
+          "items": [
+            "inicio"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Conversar con los pacientes",
+          "reply": "El equipo conserva lo que la persona compartió y verifica qué información está autorizada.",
+          "event": "inicio",
+          "items": [
+            "inicio"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Revisar los materiales",
+          "reply": "El equipo conserva lo que la persona compartió y verifica qué información está autorizada.",
+          "event": "inicio",
+          "items": [
+            "inicio"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "mateo",
+      "mission": "fuentes",
+      "speaker": "mateo",
+      "text": "Es mi primera vez aquí. ¿A quién puedo preguntar cómo pedir asistencia?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Escuchar sus preguntas",
+          "reply": "El equipo conserva lo que la persona compartió y verifica qué información está autorizada.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Compartir orientación institucional autorizada",
+          "reply": "El equipo conserva lo que la persona compartió y verifica qué información está autorizada.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Pedir apoyo al equipo",
+          "reply": "El equipo conserva lo que la persona compartió y verifica qué información está autorizada.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "isabel",
+      "mission": "fuentes",
+      "speaker": "isabel",
+      "text": "Me gustaría hablar en privado. También quisiera saber dónde solicitar asistencia.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Registrar su preferencia",
+          "reply": "El equipo conserva lo que la persona compartió y verifica qué información está autorizada.",
+          "event": "fuentes",
+          "items": [
+            "isabel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Coordinar un espacio con el equipo",
+          "reply": "El equipo conserva lo que la persona compartió y verifica qué información está autorizada.",
+          "event": "fuentes",
+          "items": [
+            "isabel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar cómo prefiere recibir orientación",
+          "reply": "El equipo conserva lo que la persona compartió y verifica qué información está autorizada.",
+          "event": "fuentes",
+          "items": [
+            "isabel"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "carmen",
+      "mission": "fuentes",
+      "speaker": "carmen",
+      "text": "Ayer pedí explicaciones más pausadas y pregunté si Gabriel podía acompañarme. Esta mañana tuve que contarlo otra vez.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Escuchar y registrar su preferencia",
+          "reply": "El equipo conserva lo que la persona compartió y verifica qué información está autorizada.",
+          "event": "fuentes",
+          "items": [
+            "carmen"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué autoriza compartir y avisar a Elena",
+          "reply": "El equipo conserva lo que la persona compartió y verifica qué información está autorizada.",
+          "event": "fuentes",
+          "items": [
+            "carmen"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Pedirle que lo repita en el próximo turno",
+          "reply": "Carmen tendría que repetir su solicitud. Podemos registrarla ahora.",
+          "event": "fuentes",
+          "items": [
+            "carmen"
+          ],
+          "flags": [
+            "escucha-pendiente"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "gabriel",
+      "mission": "fuentes",
+      "speaker": "gabriel",
+      "text": "Mi madre ha repetido lo mismo a varias personas. Creo que cada una conoce solo una parte.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Escuchar al acompañante",
+          "reply": "El equipo conserva lo que la persona compartió y verifica qué información está autorizada.",
+          "event": "fuentes",
+          "items": [
+            "gabriel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Explicar cómo se verifica la autorización",
+          "reply": "El equipo conserva lo que la persona compartió y verifica qué información está autorizada.",
+          "event": "fuentes",
+          "items": [
+            "gabriel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Orientarlo al personal responsable",
+          "reply": "El equipo conserva lo que la persona compartió y verifica qué información está autorizada.",
+          "event": "fuentes",
+          "items": [
+            "gabriel"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "lucia",
+      "mission": "fuentes",
+      "speaker": "lucia",
+      "text": "Algunos avisos quedan en notas separadas y no llegan al siguiente equipo.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Registrar lo que falta",
+          "reply": "El equipo conserva lo que la persona compartió y verifica qué información está autorizada.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Comparar los turnos",
+          "reply": "El equipo conserva lo que la persona compartió y verifica qué información está autorizada.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Consultar a Daniel",
+          "reply": "El equipo conserva lo que la persona compartió y verifica qué información está autorizada.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "elena",
+      "text": "Andrés recuerda la conversación y Lucía recibió otra parte. Daniel encontró las notas por separado. Mariana propone reunirlas sin asumir que el acompañamiento está autorizado. Carmen necesita que dejemos constancia de lo que pidió.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Organizar las necesidades",
+          "reply": "El equipo conserva lo que la persona compartió y verifica qué información está autorizada.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Separar los datos por verificar",
+          "reply": "El equipo conserva lo que la persona compartió y verifica qué información está autorizada.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Preparar un relevo claro",
+          "reply": "El equipo conserva lo que la persona compartió y verifica qué información está autorizada.",
+          "event": "giro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "carmen",
+      "text": "Gabriel y yo ya sabemos a quién preguntar. Esta vez pude explicar lo que necesitaba sin empezar de cero. Elena quiere que la información llegue al próximo turno. ¿Qué propones?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Cerrar sin comprobar el relevo",
+          "reply": "Queda pendiente comprobar qué recibió el próximo turno.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Verificar actividades y comunicar lo pendiente",
+          "reply": "El siguiente equipo podrá consultar lo que Carmen ya explicó.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Revisar periódicamente el relevo con los pacientes",
+          "reply": "Elena anotará cómo recoger y revisar las observaciones.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "inicio",
+      "name": "Habla con Elena en la estación de enfermería.",
+      "body": "Hoy apoyamos 4 habitaciones y 6 pacientes. Hay 5 solicitudes de orientación, 8 actividades pendientes y 3 registros por revisar. Trabajarás bajo supervisión. Si algo requiere evaluación clínica, avísame de inmediato.",
+      "kind": "Registro ficticio · Habitación 07",
+      "icon": "document"
+    },
+    {
+      "id": "mateo",
+      "name": "Solicitud de orientación de Mateo",
+      "body": "Es mi primera vez aquí. ¿A quién puedo preguntar cómo pedir asistencia?",
+      "kind": "Registro ficticio · Habitación 07",
+      "icon": "document"
+    },
+    {
+      "id": "isabel",
+      "name": "Registro de comodidad y privacidad",
+      "body": "Me gustaría hablar en privado. También quisiera saber dónde solicitar asistencia.",
+      "kind": "Registro ficticio · Habitación 07",
+      "icon": "document"
+    },
+    {
+      "id": "carmen",
+      "name": "Observaciones de la habitación siete",
+      "body": "Ayer pedí explicaciones más pausadas y pregunté si Gabriel podía acompañarme. Esta mañana tuve que contarlo otra vez.",
+      "kind": "Registro ficticio · Habitación 07",
+      "icon": "document"
+    },
+    {
+      "id": "gabriel",
+      "name": "Observaciones del acompañante",
+      "body": "Mi madre ha repetido lo mismo a varias personas. Creo que cada una conoce solo una parte.",
+      "kind": "Registro ficticio · Habitación 07",
+      "icon": "document"
+    },
+    {
+      "id": "lucia",
+      "name": "Informe de continuidad",
+      "body": "Algunos avisos quedan en notas separadas y no llegan al siguiente equipo.",
+      "kind": "Registro ficticio · Habitación 07",
+      "icon": "document"
+    },
+    {
+      "id": "materiales",
+      "name": "Clasifica los materiales en el almacén.",
+      "body": "Catálogo de materiales y funciones generales.",
+      "kind": "Registro ficticio · Habitación 07",
+      "icon": "document"
+    },
+    {
+      "id": "habitacion",
+      "name": "Prepara la HABITACIÓN 07.",
+      "body": "Habitación preparada con circulación, privacidad y comunicación.",
+      "kind": "Registro ficticio · Habitación 07",
+      "icon": "document"
+    },
+    {
+      "id": "archivo",
+      "name": "Revisa los cinco documentos en el repositorio.",
+      "body": "Notas de mañana, tarde y noche. La solicitud de Carmen no llegó completa al registro compartido.",
+      "kind": "Registro ficticio · Habitación 07",
+      "icon": "document"
+    },
+    {
+      "id": "necesidades",
+      "name": "Clasifica las solicitudes en coordinación.",
+      "body": "Necesidades de comunicación, privacidad y acompañamiento.",
+      "kind": "Registro ficticio · Habitación 07",
+      "icon": "document"
+    },
+    {
+      "id": "turno",
+      "name": "Planifica el turno en la estación.",
+      "body": "60 minutos ficticios. Las observaciones clínicas se comunican de inmediato a Elena.",
+      "kind": "Registro ficticio · Habitación 07",
+      "icon": "document"
+    },
+    {
+      "id": "atencion",
+      "name": "Practica tres conversaciones en acompañamiento.",
+      "body": "Escucha, claridad y privacidad.",
+      "kind": "Registro ficticio · Habitación 07",
+      "icon": "document"
+    },
+    {
+      "id": "relevo",
+      "name": "Organiza el registro del próximo turno.",
+      "body": "Solicitudes, actividades, observaciones y datos por verificar.",
+      "kind": "Registro ficticio · Habitación 07",
+      "icon": "document"
+    },
+    {
+      "id": "carrito",
+      "name": "Carrito asistencial",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Habitación 07",
+      "icon": "document"
+    },
+    {
+      "id": "bioseguridad",
+      "name": "Bioseguridad conceptual",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Habitación 07",
+      "icon": "document"
+    },
+    {
+      "id": "instrumentos",
+      "name": "Reconocimiento de instrumentos",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Habitación 07",
+      "icon": "document"
+    },
+    {
+      "id": "almacen",
+      "name": "Inventario asistencial",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Habitación 07",
+      "icon": "document"
+    },
+    {
+      "id": "personalizar",
+      "name": "Habitación siete personalizada",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Habitación 07",
+      "icon": "document"
+    },
+    {
+      "id": "coordinacion",
+      "name": "Coordinación interdisciplinaria",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Habitación 07",
+      "icon": "document"
+    }
+  ],
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "clinic",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Admisión hospitalaria",
+      "waiting": "Habitación 08 · Acompañamiento",
+      "valeria": "Estación de enfermería",
+      "archive": "Registros asistenciales",
+      "negotiation": "Coordinación de turnos",
+      "library": "Habitación 05",
+      "junior": "Habitación 06 · Almacén",
+      "interview": "HABITACIÓN 07"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Elena Morales",
+        "only": "inicio",
+        "person": "elena",
+        "node": "inicio"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Mateo",
+        "only": "fuentes",
+        "person": "mateo",
+        "node": "mateo"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "label": "Isabel",
+        "only": "fuentes",
+        "person": "isabel",
+        "node": "isabel"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Carmen",
+        "only": "fuentes",
+        "person": "carmen",
+        "node": "carmen"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Gabriel",
+        "only": "fuentes",
+        "person": "gabriel",
+        "node": "gabriel"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Lucía Mendoza",
+        "only": "fuentes",
+        "person": "lucia",
+        "node": "lucia"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "label": "Clasifica los materiales en el almacén.",
+        "only": "materiales",
+        "activity": "care"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Prepara la HABITACIÓN 07.",
+        "only": "habitacion",
+        "activity": "care"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Revisa los cinco documentos en el repositorio.",
+        "only": "archivo",
+        "activity": "care"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Elena Morales",
+        "only": "giro",
+        "person": "elena",
+        "node": "giro"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Clasifica las solicitudes en coordinación.",
+        "only": "necesidades",
+        "activity": "care"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Planifica el turno en la estación.",
+        "only": "turno",
+        "activity": "care"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Practica tres conversaciones en acompañamiento.",
+        "only": "atencion",
+        "activity": "care"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Organiza el registro del próximo turno.",
+        "only": "relevo",
+        "activity": "care"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Carmen",
+        "only": "decision",
+        "person": "carmen",
+        "node": "decision"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "El comienzo de un nuevo turno"
+    },
+    {
+      "id": "2",
+      "title": "Cada habitación tiene una historia"
+    },
+    {
+      "id": "3",
+      "title": "Los registros incompletos"
+    },
+    {
+      "id": "4",
+      "title": "Organiza tu turno hospitalario"
+    },
+    {
+      "id": "5",
+      "title": "La última visita a la habitación siete"
+    }
+  ],
+  "endings": [
+    {
+      "id": "escucho",
+      "title": "Alguien finalmente escuchó",
+      "flags": [
+        "responsable",
+        "verificado"
+      ],
+      "body": "Carmen agradece que hayan anotado sus preferencias. Elena revisa el resumen con el próximo equipo y confirma qué falta coordinar."
+    },
+    {
+      "id": "continua",
+      "title": "Un turno que continúa",
+      "flags": [
+        "responsable"
+      ],
+      "body": "Elena reconoce las actividades terminadas y propone revisar las observaciones pendientes antes de entregar el turno."
+    },
+    {
+      "id": "perdieron",
+      "title": "Las palabras que volvieron a perderse",
+      "body": "Carmen recibe una pregunta que ya había respondido. Elena propone reunir las notas y revisar qué información llegó al siguiente equipo."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE · 6:30 A. M.",
+      "Carmen mira a Gabriel. «Ayer lo expliqué. Esta mañana volvieron a preguntarme lo mismo».",
+      "PROYECTO CUIDADO HORIZONTE · 48 PACIENTES · 16 SOLICITUDES · 7 REGISTROS EN REVISIÓN",
+      "LOS PACIENTES DE LA HABITACIÓN SIETE"
+    ],
+    "epilogue": [
+      {
+        "title": "En la cafetería",
+        "speaker": "rosa",
+        "body": "Valeria invita a productores locales a una actividad de alimentación, cultura y bienestar."
+      },
+      {
+        "title": "PROYECTO SABORES DE HORIZONTE",
+        "body": "Cuidar también implica comprender las necesidades, costumbres y cultura de las personas."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Enfermería Técnica",
+      "body": "Preparaste un entorno, escuchaste a los pacientes y practicaste la continuidad de la información bajo supervisión.",
+      "questions": [
+        "¿Qué actividad disfrutaste más?",
+        "¿Qué pudo consultar el siguiente equipo gracias a tu registro?"
+      ]
+    }
+  }
+}

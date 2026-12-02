@@ -1,0 +1,1104 @@
+{
+  "id": "destino-equivocado",
+  "title": "El destino equivocado",
+  "profession": "Logística y Operaciones",
+  "city": "Ciudad Horizonte",
+  "intro": "7:15 a. m. · Centro de Distribución Atlas",
+  "guest": "diego",
+  "logistics": true,
+  "characters": {
+    "diego": {
+      "name": "Diego Mendoza",
+      "role": "Supervisor de Logística y Operaciones",
+      "jacket": "#4e9191",
+      "hair": "#423039",
+      "skin": "#ae7b5c",
+      "long": false
+    },
+    "rosa": {
+      "name": "Rosa",
+      "role": "Proveedora local",
+      "jacket": "#c18152",
+      "hair": "#392b32",
+      "skin": "#a8674b",
+      "long": true
+    },
+    "mateo": {
+      "name": "Mateo",
+      "role": "Responsable de almacén",
+      "jacket": "#527f85",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": false
+    },
+    "lucia": {
+      "name": "Lucía",
+      "role": "Preparación de pedidos",
+      "jacket": "#be756f",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "andres": {
+      "jacket": "#d78a42",
+      "hair": "#382940",
+      "skin": "#9c674c",
+      "long": false,
+      "name": "Andrés",
+      "role": "Conductor de reparto"
+    },
+    "daniela": {
+      "name": "Daniela",
+      "role": "Representante de Casa Aurora",
+      "jacket": "#d08058",
+      "hair": "#503545",
+      "skin": "#b87e60",
+      "long": true
+    },
+    "gabriel": {
+      "name": "Gabriel",
+      "role": "Documentación logística",
+      "jacket": "#85996e",
+      "hair": "#423039",
+      "skin": "#ae7b5c",
+      "long": false
+    },
+    "valeria": {
+      "name": "Valeria",
+      "role": "Analista de distribución",
+      "jacket": "#498d8d",
+      "hair": "#332a48",
+      "skin": "#ab725a",
+      "long": true
+    },
+    "gabriela": {
+      "jacket": "#5785b4",
+      "hair": "#282636",
+      "skin": "#b4795b",
+      "long": true,
+      "name": "Gabriela",
+      "role": "Ingeniera industrial de Planta Nova"
+    },
+    "fernando": {
+      "name": "Fernando",
+      "role": "Costos de distribución",
+      "jacket": "#587e9d",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": false
+    },
+    "elena": {
+      "name": "Elena",
+      "role": "Propietaria de Casa Aurora",
+      "jacket": "#946995",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "victoria": {
+      "name": "Victoria",
+      "role": "Grupo Meridian",
+      "jacket": "#655c88",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "sofia": {
+      "name": "Sofía",
+      "role": "Marketing",
+      "jacket": "#9d789e",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "nicolas": {
+      "name": "Nicolás",
+      "role": "Comunicación publicitaria",
+      "jacket": "#648dab",
+      "hair": "#382c38",
+      "skin": "#c08b65",
+      "long": false
+    }
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Una cadena que dejó de funcionar"
+    },
+    {
+      "id": "2",
+      "title": "Sigue el recorrido de las mercancías"
+    },
+    {
+      "id": "3",
+      "title": "Los pedidos que cambiaban de identidad"
+    },
+    {
+      "id": "4",
+      "title": "Reconstruye la distribución"
+    },
+    {
+      "id": "5",
+      "title": "La última entrega"
+    }
+  ],
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Diego en la oficina logística.",
+      "description": "Habla con Diego en la oficina logística.",
+      "objective": "Habla con Diego en la oficina logística.",
+      "event": "inicio",
+      "items": [
+        "inicio"
+      ]
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Investiga con las siete fuentes del centro.",
+      "description": "Investiga con las siete fuentes del centro.",
+      "objective": "Investiga con las siete fuentes del centro.",
+      "event": "fuentes",
+      "items": [
+        "rosa",
+        "mateo",
+        "lucia",
+        "andres",
+        "daniela",
+        "gabriel",
+        "valeria"
+      ]
+    },
+    {
+      "id": "cadena",
+      "chapter": "2",
+      "title": "Ordena las etapas de la cadena logística.",
+      "description": "Ordena las etapas de la cadena logística.",
+      "objective": "Ordena las etapas de la cadena logística.",
+      "event": "cadena",
+      "items": [
+        "cadena"
+      ]
+    },
+    {
+      "id": "recepcion",
+      "chapter": "2",
+      "title": "Compara la orden de compra con las existencias recibidas.",
+      "description": "Compara la orden de compra con las existencias recibidas.",
+      "objective": "Compara la orden de compra con las existencias recibidas.",
+      "event": "recepcion",
+      "items": [
+        "recepcion"
+      ]
+    },
+    {
+      "id": "almacen",
+      "chapter": "2",
+      "title": "Diseña el almacén de Atlas.",
+      "description": "Diseña el almacén de Atlas.",
+      "objective": "Diseña el almacén de Atlas.",
+      "event": "almacen",
+      "items": [
+        "almacen"
+      ]
+    },
+    {
+      "id": "expediente",
+      "chapter": "3",
+      "title": "Investiga los seis documentos del pedido HZ-027.",
+      "description": "Investiga los seis documentos del pedido HZ-027.",
+      "objective": "Investiga los seis documentos del pedido HZ-027.",
+      "event": "expediente",
+      "items": [
+        "expediente"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Reúnete con Diego y contrasta los hallazgos.",
+      "description": "Reúnete con Diego y contrasta los hallazgos.",
+      "objective": "Reúnete con Diego y contrasta los hallazgos.",
+      "event": "giro",
+      "items": []
+    },
+    {
+      "id": "pedidos",
+      "chapter": "4",
+      "title": "Prepara y verifica los cuatro pedidos.",
+      "description": "Prepara y verifica los cuatro pedidos.",
+      "objective": "Prepara y verifica los cuatro pedidos.",
+      "event": "pedidos",
+      "items": [
+        "pedidos"
+      ]
+    },
+    {
+      "id": "rutas",
+      "chapter": "4",
+      "title": "Ordena los destinos en el mapa de Horizonte.",
+      "description": "Ordena los destinos en el mapa de Horizonte.",
+      "objective": "Ordena los destinos en el mapa de Horizonte.",
+      "event": "rutas",
+      "items": [
+        "rutas"
+      ]
+    },
+    {
+      "id": "flota",
+      "chapter": "4",
+      "title": "Asigna los pedidos sin exceder la capacidad.",
+      "description": "Asigna los pedidos sin exceder la capacidad.",
+      "objective": "Asigna los pedidos sin exceder la capacidad.",
+      "event": "flota",
+      "items": [
+        "flota"
+      ]
+    },
+    {
+      "id": "jornada",
+      "chapter": "4",
+      "title": "Ejecuta la primera jornada de distribución.",
+      "description": "Ejecuta la primera jornada de distribución.",
+      "objective": "Ejecuta la primera jornada de distribución.",
+      "event": "jornada",
+      "items": [
+        "jornada"
+      ]
+    },
+    {
+      "id": "resultados",
+      "chapter": "4",
+      "title": "Interpreta las entregas y los pedidos pendientes.",
+      "description": "Interpreta las entregas y los pedidos pendientes.",
+      "objective": "Interpreta las entregas y los pedidos pendientes.",
+      "event": "resultados",
+      "items": [
+        "resultados"
+      ]
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta tu red logística a Diego.",
+      "description": "Presenta tu red logística a Diego.",
+      "objective": "Presenta tu red logística a Diego.",
+      "event": "decision",
+      "items": []
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "diego",
+      "text": "Bienvenido a Atlas. Soy Diego y estaré contigo durante la jornada. Tenemos 120 pedidos, 72 correctos, 28 con observaciones y 20 pendientes. ¿Por dónde prefieres empezar?",
+      "scene": "valeria",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Investigar el almacén",
+          "reply": "Empieza por el conteo de Mateo. Después cruzaremos lo que encuentres con los registros.",
+          "event": "inicio",
+          "items": [
+            "inicio"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Revisar los registros de distribución",
+          "reply": "Pide a Andrés su historial y compáralo con el de Gabriel.",
+          "event": "inicio",
+          "items": [
+            "inicio"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Conversar con proveedores y clientes",
+          "reply": "Rosa y Daniela vieron extremos distintos del mismo recorrido.",
+          "event": "inicio",
+          "items": [
+            "inicio"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "rosa",
+      "mission": "fuentes",
+      "speaker": "rosa",
+      "text": "Tenemos dos registros para una misma entrega. El original está firmado una sola vez.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Comparar números de pedido",
+          "reply": "Aquí tienes el registro. Compara las cantidades y las horas.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Consultar la hora de recepción",
+          "reply": "Anótalo antes de sacar conclusiones. Te dejo una copia.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Revisar la orden original",
+          "reply": "Buena pista. Guarda el documento para cruzarlo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "mateo",
+      "mission": "fuentes",
+      "speaker": "mateo",
+      "text": "En el estante quedan cajas que el sistema ya da por despachadas. ¿Por dónde empezamos?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Contar las cajas",
+          "reply": "Aquí tienes el registro. Compara las cantidades y las horas.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Consultar el último movimiento",
+          "reply": "Anótalo antes de sacar conclusiones. Te dejo una copia.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Revisar el registro de salida",
+          "reply": "Buena pista. Guarda el documento para cruzarlo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "lucia",
+      "mission": "fuentes",
+      "speaker": "lucia",
+      "text": "La lista de preparación decía botellas. La solicitud original pedía cuadernos.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Comparar las listas",
+          "reply": "Aquí tienes el registro. Compara las cantidades y las horas.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Consultar quién actualizó el pedido",
+          "reply": "Anótalo antes de sacar conclusiones. Te dejo una copia.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Revisar la fecha de la etiqueta",
+          "reply": "Buena pista. Guarda el documento para cruzarlo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "andres",
+      "mission": "fuentes",
+      "speaker": "andres",
+      "text": "En el viaje me cambiaron la dirección. Mi ruta y la etiqueta ahora señalan sitios distintos.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Consultar el cambio",
+          "reply": "Aquí tienes el registro. Compara las cantidades y las horas.",
+          "event": "fuentes",
+          "items": [
+            "andres"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Ver la etiqueta anterior",
+          "reply": "Anótalo antes de sacar conclusiones. Te dejo una copia.",
+          "event": "fuentes",
+          "items": [
+            "andres"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Contrastar la ruta con ventas",
+          "reply": "Buena pista. Guarda el documento para cruzarlo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "andres"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "daniela",
+      "mission": "fuentes",
+      "speaker": "daniela",
+      "text": "Abrí una caja en Casa Aurora y vi un pedido que le correspondía a otro local.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Consultar el pedido original",
+          "reply": "Aquí tienes el registro. Compara las cantidades y las horas.",
+          "event": "fuentes",
+          "items": [
+            "daniela"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Comparar el contenido",
+          "reply": "Anótalo antes de sacar conclusiones. Te dejo una copia.",
+          "event": "fuentes",
+          "items": [
+            "daniela"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Revisar la etiqueta recibida",
+          "reply": "Buena pista. Guarda el documento para cruzarlo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "daniela"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "gabriel",
+      "mission": "fuentes",
+      "speaker": "gabriel",
+      "text": "Hay tres versiones de HZ-027. Cada área puede mostrar la suya, pero nadie ve las otras.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Comparar versiones",
+          "reply": "Aquí tienes el registro. Compara las cantidades y las horas.",
+          "event": "fuentes",
+          "items": [
+            "gabriel"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Buscar la confirmación de entrega",
+          "reply": "Anótalo antes de sacar conclusiones. Te dejo una copia.",
+          "event": "fuentes",
+          "items": [
+            "gabriel"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Ver quién puede actualizar registros",
+          "reply": "Buena pista. Guarda el documento para cruzarlo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "gabriel"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "valeria",
+      "mission": "fuentes",
+      "speaker": "valeria",
+      "text": "72 de 120 pedidos registrados se entregaron correctamente. Ese 60 % usa todos los registrados; para calcular puntualidad necesitamos las horas de las entregas confirmadas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Ver los casos observados",
+          "reply": "Aquí tienes el registro. Compara las cantidades y las horas.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Consultar los pendientes",
+          "reply": "Anótalo antes de sacar conclusiones. Te dejo una copia.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Verificar qué mide cada indicador",
+          "reply": "Buena pista. Guarda el documento para cruzarlo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "diego",
+      "text": "Ventas guardó el pedido correcto. Almacén recibió una versión anterior y reparto siguió otra etiqueta. El registro comercial saltó a entregado antes de que Andrés confirmara. Perdimos la pista porque cada área actualizaba su propia copia.",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "preocupada",
+      "choices": [
+        {
+          "label": "Mantener un identificador compartido",
+          "reply": "Con HZ-027 podemos cotejar el contenido, el destino y el estado desde cualquier etapa.",
+          "event": "giro",
+          "items": [],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Conservar el historial de cambios",
+          "reply": "Así sabremos cuándo cambió el pedido y qué versión viajó en la caja.",
+          "event": "giro",
+          "items": [],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Exigir confirmación antes de cerrar",
+          "reply": "Preparar, despachar y entregar son pasos distintos. Practiquemos ese recorrido.",
+          "event": "giro",
+          "items": [],
+          "flags": [],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "diego",
+      "text": "Victoria quiere ampliar la red. Fernando revisó los costos y Daniela pide fechas que podamos cumplir. ¿Qué recomendarías a partir de la jornada que acabas de ejecutar?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Ampliar sin revisar la jornada",
+          "reply": "Primero tendremos que volver a verificar los pedidos y las rutas.",
+          "event": "decision",
+          "items": [],
+          "flags": [],
+          "conclude": true
+        },
+        {
+          "label": "Verificar indicadores y ampliar gradualmente",
+          "reply": "Presentaremos la jornada y ajustaremos los recursos antes de ampliar.",
+          "event": "decision",
+          "items": [],
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Probar destinos nuevos con un piloto",
+          "reply": "Definiremos qué medir y revisaremos si el piloto funciona antes de extenderlo.",
+          "event": "decision",
+          "items": [],
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "inicio",
+      "name": "Informe logístico preliminar",
+      "body": "Atlas registra 120 pedidos: 72 entregas correctas, 28 observaciones y 20 pendientes. Hay cuatro vehículos, seis proveedores y dos almacenes. El 60 % mide entregas correctas sobre todos los pedidos registrados.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "cadena",
+      "name": "Mapa de la cadena de suministro",
+      "body": "Proveedor → recepción → almacenamiento → inventario → preparación → despacho → transporte → entrega → devoluciones.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "recepcion",
+      "name": "Registro de recepción",
+      "body": "Conteo verificado: 30 mochilas, 45 cuadernos y 18 botellas. Faltan cinco cuadernos frente a la orden y dos botellas frente al documento de entrega.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "almacen",
+      "name": "Almacén logístico personalizado",
+      "body": "Tu diseño de 10 × 8 queda guardado. Consulta el plano al revisar tus resultados.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "expediente",
+      "name": "Expediente logístico HZ-027",
+      "body": "Casa Aurora pidió 10 mochilas y 15 cuadernos. La lista indicaba botellas, la etiqueta decía Mercado Horizonte y las áreas usaron estados incompatibles sin sincronizar.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "pedidos",
+      "name": "Pedidos preparados y verificados",
+      "body": "Las cajas pueden pasar a despacho con una etiqueta vinculada al pedido original.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "rutas",
+      "name": "Plan de rutas",
+      "body": "El orden de entrega se conserva para comparar tiempos, distancias y costos. Todos los vehículos salen de Atlas y regresan al centro.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "flota",
+      "name": "Flota organizada",
+      "body": "Las cargas se verifican contra la capacidad de cada vehículo. Los pedidos sin vehículo siguen pendientes.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "jornada",
+      "name": "Historial de jornada",
+      "body": "Consulta el detalle de pedidos, costos y vehículos en Resultados.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "resultados",
+      "name": "Panel de monitoreo",
+      "body": "La puntualidad mide las entregas dentro de plazo. La exactitud mide las entregas correctas sobre las completadas.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "clasificar",
+      "name": "Sistema de clasificación",
+      "body": "Ubicaciones ficticias asignadas a los productos.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "inventario",
+      "name": "Inventario logístico",
+      "body": "Saldo físico, unidades reservadas y unidades disponibles.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "abc",
+      "name": "Clasificación ABC",
+      "body": "Orden por valor de consumo y participación acumulada.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "etiquetas",
+      "name": "Sistema de trazabilidad",
+      "body": "Escanea los códigos ATL para consultar el historial de cada pedido.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "devoluciones",
+      "name": "Registro de logística inversa",
+      "body": "Las devoluciones quedan en revisión y conservan su historial.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "reposicion",
+      "name": "Plan de reposición",
+      "body": "Demanda diaria × días de reposición + inventario de seguridad.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "mejora",
+      "name": "Plan de mejora",
+      "body": "Propuestas elegidas dentro de los 100 créditos disponibles.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "problemas",
+      "name": "Decisiones profesionales",
+      "body": "Respuestas sobre urgencia, diferencias de stock y costos.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "jornada2",
+      "name": "Segunda jornada",
+      "body": "Reorganización sin el camión Nova.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "jornada3",
+      "name": "Tercera jornada",
+      "body": "Reorganización con dos pedidos adicionales.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "rosa",
+      "name": "Registro de proveedores",
+      "body": "Tenemos dos registros para una misma entrega. El original está firmado una sola vez.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "mateo",
+      "name": "Informe de existencias físicas",
+      "body": "En el estante quedan cajas que el sistema ya da por despachadas. ¿Por dónde empezamos?",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "lucia",
+      "name": "Registro de preparación",
+      "body": "La lista de preparación decía botellas. La solicitud original pedía cuadernos.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "andres",
+      "name": "Historial de distribución",
+      "body": "En el viaje me cambiaron la dirección. Mi ruta y la etiqueta ahora señalan sitios distintos.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "daniela",
+      "name": "Registro de entregas incorrectas",
+      "body": "Abrí una caja en Casa Aurora y vi un pedido que le correspondía a otro local.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "gabriel",
+      "name": "Informe de documentación",
+      "body": "Hay tres versiones de HZ-027. Cada área puede mostrar la suya, pero nadie ve las otras.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "valeria",
+      "name": "Panel de seguimiento",
+      "body": "72 de 120 pedidos registrados se entregaron correctamente. Ese 60 % usa todos los registrados; para calcular puntualidad necesitamos las horas de las entregas confirmadas.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    }
+  ],
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "logistics",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Entrada de Atlas",
+      "waiting": "Recepción de mercancías",
+      "valeria": "Dirección logística",
+      "archive": "Centro de documentación",
+      "negotiation": "Centro de monitoreo",
+      "library": "Preparación de pedidos",
+      "junior": "Almacén y clasificación",
+      "interview": "Control de despacho"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "diego",
+        "node": "inicio",
+        "only": "inicio",
+        "label": "Diego"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "diego",
+        "node": "giro",
+        "only": "giro",
+        "label": "Diego"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "diego",
+        "node": "decision",
+        "only": "decision",
+        "label": "Diego"
+      },
+      {
+        "x": 121,
+        "y": 461,
+        "person": "rosa",
+        "node": "rosa",
+        "only": "fuentes",
+        "label": "Rosa"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "mateo",
+        "node": "mateo",
+        "only": "fuentes",
+        "label": "Mateo"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "lucia",
+        "node": "lucia",
+        "only": "fuentes",
+        "label": "Lucía"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "andres",
+        "node": "andres",
+        "only": "fuentes",
+        "label": "Andrés"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "daniela",
+        "node": "daniela",
+        "only": "fuentes",
+        "label": "Daniela"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "gabriel",
+        "node": "gabriel",
+        "only": "fuentes",
+        "label": "Gabriel"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "person": "valeria",
+        "node": "valeria",
+        "only": "fuentes",
+        "label": "Valeria"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "only": "cadena",
+        "activity": "logistics",
+        "label": "Ordena las etapas de la cadena logística."
+      },
+      {
+        "x": 121,
+        "y": 461,
+        "only": "recepcion",
+        "activity": "logistics",
+        "label": "Compara la orden de compra con las existencias recibidas."
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "only": "almacen",
+        "activity": "logistics",
+        "label": "Diseña el almacén de Atlas."
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "only": "expediente",
+        "activity": "logistics",
+        "label": "Investiga los seis documentos del pedido HZ-027."
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "only": "pedidos",
+        "activity": "logistics",
+        "label": "Prepara y verifica los cuatro pedidos."
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "only": "rutas",
+        "activity": "logistics",
+        "label": "Ordena los destinos en el mapa de Horizonte."
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "only": "flota",
+        "activity": "logistics",
+        "label": "Asigna los pedidos sin exceder la capacidad."
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "only": "jornada",
+        "activity": "logistics",
+        "label": "Ejecuta la primera jornada de distribución."
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "only": "resultados",
+        "activity": "logistics",
+        "label": "Interpreta las entregas y los pedidos pendientes."
+      }
+    ]
+  },
+  "endings": [
+    {
+      "id": "destino",
+      "title": "Todo llega a su destino",
+      "flags": [
+        "responsable",
+        "verificado"
+      ],
+      "body": "Los cuatro pedidos llegaron y el equipo conserva registros para cotejarlos. Diego propone revisar esta jornada antes de ampliar la cobertura."
+    },
+    {
+      "id": "creciendo",
+      "title": "Una red que todavía está creciendo",
+      "flags": [
+        "responsable"
+      ],
+      "body": "Valeria conserva los hallazgos. Aún hay decisiones o entregas que revisar antes de ampliar la red."
+    },
+    {
+      "id": "misterio",
+      "title": "El destino sigue siendo un misterio",
+      "body": "Diego conserva las cajas observadas para una nueva revisión. El equipo puede volver al almacén, ajustar la flota y comprobar los pedidos."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE · 7:15 A. M.",
+      "Casa Aurora · Daniela abre la caja. «Este no es nuestro pedido».",
+      "Rosa mira los estantes vacíos. En Atlas, Mateo encuentra una caja que figura como entregada.",
+      "PROYECTO RED LOGÍSTICA HORIZONTE · 120 registrados / 72 correctos / 28 observados / 20 pendientes",
+      "EL DESTINO EQUIVOCADO"
+    ],
+    "epilogue": [
+      {
+        "title": "Casa Aurora",
+        "speaker": "daniela",
+        "body": "Ahora podemos rastrear la distribución. El reto es que más personas conozcan los productos."
+      },
+      {
+        "title": "Proyecto Conexión Digital",
+        "speaker": "sofia",
+        "body": "250 000 visualizaciones · 12 500 interacciones · 800 visitas al catálogo · 15 compras. Nicolás tiene nuevas historias para contar. Veamos cuáles acercan a la gente al negocio."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Logística y Operaciones",
+      "body": "Comparaste documentos, organizaste un almacén, preparaste pedidos y modelaste una jornada de reparto. Tus decisiones no determinan tu aptitud vocacional.",
+      "questions": [
+        "¿Qué actividad disfrutaste más?",
+        "¿En qué etapa habría sido más útil consultar el historial de HZ-027?"
+      ]
+    }
+  }
+}

@@ -1,0 +1,790 @@
+{
+  "id": "empresa-borde-abismo",
+  "title": "La empresa al borde del abismo",
+  "profession": "Administración",
+  "city": "Ciudad Horizonte",
+  "intro": "Jornada supervisada en Corporación Aurora.",
+  "guest": "alberto",
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "aurora",
+    "startInside": true,
+    "roomNames": {
+      "valeria": "Gerencia general",
+      "archive": "Finanzas",
+      "waiting": "Departamento comercial",
+      "reception": "Entrada de Aurora",
+      "negotiation": "Planificación estratégica",
+      "junior": "Recursos Humanos",
+      "interview": "Operaciones",
+      "library": "Archivo histórico"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "valentina",
+        "label": "Valentina",
+        "nodes": {
+          "inicio": "inicio",
+          "decision": "decision"
+        }
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "daniela",
+        "node": "daniela",
+        "only": "fuentes",
+        "label": "Daniela"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "ricardo",
+        "node": "ricardo",
+        "only": "fuentes",
+        "label": "Ricardo"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "lucia",
+        "node": "lucia",
+        "only": "fuentes",
+        "label": "Lucía"
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "person": "fernando",
+        "node": "fernando",
+        "only": "fuentes",
+        "label": "Fernando"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "mateo",
+        "node": "mateo",
+        "only": "fuentes",
+        "label": "Mateo"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Organigrama",
+        "only": "organigrama",
+        "activity": "management"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "alberto",
+        "node": "alberto",
+        "only": "alberto",
+        "label": "Alberto"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Consulta las cifras históricas.",
+        "only": "historia",
+        "activity": "management"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Completa el FODA en Planificación.",
+        "only": "foda",
+        "activity": "management"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Distribuye los recursos en Planificación.",
+        "only": "recursos",
+        "activity": "management"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Dirige tres meses simulados en Planificación.",
+        "only": "meses",
+        "activity": "management"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "victoria",
+        "node": "victoria",
+        "only": "victoria",
+        "label": "Victoria"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Mesa de negociación",
+        "only": "negociacion",
+        "activity": "management"
+      }
+    ]
+  },
+  "characters": {
+    "valentina": {
+      "name": "Valentina",
+      "role": "Supervisora",
+      "jacket": "#3a6d69",
+      "hair": "#3a2e40",
+      "skin": "#bd8362",
+      "long": true
+    },
+    "alberto": {
+      "name": "Alberto",
+      "role": "Fundador",
+      "jacket": "#585879",
+      "hair": "#51443b",
+      "skin": "#cf9b73",
+      "long": false
+    },
+    "daniela": {
+      "name": "Daniela",
+      "role": "Marketing y ventas",
+      "jacket": "#b16f4d",
+      "hair": "#392b37",
+      "skin": "#d09770",
+      "long": true
+    },
+    "ricardo": {
+      "name": "Ricardo",
+      "role": "Operaciones",
+      "jacket": "#496c92",
+      "hair": "#333440",
+      "skin": "#a77356",
+      "long": false
+    },
+    "lucia": {
+      "name": "Lucía",
+      "role": "Recursos Humanos",
+      "jacket": "#895d83",
+      "hair": "#392c3f",
+      "skin": "#bc825f",
+      "long": true
+    },
+    "mateo": {
+      "name": "Mateo",
+      "role": "Trabajador de Aurora",
+      "jacket": "#74854d",
+      "hair": "#41352e",
+      "skin": "#bd8d64",
+      "long": false
+    },
+    "fernando": {
+      "name": "Fernando",
+      "role": "Contador supervisor",
+      "jacket": "#376961",
+      "hair": "#47372c",
+      "skin": "#bb825b",
+      "long": false
+    },
+    "victoria": {
+      "name": "Victoria",
+      "role": "Grupo Meridian",
+      "jacket": "#8b6441",
+      "hair": "#453049",
+      "skin": "#cd9376",
+      "long": true
+    }
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Treinta días para encontrar una solución"
+    },
+    {
+      "id": "2",
+      "title": "Una empresa dividida"
+    },
+    {
+      "id": "3",
+      "title": "El rompecabezas empresarial"
+    },
+    {
+      "id": "4",
+      "title": "El éxito que provocó la crisis"
+    },
+    {
+      "id": "5",
+      "title": "La decisión que cambiará Aurora"
+    }
+  ],
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Valentina en Gerencia general.",
+      "description": "Habla con Valentina en Gerencia general.",
+      "objective": "Habla con Valentina en Gerencia general.",
+      "npc": "valentina",
+      "items": [
+        "general"
+      ],
+      "event": "inicio"
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Consulta a Daniela, Ricardo, Lucía, Fernando y Mateo.",
+      "description": "Consulta a Daniela, Ricardo, Lucía, Fernando y Mateo.",
+      "objective": "Consulta a Daniela, Ricardo, Lucía, Fernando y Mateo.",
+      "items": [
+        "comercial",
+        "operaciones",
+        "clima",
+        "finanzas",
+        "personal"
+      ],
+      "event": "fuentes"
+    },
+    {
+      "id": "organigrama",
+      "chapter": "3",
+      "title": "Relaciona áreas y problemas en Planificación.",
+      "description": "Relaciona áreas y problemas en Planificación.",
+      "objective": "Relaciona áreas y problemas en Planificación.",
+      "items": [
+        "diagnostico"
+      ],
+      "event": "organigrama"
+    },
+    {
+      "id": "alberto",
+      "chapter": "4",
+      "title": "Habla con Alberto en el Archivo histórico.",
+      "description": "Habla con Alberto en el Archivo histórico.",
+      "objective": "Habla con Alberto en el Archivo histórico.",
+      "npc": "alberto",
+      "event": "alberto"
+    },
+    {
+      "id": "historia",
+      "chapter": "4",
+      "title": "Consulta las cifras históricas.",
+      "description": "Consulta las cifras históricas.",
+      "objective": "Consulta las cifras históricas.",
+      "items": [
+        "historico"
+      ],
+      "event": "historia"
+    },
+    {
+      "id": "foda",
+      "chapter": "4",
+      "title": "Completa el FODA en Planificación.",
+      "description": "Completa el FODA en Planificación.",
+      "objective": "Completa el FODA en Planificación.",
+      "items": [
+        "foda"
+      ],
+      "event": "foda"
+    },
+    {
+      "id": "recursos",
+      "chapter": "4",
+      "title": "Distribuye los recursos en Planificación.",
+      "description": "Distribuye los recursos en Planificación.",
+      "objective": "Distribuye los recursos en Planificación.",
+      "event": "recursos"
+    },
+    {
+      "id": "meses",
+      "chapter": "4",
+      "title": "Dirige tres meses simulados en Planificación.",
+      "description": "Dirige tres meses simulados en Planificación.",
+      "objective": "Dirige tres meses simulados en Planificación.",
+      "event": "meses"
+    },
+    {
+      "id": "victoria",
+      "chapter": "5",
+      "title": "Escucha a Victoria en Planificación.",
+      "description": "Escucha a Victoria en Planificación.",
+      "objective": "Escucha a Victoria en Planificación.",
+      "npc": "victoria",
+      "event": "victoria"
+    },
+    {
+      "id": "negociacion",
+      "chapter": "5",
+      "title": "Compara las alternativas en Planificación.",
+      "description": "Compara las alternativas en Planificación.",
+      "objective": "Compara las alternativas en Planificación.",
+      "event": "negociacion"
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta tu estrategia a Valentina.",
+      "description": "Presenta tu estrategia a Valentina.",
+      "objective": "Presenta tu estrategia a Valentina.",
+      "npc": "valentina",
+      "event": "decision"
+    }
+  ],
+  "items": [
+    {
+      "id": "general",
+      "name": "Informe general",
+      "body": "Ingresos S/ 250 000; gastos S/ 280 000; pérdida mensual S/ 30 000. 80 trabajadores. Clientes 68/100; clima 45/100; entregas 62 %. Inventario elevado.",
+      "kind": "Registro ficticio · Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "comercial",
+      "name": "Informe comercial",
+      "body": "500 interesados, 320 pedidos confirmados, 90 cancelados y 65 clientes mencionaron retrasos.",
+      "kind": "Registro ficticio · Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "operaciones",
+      "name": "Informe de operaciones",
+      "body": "Se agotan los productos populares y sobran los demás. Las prioridades llegan tarde.",
+      "kind": "Registro ficticio · Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "clima",
+      "name": "Clima organizacional",
+      "body": "Hay instrucciones contradictorias y cargas desiguales.",
+      "kind": "Registro ficticio · Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "finanzas",
+      "name": "Estado financiero",
+      "body": "Perdemos S/ 30 000 al mes. Antes de recortar, hay que saber qué sostiene las operaciones.",
+      "kind": "Registro ficticio · Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "personal",
+      "name": "Propuestas del personal",
+      "body": "Llevo más de diez años aquí. Pedimos metas compartidas y un espacio para participar.",
+      "kind": "Registro ficticio · Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "diagnostico",
+      "name": "Diagnóstico organizacional",
+      "body": "Los retrasos, las pérdidas y el clima laboral involucran más de un área.",
+      "kind": "Registro ficticio · Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "historico",
+      "name": "Informe histórico de expansión",
+      "body": "Los costos crecieron más rápido que los ingresos. 2026 es una proyección anual, no un cierre.",
+      "kind": "Registro ficticio · Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "foda",
+      "name": "Análisis estratégico FODA",
+      "body": "Fortalezas y debilidades son internas; oportunidades y amenazas, externas.",
+      "kind": "Registro ficticio · Aurora",
+      "icon": "document"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "valentina",
+      "text": "El fundador nos dio treinta días para preparar un plan. Hay pérdidas y posibles reducciones de operaciones. ¿Por dónde empezarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Revisar finanzas.",
+          "reply": "Identifica qué gastos sostienen el trabajo.",
+          "event": "inicio",
+          "items": [
+            "general"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Escuchar a clientes.",
+          "reply": "Compara sus expectativas con lo que podemos entregar.",
+          "event": "inicio",
+          "items": [
+            "general"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Consultar a los equipos.",
+          "reply": "Escucha qué dificultades se repiten.",
+          "event": "inicio",
+          "items": [
+            "general"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "daniela",
+      "mission": "fuentes",
+      "speaker": "daniela",
+      "text": "500 interesados, 320 pedidos confirmados, 90 cancelados y 65 clientes mencionaron retrasos.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué revisamos primero?",
+          "reply": "Contrasta estos datos con los de las otras áreas.",
+          "event": "fuentes",
+          "items": [
+            "comercial"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Puedo consultar el informe?",
+          "reply": "Aquí está el registro que preparó el equipo.",
+          "event": "fuentes",
+          "items": [
+            "comercial"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Cómo afecta al resto?",
+          "reply": "Antes de decidir, revisa qué necesitan los departamentos para coordinarse.",
+          "event": "fuentes",
+          "items": [
+            "comercial"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "ricardo",
+      "mission": "fuentes",
+      "speaker": "ricardo",
+      "text": "Se agotan los productos populares y sobran los demás. Las prioridades llegan tarde.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué revisamos primero?",
+          "reply": "Contrasta estos datos con los de las otras áreas.",
+          "event": "fuentes",
+          "items": [
+            "operaciones"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Puedo consultar el informe?",
+          "reply": "Aquí está el registro que preparó el equipo.",
+          "event": "fuentes",
+          "items": [
+            "operaciones"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Cómo afecta al resto?",
+          "reply": "Antes de decidir, revisa qué necesitan los departamentos para coordinarse.",
+          "event": "fuentes",
+          "items": [
+            "operaciones"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "lucia",
+      "mission": "fuentes",
+      "speaker": "lucia",
+      "text": "Hay instrucciones contradictorias y cargas desiguales.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué revisamos primero?",
+          "reply": "Contrasta estos datos con los de las otras áreas.",
+          "event": "fuentes",
+          "items": [
+            "clima"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Puedo consultar el informe?",
+          "reply": "Aquí está el registro que preparó el equipo.",
+          "event": "fuentes",
+          "items": [
+            "clima"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Cómo afecta al resto?",
+          "reply": "Antes de decidir, revisa qué necesitan los departamentos para coordinarse.",
+          "event": "fuentes",
+          "items": [
+            "clima"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "fernando",
+      "mission": "fuentes",
+      "speaker": "fernando",
+      "text": "Perdemos S/ 30 000 al mes. Antes de recortar, hay que saber qué sostiene las operaciones.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué revisamos primero?",
+          "reply": "Contrasta estos datos con los de las otras áreas.",
+          "event": "fuentes",
+          "items": [
+            "finanzas"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Puedo consultar el informe?",
+          "reply": "Aquí está el registro que preparó el equipo.",
+          "event": "fuentes",
+          "items": [
+            "finanzas"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Cómo afecta al resto?",
+          "reply": "Antes de decidir, revisa qué necesitan los departamentos para coordinarse.",
+          "event": "fuentes",
+          "items": [
+            "finanzas"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "mateo",
+      "mission": "fuentes",
+      "speaker": "mateo",
+      "text": "Llevo más de diez años aquí. Pedimos metas compartidas y un espacio para participar.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué revisamos primero?",
+          "reply": "Contrasta estos datos con los de las otras áreas.",
+          "event": "fuentes",
+          "items": [
+            "personal"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Puedo consultar el informe?",
+          "reply": "Aquí está el registro que preparó el equipo.",
+          "event": "fuentes",
+          "items": [
+            "personal"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Cómo afecta al resto?",
+          "reply": "Antes de decidir, revisa qué necesitan los departamentos para coordinarse.",
+          "event": "fuentes",
+          "items": [
+            "personal"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "alberto",
+      "mission": "alberto",
+      "speaker": "alberto",
+      "text": "Ampliamos los locales y la oferta. Los ingresos crecieron, pero los gastos crecieron más rápido. Nunca adaptamos la coordinación a ese tamaño.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué revisamos primero?",
+          "reply": "Contrasta estos datos con los de las otras áreas.",
+          "event": "alberto",
+          "conclude": false
+        },
+        {
+          "label": "¿Puedo consultar el informe?",
+          "reply": "Aquí está el registro que preparó el equipo.",
+          "event": "alberto",
+          "conclude": false
+        },
+        {
+          "label": "¿Cómo afecta al resto?",
+          "reply": "Antes de decidir, revisa qué necesitan los departamentos para coordinarse.",
+          "event": "alberto",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "victoria",
+      "mission": "victoria",
+      "speaker": "victoria",
+      "text": "Meridian ofrece capital y canales comerciales a cambio de participar en las decisiones. Alberto quiere proteger la identidad de Aurora. Valentina pide escuchar a los trabajadores.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Comparemos otras alternativas.",
+          "reply": "Evalúa autonomía, recursos y riesgos.",
+          "event": "victoria",
+          "conclude": false
+        },
+        {
+          "label": "¿Qué condiciones laborales habría?",
+          "reply": "Debemos examinarlas antes de aceptar.",
+          "event": "victoria",
+          "conclude": false
+        },
+        {
+          "label": "¿Podemos compartir recursos sin vender?",
+          "reply": "Una alianza con responsabilidades definidas es una posibilidad.",
+          "event": "victoria",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "valentina",
+      "text": "Alberto quiere escuchar más. Daniela pide recuperar clientes, Ricardo necesita coordinar entregas, Lucía pide participación y Fernando objetivos realistas. ¿Qué propones?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Recortar de forma general y vender más sin reorganizar.",
+          "reply": "Eso deja pendientes los retrasos y las cargas.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Implementar un plan integral de recuperación.",
+          "reply": "Acordemos responsables y fechas para revisar los resultados.",
+          "event": "decision",
+          "flags": [
+            "interno"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Negociar una alianza o inversión evaluada y reorganizar las áreas.",
+          "reply": "Evaluaremos condiciones y compromisos antes de avanzar.",
+          "event": "decision",
+          "flags": [
+            "externo"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "management": true,
+  "endings": [
+    {
+      "id": "renacimiento",
+      "title": "El renacimiento de Aurora",
+      "flags": [
+        "coherente",
+        "integral"
+      ],
+      "body": "La gerencia aprueba una primera etapa con responsables, objetivos y fechas de revisión. Valentina recuerda que la recuperación requiere coordinación y seguimiento."
+    },
+    {
+      "id": "oportunidad",
+      "title": "Una segunda oportunidad",
+      "flags": [
+        "responsable"
+      ],
+      "body": "Aurora abre un periodo de evaluación. Valentina propone revisar prioridades y comparar otras decisiones en el simulador."
+    },
+    {
+      "id": "crisis",
+      "title": "La crisis continúa",
+      "body": "Valentina devuelve la estrategia. Los recortes generales y la presión por vender dejan pendientes las entregas y la coordinación del equipo."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "9:30 A. M.",
+      "CORPORACIÓN AURORA",
+      "Durante 25 años sus productos llegaron a miles de hogares.",
+      "Las deudas crecieron y nadie entendía cómo habían llegado hasta aquí.",
+      "LA EMPRESA AL BORDE DEL ABISMO"
+    ],
+    "epilogue": [
+      {
+        "title": "PROYECTO IDENTIDAD",
+        "speaker": "daniela",
+        "file": true,
+        "body": "Daniela abre una marca juvenil archivada. «Nunca preguntamos qué necesitaban los clientes». Valentina propone retomar la investigación. Aurora comparte aprendizajes con Nova y con el equipo económico de Ciudad Horizonte."
+      },
+      {
+        "title": "Dirigir una empresa también significa comprender a las personas."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Administración",
+      "body": "Practicaste análisis organizacional, FODA, liderazgo, gestión de recursos, negociación y toma de decisiones.",
+      "questions": [
+        "¿Qué disfrutaste más?",
+        "¿Qué decisión afectó a más de un departamento?",
+        "¿Qué comprobarías antes de ampliar el plan?"
+      ]
+    }
+  }
+}

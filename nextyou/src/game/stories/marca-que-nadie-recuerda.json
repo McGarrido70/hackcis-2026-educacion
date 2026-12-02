@@ -1,0 +1,839 @@
+{
+  "id": "marca-que-nadie-recuerda",
+  "title": "La marca que nadie recuerda",
+  "profession": "Marketing",
+  "city": "Ciudad Horizonte",
+  "intro": "Practica con Sofía Mendoza en Agencia Creativa Prisma.",
+  "guest": "alberto",
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "prisma",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Entrada de Prisma",
+      "waiting": "Diseño publicitario",
+      "valeria": "Dirección de Marketing",
+      "archive": "Investigación de mercados",
+      "negotiation": "Planificación de campañas",
+      "library": "Estudio audiovisual",
+      "junior": "Análisis comercial",
+      "interview": "Sala de entrevistas"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "sofia",
+        "label": "Sofía Mendoza",
+        "nodes": {
+          "inicio": "inicio",
+          "decision": "decision"
+        }
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "daniela",
+        "node": "daniela",
+        "only": "fuentes",
+        "label": "Daniela"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "bruno",
+        "node": "bruno",
+        "only": "fuentes",
+        "label": "Bruno"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "nicolas",
+        "node": "nicolas",
+        "only": "fuentes",
+        "label": "Nicolás"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "luciana",
+        "node": "luciana",
+        "only": "fuentes",
+        "label": "Luciana"
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "person": "valeria",
+        "node": "valeria",
+        "only": "fuentes",
+        "label": "Valeria"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "label": "Analiza el embudo con Luciana en Análisis comercial.",
+        "only": "embudo",
+        "activity": "marketing"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Entrevista a cuatro consumidores en la Sala de entrevistas.",
+        "only": "perfiles",
+        "activity": "marketing"
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "person": "valeria",
+        "node": "encuesta",
+        "only": "encuesta",
+        "label": "Valeria"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Define el público y las cuatro variables.",
+        "only": "estrategia",
+        "activity": "marketing"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Diseña la marca.",
+        "only": "marca",
+        "activity": "marketing"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Diseña el anuncio.",
+        "only": "anuncio",
+        "activity": "marketing"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Distribuye el presupuesto publicitario.",
+        "only": "presupuesto",
+        "activity": "marketing"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Lanza y compara tu campaña.",
+        "only": "resultados",
+        "activity": "marketing"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "alberto",
+        "node": "reunion",
+        "only": "reunion",
+        "label": "Alberto"
+      }
+    ]
+  },
+  "characters": {
+    "daniela": {
+      "name": "Daniela",
+      "role": "Marketing y ventas",
+      "jacket": "#b16f4d",
+      "hair": "#392b37",
+      "skin": "#d09770",
+      "long": true
+    },
+    "alberto": {
+      "name": "Alberto",
+      "role": "Fundador",
+      "jacket": "#585879",
+      "hair": "#51443b",
+      "skin": "#cf9b73",
+      "long": false
+    },
+    "victoria": {
+      "name": "Victoria",
+      "role": "Grupo Meridian",
+      "jacket": "#8b6441",
+      "hair": "#453049",
+      "skin": "#cd9376",
+      "long": true
+    },
+    "sofia": {
+      "name": "Sofía Mendoza",
+      "role": "Dirección de Marketing",
+      "jacket": "#9862ac",
+      "hair": "#493049",
+      "skin": "#b78261",
+      "long": true
+    },
+    "bruno": {
+      "name": "Bruno",
+      "role": "Diseño",
+      "jacket": "#dd8a52",
+      "hair": "#423341",
+      "skin": "#bf8769",
+      "long": false
+    },
+    "valeria": {
+      "name": "Valeria",
+      "role": "Investigación de mercados",
+      "jacket": "#497b9c",
+      "hair": "#392d40",
+      "skin": "#c9956b",
+      "long": true
+    },
+    "nicolas": {
+      "name": "Nicolás",
+      "role": "Audiovisual",
+      "jacket": "#526991",
+      "hair": "#342637",
+      "skin": "#daa276",
+      "long": false
+    },
+    "luciana": {
+      "name": "Luciana",
+      "role": "Métricas digitales",
+      "jacket": "#aa535f",
+      "hair": "#553627",
+      "skin": "#a87356",
+      "long": true
+    }
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Un millón de visualizaciones"
+    },
+    {
+      "id": "2",
+      "title": "Una campaña que parecía perfecta"
+    },
+    {
+      "id": "3",
+      "title": "El recorrido del consumidor"
+    },
+    {
+      "id": "4",
+      "title": "Conoce a las personas detrás de los números"
+    },
+    {
+      "id": "5",
+      "title": "¿Qué significa tener éxito?"
+    }
+  ],
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Sofía en Dirección de Marketing.",
+      "description": "Habla con Sofía en Dirección de Marketing.",
+      "objective": "Habla con Sofía en Dirección de Marketing.",
+      "npc": "sofia",
+      "items": [
+        "lanzamiento"
+      ],
+      "event": "inicio"
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Consulta a Daniela, Bruno, Nicolás, Luciana y Valeria.",
+      "description": "Consulta a Daniela, Bruno, Nicolás, Luciana y Valeria.",
+      "objective": "Consulta a Daniela, Bruno, Nicolás, Luciana y Valeria.",
+      "items": [
+        "comercial",
+        "identidad",
+        "contenidos",
+        "metricas",
+        "mercado"
+      ],
+      "event": "fuentes"
+    },
+    {
+      "id": "embudo",
+      "chapter": "3",
+      "title": "Analiza el embudo con Luciana en Análisis comercial.",
+      "description": "Analiza el embudo con Luciana en Análisis comercial.",
+      "objective": "Analiza el embudo con Luciana en Análisis comercial.",
+      "items": [
+        "analisis"
+      ],
+      "event": "embudo"
+    },
+    {
+      "id": "perfiles",
+      "chapter": "4",
+      "title": "Entrevista a cuatro consumidores en la Sala de entrevistas.",
+      "description": "Entrevista a cuatro consumidores en la Sala de entrevistas.",
+      "objective": "Entrevista a cuatro consumidores en la Sala de entrevistas.",
+      "items": [
+        "consumidores"
+      ],
+      "event": "perfiles"
+    },
+    {
+      "id": "encuesta",
+      "chapter": "4",
+      "title": "Consulta la encuesta con Valeria en Investigación.",
+      "description": "Consulta la encuesta con Valeria en Investigación.",
+      "objective": "Consulta la encuesta con Valeria en Investigación.",
+      "npc": "valeria",
+      "items": [
+        "recordacion"
+      ],
+      "event": "encuesta"
+    },
+    {
+      "id": "estrategia",
+      "chapter": "4",
+      "title": "Define el público y las cuatro variables. Ve a Planificación de campañas.",
+      "description": "Define el público y las cuatro variables. Ve a Planificación de campañas.",
+      "objective": "Define el público y las cuatro variables. Ve a Planificación de campañas.",
+      "event": "estrategia"
+    },
+    {
+      "id": "marca",
+      "chapter": "4",
+      "title": "Diseña la marca. Ve a Planificación de campañas.",
+      "description": "Diseña la marca. Ve a Planificación de campañas.",
+      "objective": "Diseña la marca. Ve a Planificación de campañas.",
+      "event": "marca"
+    },
+    {
+      "id": "anuncio",
+      "chapter": "4",
+      "title": "Diseña el anuncio. Ve a Planificación de campañas.",
+      "description": "Diseña el anuncio. Ve a Planificación de campañas.",
+      "objective": "Diseña el anuncio. Ve a Planificación de campañas.",
+      "event": "anuncio"
+    },
+    {
+      "id": "presupuesto",
+      "chapter": "4",
+      "title": "Distribuye el presupuesto publicitario. Ve a Planificación de campañas.",
+      "description": "Distribuye el presupuesto publicitario. Ve a Planificación de campañas.",
+      "objective": "Distribuye el presupuesto publicitario. Ve a Planificación de campañas.",
+      "event": "presupuesto"
+    },
+    {
+      "id": "resultados",
+      "chapter": "4",
+      "title": "Lanza y compara tu campaña. Ve a Planificación de campañas.",
+      "description": "Lanza y compara tu campaña. Ve a Planificación de campañas.",
+      "objective": "Lanza y compara tu campaña. Ve a Planificación de campañas.",
+      "event": "resultados"
+    },
+    {
+      "id": "reunion",
+      "chapter": "5",
+      "title": "Escucha a Alberto en Planificación de campañas.",
+      "description": "Escucha a Alberto en Planificación de campañas.",
+      "objective": "Escucha a Alberto en Planificación de campañas.",
+      "npc": "alberto",
+      "event": "reunion"
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta tu recomendación a Sofía.",
+      "description": "Presenta tu recomendación a Sofía.",
+      "objective": "Presenta tu recomendación a Sofía.",
+      "npc": "sofia",
+      "event": "decision"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "sofia",
+      "text": "Aurora lanzó una marca de mochilas urbanas. Mucha gente vio los anuncios, pero las compras están lejos de la meta. ¿Qué investigarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Quién vio el anuncio.",
+          "reply": "Investiga sus necesidades.",
+          "event": "inicio",
+          "items": [
+            "lanzamiento"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Qué valor ofrece la mochila.",
+          "reply": "Busca qué característica es útil y demostrable.",
+          "event": "inicio",
+          "items": [
+            "lanzamiento"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Cómo se compra.",
+          "reply": "Identifica dónde se pierde el interés.",
+          "event": "inicio",
+          "items": [
+            "lanzamiento"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "daniela",
+      "mission": "fuentes",
+      "speaker": "daniela",
+      "text": "Las reacciones superaron lo esperado, pero las ventas quedaron atrás.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué aprendiste?",
+          "reply": "Esta evidencia orienta una parte de la investigación.",
+          "event": "fuentes",
+          "items": [
+            "comercial"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué revisarías después?",
+          "reply": "Compárala con las necesidades del público y con los resultados de la tienda.",
+          "event": "fuentes",
+          "items": [
+            "comercial"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Puedo consultar el informe?",
+          "reply": "Aquí tienes una copia para el equipo.",
+          "event": "fuentes",
+          "items": [
+            "comercial"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "bruno",
+      "mission": "fuentes",
+      "speaker": "bruno",
+      "text": "La identidad era llamativa. El equipo creativo recibió poca información sobre el público.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué aprendiste?",
+          "reply": "Esta evidencia orienta una parte de la investigación.",
+          "event": "fuentes",
+          "items": [
+            "identidad"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué revisarías después?",
+          "reply": "Compárala con las necesidades del público y con los resultados de la tienda.",
+          "event": "fuentes",
+          "items": [
+            "identidad"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Puedo consultar el informe?",
+          "reply": "Aquí tienes una copia para el equipo.",
+          "event": "fuentes",
+          "items": [
+            "identidad"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "nicolas",
+      "mission": "fuentes",
+      "speaker": "nicolas",
+      "text": "La gente compartió el video por el humor. Eso no revela si le interesaba la mochila.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué aprendiste?",
+          "reply": "Esta evidencia orienta una parte de la investigación.",
+          "event": "fuentes",
+          "items": [
+            "contenidos"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué revisarías después?",
+          "reply": "Compárala con las necesidades del público y con los resultados de la tienda.",
+          "event": "fuentes",
+          "items": [
+            "contenidos"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Puedo consultar el informe?",
+          "reply": "Aquí tienes una copia para el equipo.",
+          "event": "fuentes",
+          "items": [
+            "contenidos"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "luciana",
+      "mission": "fuentes",
+      "speaker": "luciana",
+      "text": "Debemos comparar anuncios, visitas y compras.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué aprendiste?",
+          "reply": "Esta evidencia orienta una parte de la investigación.",
+          "event": "fuentes",
+          "items": [
+            "metricas"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué revisarías después?",
+          "reply": "Compárala con las necesidades del público y con los resultados de la tienda.",
+          "event": "fuentes",
+          "items": [
+            "metricas"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Puedo consultar el informe?",
+          "reply": "Aquí tienes una copia para el equipo.",
+          "event": "fuentes",
+          "items": [
+            "metricas"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "valeria",
+      "mission": "fuentes",
+      "speaker": "valeria",
+      "text": "La investigación empezó cuando gran parte de la campaña ya estaba diseñada.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué aprendiste?",
+          "reply": "Esta evidencia orienta una parte de la investigación.",
+          "event": "fuentes",
+          "items": [
+            "mercado"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué revisarías después?",
+          "reply": "Compárala con las necesidades del público y con los resultados de la tienda.",
+          "event": "fuentes",
+          "items": [
+            "mercado"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Puedo consultar el informe?",
+          "reply": "Aquí tienes una copia para el equipo.",
+          "event": "fuentes",
+          "items": [
+            "mercado"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "encuesta",
+      "mission": "encuesta",
+      "speaker": "valeria",
+      "text": "De 200 personas, 160 recordaron el video y 140 el chiste. Solo 45 recordaron la marca, 30 explicaron su diferencia y 20 dijeron que comprarían. Bruno y Sofía coinciden: hay que comunicar el valor de la mochila.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué mide recordar el video?",
+          "reply": "Notoriedad del anuncio.",
+          "event": "encuesta",
+          "items": [
+            "recordacion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Recordar la marca implica comprar?",
+          "reply": "Son indicadores diferentes.",
+          "event": "encuesta",
+          "items": [
+            "recordacion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Por dónde retomamos la campaña?",
+          "reply": "Elige un público y una propuesta relevante.",
+          "event": "encuesta",
+          "items": [
+            "recordacion"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "reunion",
+      "mission": "reunion",
+      "speaker": "alberto",
+      "text": "Si hay menos visualizaciones, ¿cómo sabemos si estamos mejor? Luciana propone comparar con la meta de compra y la recordación.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Comparemos las compras.",
+          "reply": "Victoria también quiere conocer cómo mediremos una expansión.",
+          "next": "victoria",
+          "conclude": false
+        },
+        {
+          "label": "Revisemos reconocimiento de marca.",
+          "reply": "Entender el mensaje también forma parte del objetivo.",
+          "next": "victoria",
+          "conclude": false
+        },
+        {
+          "label": "Evaluemos ambas campañas.",
+          "reply": "Comparemos metas, público y experiencia de compra.",
+          "next": "victoria",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "victoria",
+      "mission": "reunion",
+      "speaker": "victoria",
+      "text": "Meridian consideraría financiar una expansión. Queremos una propuesta que podamos evaluar y ajustar.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué aprendiste?",
+          "reply": "Esta evidencia orienta una parte de la investigación.",
+          "event": "reunion",
+          "conclude": false
+        },
+        {
+          "label": "¿Qué revisarías después?",
+          "reply": "Compárala con las necesidades del público y con los resultados de la tienda.",
+          "event": "reunion",
+          "conclude": false
+        },
+        {
+          "label": "¿Puedo consultar el informe?",
+          "reply": "Aquí tienes una copia para el equipo.",
+          "event": "reunion",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "sofia",
+      "text": "¿Qué le recomendarías a Aurora?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Dedicar todo a conseguir más visualizaciones.",
+          "reply": "La popularidad no basta para saber si cumplimos el objetivo.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Planificar según las necesidades y medir los resultados.",
+          "reply": "Acordemos objetivos y criterios de seguimiento.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Probar campañas piloto y mejorar con evidencia.",
+          "reply": "Comparemos propuestas con el mismo criterio.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "lanzamiento",
+      "name": "Informe de lanzamiento",
+      "body": "S/ 20 000 de publicidad. 1 000 000 visualizaciones, 40 000 interacciones, 10 000 visitas y 120 compras. Meta: 1 000 compras. Precio: S/ 80.",
+      "kind": "Registro ficticio · Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "comercial",
+      "name": "Resultados comerciales",
+      "body": "Las reacciones superaron lo esperado, pero las ventas quedaron atrás.",
+      "kind": "Registro ficticio · Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "identidad",
+      "name": "Manual visual original",
+      "body": "La identidad era llamativa. El equipo creativo recibió poca información sobre el público.",
+      "kind": "Registro ficticio · Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "contenidos",
+      "name": "Registro audiovisual",
+      "body": "La gente compartió el video por el humor. Eso no revela si le interesaba la mochila.",
+      "kind": "Registro ficticio · Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "metricas",
+      "name": "Métricas digitales",
+      "body": "Debemos comparar anuncios, visitas y compras.",
+      "kind": "Registro ficticio · Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "mercado",
+      "name": "Investigación de mercado",
+      "body": "La investigación empezó cuando gran parte de la campaña ya estaba diseñada.",
+      "kind": "Registro ficticio · Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "analisis",
+      "name": "Análisis del embudo",
+      "body": "Interacción 4 %. Conversión de visitas a compras 1,2 %. Costo aproximado S/ 166,67 por compra. Ingresos S/ 9 600, antes de costos.",
+      "kind": "Registro ficticio · Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "consumidores",
+      "name": "Perfiles de consumidores",
+      "body": "Andrea busca comodidad, precio y espacio académico. Diego necesita organización, durabilidad y espacio para dispositivos. Mariana valora capacidad y resistencia. Gabriel pide transparencia y evidencia sobre materiales.",
+      "kind": "Registro ficticio · Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "recordacion",
+      "name": "Encuesta de recordación",
+      "body": "200 personas: 160 recordaron el video; 140 el humor; 45 la marca; 30 el valor diferencial; 20 declararon intención de compra.",
+      "kind": "Registro ficticio · Prisma",
+      "icon": "document"
+    }
+  ],
+  "marketing": true,
+  "endings": [
+    {
+      "id": "identidad",
+      "title": "Una marca con identidad",
+      "flags": [
+        "responsable",
+        "coherente"
+      ],
+      "body": "Aurora aprueba una etapa de evaluación. Sofía recuerda que la creatividad necesita una propuesta útil, objetivos y seguimiento."
+    },
+    {
+      "id": "descubrir",
+      "title": "Una campaña por descubrir",
+      "flags": [
+        "responsable"
+      ],
+      "body": "El equipo probará qué partes de la estrategia conectan con el público. Puedes conservar tus diseños y revisar la campaña."
+    },
+    {
+      "id": "ruido",
+      "title": "Mucho ruido, poco significado",
+      "body": "Sofía vuelve a los objetivos de compra y reconocimiento. Llamar la atención ayuda cuando las personas comprenden qué se ofrece."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "10:20 A. M.",
+      "AGENCIA CREATIVA PRISMA",
+      "Un millón de visualizaciones. Miles de reacciones.",
+      "En la tienda, las mochilas seguían en los estantes.",
+      "LA MARCA QUE NADIE RECUERDA"
+    ],
+    "epilogue": [
+      {
+        "title": "Un encargo distinto",
+        "speaker": "bruno",
+        "body": "Una institución cultural necesita recuperar su identidad. Bruno propone empezar por escuchar a quienes la visitan."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Marketing",
+      "body": "Investigaste necesidades, interpretaste métricas, diseñaste una identidad y comparaste campañas.",
+      "questions": [
+        "¿Qué disfrutaste más: investigar, diseñar o evaluar?",
+        "¿Qué dato cambió tu propuesta?"
+      ]
+    }
+  }
+}

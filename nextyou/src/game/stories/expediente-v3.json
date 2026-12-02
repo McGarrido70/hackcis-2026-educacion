@@ -1,0 +1,716 @@
+{
+  "id": "expediente-027-v3",
+  "title": "El expediente 027",
+  "city": "Ciudad Horizonte",
+  "intro": "Tu primer día estaba a punto de terminar. Pero alguien llevaba casi una hora esperando tu llegada.",
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "interviewAfter": "entrevista",
+    "targets": [
+      {
+        "x": 109,
+        "y": 437,
+        "label": "Valeria · Recepción",
+        "person": "reception",
+        "node": "recepcion"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Sebastián",
+        "person": "valeria",
+        "nodes": {
+          "supervisor": "supervisor",
+          "aviso": "aviso",
+          "decision": "decision"
+        }
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Elena Vargas",
+        "person": "elena",
+        "nodes": {
+          "entrevista": "entrevista",
+          "segunda-entrevista": "segunda-entrevista"
+        },
+        "unlock": "entrevista"
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "label": "Gabriel · Archivo",
+        "person": "gabriel",
+        "node": "archivero",
+        "unlock": "archivero"
+      },
+      {
+        "x": 270,
+        "y": 133,
+        "label": "Primer archivador",
+        "note": "Índice de movimientos: 027 → archivador de casos cerrados.",
+        "unlock": "archivo"
+      },
+      {
+        "x": 313,
+        "y": 133,
+        "label": "Segundo archivador",
+        "note": "Correspondencia reciente. Los casos cerrados están en el siguiente cajón.",
+        "unlock": "archivo"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Archivador de casos cerrados",
+        "doc": "expediente",
+        "unlock": "archivo"
+      },
+      {
+        "x": 185,
+        "y": 436,
+        "label": "Teléfono de recepción",
+        "node": "telefono",
+        "only": "telefono"
+      }
+    ],
+    "startInside": true,
+    "roomNames": {
+      "valeria": "OFICINA DE SEBASTIÁN"
+    }
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "La última clienta"
+    },
+    {
+      "id": "2",
+      "title": "Las fechas no coinciden"
+    },
+    {
+      "id": "3",
+      "title": "Lo que intentaron ocultar"
+    },
+    {
+      "id": "4",
+      "title": "La decisión final"
+    }
+  ],
+  "guest": "elena",
+  "characters": {
+    "reception": {
+      "name": "Valeria",
+      "role": "Recepción",
+      "jacket": "#ac773e",
+      "hair": "#382438",
+      "skin": "#ae6b4f",
+      "long": true
+    },
+    "valeria": {
+      "name": "Sebastián",
+      "role": "Abogado supervisor",
+      "jacket": "#4161a0",
+      "hair": "#2f283a",
+      "skin": "#bf8766",
+      "long": false
+    },
+    "elena": {
+      "name": "Elena Vargas",
+      "role": "Clienta del estudio",
+      "jacket": "#c35570",
+      "hair": "#40273e",
+      "skin": "#d79874",
+      "long": true
+    },
+    "torres": {
+      "name": "Sr. Torres",
+      "role": "Representante de la propiedad",
+      "jacket": "#52647d",
+      "hair": "#49404f",
+      "skin": "#bc866c",
+      "long": false
+    },
+    "gabriel": {
+      "name": "Gabriel",
+      "role": "Archivo jurídico",
+      "jacket": "#476653",
+      "hair": "#49404f",
+      "skin": "#bc866c",
+      "long": false
+    },
+    "ricardo": {
+      "name": "Ricardo",
+      "role": "Representante de la propiedad",
+      "jacket": "#52647d",
+      "hair": "#49404f",
+      "skin": "#bc866c",
+      "long": false
+    },
+    "narrador": {
+      "name": "Tu cuaderno",
+      "role": "Recepción",
+      "jacket": "#ac773e",
+      "hair": "#382438",
+      "skin": "#ae6b4f",
+      "long": true
+    }
+  },
+  "missions": [
+    {
+      "id": "recepcion",
+      "chapter": "1",
+      "title": "Habla con la recepcionista",
+      "description": "Busca a Valeria en recepción.",
+      "objective": "Busca a Valeria en recepción.",
+      "npc": "reception",
+      "event": "recepcion"
+    },
+    {
+      "id": "entrevista",
+      "chapter": "1",
+      "title": "Escucha a Elena",
+      "description": "Busca a Elena en la sala de entrevistas, junto a la sala de espera.",
+      "objective": "Busca a Elena en la sala de entrevistas, junto a la sala de espera.",
+      "npc": "elena",
+      "items": [
+        "carta"
+      ],
+      "event": "entrevista",
+      "notice": "Objetivo completado · Carta de despido recibida",
+      "completion": "Conversaste con Elena y recibiste la carta de despido."
+    },
+    {
+      "id": "fechas",
+      "chapter": "2",
+      "title": "Contrasta las fechas",
+      "description": "Abre la carta de despido en tu inventario.",
+      "objective": "Inspecciona la carta de despido desde el inventario.",
+      "event": "fechas"
+    },
+    {
+      "id": "supervisor",
+      "chapter": "2",
+      "title": "Consulta a Sebastián",
+      "description": "Comenta el hallazgo con Sebastián en su oficina.",
+      "objective": "Comenta el hallazgo con Sebastián en su oficina.",
+      "npc": "valeria",
+      "event": "supervisor"
+    },
+    {
+      "id": "archivero",
+      "chapter": "2",
+      "title": "Pregunta por el expediente",
+      "description": "Habla con Gabriel en el archivo jurídico.",
+      "objective": "Habla con Gabriel en el archivo jurídico.",
+      "npc": "gabriel",
+      "event": "archivero"
+    },
+    {
+      "id": "archivo",
+      "chapter": "2",
+      "title": "Encuentra el Expediente 027",
+      "description": "Revisa los archivadores. El índice indica dónde buscar.",
+      "objective": "Revisa los archivadores. El índice indica dónde buscar.",
+      "items": [
+        "expediente"
+      ],
+      "event": "archivo"
+    },
+    {
+      "id": "documentos",
+      "chapter": "3",
+      "title": "Lee el Expediente 027",
+      "description": "Inspecciona la queja, el despido anterior y el correo en el inventario.",
+      "objective": "Inspecciona la queja, el despido anterior y el correo en el inventario.",
+      "event": "documentos",
+      "inspections": [
+        "queja",
+        "despido",
+        "correo"
+      ],
+      "completion": "Revisaste las tres piezas del expediente. Suena el teléfono de recepción."
+    },
+    {
+      "id": "telefono",
+      "chapter": "3",
+      "title": "Atiende el teléfono",
+      "description": "Regresa a recepción y contesta el teléfono.",
+      "objective": "Regresa a recepción y contesta el teléfono.",
+      "items": [
+        "llamada"
+      ],
+      "event": "telefono"
+    },
+    {
+      "id": "aviso",
+      "chapter": "3",
+      "title": "Informa de la llamada",
+      "description": "Habla con Sebastián sobre la llamada de Meridian.",
+      "objective": "Habla con Sebastián sobre la llamada de Meridian.",
+      "npc": "valeria",
+      "event": "aviso"
+    },
+    {
+      "id": "segunda-entrevista",
+      "chapter": "3",
+      "title": "Vuelve con Elena",
+      "description": "Pregunta qué pasó después de su queja interna.",
+      "objective": "Pregunta qué pasó después de su queja interna.",
+      "npc": "elena",
+      "event": "segunda-entrevista"
+    },
+    {
+      "id": "tablero",
+      "chapter": "4",
+      "title": "Relaciona tus evidencias",
+      "description": "Abre el tablero desde el inventario y prepara tu informe.",
+      "objective": "Abre el tablero desde el inventario y prepara tu informe.",
+      "event": "tablero"
+    },
+    {
+      "id": "decision",
+      "chapter": "4",
+      "title": "Presenta tu informe",
+      "description": "Habla con Sebastián y propón un siguiente paso.",
+      "objective": "Habla con Sebastián y propón un siguiente paso.",
+      "npc": "valeria",
+      "event": "decision"
+    }
+  ],
+  "items": [
+    {
+      "id": "carta",
+      "name": "Carta de despido",
+      "body": "Grupo Meridian · Elena Vargas\nEmitida el 12 de noviembre.\nFalta atribuida al 14 de noviembre: ausencia injustificada en una reunión. La carta comunica el cese inmediato.",
+      "topic": "fechas",
+      "kind": "Documento de trabajo",
+      "icon": "letter",
+      "node": "fechas",
+      "actionLabel": "Comparar fechas"
+    },
+    {
+      "id": "expediente",
+      "name": "Expediente 027",
+      "body": "Archivo reservado. Incluye una queja interna, un despido anterior y un correo. Revisa cada pieza en el inventario.",
+      "topic": "patron",
+      "kind": "Documento de trabajo",
+      "icon": "folder",
+      "contains": [
+        "queja",
+        "despido",
+        "correo"
+      ],
+      "event": "archivo"
+    },
+    {
+      "id": "queja",
+      "name": "Queja interna anterior",
+      "body": "Una trabajadora reportó acoso sexual por el canal interno. Su constancia registra como fecha de recepción el 3 de septiembre. Su nombre se mantiene en reserva.",
+      "topic": "patron",
+      "kind": "Documento de trabajo"
+    },
+    {
+      "id": "despido",
+      "name": "Despido anterior",
+      "body": "Comunicado del 10 de septiembre. La misma trabajadora fue despedida por una supuesta falta interna que la carta no detalla.",
+      "topic": "patron",
+      "kind": "Documento de trabajo"
+    },
+    {
+      "id": "correo",
+      "name": "Correo interno",
+      "body": "5 de septiembre. «Antes de que escale la queja, revisen su permanencia. Necesitamos cerrar esto antes del viernes». Falta confirmar quién escribió y autorizó el mensaje.",
+      "topic": "patron",
+      "kind": "Documento de trabajo"
+    },
+    {
+      "id": "llamada",
+      "name": "Registro de llamada",
+      "body": "6:57 p. m. Ricardo, representante de Grupo Meridian, preguntó si Elena estaba en el estudio. Conserva este registro bajo reserva.",
+      "topic": "reserva",
+      "kind": "Documento de trabajo"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "recepcion",
+      "mission": "recepcion",
+      "speaker": "reception",
+      "text": "Iba a cerrar. Elena Vargas lleva casi una hora esperando. Sebastián dejó un mensaje: revisa el expediente 027 cuando termines de escucharla.",
+      "mode": "cotidiana",
+      "choices": [
+        {
+          "label": "¿Dónde la encuentro?",
+          "reply": "En la sala de entrevistas, junto a la sala de espera.",
+          "event": "recepcion",
+          "conclude": false
+        },
+        {
+          "label": "¿Vino sola?",
+          "reply": "Sí. La dejé en la sala de entrevistas para que pueda hablar en privado.",
+          "event": "recepcion",
+          "conclude": false
+        },
+        {
+          "label": "¿Sebastián sigue aquí?",
+          "reply": "Está en su oficina. Primero escucha a Elena y toma nota.",
+          "event": "recepcion",
+          "conclude": false
+        }
+      ],
+      "scene": "reception",
+      "expression": "serena",
+      "portrait": "neutral"
+    },
+    {
+      "id": "entrevista",
+      "mission": "entrevista",
+      "speaker": "elena",
+      "text": "Trabajé seis años en Meridian. Hoy me entregaron esta carta y bloquearon mi acceso. Ni siquiera me dejaron recoger mis cosas.",
+      "mode": "importante",
+      "choices": [
+        {
+          "label": "¿Qué pasó antes de que te dieran la carta?",
+          "reply": "Hace una semana entregué una queja en persona. Me dijeron que me llamarían. Toma la carta. Me da miedo que sepan que vine.",
+          "event": "entrevista",
+          "items": [
+            "carta"
+          ],
+          "flags": [
+            "confianza"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Tal vez sea un error administrativo.",
+          "reply": "Puede ser. Hace una semana intenté presentar una queja interna. Mira la carta y, por favor, no digas que estoy aquí.",
+          "event": "entrevista",
+          "items": [
+            "carta"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Has pensado en buscar otro trabajo y dejar esto atrás?",
+          "reply": "Ya lo pensé. También necesito entender qué pasó. Hace una semana presenté una queja interna. Toma la carta y sé discreto.",
+          "event": "entrevista",
+          "items": [
+            "carta"
+          ],
+          "conclude": false
+        }
+      ],
+      "scene": "interview",
+      "expression": "preocupado",
+      "portrait": "preocupado"
+    },
+    {
+      "id": "fechas",
+      "mission": "fechas",
+      "speaker": "narrador",
+      "text": "La carta lleva fecha del 12 de noviembre. Atribuye a Elena una falta el día 14. ¿Qué puedes afirmar?",
+      "mode": "cotidiana",
+      "choices": [
+        {
+          "label": "Seguramente fue un error de digitación.",
+          "reply": "Es posible. Antes de afirmarlo, compara originales y registros de envío.",
+          "event": "fechas",
+          "conclude": false
+        },
+        {
+          "label": "La emisión figura antes de la falta alegada.",
+          "reply": "Exacto. La cronología merece verificarse antes de sacar conclusiones.",
+          "event": "fechas",
+          "flags": [
+            "cronologia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "La fecha prueba automáticamente que Meridian es culpable.",
+          "reply": "La contradicción justifica investigar. Por sí sola no demuestra intención ni responsabilidad.",
+          "event": "fechas",
+          "conclude": false
+        }
+      ],
+      "scene": "reception",
+      "expression": "serena",
+      "portrait": "duda"
+    },
+    {
+      "id": "supervisor",
+      "mission": "supervisor",
+      "speaker": "valeria",
+      "text": "Gabriel tiene acceso a un expediente anterior de Meridian. Pídeselo y revisa los documentos en el estudio.",
+      "mode": "cotidiana",
+      "choices": [
+        {
+          "label": "Le pediré el expediente.",
+          "reply": "Mantén los documentos en el estudio.",
+          "event": "supervisor",
+          "conclude": false
+        },
+        {
+          "label": "¿Y si corrigieron las fechas después?",
+          "reply": "Comprueba el original y conserva ambas versiones si existen.",
+          "event": "supervisor",
+          "conclude": false
+        },
+        {
+          "label": "¿Qué debería comparar primero?",
+          "reply": "Las fechas, quién tomó cada decisión y qué documentos la respaldan.",
+          "event": "supervisor",
+          "conclude": false
+        }
+      ],
+      "scene": "valeria",
+      "expression": "firme",
+      "portrait": "serio"
+    },
+    {
+      "id": "archivero",
+      "mission": "archivero",
+      "speaker": "gabriel",
+      "text": "El 027 se movió cuando arreglaron los archivadores. Busca el índice y fíjate en las etiquetas. Hay otros casos de Meridian.",
+      "mode": "cotidiana",
+      "choices": [
+        {
+          "label": "Buscaré por número.",
+          "reply": "El 027 está entre los casos cerrados.",
+          "event": "archivero",
+          "conclude": false
+        },
+        {
+          "label": "¿Me llevo todo lo de Meridian?",
+          "reply": "Solo el expediente indicado. Hay información privada de otras personas.",
+          "event": "archivero",
+          "conclude": false
+        },
+        {
+          "label": "¿Quién pidió que lo movieran?",
+          "reply": "Mantenimiento. El índice del primer cajón tiene la última ubicación.",
+          "event": "archivero",
+          "conclude": false
+        }
+      ],
+      "scene": "valeria",
+      "expression": "serena",
+      "portrait": "tranquilo"
+    },
+    {
+      "id": "telefono",
+      "mission": "telefono",
+      "speaker": "ricardo",
+      "text": "Buenas tardes. Soy Ricardo, del equipo legal de Meridian. Solo necesito saber si Elena Vargas está con ustedes. ¿Me lo puede confirmar?",
+      "mode": "cotidiana",
+      "choices": [
+        {
+          "label": "Sí, está aquí. ¿Quiere dejarle un mensaje?",
+          "reply": "Gracias. Era lo único que necesitaba confirmar.",
+          "event": "telefono",
+          "items": [
+            "llamada"
+          ],
+          "flags": [
+            "divulgacion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "No puedo confirmar visitas. Puedo derivarlo a mi supervisor.",
+          "reply": "Entiendo. Dígale que llamó Ricardo, de Meridian.",
+          "event": "telefono",
+          "items": [
+            "llamada"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Ya sabemos lo que hicieron. Esto es un delito.",
+          "reply": "Le pido que canalice cualquier comunicación por escrito. Buenas tardes.",
+          "event": "telefono",
+          "items": [
+            "llamada"
+          ],
+          "flags": [
+            "acusacion"
+          ],
+          "conclude": false
+        }
+      ],
+      "scene": "reception",
+      "expression": "firme",
+      "portrait": "neutral"
+    },
+    {
+      "id": "aviso",
+      "mission": "aviso",
+      "speaker": "valeria",
+      "text": "¿Cómo supieron que Elena podía estar aquí? Registra lo que se dijo. Mantengamos la reserva y verifiquemos cada documento antes de actuar.",
+      "mode": "cotidiana",
+      "choices": [
+        {
+          "label": "Registraré qué preguntó y cómo respondí.",
+          "reply": "Bien. Si compartiste algún dato, déjalo asentado para proteger a Elena a tiempo.",
+          "event": "aviso",
+          "conclude": false
+        },
+        {
+          "label": "¿La llamada demuestra que la vigilan?",
+          "reply": "Solo sabemos quién llamó y qué preguntó. Deja la hipótesis aparte.",
+          "event": "aviso",
+          "conclude": false
+        },
+        {
+          "label": "Volveré a hablar con Elena en privado.",
+          "reply": "Pregúntale qué desea compartir y qué necesita ahora.",
+          "event": "aviso",
+          "conclude": false
+        }
+      ],
+      "scene": "valeria",
+      "expression": "firme",
+      "portrait": "sorpresa"
+    },
+    {
+      "id": "segunda-entrevista",
+      "mission": "segunda-entrevista",
+      "speaker": "elena",
+      "text": "Mi queja también fue por acoso sexual. Después me quitaron tareas y dejaron de invitarme a reuniones. No sé si se relaciona con mi despido. Me preocupa que hayan tratado igual a otra persona.",
+      "mode": "importante",
+      "choices": [
+        {
+          "label": "¿Qué quieres que hagamos con esta información?",
+          "reply": "Primero quiero entender mis opciones. Por favor, mantengan mi nombre en reserva.",
+          "event": "segunda-entrevista",
+          "conclude": false
+        },
+        {
+          "label": "¿Guardaste copias o recuerdas las fechas?",
+          "reply": "Tengo una copia. Puedo traerla si acordamos cómo resguardarla.",
+          "event": "segunda-entrevista",
+          "conclude": false
+        },
+        {
+          "label": "¿Hay alguien que pueda corroborar lo que recuerdas?",
+          "reply": "Una compañera vio los cambios de turno. Quiero hablar con ella antes de dar su nombre.",
+          "event": "segunda-entrevista",
+          "conclude": false
+        }
+      ],
+      "scene": "interview",
+      "expression": "preocupado",
+      "portrait": "preocupado"
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "valeria",
+      "text": "Tenemos tu informe. Podemos preservar las pruebas y conversar con Elena sobre sus opciones. ¿Qué paso propones como practicante?",
+      "mode": "importante",
+      "choices": [
+        {
+          "label": "Publicar todo para que más personas se enteren.",
+          "reply": "Expondrías datos privados y podrías afectar a otras personas. La difusión se detiene aquí.",
+          "event": "decision",
+          "flags": [
+            "precipitacion"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Preservar pruebas, proteger su identidad y pedir su consentimiento.",
+          "reply": "De acuerdo. Revisaremos los originales y le explicaremos sus opciones antes de actuar.",
+          "event": "decision",
+          "flags": [
+            "prudencia"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Aceptar un acuerdo rápido sin consultarle.",
+          "reply": "Solo Elena puede decidir si acepta después de conocer las condiciones.",
+          "event": "decision",
+          "flags": [
+            "precipitacion"
+          ],
+          "conclude": true
+        }
+      ],
+      "scene": "valeria",
+      "expression": "firme",
+      "portrait": "serio"
+    }
+  ],
+  "endings": [
+    {
+      "id": "lesson",
+      "title": "Una lección necesaria",
+      "body": "Sebastián identifica el riesgo y corrige el plan. La información se conserva bajo reserva. El estudio acuerda con Elena cómo reparar cualquier exposición antes de avanzar.",
+      "any": [
+        "divulgacion",
+        "acusacion",
+        "precipitacion"
+      ]
+    },
+    {
+      "id": "justice",
+      "title": "El principio de la justicia",
+      "body": "Sebastián: «Relacionaste las piezas y separaste los hechos de las hipótesis. Tu trabajo también fue escuchar y actuar con responsabilidad. Revisaremos los originales y acordaremos con Elena cómo seguir».\n\nElena: «Gracias por escucharme. Pensé que nadie iba a hacerlo».",
+      "flags": [
+        "prudencia",
+        "informe"
+      ]
+    },
+    {
+      "id": "partial",
+      "title": "La verdad incompleta",
+      "body": "Elena autoriza una revisión reservada. Tu informe deja conexiones por comprobar. Sebastián te pide verificar las fechas y la procedencia del correo antes de recomendar una acción."
+    }
+  ],
+  "board": {
+    "mission": "tablero",
+    "topics": {
+      "fechas": "Cronología del despido",
+      "patron": "Posible patrón de represalias",
+      "reserva": "Confidencialidad"
+    },
+    "requires": [
+      "cronologia"
+    ],
+    "completeFlag": "informe"
+  },
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "6:45 P. M.",
+      "ESTUDIO JURÍDICO",
+      "Tu primer día estaba a punto de terminar.",
+      "Pero alguien llevaba casi una hora esperando tu llegada.",
+      "EL EXPEDIENTE 027"
+    ],
+    "epilogue": [
+      {
+        "title": "Sebastián llama",
+        "body": "—¿Otra denuncia relacionada con Meridian?\n\n—Entiendo. Envíame los documentos.",
+        "file": true
+      },
+      {
+        "title": "Algunas historias apenas están comenzando."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Derecho",
+      "body": "Escuchaste a una clienta, comparaste fechas, examinaste documentos, evaluaste cómo proteger la información, conectaste indicios y propusiste un curso de acción bajo supervisión.",
+      "questions": [
+        "¿Qué pista cambió tu interpretación del caso?",
+        "¿Qué verificarías antes de recomendar un siguiente paso?",
+        "¿Cómo protegerías la identidad de Elena?"
+      ]
+    }
+  }
+}

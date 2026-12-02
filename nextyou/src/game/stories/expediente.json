@@ -1,0 +1,466 @@
+{
+  "id": "expediente-027",
+  "title": "El expediente perdido",
+  "city": "Ciudad Horizonte",
+  "intro": "Tu primer día de prácticas en Ciudad Horizonte. La Dra. Valeria supervisará tu trabajo.",
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "interviewAfter": "entrevista",
+    "targets": [
+      {
+        "x": 109,
+        "y": 437,
+        "label": "Recepcionista",
+        "person": "reception",
+        "node": "llegada"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Dra. Valeria",
+        "person": "valeria",
+        "nodes": {
+          "contraste": "contrastar",
+          "plan": "preparar"
+        }
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Elena Ríos",
+        "person": "elena",
+        "node": "escuchar",
+        "unlock": "entrevista"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "label": "Sr. Torres",
+        "person": "torres",
+        "node": "reunion",
+        "unlock": "reunion"
+      },
+      {
+        "x": 270,
+        "y": 133,
+        "label": "Expediente 027",
+        "doc": "expediente",
+        "unlock": "archivo"
+      },
+      {
+        "x": 313,
+        "y": 133,
+        "label": "Anexo de renovación",
+        "doc": "anexo",
+        "unlock": "archivo"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Registro de entregas",
+        "doc": "registro",
+        "unlock": "archivo"
+      },
+      {
+        "x": 540,
+        "y": 131,
+        "label": "Carta anónima",
+        "doc": "carta",
+        "unlock": "carta"
+      },
+      {
+        "x": 100,
+        "y": 134,
+        "label": "Estantería",
+        "note": "Una ficha de archivo recuerda el criterio del estudio: fecha, fuente y estado de cada documento."
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "visita",
+      "title": "Una visita inesperada"
+    },
+    {
+      "id": "duda",
+      "title": "Algo no encaja"
+    },
+    {
+      "id": "carta",
+      "title": "La carta anónima"
+    },
+    {
+      "id": "decision",
+      "title": "La decisión"
+    }
+  ],
+  "guest": "elena",
+  "characters": {
+    "reception": {"name":"Recepcionista","role":"Recepción","jacket":"#ac773e","hair":"#382438","skin":"#ae6b4f","long":true},
+    "valeria": {"name":"Dra. Valeria","role":"Abogada supervisora","jacket":"#4161a0","hair":"#2f283a","skin":"#bf8766","long":true},
+    "elena": {"name":"Elena Ríos","role":"Clienta del estudio","jacket":"#c35570","hair":"#40273e","skin":"#d79874","long":true},
+    "torres": {"name":"Sr. Torres","role":"Representante de la propiedad","jacket":"#52647d","hair":"#49404f","skin":"#bc866c","long":false}
+  },
+  "missions": [
+    {
+      "id": "recepcion",
+      "chapter": "visita",
+      "title": "Habla con la recepcionista",
+      "objective": "Habla con la recepcionista.",
+      "description": "Acabas de llegar al estudio para tu primer día de prácticas.",
+      "npc": "reception",
+      "event": "recibido"
+    },
+    {
+      "id": "entrevista",
+      "chapter": "visita",
+      "title": "Escucha a Elena",
+      "objective": "Busca a Elena en la sala de entrevistas.",
+      "description": "Elena teme que su familia tenga que dejar la vivienda.",
+      "npc": "elena",
+      "after": [
+        "recepcion"
+      ],
+      "event": "escuchada"
+    },
+    {
+      "id": "archivo",
+      "chapter": "duda",
+      "title": "Reúne los documentos",
+      "objective": "Revisa los tres documentos del archivo.",
+      "description": "El mensaje de Valeria pide comparar el expediente, el anexo y el registro de entregas.",
+      "items": [
+        "expediente",
+        "anexo",
+        "registro"
+      ],
+      "after": [
+        "entrevista"
+      ]
+    },
+    {
+      "id": "contraste",
+      "chapter": "duda",
+      "title": "Contrasta las versiones",
+      "objective": "Compara las fechas con Valeria.",
+      "description": "Distingue lo que consta en las copias de lo que todavía debe verificarse.",
+      "npc": "valeria",
+      "event": "contrastado",
+      "after": [
+        "archivo"
+      ]
+    },
+    {
+      "id": "carta",
+      "chapter": "carta",
+      "title": "Revisa la carta anónima",
+      "objective": "Examina el sobre de la oficina junior.",
+      "description": "Alguien dejó un sobre bajo la puerta. Su contenido puede orientar la búsqueda.",
+      "items": [
+        "carta"
+      ],
+      "after": [
+        "contraste"
+      ],
+      "notice": "Nueva pista descubierta"
+    },
+    {
+      "id": "plan",
+      "chapter": "carta",
+      "title": "Prepara la reunión",
+      "objective": "Discute la carta con Valeria.",
+      "description": "Decide cómo usar la pista y qué pedir primero en la reunión.",
+      "npc": "valeria",
+      "event": "preparado",
+      "after": [
+        "carta"
+      ]
+    },
+    {
+      "id": "reunion",
+      "chapter": "decision",
+      "title": "Acompaña a Elena",
+      "objective": "Habla con Torres en la sala de negociación.",
+      "description": "Valeria supervisa la reunión. Tu papel es ordenar la evidencia y proponer un próximo paso.",
+      "npc": "torres",
+      "event": "resuelto",
+      "after": [
+        "plan"
+      ],
+      "items": [
+        "expediente",
+        "anexo",
+        "registro",
+        "carta"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "expediente",
+      "name": "Expediente 027",
+      "pickup": "Has obtenido el expediente 027",
+      "kind": "Carpeta del caso",
+      "icon": "folder",
+      "description": "Copia del contrato y mensaje de la abogada responsable.",
+      "body": "Valeria: «Revisa el expediente 027 antes de sacar conclusiones. Dos versiones circulan en el estudio». La cláusula 8 de esta copia indica que el arriendo termina el 30 de junio."
+    },
+    {
+      "id": "anexo",
+      "name": "Anexo de renovación",
+      "kind": "Documento",
+      "icon": "document",
+      "description": "Una copia sin el original a la vista.",
+      "body": "El anexo extiende la fecha hasta el 30 de septiembre. En la fotocopia, la segunda firma quedó fuera del escaneo. No se puede comprobar desde aquí si el original está completo."
+    },
+    {
+      "id": "registro",
+      "name": "Registro de entregas",
+      "kind": "Documento",
+      "icon": "document",
+      "description": "Constancia interna de recepción.",
+      "body": "12 de junio: ingresó un sobre identificado como 027. 13 de junio: se digitalizó el contrato. La casilla «anexo incorporado» quedó en blanco. El registro sirve para buscar el original, pero no confirma qué había dentro."
+    },
+    {
+      "id": "carta",
+      "name": "Carta anónima",
+      "kind": "Sobre sin remitente",
+      "icon": "letter",
+      "description": "Una pista para localizar el original.",
+      "body": "«Busquen el libro de entregas de junio. El anexo salió archivado junto con el contrato anterior. No quiero que se publique mi nombre». La nota no identifica a su autor ni demuestra por sí misma que el anexo esté firmado."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "llegada",
+      "mission": "recepcion",
+      "speaker": "reception",
+      "scene": "reception",
+      "text": "Llegaste justo a tiempo. Hay una señora en entrevistas. Dice que le pidieron entregar las llaves y no entiende por qué.",
+      "choices": [
+        {
+          "label": "¿La doctora Valeria dejó alguna indicación?",
+          "reply": "Sí. Pidió revisar el expediente 027 después de escuchar a Elena.",
+          "event": "recibido"
+        },
+        {
+          "label": "¿Puedo escuchar primero a la clienta?",
+          "reply": "Sí. Valeria revisará contigo lo que encuentres.",
+          "event": "recibido"
+        },
+        {
+          "label": "¿Hay algo urgente antes de la entrevista?",
+          "reply": "Según Elena, le pidieron las llaves esta semana. Averigua quién se lo comunicó y cuándo.",
+          "event": "recibido"
+        }
+      ],
+      "mode": "cotidiana",
+      "expression": "serena"
+    },
+    {
+      "id": "escuchar",
+      "mission": "entrevista",
+      "speaker": "elena",
+      "scene": "interview",
+      "text": "Vivimos ahí mi madre, mi hijo y yo. El aviso dice que salgamos en junio. Yo guardé una copia que dice septiembre. ¿Cómo pueden decir las dos cosas?",
+      "choices": [
+        {
+          "label": "¿En qué momento te avisaron que debías entregar las llaves?",
+          "reply": "Ayer, por escrito. Antes de eso nadie me dijo que la renovación tuviera problemas.",
+          "event": "escuchada"
+        },
+        {
+          "label": "¿Recuerdas cómo se entregó la renovación?",
+          "reply": "La llevé en un sobre. Firmé mi parte y me dijeron que la devolverían con la otra firma.",
+          "event": "escuchada"
+        },
+        {
+          "label": "¿Qué te preocupa que ocurra esta semana?",
+          "reply": "Tener que mudarnos sin tiempo para organizarnos. Necesito saber qué podemos pedir mientras verifican los documentos.",
+          "event": "escuchada"
+        }
+      ],
+      "mode": "importante",
+      "expression": "preocupado",
+      "followUp": "Busca el expediente 027 en el archivo y compara las fechas antes de hablar con Valeria."
+    },
+    {
+      "id": "contrastar",
+      "mission": "contraste",
+      "speaker": "valeria",
+      "scene": "valeria",
+      "text": "El contrato y el anexo señalan fechas distintas. La copia del anexo está incompleta. ¿Qué dejarías escrito en tu nota?",
+      "choices": [
+        {
+          "label": "Hay dos fechas y debemos comprobar cuál corresponde.",
+          "reply": "Eso distingue la contradicción de lo que podemos verificar. Espera… dejaron un sobre en tu oficina.",
+          "event": "contrastado",
+          "flags": [
+            "contrastar"
+          ]
+        },
+        {
+          "label": "El registro permite identificar la entrega que debemos rastrear.",
+          "reply": "Buena pista. El registro confirma que hubo un sobre, no su contenido. Hoy apareció otro sobre en tu oficina.",
+          "event": "contrastado",
+          "flags": [
+            "rastrear"
+          ]
+        },
+        {
+          "label": "Dejaría clara la urgencia que explicó Elena.",
+          "reply": "Inclúyela junto a las dudas documentales. Así podremos hablar de una pausa sin adelantar conclusiones. Revisa el sobre que llegó a tu oficina.",
+          "event": "contrastado",
+          "flags": [
+            "urgencia"
+          ]
+        }
+      ],
+      "mode": "importante",
+      "expression": "serena"
+    },
+    {
+      "id": "preparar",
+      "mission": "plan",
+      "speaker": "valeria",
+      "scene": "valeria",
+      "text": "La carta señala un lugar donde puede estar el original. Sin remitente verificable, solo tenemos una pista. ¿Cómo la llevamos a la reunión?",
+      "choices": [
+        {
+          "label": "Pedir una pausa mientras comprobamos el original.",
+          "reply": "Una pausa daría tiempo a revisar el expediente. Debe quedar claro quién verifica el documento y cuándo.",
+          "event": "preparado",
+          "flags": [
+            "pausa"
+          ]
+        },
+        {
+          "label": "Separar el aviso urgente de la búsqueda del documento.",
+          "reply": "De acuerdo. Podemos abordar la fecha de entrega hoy y organizar la búsqueda por separado.",
+          "event": "preparado",
+          "flags": [
+            "separar"
+          ]
+        },
+        {
+          "label": "Pedir que ambas partes consigan su copia completa.",
+          "reply": "Sirve para comparar versiones, aunque la búsqueda puede tardar. Hablemos de qué hacer mientras tanto.",
+          "event": "preparado",
+          "flags": [
+            "copias"
+          ]
+        }
+      ],
+      "mode": "importante",
+      "expression": "serena"
+    },
+    {
+      "id": "reunion",
+      "mission": "reunion",
+      "speaker": "torres",
+      "scene": "negotiation",
+      "text": "Nuestra copia termina en junio. Entiendo que ustedes tienen otra fecha. ¿Qué esperan que hagamos hoy?",
+      "choices": [
+        {
+          "label": "Buscar juntos el anexo y dejar constancia de la búsqueda.",
+          "reply": "Puedo solicitar que se revise el archivo y compartir lo que aparezca.",
+          "next": "acuerdo",
+          "flags": [
+            "cooperacion"
+          ]
+        },
+        {
+          "label": "Acordar un plazo breve para revisar las dos versiones.",
+          "reply": "Puedo plantearlo si queda claro qué se revisará durante ese plazo.",
+          "next": "acuerdo",
+          "flags": [
+            "plazo"
+          ]
+        },
+        {
+          "label": "Escuchar primero cómo se preparó el aviso de entrega.",
+          "reply": "El aviso se hizo con la copia que teníamos. No revisamos el libro de entregas antes de emitirlo.",
+          "next": "acuerdo",
+          "flags": [
+            "aviso"
+          ]
+        }
+      ],
+      "mode": "importante",
+      "expression": "firme"
+    },
+    {
+      "id": "acuerdo",
+      "mission": "reunion",
+      "speaker": "valeria",
+      "scene": "negotiation",
+      "text": "Antes de cerrar, acordemos con Elena qué vamos a proponer. Tenemos una contradicción y una forma de investigar. ¿Qué paso recomendarías?",
+      "choices": [
+        {
+          "label": "Proponer una pausa escrita con fecha de revisión.",
+          "reply": "La dejaremos como propuesta provisional. Elena podrá revisar los términos antes de aceptarlos.",
+          "event": "resuelto",
+          "conclude": true,
+          "flags": [
+            "proponer-pausa"
+          ]
+        },
+        {
+          "label": "Fijar una segunda reunión cuando aparezcan las copias completas.",
+          "reply": "Queda pendiente la fecha de la vivienda. Le explicaremos a Elena qué se sabe y qué falta por confirmar.",
+          "event": "resuelto",
+          "conclude": true,
+          "flags": [
+            "pedir-reunion"
+          ]
+        },
+        {
+          "label": "Documentar las diferencias y revisar otras opciones con Elena.",
+          "reply": "Conservaremos las copias y evaluaremos los pasos con la clienta. No hemos llegado a un acuerdo hoy.",
+          "event": "resuelto",
+          "conclude": true,
+          "flags": [
+            "otras-vias"
+          ]
+        }
+      ],
+      "mode": "importante",
+      "expression": "serena"
+    }
+  ],
+  "endings": [
+    {
+      "id": "favorable",
+      "title": "Una pausa para comprobar",
+      "body": "Torres acepta suspender temporalmente la solicitud de entrega. Elena y Valeria revisarán el anexo y los términos por escrito. La pausa da tiempo a la familia; la contradicción sigue abierta.",
+      "flags": [
+        "pausa",
+        "proponer-pausa"
+      ]
+    },
+    {
+      "id": "favorable-urgencia",
+      "title": "Una pausa para comprobar",
+      "body": "Tras explicar la urgencia y acordar un plazo de búsqueda, las partes pactan una pausa provisional. La revisión del original continúa.",
+      "flags": [
+        "urgencia",
+        "plazo",
+        "proponer-pausa"
+      ]
+    },
+    {
+      "id": "unresolved",
+      "title": "Sin acuerdo por ahora",
+      "body": "La reunión termina sin un compromiso. Elena conserva las copias y revisará con Valeria qué opciones puede explorar.",
+      "flags": [
+        "otras-vias"
+      ]
+    },
+    {
+      "id": "pending",
+      "title": "La búsqueda continúa",
+      "body": "Las partes se comprometen a buscar el anexo y volver a conversar. Valeria explica a Elena qué falta verificar y cuáles son los próximos pasos."
+    }
+  ]
+}

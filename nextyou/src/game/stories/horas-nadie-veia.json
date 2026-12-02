@@ -1,0 +1,854 @@
+{
+  "id": "horas-nadie-veia",
+  "title": "Las horas que nadie veía",
+  "profession": "Enfermería",
+  "city": "Ciudad Horizonte",
+  "intro": "Primer turno supervisado en el Centro Médico Horizonte.",
+  "guest": "elena",
+  "nursing": true,
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "clinic",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Admisión hospitalaria",
+      "waiting": "Habitación 104 · Acompañamiento familiar",
+      "valeria": "Habitación 102",
+      "archive": "Registro de cuidados · Estación de Enfermería",
+      "negotiation": "Sala de coordinación sanitaria",
+      "library": "Habitación 101",
+      "junior": "Área de personal",
+      "interview": "Habitación 103"
+    },
+    "targets": [
+      {
+        "x": 350,
+        "y": 190,
+        "person": "elena",
+        "node": "inicio",
+        "only": "inicio",
+        "label": "Elena Morales"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "carmen",
+        "node": "carmen",
+        "only": "pacientes",
+        "label": "Carmen"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "mateo",
+        "node": "mateo",
+        "only": "pacientes",
+        "label": "Mateo"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "isabel",
+        "node": "isabel",
+        "only": "pacientes",
+        "label": "Isabel"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "daniel",
+        "node": "daniel",
+        "only": "pacientes",
+        "label": "Daniel"
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "label": "Relaciona observaciones y necesidades en la estación de Enfermería.",
+        "only": "valoracion",
+        "activity": "nursing"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "person": "andres",
+        "node": "andres",
+        "only": "andres",
+        "label": "Andrés"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Compara las cinco fichas en el registro de cuidados.",
+        "only": "registros",
+        "activity": "nursing"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "camila",
+        "node": "giro",
+        "only": "giro",
+        "label": "Dra. Camila Torres"
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "label": "Organiza los cuidados en la estación de Enfermería.",
+        "only": "plan",
+        "activity": "nursing"
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "label": "Ordena el tablero de 60 minutos en la estación.",
+        "only": "turno",
+        "activity": "nursing"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Prepara el informe en la sala de coordinación.",
+        "only": "comunicacion",
+        "activity": "nursing"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Practica la comunicación en el espacio de acompañamiento familiar.",
+        "only": "educacion",
+        "activity": "nursing"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Adapta el entorno de la habitación 103.",
+        "only": "entorno",
+        "activity": "nursing"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Distribuye los recursos en la sala de coordinación.",
+        "only": "presupuesto",
+        "activity": "nursing"
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "person": "elena",
+        "node": "decision",
+        "only": "decision",
+        "label": "Elena Morales"
+      }
+    ]
+  },
+  "characters": {
+    "camila": {
+      "name": "Dra. Camila Torres",
+      "role": "Médica supervisora",
+      "jacket": "#d4ece9",
+      "hair": "#432d48",
+      "skin": "#ae725c",
+      "long": true
+    },
+    "mariana": {
+      "name": "Mariana Torres",
+      "role": "Supervisora de Trabajo Social",
+      "jacket": "#247c68",
+      "hair": "#3b2936",
+      "skin": "#b57957",
+      "long": true
+    },
+    "elena": {
+      "name": "Elena Morales",
+      "role": "Enfermera supervisora",
+      "jacket": "#61c9bd",
+      "hair": "#422c3d",
+      "skin": "#bd8562",
+      "long": true
+    },
+    "lucia": {
+      "name": "Lucía",
+      "role": "Admisión hospitalaria",
+      "jacket": "#6289b1",
+      "hair": "#392f3e",
+      "skin": "#a77355",
+      "long": true
+    },
+    "andres": {
+      "name": "Andrés",
+      "role": "Registros asistenciales",
+      "jacket": "#447d8c",
+      "hair": "#46382c",
+      "skin": "#bf8d68",
+      "long": false
+    },
+    "carmen": {
+      "name": "Carmen",
+      "role": "Habitación 101",
+      "jacket": "#b77e73",
+      "hair": "#bbb0ba",
+      "skin": "#be8865",
+      "long": true
+    },
+    "mateo": {
+      "name": "Mateo",
+      "role": "Habitación 102",
+      "jacket": "#6793ae",
+      "hair": "#3f2d39",
+      "skin": "#9e694f",
+      "long": false
+    },
+    "isabel": {
+      "name": "Isabel",
+      "role": "Habitación 103",
+      "jacket": "#a488af",
+      "hair": "#4d353b",
+      "skin": "#c38d72",
+      "long": true
+    },
+    "daniel": {
+      "name": "Daniel",
+      "role": "Habitación 104",
+      "jacket": "#7d9d91",
+      "hair": "#372b2d",
+      "skin": "#a86d54",
+      "long": false
+    },
+    "gabriel": {
+      "name": "Gabriel",
+      "role": "Familiar de Daniel",
+      "jacket": "#b48662",
+      "hair": "#42333b",
+      "skin": "#a86d54",
+      "long": false
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Elena en la estación de Enfermería.",
+      "description": "Habla con Elena en la estación de Enfermería.",
+      "objective": "Habla con Elena en la estación de Enfermería.",
+      "event": "inicio",
+      "npc": "elena",
+      "items": [
+        "informe"
+      ]
+    },
+    {
+      "id": "pacientes",
+      "chapter": "2",
+      "title": "Visita las habitaciones 101 a 104. Habla con Carmen, Mateo, Isabel y Daniel.",
+      "description": "Visita las habitaciones 101 a 104. Habla con Carmen, Mateo, Isabel y Daniel.",
+      "objective": "Visita las habitaciones 101 a 104. Habla con Carmen, Mateo, Isabel y Daniel.",
+      "event": "pacientes",
+      "items": [
+        "carmen",
+        "mateo",
+        "isabel",
+        "daniel"
+      ]
+    },
+    {
+      "id": "valoracion",
+      "chapter": "2",
+      "title": "Relaciona observaciones y necesidades en la estación de Enfermería.",
+      "description": "Relaciona observaciones y necesidades en la estación de Enfermería.",
+      "objective": "Relaciona observaciones y necesidades en la estación de Enfermería.",
+      "event": "valoracion",
+      "items": [
+        "valoracion"
+      ]
+    },
+    {
+      "id": "andres",
+      "chapter": "3",
+      "title": "Habla con Andrés en el registro de cuidados.",
+      "description": "Habla con Andrés en el registro de cuidados.",
+      "objective": "Habla con Andrés en el registro de cuidados.",
+      "event": "andres",
+      "npc": "andres"
+    },
+    {
+      "id": "registros",
+      "chapter": "3",
+      "title": "Compara las cinco fichas en el registro de cuidados.",
+      "description": "Compara las cinco fichas en el registro de cuidados.",
+      "objective": "Compara las cinco fichas en el registro de cuidados.",
+      "event": "registros",
+      "items": [
+        "pendientes"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Reúnete con el equipo en la sala de coordinación.",
+      "description": "Reúnete con el equipo en la sala de coordinación.",
+      "objective": "Reúnete con el equipo en la sala de coordinación.",
+      "event": "giro",
+      "npc": "camila"
+    },
+    {
+      "id": "plan",
+      "chapter": "3",
+      "title": "Organiza los cuidados en la estación de Enfermería.",
+      "description": "Organiza los cuidados en la estación de Enfermería.",
+      "objective": "Organiza los cuidados en la estación de Enfermería.",
+      "event": "plan",
+      "items": [
+        "plan"
+      ]
+    },
+    {
+      "id": "turno",
+      "chapter": "3",
+      "title": "Ordena el tablero de 60 minutos en la estación.",
+      "description": "Ordena el tablero de 60 minutos en la estación.",
+      "objective": "Ordena el tablero de 60 minutos en la estación.",
+      "event": "turno"
+    },
+    {
+      "id": "comunicacion",
+      "chapter": "4",
+      "title": "Prepara el informe en la sala de coordinación.",
+      "description": "Prepara el informe en la sala de coordinación.",
+      "objective": "Prepara el informe en la sala de coordinación.",
+      "event": "comunicacion",
+      "items": [
+        "relevo"
+      ]
+    },
+    {
+      "id": "educacion",
+      "chapter": "4",
+      "title": "Practica la comunicación en el espacio de acompañamiento familiar.",
+      "description": "Practica la comunicación en el espacio de acompañamiento familiar.",
+      "objective": "Practica la comunicación en el espacio de acompañamiento familiar.",
+      "event": "educacion"
+    },
+    {
+      "id": "entorno",
+      "chapter": "4",
+      "title": "Adapta el entorno de la habitación 103.",
+      "description": "Adapta el entorno de la habitación 103.",
+      "objective": "Adapta el entorno de la habitación 103.",
+      "event": "entorno"
+    },
+    {
+      "id": "presupuesto",
+      "chapter": "4",
+      "title": "Distribuye los recursos en la sala de coordinación.",
+      "description": "Distribuye los recursos en la sala de coordinación.",
+      "objective": "Distribuye los recursos en la sala de coordinación.",
+      "event": "presupuesto"
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta tu recomendación a Elena en la estación.",
+      "description": "Presenta tu recomendación a Elena en la estación.",
+      "objective": "Presenta tu recomendación a Elena en la estación.",
+      "event": "decision",
+      "npc": "elena"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "elena",
+      "text": "Bienvenido al turno. Algunas personas necesitan orientación, otras acompañamiento. Revisaremos juntos qué falta comunicar. ¿Por dónde comenzarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Revisar los registros anteriores",
+          "reply": "Son un buen punto de partida. Contrastémoslos con las personas.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Escuchar las necesidades actuales",
+          "reply": "Una conversación revela cambios que todavía no figuran.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Identificar las observaciones pendientes",
+          "reply": "Veamos qué necesita llegar a la persona responsable.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "carmen",
+      "mission": "pacientes",
+      "speaker": "carmen",
+      "text": "A veces no recuerdo toda la información sobre mi recuperación. ¿Podrían explicármela otra vez?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Escuchar y buscar apoyo para aclararlo",
+          "reply": "Sí, quiero repasar lo que no me quedó claro.",
+          "event": "pacientes",
+          "items": [
+            "carmen"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Revisar con Elena qué información reforzar",
+          "reply": "Me gustaría tener también una explicación escrita.",
+          "event": "pacientes",
+          "items": [
+            "carmen"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Dar por hecho que ya comprendió",
+          "reply": "Elena te pide que escuches sus preguntas antes de registrar que comprendió.",
+          "event": "pacientes",
+          "items": [
+            "carmen"
+          ],
+          "flags": [
+            "requiere-apoyo"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "mateo",
+      "mission": "pacientes",
+      "speaker": "mateo",
+      "text": "Distintos profesionales me explicaron qué seguía y no entendí si decían lo mismo.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Registrar las preguntas para el equipo",
+          "reply": "Anota qué información debemos comparar.",
+          "event": "pacientes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Pedir una aclaración coordinada",
+          "reply": "Me serviría escuchar la misma explicación del equipo.",
+          "event": "pacientes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Responder sin comprobar la información",
+          "reply": "Elena interviene y pide verificar primero el material.",
+          "event": "pacientes",
+          "items": [
+            "mateo"
+          ],
+          "flags": [
+            "requiere-apoyo"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "isabel",
+      "mission": "pacientes",
+      "speaker": "isabel",
+      "text": "Anoche no pude descansar bien. Quería comentarlo, pero no sabía cuándo podía hablar con alguien.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Preguntar qué dificultó su descanso",
+          "reply": "El ruido de la puerta me despertó varias veces.",
+          "event": "pacientes",
+          "items": [
+            "isabel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registrar lo que cuenta y avisar a Elena",
+          "reply": "Gracias. Así sabré con quién conversar.",
+          "event": "pacientes",
+          "items": [
+            "isabel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Basarse solo en el informe anterior",
+          "reply": "Elena señala que una observación nueva también merece quedar registrada.",
+          "event": "pacientes",
+          "items": [
+            "isabel"
+          ],
+          "flags": [
+            "requiere-apoyo"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "daniel",
+      "mission": "pacientes",
+      "speaker": "daniel",
+      "text": "Mi familia quiere saber cómo apoyarme cuando vuelva a casa. Tenemos preguntas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Coordinar una explicación supervisada y autorizada",
+          "reply": "Sí. Antes quisiera decirles quién puede participar.",
+          "event": "pacientes",
+          "items": [
+            "daniel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué información desean entender mejor",
+          "reply": "Queremos saber con quién podemos aclarar nuestras dudas.",
+          "event": "pacientes",
+          "items": [
+            "daniel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Prometer que no hará falta ningún apoyo",
+          "reply": "Elena explica que el equipo debe revisar las preguntas con Daniel antes de confirmar qué apoyo necesita.",
+          "event": "pacientes",
+          "items": [
+            "daniel"
+          ],
+          "flags": [
+            "requiere-apoyo"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "andres",
+      "mission": "andres",
+      "speaker": "andres",
+      "text": "Encontré notas individuales que no pasaron al informe general. Compara los registros con lo que te dijeron los pacientes.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Comparar las fuentes",
+          "reply": "Revisa qué se registró y qué se comunicó directamente.",
+          "event": "andres",
+          "conclude": false
+        },
+        {
+          "label": "Marcar lo que falte verificar",
+          "reply": "Así evitamos confundir una solicitud con algo ya confirmado.",
+          "event": "andres",
+          "conclude": false
+        },
+        {
+          "label": "Revisar qué quedó fuera del informe",
+          "reply": "Luego compartiremos las diferencias con Elena.",
+          "event": "andres",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "camila",
+      "text": "Los informes médicos cuentan parte de la recuperación. Entre las fichas y las entrevistas aparecen experiencias que no llegaron al relevo.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Escuchar a Mariana",
+          "reply": "Ella ha hablado con las familias.",
+          "next": "giro-mariana",
+          "conclude": false
+        },
+        {
+          "label": "Conectar las observaciones",
+          "reply": "Veamos qué falta compartir.",
+          "next": "giro-mariana",
+          "conclude": false
+        },
+        {
+          "label": "Aclarar los pendientes",
+          "reply": "Contrastemos las fuentes en equipo.",
+          "next": "giro-mariana",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro-mariana",
+      "mission": "giro",
+      "speaker": "mariana",
+      "text": "Las familias también tienen preguntas. Primero debemos acordar con cada paciente a quién podemos incluir.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Respetar la autorización",
+          "reply": "Daniel decidirá quién participa.",
+          "next": "giro-elena",
+          "conclude": false
+        },
+        {
+          "label": "Preparar preguntas para el equipo",
+          "reply": "Podemos ayudar a que la reunión se centre en sus dudas.",
+          "next": "giro-elena",
+          "conclude": false
+        },
+        {
+          "label": "Consultar qué apoyo requieren",
+          "reply": "Las familias pueden decir qué ayuda les resulta útil.",
+          "next": "giro-elena",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro-elena",
+      "mission": "giro",
+      "speaker": "elena",
+      "text": "Cada persona tenía parte de la historia. Las observaciones estaban dispersas entre conversaciones, fichas e informes. Vamos a reunirlas para el próximo turno.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Preparar un plan supervisado",
+          "reply": "Relacionemos cada acción con una necesidad.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Ordenar las tareas del turno",
+          "reply": "Hagamos sitio para registrar y comunicar.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Preparar el próximo relevo",
+          "reply": "Separemos lo conocido de lo pendiente.",
+          "event": "giro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "elena",
+      "text": "Camila ya puede consultar las necesidades, Mariana coordinará el acompañamiento autorizado y Andrés organizó los pendientes. ¿Qué recomendarías para el próximo turno?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Completar solo las tareas que ya figuran",
+          "reply": "Las nuevas necesidades todavía deben incorporarse.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Fortalecer la valoración, la comunicación y la continuidad",
+          "reply": "Acordemos cómo compartir las observaciones con el próximo equipo.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Probar un piloto de seguimiento y ajustarlo",
+          "reply": "Revisaremos si los pendientes llegan a las personas responsables.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "informe",
+      "name": "Informe de cambio de turno",
+      "body": "4 pacientes asignados. 2 registros completos y 2 pendientes de revisión. 3 solicitudes de orientación y 2 necesidades de coordinación familiar.",
+      "kind": "Registro ficticio · Centro Médico Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "carmen",
+      "name": "Registro de necesidades de orientación",
+      "body": "A veces no recuerdo toda la información sobre mi recuperación. ¿Podrían explicármela otra vez?",
+      "kind": "Registro ficticio · Centro Médico Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "mateo",
+      "name": "Registro de dudas del paciente",
+      "body": "Distintos profesionales me explicaron qué seguía y no entendí si decían lo mismo.",
+      "kind": "Registro ficticio · Centro Médico Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "isabel",
+      "name": "Registro de necesidades de bienestar",
+      "body": "Anoche no pude descansar bien. Quería comentarlo, pero no sabía cuándo podía hablar con alguien.",
+      "kind": "Registro ficticio · Centro Médico Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "daniel",
+      "name": "Registro de acompañamiento familiar",
+      "body": "Mi familia quiere saber cómo apoyarme cuando vuelva a casa. Tenemos preguntas.",
+      "kind": "Registro ficticio · Centro Médico Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "valoracion",
+      "name": "Valoración integral de necesidades",
+      "body": "Reúne preocupaciones, dudas, entorno, bienestar y continuidad. Una misma observación puede pertenecer a varias categorías.",
+      "kind": "Registro ficticio · Centro Médico Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "pendientes",
+      "name": "Informe de necesidades pendientes de coordinación",
+      "body": "La dificultad de descanso se comunicó en la entrevista. La solicitud familiar sí está en la ficha de Daniel, pero falta en el informe general y requiere confirmar su autorización.",
+      "kind": "Registro ficticio · Centro Médico Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "plan",
+      "name": "Plan supervisado de cuidados",
+      "body": "Propuesta conceptual de escucha, registro, comodidad y coordinación. Elena supervisa las actividades y revisa los cambios comunicados.",
+      "kind": "Registro ficticio · Centro Médico Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "relevo",
+      "name": "Informe actualizado de continuidad de cuidados",
+      "body": "Distingue situación, antecedentes, observaciones y coordinación pendiente. Verifica el material validado y la autorización para conversar con familiares.",
+      "kind": "Registro ficticio · Centro Médico Horizonte",
+      "icon": "document"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "1",
+      "title": "El comienzo del turno"
+    },
+    {
+      "id": "2",
+      "title": "Las personas detrás de las habitaciones"
+    },
+    {
+      "id": "3",
+      "title": "Los registros incompletos"
+    },
+    {
+      "id": "4",
+      "title": "Un equipo que necesita conectarse"
+    },
+    {
+      "id": "5",
+      "title": "Lo que realmente significa cuidar"
+    }
+  ],
+  "endings": [
+    {
+      "id": "importar",
+      "title": "Las horas que volvieron a importar",
+      "flags": [
+        "responsable",
+        "coordinado"
+      ],
+      "body": "El equipo prueba un seguimiento compartido. Una enfermera prepara el relevo y Carmen agradece que hayan escuchado sus preguntas. Daniel confirma quién puede participar en la conversación familiar."
+    },
+    {
+      "id": "mejorar",
+      "title": "Un turno por mejorar",
+      "flags": [
+        "responsable"
+      ],
+      "body": "Elena reconoce los avances y propone revisar la planificación, el tablero del turno y el informe del relevo. Puedes volver a esos tableros con tus decisiones guardadas."
+    },
+    {
+      "id": "esperando",
+      "title": "Las horas que siguen esperando",
+      "body": "El relevo detecta nuevas necesidades que el plan no recoge. Elena convoca otra revisión para identificar qué falta escuchar, registrar o comunicar."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "6:45 A. M. · CENTRO MÉDICO HORIZONTE",
+      "Mientras la ciudad dormía, el equipo escuchaba preguntas, registraba observaciones y acompañaba a los pacientes.",
+      "Los registros individuales estaban sobre la mesa. Algunos tenían notas. Otros conservaban espacios en blanco.",
+      "Varias cosas que ocurrieron durante la noche no aparecían en el informe del relevo.",
+      "LAS HORAS QUE NADIE VEÍA"
+    ],
+    "epilogue": [
+      {
+        "title": "El siguiente relevo",
+        "speaker": "elena",
+        "body": "Cada momento de escucha puede cambiar lo que el siguiente equipo sabe. Cuidar también implica acompañar y coordinar."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Enfermería",
+      "body": "Escuchaste, comparaste registros y practicaste cómo compartir información con el equipo y con familiares autorizados.",
+      "questions": [
+        "¿Qué pregunta te ayudó a entender mejor a una persona?",
+        "¿Qué información debería poder encontrar el siguiente equipo?"
+      ]
+    }
+  }
+}

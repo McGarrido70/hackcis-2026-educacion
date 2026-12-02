@@ -1,0 +1,957 @@
+{
+  "id": "automovil-del-manana",
+  "title": "El automóvil del mañana",
+  "profession": "Mecatrónica Automotriz",
+  "city": "Ciudad Horizonte",
+  "intro": "Primera jornada en el Centro Tecnológico Automotriz Aurora.",
+  "guest": "alejandro",
+  "aurora": true,
+  "characters": {
+    "andres": {
+      "name": "Andrés",
+      "role": "Ingeniero supervisor",
+      "jacket": "#436989",
+      "hair": "#392e37",
+      "skin": "#be8964",
+      "long": false
+    },
+    "camila": {
+      "name": "Camila Torres",
+      "role": "Ingeniera electrónica",
+      "jacket": "#5363ae",
+      "hair": "#372e43",
+      "skin": "#a9785e",
+      "long": true
+    },
+    "samuel": {
+      "name": "Samuel Mendoza",
+      "role": "Supervisor de automatización",
+      "jacket": "#3b8794",
+      "hair": "#3d2b3d",
+      "skin": "#af785c",
+      "long": false
+    },
+    "rosa": {
+      "name": "Rosa",
+      "role": "Comerciante y representante vecinal",
+      "jacket": "#c18152",
+      "hair": "#392b32",
+      "skin": "#a8674b",
+      "long": true
+    },
+    "victoria": {
+      "name": "Victoria",
+      "role": "Representante de Grupo Meridian",
+      "jacket": "#a16d89",
+      "hair": "#372d45",
+      "skin": "#d49871",
+      "long": true
+    },
+    "mateo": {
+      "name": "Mateo",
+      "role": "Técnico automotriz",
+      "jacket": "#7996ae",
+      "hair": "#443344",
+      "skin": "#ba835f",
+      "long": false
+    },
+    "lucia": {
+      "name": "Lucía",
+      "role": "Sensores y diagnóstico",
+      "jacket": "#786cae",
+      "hair": "#433049",
+      "skin": "#ba816b",
+      "long": true
+    },
+    "gabriel": {
+      "name": "Gabriel",
+      "role": "Pruebas virtuales",
+      "jacket": "#b88d61",
+      "hair": "#443344",
+      "skin": "#ba835f",
+      "long": false
+    },
+    "valeria": {
+      "name": "Valeria",
+      "role": "Diseñadora de Aurora",
+      "jacket": "#a37eac",
+      "hair": "#443344",
+      "skin": "#ba835f",
+      "long": true
+    },
+    "diego": {
+      "name": "Diego",
+      "role": "Transporte",
+      "jacket": "#648b84",
+      "hair": "#443344",
+      "skin": "#ba835f",
+      "long": false
+    },
+    "alejandro": {
+      "name": "Alejandro Mendoza",
+      "role": "Supervisor de Mecatrónica",
+      "jacket": "#9b565b",
+      "hair": "#443344",
+      "skin": "#ba835f",
+      "long": false
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Alejandro en Dirección del Proyecto Aurora.",
+      "description": "Habla con Alejandro en Dirección del Proyecto Aurora.",
+      "objective": "Habla con Alejandro en Dirección del Proyecto Aurora.",
+      "event": "inicio",
+      "npc": "alejandro",
+      "items": [
+        "informe"
+      ]
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Consulta a Andrés, Camila, Mateo, Lucía, Gabriel y Valeria.",
+      "description": "Consulta a Andrés, Camila, Mateo, Lucía, Gabriel y Valeria.",
+      "objective": "Consulta a Andrés, Camila, Mateo, Lucía, Gabriel y Valeria.",
+      "event": "fuentes",
+      "items": [
+        "andres",
+        "camila",
+        "mateo",
+        "lucia",
+        "gabriel",
+        "valeria"
+      ]
+    },
+    {
+      "id": "componentes",
+      "chapter": "2",
+      "title": "Explora el automóvil desmontable en el taller.",
+      "description": "Explora el automóvil desmontable en el taller.",
+      "objective": "Explora el automóvil desmontable en el taller.",
+      "event": "componentes",
+      "items": [
+        "componentes"
+      ]
+    },
+    {
+      "id": "sistemas",
+      "chapter": "2",
+      "title": "Organiza las piezas por sistemas en el taller.",
+      "description": "Organiza las piezas por sistemas en el taller.",
+      "objective": "Organiza las piezas por sistemas en el taller.",
+      "event": "sistemas",
+      "items": [
+        "sistemas"
+      ]
+    },
+    {
+      "id": "sensores",
+      "chapter": "2",
+      "title": "Interpreta tres señales en el laboratorio electrónico.",
+      "description": "Interpreta tres señales en el laboratorio electrónico.",
+      "objective": "Interpreta tres señales en el laboratorio electrónico.",
+      "event": "sensores",
+      "items": [
+        "sensores"
+      ]
+    },
+    {
+      "id": "archivo",
+      "chapter": "3",
+      "title": "Compara cinco documentos en el repositorio.",
+      "description": "Compara cinco documentos en el repositorio.",
+      "objective": "Compara cinco documentos en el repositorio.",
+      "event": "archivo",
+      "items": [
+        "archivo"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Contrasta las versiones con Alejandro en Dirección.",
+      "description": "Contrasta las versiones con Alejandro en Dirección.",
+      "objective": "Contrasta las versiones con Alejandro en Dirección.",
+      "event": "giro",
+      "npc": "alejandro"
+    },
+    {
+      "id": "diagnostico",
+      "chapter": "3",
+      "title": "Clasifica cinco fichas en el centro de diagnóstico.",
+      "description": "Clasifica cinco fichas en el centro de diagnóstico.",
+      "objective": "Clasifica cinco fichas en el centro de diagnóstico.",
+      "event": "diagnostico",
+      "items": [
+        "diagnostico"
+      ]
+    },
+    {
+      "id": "tablero",
+      "chapter": "3",
+      "title": "Interpreta los tres tableros en diagnóstico.",
+      "description": "Interpreta los tres tableros en diagnóstico.",
+      "objective": "Interpreta los tres tableros en diagnóstico.",
+      "event": "tablero",
+      "items": [
+        "tablero"
+      ]
+    },
+    {
+      "id": "diseno",
+      "chapter": "4",
+      "title": "Personaliza tu vehículo en el área de diseño.",
+      "description": "Personaliza tu vehículo en el área de diseño.",
+      "objective": "Personaliza tu vehículo en el área de diseño.",
+      "event": "diseno",
+      "items": [
+        "diseno"
+      ]
+    },
+    {
+      "id": "pruebas",
+      "chapter": "4",
+      "title": "Prueba tu diseño en tres escenas virtuales.",
+      "description": "Prueba tu diseño en tres escenas virtuales.",
+      "objective": "Prueba tu diseño en tres escenas virtuales.",
+      "event": "pruebas",
+      "items": [
+        "pruebas"
+      ]
+    },
+    {
+      "id": "atencion",
+      "chapter": "4",
+      "title": "Prepara tres respuestas en atención al cliente.",
+      "description": "Prepara tres respuestas en atención al cliente.",
+      "objective": "Prepara tres respuestas en atención al cliente.",
+      "event": "atencion",
+      "items": [
+        "atencion"
+      ]
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta el prototipo a Alejandro en diagnóstico.",
+      "description": "Presenta el prototipo a Alejandro en diagnóstico.",
+      "objective": "Presenta el prototipo a Alejandro en diagnóstico.",
+      "event": "decision",
+      "npc": "alejandro"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "alejandro",
+      "text": "En pruebas separadas pudimos explicar casi todos los resultados. Al reunir los informes aparecieron diferencias. ¿Qué revisarías primero?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Sistemas mecánicos",
+          "reply": "Andrés conserva las observaciones de movimiento.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registros electrónicos",
+          "reply": "Pregunta a Camila qué versión produjo cada lectura.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Pruebas individuales e integradas",
+          "reply": "Gabriel te mostrará qué condiciones se comprobaron.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "andres",
+      "mission": "fuentes",
+      "speaker": "andres",
+      "text": "El movimiento depende de varios sistemas. Una prueba aislada no describe al vehículo completo.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar el registro",
+          "reply": "Consérvalo para comparar versiones.",
+          "event": "fuentes",
+          "items": [
+            "andres"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta verificar",
+          "reply": "Comprueba las condiciones en que se obtuvo.",
+          "event": "fuentes",
+          "items": [
+            "andres"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Contrastar con otra fuente",
+          "reply": "El siguiente informe puede completar esta observación.",
+          "event": "fuentes",
+          "items": [
+            "andres"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "camila",
+      "mission": "fuentes",
+      "speaker": "camila",
+      "text": "Encontré lecturas etiquetadas con versiones distintas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar el registro",
+          "reply": "Consérvalo para comparar versiones.",
+          "event": "fuentes",
+          "items": [
+            "camila"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta verificar",
+          "reply": "Comprueba las condiciones en que se obtuvo.",
+          "event": "fuentes",
+          "items": [
+            "camila"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Contrastar con otra fuente",
+          "reply": "El siguiente informe puede completar esta observación.",
+          "event": "fuentes",
+          "items": [
+            "camila"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "mateo",
+      "mission": "fuentes",
+      "speaker": "mateo",
+      "text": "Varias piezas ya figuraban revisadas, pero no en la misma versión del prototipo.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar el registro",
+          "reply": "Consérvalo para comparar versiones.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta verificar",
+          "reply": "Comprueba las condiciones en que se obtuvo.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Contrastar con otra fuente",
+          "reply": "El siguiente informe puede completar esta observación.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "lucia",
+      "mission": "fuentes",
+      "speaker": "lucia",
+      "text": "Un sensor informa de una condición concreta. El contexto se conserva en su ficha.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar el registro",
+          "reply": "Consérvalo para comparar versiones.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta verificar",
+          "reply": "Comprueba las condiciones en que se obtuvo.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Contrastar con otra fuente",
+          "reply": "El siguiente informe puede completar esta observación.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "gabriel",
+      "mission": "fuentes",
+      "speaker": "gabriel",
+      "text": "Las evaluaciones se hicieron en fechas y condiciones ficticias distintas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar el registro",
+          "reply": "Consérvalo para comparar versiones.",
+          "event": "fuentes",
+          "items": [
+            "gabriel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta verificar",
+          "reply": "Comprueba las condiciones en que se obtuvo.",
+          "event": "fuentes",
+          "items": [
+            "gabriel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Contrastar con otra fuente",
+          "reply": "El siguiente informe puede completar esta observación.",
+          "event": "fuentes",
+          "items": [
+            "gabriel"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "valeria",
+      "mission": "fuentes",
+      "speaker": "valeria",
+      "text": "Rosa necesita comodidad en sus entregas, Diego espacio y Valeria un ejemplo para explicar conceptos.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar el registro",
+          "reply": "Consérvalo para comparar versiones.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta verificar",
+          "reply": "Comprueba las condiciones en que se obtuvo.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Contrastar con otra fuente",
+          "reply": "El siguiente informe puede completar esta observación.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "alejandro",
+      "text": "Un tablero 3.0 citaba una lectura 2.0. Eso no demuestra una avería. Camila y Andrés separaron los registros y Samuel propuso evaluar la integración antes de presentar resultados.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Clasificar evidencias",
+          "reply": "Distingue ausencias, duplicados y evaluaciones pendientes.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Comparar tableros",
+          "reply": "Una lectura contradictoria merece revisión.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Documentar lo comprobado",
+          "reply": "Mantén separadas las conclusiones y las hipótesis.",
+          "event": "giro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "alejandro",
+      "text": "Rosa y Diego explicaron qué necesitan. Victoria pregunta qué puede mostrar el equipo. ¿Cómo presentarías tu prototipo?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Afirmar que todo está aprobado",
+          "reply": "El equipo mantiene pendientes las evaluaciones sin respaldo.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Mostrar resultados verificados y continuar la evaluación",
+          "reply": "Documentaremos los límites y quién revisa cada observación.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Ofrecer una exhibición virtual con sus límites",
+          "reply": "Los visitantes podrán comparar el diseño y sus pruebas virtuales.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "informe",
+      "name": "Informe preliminar de Aurora",
+      "body": "8 sistemas evaluados por separado. 20 pruebas virtuales, 13 sin inconsistencias y 7 con observaciones. Integración y origen pendientes.",
+      "kind": "Registro ficticio · Proyecto Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "andres",
+      "name": "Diagrama mecánico",
+      "body": "El movimiento depende de varios sistemas. Una prueba aislada no describe al vehículo completo.",
+      "kind": "Registro ficticio · Proyecto Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "camila",
+      "name": "Registro electrónico",
+      "body": "Encontré lecturas etiquetadas con versiones distintas.",
+      "kind": "Registro ficticio · Proyecto Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "mateo",
+      "name": "Historial del taller",
+      "body": "Varias piezas ya figuraban revisadas, pero no en la misma versión del prototipo.",
+      "kind": "Registro ficticio · Proyecto Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "lucia",
+      "name": "Registro de sensores",
+      "body": "Un sensor informa de una condición concreta. El contexto se conserva en su ficha.",
+      "kind": "Registro ficticio · Proyecto Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "gabriel",
+      "name": "Resultados de pruebas",
+      "body": "Las evaluaciones se hicieron en fechas y condiciones ficticias distintas.",
+      "kind": "Registro ficticio · Proyecto Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "valeria",
+      "name": "Objetivos del diseño",
+      "body": "Rosa necesita comodidad en sus entregas, Diego espacio y Valeria un ejemplo para explicar conceptos.",
+      "kind": "Registro ficticio · Proyecto Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "componentes",
+      "name": "Catálogo de componentes",
+      "body": "Doce piezas conceptuales, funciones y capas del prototipo.",
+      "kind": "Registro ficticio · Proyecto Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "sistemas",
+      "name": "Mapa de sistemas",
+      "body": "Clasificación general del ejercicio. Una pieza puede relacionarse con otros sistemas.",
+      "kind": "Registro ficticio · Proyecto Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "sensores",
+      "name": "Informe de sensores",
+      "body": "Lecturas ficticias de condiciones y movimiento.",
+      "kind": "Registro ficticio · Proyecto Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "archivo",
+      "name": "Comparación de versiones",
+      "body": "Aurora 1.0, 2.0 y 3.0 se evaluaron en momentos y condiciones distintas.",
+      "kind": "Registro ficticio · Proyecto Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "diagnostico",
+      "name": "Informe de diagnóstico virtual",
+      "body": "AUR-101 a AUR-505, con límites de la evidencia.",
+      "kind": "Registro ficticio · Proyecto Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "tablero",
+      "name": "Lectura de indicadores",
+      "body": "Separación de información coherente, contradictoria e incompleta.",
+      "kind": "Registro ficticio · Proyecto Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "diseno",
+      "name": "Vehículo Aurora personalizado",
+      "body": "Carrocería, propulsión conceptual, colores, prioridades y perfil.",
+      "kind": "Registro ficticio · Proyecto Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "pruebas",
+      "name": "Informe de pruebas conceptuales",
+      "body": "Escenas urbanas, de transporte y de exhibición.",
+      "kind": "Registro ficticio · Proyecto Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "atencion",
+      "name": "Registro de atención",
+      "body": "Comunicación de resultados, limitaciones y revisiones necesarias.",
+      "kind": "Registro ficticio · Proyecto Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "tecnologias",
+      "name": "Comparación de tecnologías",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Proyecto Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "usuarios",
+      "name": "Diseño para usuarios",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Proyecto Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "casos",
+      "name": "Registro del taller",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Proyecto Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "mantenimiento",
+      "name": "Calendario preventivo",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Proyecto Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "taller",
+      "name": "Taller personalizado",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Proyecto Aurora",
+      "icon": "document"
+    }
+  ],
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "mechanical",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Entrada del taller",
+      "waiting": "Atención y pruebas virtuales",
+      "valeria": "Dirección del Proyecto Aurora",
+      "archive": "Historiales automotrices",
+      "negotiation": "Diagnóstico automotriz",
+      "library": "Taller mecánico",
+      "junior": "Laboratorio electrónico",
+      "interview": "Diseño del prototipo"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "alejandro",
+        "node": "inicio",
+        "only": "inicio",
+        "label": "Alejandro Mendoza"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "andres",
+        "node": "andres",
+        "only": "fuentes",
+        "label": "Andrés"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "camila",
+        "node": "camila",
+        "only": "fuentes",
+        "label": "Camila Torres"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "mateo",
+        "node": "mateo",
+        "only": "fuentes",
+        "label": "Mateo"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "lucia",
+        "node": "lucia",
+        "only": "fuentes",
+        "label": "Lucía"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "person": "gabriel",
+        "node": "gabriel",
+        "only": "fuentes",
+        "label": "Gabriel"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "valeria",
+        "node": "valeria",
+        "only": "fuentes",
+        "label": "Valeria"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Explora el automóvil desmontable en el taller.",
+        "only": "componentes",
+        "activity": "aurora"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Organiza las piezas por sistemas en el taller.",
+        "only": "sistemas",
+        "activity": "aurora"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "label": "Interpreta tres señales en el laboratorio electrónico.",
+        "only": "sensores",
+        "activity": "aurora"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Compara cinco documentos en el repositorio.",
+        "only": "archivo",
+        "activity": "aurora"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "alejandro",
+        "node": "giro",
+        "only": "giro",
+        "label": "Alejandro Mendoza"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Clasifica cinco fichas en el centro de diagnóstico.",
+        "only": "diagnostico",
+        "activity": "aurora"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Interpreta los tres tableros en diagnóstico.",
+        "only": "tablero",
+        "activity": "aurora"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Personaliza tu vehículo en el área de diseño.",
+        "only": "diseno",
+        "activity": "aurora"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Prueba tu diseño en tres escenas virtuales.",
+        "only": "pruebas",
+        "activity": "aurora"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Prepara tres respuestas en atención al cliente.",
+        "only": "atencion",
+        "activity": "aurora"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "alejandro",
+        "node": "decision",
+        "only": "decision",
+        "label": "Alejandro Mendoza"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "El vehículo que nadie comprendía"
+    },
+    {
+      "id": "2",
+      "title": "El interior del automóvil"
+    },
+    {
+      "id": "3",
+      "title": "Las versiones del Proyecto Aurora"
+    },
+    {
+      "id": "4",
+      "title": "Construye tu propio automóvil"
+    },
+    {
+      "id": "5",
+      "title": "La presentación del Proyecto Aurora"
+    }
+  ],
+  "endings": [
+    {
+      "id": "futuro",
+      "title": "El futuro toma forma",
+      "flags": [
+        "responsable",
+        "verificado"
+      ],
+      "body": "El prototipo personalizado llega a la exhibición virtual. El equipo explica qué comprobó y qué necesita una evaluación profesional."
+    },
+    {
+      "id": "evolucion",
+      "title": "Un prototipo en evolución",
+      "flags": [
+        "responsable"
+      ],
+      "body": "Alejandro conserva tu prototipo. Todavía quedan observaciones o necesidades del perfil por revisar."
+    },
+    {
+      "id": "temprano",
+      "title": "Una presentación antes de tiempo",
+      "body": "Las diferencias reaparecen al comparar las fichas. El equipo aplaza la presentación y vuelve a revisar el contexto de las pruebas."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE · 8:40 A. M.",
+      "CENTRO TECNOLÓGICO AUTOMOTRIZ AURORA",
+      "13 PRUEBAS SIN OBSERVACIONES · 7 EN REVISIÓN",
+      "EL AUTOMÓVIL DEL MAÑANA"
+    ],
+    "epilogue": [
+      {
+        "title": "Una ampliación para Aurora",
+        "speaker": "camila",
+        "body": "El taller, la fábrica y los laboratorios necesitan planificar juntos su infraestructura energética."
+      },
+      {
+        "title": "PROYECTO ENERGÍA HORIZONTE",
+        "speaker": "samuel",
+        "body": "Un especialista propone estudiar cómo se representa la distribución de energía entre las instalaciones."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Mecatrónica Automotriz",
+      "body": "Exploraste sistemas, interpretaste registros y comparaste un vehículo conceptual con las necesidades de diferentes personas.",
+      "questions": [
+        "¿Qué actividad disfrutaste más?",
+        "¿Qué diferencia encontraste entre observar un indicador y confirmar una causa?"
+      ]
+    }
+  }
+}

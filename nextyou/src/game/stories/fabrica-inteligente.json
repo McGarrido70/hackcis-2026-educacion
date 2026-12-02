@@ -1,0 +1,968 @@
+{
+  "id": "fabrica-inteligente",
+  "title": "La fábrica inteligente",
+  "profession": "Electrónica y Automatización Industrial",
+  "city": "Ciudad Horizonte",
+  "intro": "Primera jornada en Planta Industrial Nova.",
+  "guest": "samuel",
+  "automation": true,
+  "characters": {
+    "gabriela": {
+      "name": "Gabriela",
+      "role": "Ingeniera supervisora",
+      "jacket": "#b07843",
+      "hair": "#372d42",
+      "skin": "#b77d5d",
+      "long": true
+    },
+    "andres": {
+      "name": "Andrés",
+      "role": "Ingeniero supervisor",
+      "jacket": "#436989",
+      "hair": "#392e37",
+      "skin": "#be8964",
+      "long": false
+    },
+    "camila": {
+      "name": "Camila Torres",
+      "role": "Ingeniera electrónica",
+      "jacket": "#5363ae",
+      "hair": "#372e43",
+      "skin": "#a9785e",
+      "long": true
+    },
+    "victoria": {
+      "name": "Victoria",
+      "role": "Representante de Grupo Meridian",
+      "jacket": "#a16d89",
+      "hair": "#372d45",
+      "skin": "#d49871",
+      "long": true
+    },
+    "adrian": {
+      "name": "Adrián",
+      "role": "Desarrollador supervisor",
+      "jacket": "#5d7ea2",
+      "hair": "#332d46",
+      "skin": "#bc835f",
+      "long": false
+    },
+    "samuel": {
+      "name": "Samuel Mendoza",
+      "role": "Supervisor de automatización",
+      "jacket": "#3b8794",
+      "hair": "#3d2b3d",
+      "skin": "#af785c",
+      "long": false
+    },
+    "ramiro": {
+      "name": "Ramiro",
+      "role": "Gerencia de producción",
+      "jacket": "#ad854b",
+      "hair": "#3d2b3d",
+      "skin": "#af785c",
+      "long": false
+    },
+    "mateo": {
+      "name": "Mateo",
+      "role": "Mantenimiento",
+      "jacket": "#669e81",
+      "hair": "#3d2b3d",
+      "skin": "#af785c",
+      "long": false
+    },
+    "lucia": {
+      "name": "Lucía",
+      "role": "Sensores electrónicos",
+      "jacket": "#786cae",
+      "hair": "#433049",
+      "skin": "#ba816b",
+      "long": true
+    },
+    "natalia": {
+      "name": "Natalia",
+      "role": "Control de calidad",
+      "jacket": "#b97566",
+      "hair": "#462e37",
+      "skin": "#ab765c",
+      "long": true
+    },
+    "luis": {
+      "name": "Luis",
+      "role": "Operario de producción",
+      "jacket": "#6794b5",
+      "hair": "#3d2b3d",
+      "skin": "#af785c",
+      "long": false
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Samuel en Dirección de Automatización.",
+      "description": "Habla con Samuel en Dirección de Automatización.",
+      "objective": "Habla con Samuel en Dirección de Automatización.",
+      "event": "inicio",
+      "npc": "samuel",
+      "items": [
+        "informe"
+      ]
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Consulta a Lucía, Mateo, Adrián, Natalia, Luis y Gabriela.",
+      "description": "Consulta a Lucía, Mateo, Adrián, Natalia, Luis y Gabriela.",
+      "objective": "Consulta a Lucía, Mateo, Adrián, Natalia, Luis y Gabriela.",
+      "event": "fuentes",
+      "items": [
+        "lucia",
+        "mateo",
+        "adrian",
+        "natalia",
+        "luis",
+        "gabriela"
+      ]
+    },
+    {
+      "id": "componentes",
+      "chapter": "2",
+      "title": "Reconoce diez componentes en el laboratorio electrónico.",
+      "description": "Reconoce diez componentes en el laboratorio electrónico.",
+      "objective": "Reconoce diez componentes en el laboratorio electrónico.",
+      "event": "componentes",
+      "items": [
+        "componentes"
+      ]
+    },
+    {
+      "id": "sensores",
+      "chapter": "2",
+      "title": "Identifica qué señales necesitas en el laboratorio.",
+      "description": "Identifica qué señales necesitas en el laboratorio.",
+      "objective": "Identifica qué señales necesitas en el laboratorio.",
+      "event": "sensores",
+      "items": [
+        "sensores"
+      ]
+    },
+    {
+      "id": "proceso",
+      "chapter": "2",
+      "title": "Ordena entradas, procesamiento y salidas.",
+      "description": "Ordena entradas, procesamiento y salidas.",
+      "objective": "Ordena entradas, procesamiento y salidas.",
+      "event": "proceso",
+      "items": [
+        "proceso"
+      ]
+    },
+    {
+      "id": "archivo",
+      "chapter": "3",
+      "title": "Compara cinco documentos históricos.",
+      "description": "Compara cinco documentos históricos.",
+      "objective": "Compara cinco documentos históricos.",
+      "event": "archivo",
+      "items": [
+        "archivo"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Contrasta las tablas con Samuel en Dirección.",
+      "description": "Contrasta las tablas con Samuel en Dirección.",
+      "objective": "Contrasta las tablas con Samuel en Dirección.",
+      "event": "giro",
+      "npc": "samuel"
+    },
+    {
+      "id": "reglas",
+      "chapter": "3",
+      "title": "Prueba cuatro reglas abstractas en el taller.",
+      "description": "Prueba cuatro reglas abstractas en el taller.",
+      "objective": "Prueba cuatro reglas abstractas en el taller.",
+      "event": "reglas",
+      "items": [
+        "reglas"
+      ]
+    },
+    {
+      "id": "fabrica",
+      "chapter": "3",
+      "title": "Construye una línea virtual en la cuadrícula.",
+      "description": "Construye una línea virtual en la cuadrícula.",
+      "objective": "Construye una línea virtual en la cuadrícula.",
+      "event": "fabrica",
+      "items": [
+        "fabrica"
+      ]
+    },
+    {
+      "id": "produccion",
+      "chapter": "4",
+      "title": "Ejecuta tres lotes en el área de producción virtual.",
+      "description": "Ejecuta tres lotes en el área de producción virtual.",
+      "objective": "Ejecuta tres lotes en el área de producción virtual.",
+      "event": "produccion",
+      "items": [
+        "produccion"
+      ]
+    },
+    {
+      "id": "diagnostico",
+      "chapter": "4",
+      "title": "Identifica cinco inconsistencias en coordinación.",
+      "description": "Identifica cinco inconsistencias en coordinación.",
+      "objective": "Identifica cinco inconsistencias en coordinación.",
+      "event": "diagnostico",
+      "items": [
+        "diagnostico"
+      ]
+    },
+    {
+      "id": "calidad",
+      "chapter": "4",
+      "title": "Revisa diez cajas con Natalia en calidad.",
+      "description": "Revisa diez cajas con Natalia en calidad.",
+      "objective": "Revisa diez cajas con Natalia en calidad.",
+      "event": "calidad",
+      "items": [
+        "calidad"
+      ]
+    },
+    {
+      "id": "seguridad",
+      "chapter": "4",
+      "title": "Revisa tres decisiones de seguridad con el equipo.",
+      "description": "Revisa tres decisiones de seguridad con el equipo.",
+      "objective": "Revisa tres decisiones de seguridad con el equipo.",
+      "event": "seguridad",
+      "items": [
+        "seguridad"
+      ]
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta los resultados a Samuel en monitoreo.",
+      "description": "Presenta los resultados a Samuel en monitoreo.",
+      "objective": "Presenta los resultados a Samuel en monitoreo.",
+      "event": "decision",
+      "npc": "samuel"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "samuel",
+      "text": "Natalia encontró cajas en estaciones equivocadas. Cada componente pasó su prueba individual. Ramiro necesita saber en qué punto se pierde la información.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Revisar los sensores",
+          "reply": "Comprueba qué característica reconoce cada uno.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Seguir el recorrido de una caja",
+          "reply": "Registra dónde cambia la categoría.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Consultar las pruebas anteriores",
+          "reply": "Contrasta los resultados individuales con los de toda la línea.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "lucia",
+      "mission": "fuentes",
+      "speaker": "lucia",
+      "text": "Cada sensor virtual reconoce una característica distinta.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Registrar lo observado",
+          "reply": "Llévalo al laboratorio para contrastarlo.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta comprobar",
+          "reply": "Necesitamos saber qué ocurrió antes y después de esta etapa.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Comparar con otra fuente",
+          "reply": "Guarda el registro antes de decidir qué cambió.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "mateo",
+      "mission": "fuentes",
+      "speaker": "mateo",
+      "text": "Los componentes funcionan por separado; todavía falta comprobar el proceso completo.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Registrar lo observado",
+          "reply": "Llévalo al laboratorio para contrastarlo.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta comprobar",
+          "reply": "Necesitamos saber qué ocurrió antes y después de esta etapa.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Comparar con otra fuente",
+          "reply": "Guarda el registro antes de decidir qué cambió.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "adrian",
+      "mission": "fuentes",
+      "speaker": "adrian",
+      "text": "Algunas reglas se cambiaron, pero otras conservan categorías anteriores.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Registrar lo observado",
+          "reply": "Llévalo al laboratorio para contrastarlo.",
+          "event": "fuentes",
+          "items": [
+            "adrian"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta comprobar",
+          "reply": "Necesitamos saber qué ocurrió antes y después de esta etapa.",
+          "event": "fuentes",
+          "items": [
+            "adrian"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Comparar con otra fuente",
+          "reply": "Guarda el registro antes de decidir qué cambió.",
+          "event": "fuentes",
+          "items": [
+            "adrian"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "natalia",
+      "mission": "fuentes",
+      "speaker": "natalia",
+      "text": "Varias cajas tenían el color esperado, pero salieron en otra categoría.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Registrar lo observado",
+          "reply": "Llévalo al laboratorio para contrastarlo.",
+          "event": "fuentes",
+          "items": [
+            "natalia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta comprobar",
+          "reply": "Necesitamos saber qué ocurrió antes y después de esta etapa.",
+          "event": "fuentes",
+          "items": [
+            "natalia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Comparar con otra fuente",
+          "reply": "Guarda el registro antes de decidir qué cambió.",
+          "event": "fuentes",
+          "items": [
+            "natalia"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "luis",
+      "mission": "fuentes",
+      "speaker": "luis",
+      "text": "Antes llamábamos a las estaciones A, B y C. Todavía veo esos nombres en algunos papeles.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Registrar lo observado",
+          "reply": "Llévalo al laboratorio para contrastarlo.",
+          "event": "fuentes",
+          "items": [
+            "luis"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta comprobar",
+          "reply": "Necesitamos saber qué ocurrió antes y después de esta etapa.",
+          "event": "fuentes",
+          "items": [
+            "luis"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Comparar con otra fuente",
+          "reply": "Guarda el registro antes de decidir qué cambió.",
+          "event": "fuentes",
+          "items": [
+            "luis"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "gabriela",
+      "mission": "fuentes",
+      "speaker": "gabriela",
+      "text": "Necesitamos seguir la información entre identificación, clasificación y revisión.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Registrar lo observado",
+          "reply": "Llévalo al laboratorio para contrastarlo.",
+          "event": "fuentes",
+          "items": [
+            "gabriela"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta comprobar",
+          "reply": "Necesitamos saber qué ocurrió antes y después de esta etapa.",
+          "event": "fuentes",
+          "items": [
+            "gabriela"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Comparar con otra fuente",
+          "reply": "Guarda el registro antes de decidir qué cambió.",
+          "event": "fuentes",
+          "items": [
+            "gabriela"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "samuel",
+      "text": "La lectura roja era correcta. Una regla antigua la registraba como A, pero la estación actual se llama Fruta. Camila y Andrés van a revisar la documentación con el equipo. Antes de aprobar, probemos reglas y recorrido juntos.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Cambiar las reglas del ejercicio",
+          "reply": "Puedes probar primero una caja y luego un lote.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Registrar información incompleta",
+          "reply": "Si no sabemos qué es una caja, déjala en revisión.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Verificar todo el proceso",
+          "reply": "Necesitamos comprobar las salidas, además de las lecturas.",
+          "event": "giro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "samuel",
+      "text": "Ramiro y Victoria quieren ver el resultado. Gabriela recuerda que esta prueba representa un proceso virtual. ¿Qué recomendarías?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Aprobar todo con las pruebas individuales",
+          "reply": "Natalia deja la aprobación pendiente hasta comprobar el conjunto.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Continuar con pruebas integradas y revisión profesional",
+          "reply": "El equipo documenta lo comprobado y lo pendiente.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Presentar una demostración virtual limitada y planificar la revisión",
+          "reply": "Se comparte el alcance del ejercicio antes de considerar otros pasos.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "informe",
+      "name": "Informe preliminar · Fábrica Inteligente",
+      "body": "500 productos: 410 correctos, 60 incorrectos y 30 en revisión. 8 sensores virtuales y 4 estaciones. Origen pendiente.",
+      "kind": "Registro ficticio · Planta Nova",
+      "icon": "document"
+    },
+    {
+      "id": "lucia",
+      "name": "Informe de sensores",
+      "body": "Cada sensor virtual reconoce una característica distinta.",
+      "kind": "Registro ficticio · Planta Nova",
+      "icon": "document"
+    },
+    {
+      "id": "mateo",
+      "name": "Pruebas individuales",
+      "body": "Los componentes funcionan por separado; todavía falta comprobar el proceso completo.",
+      "kind": "Registro ficticio · Planta Nova",
+      "icon": "document"
+    },
+    {
+      "id": "adrian",
+      "name": "Reglas de clasificación",
+      "body": "Algunas reglas se cambiaron, pero otras conservan categorías anteriores.",
+      "kind": "Registro ficticio · Planta Nova",
+      "icon": "document"
+    },
+    {
+      "id": "natalia",
+      "name": "Informe de calidad",
+      "body": "Varias cajas tenían el color esperado, pero salieron en otra categoría.",
+      "kind": "Registro ficticio · Planta Nova",
+      "icon": "document"
+    },
+    {
+      "id": "luis",
+      "name": "Observaciones de producción",
+      "body": "Antes llamábamos a las estaciones A, B y C. Todavía veo esos nombres en algunos papeles.",
+      "kind": "Registro ficticio · Planta Nova",
+      "icon": "document"
+    },
+    {
+      "id": "gabriela",
+      "name": "Diagrama general de producción",
+      "body": "Necesitamos seguir la información entre identificación, clasificación y revisión.",
+      "kind": "Registro ficticio · Planta Nova",
+      "icon": "document"
+    },
+    {
+      "id": "componentes",
+      "name": "Catálogo de componentes",
+      "body": "Sensores, control conceptual, actuadores y supervisión virtual.",
+      "kind": "Registro ficticio · Planta Nova",
+      "icon": "document"
+    },
+    {
+      "id": "sensores",
+      "name": "Registro de sensores",
+      "body": "Lecturas ficticias de color, presencia, identificación y tamaño.",
+      "kind": "Registro ficticio · Planta Nova",
+      "icon": "document"
+    },
+    {
+      "id": "proceso",
+      "name": "Diagrama de automatización conceptual",
+      "body": "Tres flujos de información abstracta.",
+      "kind": "Registro ficticio · Planta Nova",
+      "icon": "document"
+    },
+    {
+      "id": "archivo",
+      "name": "Informe de inconsistencias de clasificación",
+      "body": "Las tablas anteriores usan A, B y C. Los nombres actuales son Fruta, Papelería y Hogar, con Reserva para las verdes.",
+      "kind": "Registro ficticio · Planta Nova",
+      "icon": "document"
+    },
+    {
+      "id": "reglas",
+      "name": "Sistema virtual de clasificación",
+      "body": "Reglas para color, información incompleta, clasificación combinada y conteo.",
+      "kind": "Registro ficticio · Planta Nova",
+      "icon": "document"
+    },
+    {
+      "id": "fabrica",
+      "name": "Línea virtual personalizada",
+      "body": "Cuadrícula de 8 × 8 con un recorrido guardado.",
+      "kind": "Registro ficticio · Planta Nova",
+      "icon": "document"
+    },
+    {
+      "id": "produccion",
+      "name": "Pruebas de producción",
+      "body": "Producción básica, productos variados e información incompleta.",
+      "kind": "Registro ficticio · Planta Nova",
+      "icon": "document"
+    },
+    {
+      "id": "diagnostico",
+      "name": "Informe de inconsistencias corregidas",
+      "body": "Reglas antiguas, etiqueta incompleta, duplicados, nombres y ciclos desactualizados.",
+      "kind": "Registro ficticio · Planta Nova",
+      "icon": "document"
+    },
+    {
+      "id": "calidad",
+      "name": "Informe de control de calidad",
+      "body": "Clasificación y justificación a partir de la evidencia disponible.",
+      "kind": "Registro ficticio · Planta Nova",
+      "icon": "document"
+    },
+    {
+      "id": "seguridad",
+      "name": "Registro de decisiones de seguridad",
+      "body": "Avisos, documentación y autorización supervisada.",
+      "kind": "Registro ficticio · Planta Nova",
+      "icon": "document"
+    },
+    {
+      "id": "monitoreo",
+      "name": "Panel de monitoreo",
+      "body": "Configuración guardada del ejercicio virtual.",
+      "kind": "Registro ficticio · Planta Nova",
+      "icon": "document"
+    },
+    {
+      "id": "presupuesto",
+      "name": "Plan de modernización",
+      "body": "Configuración guardada del ejercicio virtual.",
+      "kind": "Registro ficticio · Planta Nova",
+      "icon": "document"
+    },
+    {
+      "id": "centro",
+      "name": "Centro de automatización",
+      "body": "Configuración guardada del ejercicio virtual.",
+      "kind": "Registro ficticio · Planta Nova",
+      "icon": "document"
+    }
+  ],
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "industrial",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Entrada de Planta Nova",
+      "waiting": "Coordinación y calidad",
+      "valeria": "Dirección de Automatización",
+      "archive": "Repositorio técnico",
+      "negotiation": "Monitoreo industrial",
+      "library": "Laboratorio electrónico",
+      "junior": "Taller de automatización",
+      "interview": "Producción virtual"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "samuel",
+        "node": "inicio",
+        "only": "inicio",
+        "label": "Samuel Mendoza"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "lucia",
+        "node": "lucia",
+        "only": "fuentes",
+        "label": "Lucía"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "mateo",
+        "node": "mateo",
+        "only": "fuentes",
+        "label": "Mateo"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "adrian",
+        "node": "adrian",
+        "only": "fuentes",
+        "label": "Adrián"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "natalia",
+        "node": "natalia",
+        "only": "fuentes",
+        "label": "Natalia"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "person": "luis",
+        "node": "luis",
+        "only": "fuentes",
+        "label": "Luis"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "gabriela",
+        "node": "gabriela",
+        "only": "fuentes",
+        "label": "Gabriela"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Reconoce diez componentes en el laboratorio electrónico.",
+        "only": "componentes",
+        "activity": "automation"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Identifica qué señales necesitas en el laboratorio.",
+        "only": "sensores",
+        "activity": "automation"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Ordena entradas, procesamiento y salidas.",
+        "only": "proceso",
+        "activity": "automation"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Compara cinco documentos históricos.",
+        "only": "archivo",
+        "activity": "automation"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "samuel",
+        "node": "giro",
+        "only": "giro",
+        "label": "Samuel Mendoza"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Prueba cuatro reglas abstractas en el taller.",
+        "only": "reglas",
+        "activity": "automation"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Construye una línea virtual en la cuadrícula.",
+        "only": "fabrica",
+        "activity": "automation"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Ejecuta tres lotes en el área de producción virtual.",
+        "only": "produccion",
+        "activity": "automation"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Identifica cinco inconsistencias en coordinación.",
+        "only": "diagnostico",
+        "activity": "automation"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Revisa diez cajas con Natalia en calidad.",
+        "only": "calidad",
+        "activity": "automation"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Revisa tres decisiones de seguridad con el equipo.",
+        "only": "seguridad",
+        "activity": "automation"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "samuel",
+        "node": "decision",
+        "only": "decision",
+        "label": "Samuel Mendoza"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Una fábrica que no comprende sus propias señales"
+    },
+    {
+      "id": "2",
+      "title": "Los componentes de la fábrica"
+    },
+    {
+      "id": "3",
+      "title": "El diagrama que nadie actualizó"
+    },
+    {
+      "id": "4",
+      "title": "El centro de monitoreo"
+    },
+    {
+      "id": "5",
+      "title": "La fábrica del futuro"
+    }
+  ],
+  "endings": [
+    {
+      "id": "sistema",
+      "title": "La fábrica aprende a trabajar como un sistema",
+      "flags": [
+        "responsable",
+        "verificado"
+      ],
+      "body": "Natalia revisa las categorías registradas y las cajas que requieren revisión. Gabriela presenta los resultados del proceso virtual. Puedes seguir experimentando."
+    },
+    {
+      "id": "desarrollo",
+      "title": "Una modernización en desarrollo",
+      "flags": [
+        "responsable"
+      ],
+      "body": "Samuel reconoce lo que funciona y conserva abiertas las comprobaciones pendientes. Puedes ajustar las reglas y repetir las pruebas."
+    },
+    {
+      "id": "antiguos",
+      "title": "Componentes modernos, problemas antiguos",
+      "body": "El equipo vuelve a comprobar las diferencias entre señales, categorías y estaciones. Puedes retomar el proyecto conservando tus decisiones."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE · 7:25 A. M.",
+      "Planta Nova. Natalia encuentra cajas correctamente identificadas en estaciones equivocadas.",
+      "PROYECTO FÁBRICA INTELIGENTE · INTEGRACIÓN EN REVISIÓN",
+      "LA FÁBRICA INTELIGENTE"
+    ],
+    "epilogue": [
+      {
+        "title": "Un nuevo desafío",
+        "speaker": "andres",
+        "body": "Andrés visita un centro tecnológico automotriz. Un vehículo de demostración espera una revisión conjunta."
+      },
+      {
+        "title": "PROYECTO AURORA · MOVILIDAD INTELIGENTE",
+        "body": "Electrónica en revisión. Evaluación mecánica en curso. Integración de componentes pendiente."
+      },
+      {
+        "title": "CIUDAD HORIZONTE",
+        "body": "La tecnología también transforma nuestra manera de movernos."
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Electrónica y Automatización Industrial",
+      "body": "Interpretaste señales, organizaste un proceso, programaste reglas educativas y verificaste clasificaciones.",
+      "questions": [
+        "¿Qué actividad disfrutaste más?",
+        "¿Qué evidencia te permitió distinguir un problema de integración de un problema de detección?"
+      ]
+    }
+  }
+}

@@ -1,0 +1,845 @@
+{
+  "id": "alimento-detras-etiqueta",
+  "title": "El alimento detrás de la etiqueta",
+  "profession": "Nutrición y Dietética",
+  "intro": "Primera jornada supervisada en el Centro de Nutrición y Bienestar Horizonte.",
+  "city": "Ciudad Horizonte",
+  "guest": "valeria",
+  "nutrition": true,
+  "characters": {
+    "rosa": {
+      "name": "Rosa",
+      "role": "Comerciante y representante vecinal",
+      "jacket": "#c18152",
+      "hair": "#392b32",
+      "skin": "#a8674b",
+      "long": true
+    },
+    "mariana": {
+      "name": "Mariana Torres",
+      "role": "Supervisora de Trabajo Social",
+      "jacket": "#247c68",
+      "hair": "#3b2936",
+      "skin": "#b57957",
+      "long": true
+    },
+    "miguel": {
+      "name": "Miguel",
+      "role": "Vecino y padre de familia",
+      "jacket": "#437c9c",
+      "hair": "#32272e",
+      "skin": "#99654e",
+      "long": false
+    },
+    "carmen": {
+      "name": "Carmen",
+      "role": "Organizadora vecinal",
+      "jacket": "#b66c50",
+      "hair": "#b0a0a1",
+      "skin": "#be8865",
+      "long": true
+    },
+    "elena": {
+      "name": "Elena Morales",
+      "role": "Enfermera supervisora",
+      "jacket": "#61c9bd",
+      "hair": "#422c3d",
+      "skin": "#bd8562",
+      "long": true
+    },
+    "camila": {
+      "name": "Dra. Camila Torres",
+      "role": "Médica supervisora",
+      "jacket": "#d4ece9",
+      "hair": "#432d48",
+      "skin": "#ae725c",
+      "long": true
+    },
+    "valeria": {
+      "name": "Valeria Mendoza",
+      "role": "Nutricionista supervisora",
+      "jacket": "#57946e",
+      "hair": "#392c43",
+      "skin": "#ae7858",
+      "long": true
+    },
+    "daniela": {
+      "name": "Daniela",
+      "role": "Representante comercial",
+      "jacket": "#d08058",
+      "hair": "#503545",
+      "skin": "#b87e60",
+      "long": true
+    },
+    "nicolas": {
+      "name": "Nicolás",
+      "role": "Comunicación publicitaria",
+      "jacket": "#648dab",
+      "hair": "#382c38",
+      "skin": "#c08b65",
+      "long": false
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Valeria en el consultorio de Nutrición.",
+      "description": "Habla con Valeria en el consultorio de Nutrición.",
+      "objective": "Habla con Valeria en el consultorio de Nutrición.",
+      "event": "inicio",
+      "npc": "valeria",
+      "items": [
+        "encuesta"
+      ]
+    },
+    {
+      "id": "voces",
+      "chapter": "2",
+      "title": "Conversa con Rosa, Miguel, Carmen, Mariana y Elena.",
+      "description": "Conversa con Rosa, Miguel, Carmen, Mariana y Elena.",
+      "objective": "Conversa con Rosa, Miguel, Carmen, Mariana y Elena.",
+      "event": "voces",
+      "items": [
+        "rosa",
+        "miguel",
+        "carmen",
+        "mariana",
+        "elena"
+      ]
+    },
+    {
+      "id": "envases",
+      "chapter": "3",
+      "title": "Inspecciona los cuatro envases de Bienestar para todos en el mercado.",
+      "description": "Inspecciona los cuatro envases de Bienestar para todos en el mercado.",
+      "objective": "Inspecciona los cuatro envases de Bienestar para todos en el mercado.",
+      "event": "envases"
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Compara la campaña con Nicolás en el laboratorio.",
+      "description": "Compara la campaña con Nicolás en el laboratorio.",
+      "objective": "Compara la campaña con Nicolás en el laboratorio.",
+      "event": "giro",
+      "npc": "nicolas",
+      "items": [
+        "comunicacion"
+      ]
+    },
+    {
+      "id": "etiquetas",
+      "chapter": "3",
+      "title": "Clasifica la información en el laboratorio de etiquetas.",
+      "description": "Clasifica la información en el laboratorio de etiquetas.",
+      "objective": "Clasifica la información en el laboratorio de etiquetas.",
+      "event": "etiquetas",
+      "items": [
+        "interpretacion"
+      ]
+    },
+    {
+      "id": "mercado",
+      "chapter": "3",
+      "title": "Visita los seis puestos del mercado interactivo.",
+      "description": "Visita los seis puestos del mercado interactivo.",
+      "objective": "Visita los seis puestos del mercado interactivo.",
+      "event": "mercado"
+    },
+    {
+      "id": "canasta",
+      "chapter": "3",
+      "title": "Organiza una canasta para el taller en el mercado.",
+      "description": "Organiza una canasta para el taller en el mercado.",
+      "objective": "Organiza una canasta para el taller en el mercado.",
+      "event": "canasta",
+      "items": [
+        "canasta"
+      ]
+    },
+    {
+      "id": "preparacion",
+      "chapter": "4",
+      "title": "Diseña una preparación ilustrativa en la cocina.",
+      "description": "Diseña una preparación ilustrativa en la cocina.",
+      "objective": "Diseña una preparación ilustrativa en la cocina.",
+      "event": "preparacion"
+    },
+    {
+      "id": "orientacion",
+      "chapter": "4",
+      "title": "Practica tres conversaciones de orientación con Valeria.",
+      "description": "Practica tres conversaciones de orientación con Valeria.",
+      "objective": "Practica tres conversaciones de orientación con Valeria.",
+      "event": "orientacion"
+    },
+    {
+      "id": "proyecto",
+      "chapter": "4",
+      "title": "Diseña la propuesta en el espacio de educación alimentaria.",
+      "description": "Diseña la propuesta en el espacio de educación alimentaria.",
+      "objective": "Diseña la propuesta en el espacio de educación alimentaria.",
+      "event": "proyecto"
+    },
+    {
+      "id": "recursos",
+      "chapter": "4",
+      "title": "Distribuye los recursos del proyecto en el laboratorio.",
+      "description": "Distribuye los recursos del proyecto en el laboratorio.",
+      "objective": "Distribuye los recursos del proyecto en el laboratorio.",
+      "event": "recursos"
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Reúnete con Valeria y el equipo comunitario en el espacio educativo.",
+      "description": "Reúnete con Valeria y el equipo comunitario en el espacio educativo.",
+      "objective": "Reúnete con Valeria y el equipo comunitario en el espacio educativo.",
+      "event": "decision",
+      "npc": "valeria"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "valeria",
+      "text": "Nueva Esperanza quiere preparar talleres. Hay familias que no encuentran los ingredientes de los materiales actuales y otras que tienen dudas sobre los envases. ¿Por dónde empezarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Escuchar las dudas de las familias",
+          "reply": "Preguntemos con qué información cuentan.",
+          "event": "inicio",
+          "items": [
+            "encuesta"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Revisar productos comerciales",
+          "reply": "Contrastemos los anuncios con las etiquetas.",
+          "event": "inicio",
+          "items": [
+            "encuesta"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Investigar qué condiciona las compras",
+          "reply": "Hablemos con comerciantes y vecinos sobre acceso y horarios.",
+          "event": "inicio",
+          "items": [
+            "encuesta"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "rosa",
+      "mission": "voces",
+      "speaker": "rosa",
+      "text": "Los precios cambian con las temporadas. En un mismo puesto hay opciones distintas según lo que llegó esa semana.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Gracias. ¿Puedo registrar lo que comentas?",
+          "reply": "Sí. Úsalo para plantear preguntas en el taller.",
+          "event": "voces",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué alternativas ofrece el mercado?",
+          "reply": "Hoy llegaron camotes y zapallo. La próxima semana puede cambiar.",
+          "event": "voces",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Podríamos conversar con más vecinos?",
+          "reply": "Así podremos comparar experiencias sin dar por hecho que todos viven lo mismo.",
+          "event": "voces",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "miguel",
+      "mission": "voces",
+      "speaker": "miguel",
+      "text": "Las recomendaciones de internet se contradicen. Algunas usan ingredientes que casi nunca encuentro.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Gracias. ¿Puedo registrar lo que comentas?",
+          "reply": "Sí. Úsalo para plantear preguntas en el taller.",
+          "event": "voces",
+          "items": [
+            "miguel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué te ayudaría al hacer las compras?",
+          "reply": "Una comparación que pueda usar en mi propio mercado.",
+          "event": "voces",
+          "items": [
+            "miguel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Podríamos conversar con más vecinos?",
+          "reply": "Así podremos comparar experiencias sin dar por hecho que todos viven lo mismo.",
+          "event": "voces",
+          "items": [
+            "miguel"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "carmen",
+      "mission": "voces",
+      "speaker": "carmen",
+      "text": "En casa preparamos cereales, legumbres y verduras de distintas maneras. Me gustaría compartir lo que aprendimos.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Gracias. ¿Puedo registrar lo que comentas?",
+          "reply": "Sí. Úsalo para plantear preguntas en el taller.",
+          "event": "voces",
+          "items": [
+            "carmen"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué te gustaría mostrar?",
+          "reply": "Una sopa familiar con ingredientes que cambian según lo que tenemos.",
+          "event": "voces",
+          "items": [
+            "carmen"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Podríamos conversar con más vecinos?",
+          "reply": "Así podremos comparar experiencias sin dar por hecho que todos viven lo mismo.",
+          "event": "voces",
+          "items": [
+            "carmen"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "mariana",
+      "mission": "voces",
+      "speaker": "mariana",
+      "text": "El precio importa, pero también el horario, el transporte y las costumbres de cada familia.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Gracias. ¿Puedo registrar lo que comentas?",
+          "reply": "Sí. Úsalo para plantear preguntas en el taller.",
+          "event": "voces",
+          "items": [
+            "mariana"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Cómo haríamos una actividad más accesible?",
+          "reply": "Acordemos turnos con las familias y ofrezcamos materiales fáciles de consultar.",
+          "event": "voces",
+          "items": [
+            "mariana"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Podríamos conversar con más vecinos?",
+          "reply": "Así podremos comparar experiencias sin dar por hecho que todos viven lo mismo.",
+          "event": "voces",
+          "items": [
+            "mariana"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "elena",
+      "mission": "voces",
+      "speaker": "elena",
+      "text": "En el hospital aparecen dudas generales y otras que debemos coordinar con la persona responsable.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Gracias. ¿Puedo registrar lo que comentas?",
+          "reply": "Sí. Úsalo para plantear preguntas en el taller.",
+          "event": "voces",
+          "items": [
+            "elena"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué podemos ofrecer en el taller?",
+          "reply": "Información general clara y una vía para consultar necesidades particulares.",
+          "event": "voces",
+          "items": [
+            "elena"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Podríamos conversar con más vecinos?",
+          "reply": "Así podremos comparar experiencias sin dar por hecho que todos viven lo mismo.",
+          "event": "voces",
+          "items": [
+            "elena"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "nicolas",
+      "text": "La campaña Bienestar para todos destaca una característica por producto. Cada dato tiene un alcance más estrecho que la impresión que puede dar el envase.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Preguntar qué quería mostrar la campaña",
+          "reply": "Daniela puede explicar por qué eligió esos mensajes.",
+          "next": "giro-daniela",
+          "conclude": false
+        },
+        {
+          "label": "Distinguir datos y eslóganes",
+          "reply": "Comparemos lo que se puede verificar con lo que comunica el anuncio.",
+          "next": "giro-daniela",
+          "conclude": false
+        },
+        {
+          "label": "Buscar qué falta para entender el producto",
+          "reply": "Los ingredientes, la porción de referencia y los alérgenos también aportan información.",
+          "next": "giro-daniela",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro-daniela",
+      "mission": "giro",
+      "speaker": "daniela",
+      "text": "Elegimos lo más fácil de comunicar en un espacio pequeño. Podemos complementar el mensaje con un ejemplo de lectura de la etiqueta.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Consultar qué dudas tienen las familias",
+          "reply": "Podemos revisar la cartelera con ellas.",
+          "next": "giro-valeria",
+          "conclude": false
+        },
+        {
+          "label": "Preparar una comparación verificable",
+          "reply": "Valeria puede ayudarnos a elegir ejemplos.",
+          "next": "giro-valeria",
+          "conclude": false
+        },
+        {
+          "label": "Mostrar el anuncio junto con la ficha",
+          "reply": "Así cada persona podrá comprobar qué dice cada uno.",
+          "next": "giro-valeria",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro-valeria",
+      "mission": "giro",
+      "speaker": "valeria",
+      "text": "Un dato puede ser verdadero sin contar toda la historia. Mariana también nos recordó que una ficha solo ayuda si se puede entender y usar en las compras del barrio.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Clasificar la información",
+          "reply": "Distingamos datos, seguridad, publicidad y lo que falta verificar.",
+          "event": "giro",
+          "items": [
+            "comunicacion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Revisar todo el envase",
+          "reply": "Observemos qué información aporta cada sección.",
+          "event": "giro",
+          "items": [
+            "comunicacion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Llevar ejemplos al taller",
+          "reply": "Podemos practicar con envases ficticios.",
+          "event": "giro",
+          "items": [
+            "comunicacion"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "valeria",
+      "text": "Daniela propone aclarar los mensajes, Rosa y Carmen ofrecen compartir lo que conocen, y Mariana quiere que las familias puedan participar. Camila revisará con el equipo qué dudas necesitan atención profesional. ¿Qué recomiendas?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Basar los talleres solo en la publicidad",
+          "reply": "Quedaría pendiente responder varias dudas del barrio.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Crear un programa accesible, fundamentado y adaptado al barrio",
+          "reply": "Acordemos qué materiales usar y cómo revisar si se entienden.",
+          "event": "decision",
+          "flags": [
+            "programa"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Probar actividades piloto con los vecinos y ajustar",
+          "reply": "Probemos los materiales y pidamos comentarios antes de ampliar el proyecto.",
+          "event": "decision",
+          "flags": [
+            "piloto"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "encuesta",
+      "name": "Informe preliminar de alimentación comunitaria",
+      "body": "Encuesta ficticia a 100 participantes. 62 tienen dificultades para interpretar etiquetas, 48 priorizan el precio, 35 encuentran información contradictoria, 28 reportan acceso limitado a una variedad de alimentos y 70 muestran interés en actividades educativas. Las respuestas pueden coincidir entre participantes.",
+      "kind": "Material ficticio · Ciudad Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "rosa",
+      "name": "Registro de disponibilidad de alimentos",
+      "body": "Los precios cambian con las temporadas. En un mismo puesto hay opciones distintas según lo que llegó esa semana. Hoy llegaron camotes y zapallo. La próxima semana puede cambiar.",
+      "kind": "Material ficticio · Ciudad Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "miguel",
+      "name": "Registro de necesidades de orientación alimentaria",
+      "body": "Las recomendaciones de internet se contradicen. Algunas usan ingredientes que casi nunca encuentro. Una comparación que pueda usar en mi propio mercado.",
+      "kind": "Material ficticio · Ciudad Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "carmen",
+      "name": "Cuaderno de preparaciones tradicionales",
+      "body": "En casa preparamos cereales, legumbres y verduras de distintas maneras. Me gustaría compartir lo que aprendimos. Una sopa familiar con ingredientes que cambian según lo que tenemos.",
+      "kind": "Material ficticio · Ciudad Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "mariana",
+      "name": "Informe de accesibilidad alimentaria",
+      "body": "El precio importa, pero también el horario, el transporte y las costumbres de cada familia. Acordemos turnos con las familias y ofrezcamos materiales fáciles de consultar.",
+      "kind": "Material ficticio · Ciudad Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "elena",
+      "name": "Registro de educación alimentaria",
+      "body": "En el hospital aparecen dudas generales y otras que debemos coordinar con la persona responsable. Información general clara y una vía para consultar necesidades particulares.",
+      "kind": "Material ficticio · Ciudad Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "comunicacion",
+      "name": "Informe de comunicación nutricional",
+      "body": "Una afirmación destacada puede aparecer en la ficha sin explicar la composición completa. El informe documenta el alcance de los anuncios, sin acusaciones de fraude.",
+      "kind": "Material ficticio · Ciudad Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "interpretacion",
+      "name": "Registro de interpretación de etiquetas",
+      "body": "Ejemplos ficticios de ingredientes, nutrientes, porciones de referencia, conservación, alérgenos y afirmaciones que requieren verificación.",
+      "kind": "Material ficticio · Ciudad Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "canasta",
+      "name": "Canasta educativa comunitaria",
+      "body": "Selección ficticia para una demostración comunitaria. El presupuesto cubre los materiales de la actividad.",
+      "kind": "Material ficticio · Ciudad Horizonte",
+      "icon": "document"
+    }
+  ],
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "nutrition",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Orientación nutricional",
+      "waiting": "Educación alimentaria",
+      "valeria": "Consultorio de Nutrición",
+      "archive": "Investigación alimentaria",
+      "negotiation": "Laboratorio de alimentos",
+      "library": "Mercado interactivo",
+      "junior": "Biblioteca de Nutrición",
+      "interview": "Cocina demostrativa"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Valeria Mendoza",
+        "person": "valeria",
+        "node": "inicio",
+        "only": "inicio"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Rosa",
+        "person": "rosa",
+        "node": "rosa",
+        "only": "voces"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Miguel",
+        "person": "miguel",
+        "node": "miguel",
+        "only": "voces"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Carmen",
+        "person": "carmen",
+        "node": "carmen",
+        "only": "voces"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "label": "Mariana Torres",
+        "person": "mariana",
+        "node": "mariana",
+        "only": "voces"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "label": "Elena Morales",
+        "person": "elena",
+        "node": "elena",
+        "only": "voces"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Inspecciona los cuatro envases de Bienestar para todos en el mercado.",
+        "only": "envases",
+        "activity": "nutrition"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "label": "Nicolás",
+        "person": "nicolas",
+        "node": "giro",
+        "only": "giro"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Clasifica la información en el laboratorio de etiquetas.",
+        "only": "etiquetas",
+        "activity": "nutrition"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Visita los seis puestos del mercado interactivo.",
+        "only": "mercado",
+        "activity": "nutrition"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Organiza una canasta para el taller en el mercado.",
+        "only": "canasta",
+        "activity": "nutrition"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Diseña una preparación ilustrativa en la cocina.",
+        "only": "preparacion",
+        "activity": "nutrition"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Practica tres conversaciones de orientación con Valeria.",
+        "only": "orientacion",
+        "activity": "nutrition"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Diseña la propuesta en el espacio de educación alimentaria.",
+        "only": "proyecto",
+        "activity": "nutrition"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Distribuye los recursos del proyecto en el laboratorio.",
+        "only": "recursos",
+        "activity": "nutrition"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Valeria Mendoza",
+        "person": "valeria",
+        "node": "decision",
+        "only": "decision"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Una comunidad llena de preguntas"
+    },
+    {
+      "id": "2",
+      "title": "Las historias detrás de cada compra"
+    },
+    {
+      "id": "3",
+      "title": "La promesa del anuncio"
+    },
+    {
+      "id": "4",
+      "title": "Un proyecto para Nueva Esperanza"
+    },
+    {
+      "id": "5",
+      "title": "Más allá de la etiqueta"
+    }
+  ],
+  "endings": [
+    {
+      "id": "informada",
+      "title": "Una comunidad mejor informada",
+      "any": [
+        "programa",
+        "piloto"
+      ],
+      "flags": [
+        "coherente"
+      ],
+      "body": "El centro comunitario aprueba una primera etapa. Rosa muestra alternativas de temporada, Carmen organiza un encuentro de preparaciones y Valeria acuerda revisar qué dudas siguen abiertas."
+    },
+    {
+      "id": "ajustes",
+      "title": "Un taller que todavía puede mejorar",
+      "any": [
+        "programa",
+        "piloto"
+      ],
+      "body": "El equipo propone probar el material con un grupo de vecinos y ajustar los recursos, el lenguaje y los horarios antes de extender las actividades."
+    },
+    {
+      "id": "pendiente",
+      "title": "Lo que falta detrás del anuncio",
+      "body": "Las familias siguen preguntando por etiquetas, precios y alternativas. Valeria propone recuperar las entrevistas y rediseñar el taller con el barrio."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "9:30 A. M. · CENTRO DE NUTRICIÓN Y BIENESTAR HORIZONTE",
+      "El mercado abre. Comerciantes ordenan canastas y familias comparan lo que llegó esa mañana.",
+      "NATURAL · BIENESTAR · ENERGÍA · FUENTE DE NUTRIENTES",
+      "Miguel mira dos envases. Las palabras destacadas suenan bien, pero todavía tiene preguntas.",
+      "EL ALIMENTO DETRÁS DE LA ETIQUETA"
+    ],
+    "epilogue": [
+      {
+        "title": "El próximo encuentro",
+        "speaker": "carmen",
+        "body": "En el centro comunitario, Carmen y Rosa preparan una mesa para compartir ingredientes, historias y preguntas. Valeria deja tarjetas para recoger comentarios."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Nutrición",
+      "body": "Contrastaste mensajes con etiquetas, exploraste recursos del mercado y preparaste un proyecto de educación alimentaria para el barrio.",
+      "questions": [
+        "¿Qué información te ayudó a interpretar una afirmación del envase?",
+        "¿Qué aprendiste al escuchar cómo compran y cocinan distintas familias?"
+      ]
+    }
+  }
+}

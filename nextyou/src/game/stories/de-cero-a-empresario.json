@@ -1,0 +1,1117 @@
+{
+  "id": "de-cero-a-empresario",
+  "title": "De cero a empresario",
+  "profession": "Administración de Empresas (técnica)",
+  "city": "Ciudad Horizonte",
+  "intro": "Primera jornada en el Centro Comercial Aurora.",
+  "guest": "valentina",
+  "enterprise": true,
+  "characters": {
+    "rosa": {
+      "name": "Rosa",
+      "role": "Comerciante y representante vecinal",
+      "jacket": "#c18152",
+      "hair": "#392b32",
+      "skin": "#a8674b",
+      "long": true
+    },
+    "mariana": {
+      "name": "Mariana Torres",
+      "role": "Supervisora de Trabajo Social",
+      "jacket": "#247c68",
+      "hair": "#3b2936",
+      "skin": "#b57957",
+      "long": true
+    },
+    "miguel": {
+      "name": "Miguel",
+      "role": "Vecino y padre de familia",
+      "jacket": "#437c9c",
+      "hair": "#32272e",
+      "skin": "#99654e",
+      "long": false
+    },
+    "carmen": {
+      "name": "Carmen",
+      "role": "Organizadora vecinal",
+      "jacket": "#b66c50",
+      "hair": "#b0a0a1",
+      "skin": "#be8865",
+      "long": true
+    },
+    "elena": {
+      "name": "Elena",
+      "role": "Propietaria",
+      "jacket": "#946995",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "camila": {
+      "name": "Dra. Camila Torres",
+      "role": "Médica supervisora",
+      "jacket": "#d4ece9",
+      "hair": "#432d48",
+      "skin": "#ae725c",
+      "long": true
+    },
+    "valeria": {
+      "name": "Valeria Mendoza",
+      "role": "Nutricionista supervisora",
+      "jacket": "#57946e",
+      "hair": "#392c43",
+      "skin": "#ae7858",
+      "long": true
+    },
+    "daniela": {
+      "name": "Daniela",
+      "role": "Representante comercial",
+      "jacket": "#d08058",
+      "hair": "#503545",
+      "skin": "#b87e60",
+      "long": true
+    },
+    "nicolas": {
+      "name": "Nicolás",
+      "role": "Comunicación publicitaria",
+      "jacket": "#648dab",
+      "hair": "#382c38",
+      "skin": "#c08b65",
+      "long": false
+    },
+    "alejandro": {
+      "name": "Chef Alejandro",
+      "role": "Supervisor",
+      "jacket": "#bd7655",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": false
+    },
+    "amelia": {
+      "name": "Amelia",
+      "role": "Fundadora",
+      "jacket": "#b88569",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "mateo": {
+      "name": "Mateo",
+      "role": "Cocina",
+      "jacket": "#527f85",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": false
+    },
+    "lucia": {
+      "name": "Lucía",
+      "role": "Presentación",
+      "jacket": "#be756f",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "ernesto": {
+      "name": "Don Ernesto",
+      "role": "Productor",
+      "jacket": "#69906e",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": false
+    },
+    "fernando": {
+      "name": "Fernando",
+      "role": "Costos",
+      "jacket": "#587e9d",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": false
+    },
+    "sofia": {
+      "name": "Sofía",
+      "role": "Marketing",
+      "jacket": "#9d789e",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "victoria": {
+      "name": "Victoria",
+      "role": "Grupo Meridian",
+      "jacket": "#655c88",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "alberto": {
+      "name": "Alberto",
+      "role": "Corporación Aurora",
+      "jacket": "#6e8597",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": false
+    },
+    "valentina": {
+      "name": "Valentina Mendoza",
+      "role": "Supervisora",
+      "jacket": "#935eaa",
+      "hair": "#423039",
+      "skin": "#ae7b5c",
+      "long": true
+    },
+    "diego": {
+      "name": "Diego",
+      "role": "Logística",
+      "jacket": "#4e9191",
+      "hair": "#423039",
+      "skin": "#ae7b5c",
+      "long": false
+    },
+    "gabriel": {
+      "name": "Gabriel",
+      "role": "Cliente",
+      "jacket": "#85996e",
+      "hair": "#423039",
+      "skin": "#ae7b5c",
+      "long": false
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "description": "Habla con Valentina Mendoza en Administración.",
+      "title": "Habla con Valentina Mendoza en Administración.",
+      "objective": "Habla con Valentina Mendoza en Administración.",
+      "event": "inicio",
+      "items": [
+        "inicio"
+      ]
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "description": "Consulta a las siete personas del centro comercial.",
+      "title": "Consulta a las siete personas del centro comercial.",
+      "objective": "Consulta a las siete personas del centro comercial.",
+      "event": "fuentes",
+      "items": [
+        "fernando",
+        "mateo",
+        "daniela",
+        "rosa",
+        "lucia",
+        "diego",
+        "alberto"
+      ]
+    },
+    {
+      "id": "areas",
+      "chapter": "2",
+      "description": "Organiza el organigrama.",
+      "title": "Organiza el organigrama.",
+      "objective": "Organiza el organigrama.",
+      "event": "areas",
+      "items": [
+        "areas"
+      ]
+    },
+    {
+      "id": "inventario",
+      "chapter": "2",
+      "description": "Verifica las existencias en almacén.",
+      "title": "Verifica las existencias en almacén.",
+      "objective": "Verifica las existencias en almacén.",
+      "event": "inventario",
+      "items": [
+        "inventario"
+      ]
+    },
+    {
+      "id": "proveedores",
+      "chapter": "2",
+      "description": "Compara proveedores en coordinación.",
+      "title": "Compara proveedores en coordinación.",
+      "objective": "Compara proveedores en coordinación.",
+      "event": "proveedores",
+      "items": [
+        "proveedores"
+      ]
+    },
+    {
+      "id": "precio",
+      "chapter": "2",
+      "description": "Calcula el precio en Administración.",
+      "title": "Calcula el precio en Administración.",
+      "objective": "Calcula el precio en Administración.",
+      "event": "precio",
+      "items": [
+        "precio"
+      ]
+    },
+    {
+      "id": "archivo",
+      "chapter": "3",
+      "description": "Lee los seis documentos del archivo.",
+      "title": "Lee los seis documentos del archivo.",
+      "objective": "Lee los seis documentos del archivo.",
+      "event": "archivo",
+      "items": [
+        "archivo"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "description": "Habla con Valentina Mendoza en Administración.",
+      "title": "Habla con Valentina Mendoza en Administración.",
+      "objective": "Habla con Valentina Mendoza en Administración.",
+      "event": "giro",
+      "items": []
+    },
+    {
+      "id": "negocio",
+      "chapter": "4",
+      "description": "Elige un negocio y dale un nombre.",
+      "title": "Elige un negocio y dale un nombre.",
+      "objective": "Elige un negocio y dale un nombre.",
+      "event": "negocio",
+      "items": [
+        "negocio"
+      ]
+    },
+    {
+      "id": "local",
+      "chapter": "4",
+      "description": "Diseña tu establecimiento.",
+      "title": "Diseña tu establecimiento.",
+      "objective": "Diseña tu establecimiento.",
+      "event": "local",
+      "items": [
+        "local"
+      ]
+    },
+    {
+      "id": "equipo",
+      "chapter": "4",
+      "description": "Organiza al equipo en coordinación.",
+      "title": "Organiza al equipo en coordinación.",
+      "objective": "Organiza al equipo en coordinación.",
+      "event": "equipo",
+      "items": [
+        "equipo"
+      ]
+    },
+    {
+      "id": "presupuesto",
+      "chapter": "4",
+      "description": "Distribuye el capital inicial.",
+      "title": "Distribuye el capital inicial.",
+      "objective": "Distribuye el capital inicial.",
+      "event": "presupuesto",
+      "items": [
+        "presupuesto"
+      ]
+    },
+    {
+      "id": "semana",
+      "chapter": "4",
+      "description": "Gestiona siete jornadas en el local.",
+      "title": "Gestiona siete jornadas en el local.",
+      "objective": "Gestiona siete jornadas en el local.",
+      "event": "semana",
+      "items": [
+        "semana"
+      ]
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "description": "Habla con Valentina Mendoza en Administración.",
+      "title": "Habla con Valentina Mendoza en Administración.",
+      "objective": "Habla con Valentina Mendoza en Administración.",
+      "event": "decision",
+      "items": []
+    }
+  ],
+  "items": [
+    {
+      "id": "inicio",
+      "name": "Informe empresarial preliminar",
+      "body": "El negocio vendió S/ 30 000. Productos S/ 15 000, personal S/ 8 000, alquiler y servicios S/ 4 000, publicidad S/ 2 000 y otros gastos S/ 2 000. El resultado es una pérdida de S/ 1 000. ¿Dónde investigarías?",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "fernando",
+      "name": "Registro de Fernando",
+      "body": "El resultado bajó a pesar de vender más.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "mateo",
+      "name": "Registro de Mateo",
+      "body": "Las existencias de tres productos difieren del registro.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "daniela",
+      "name": "Registro de Daniela",
+      "body": "Una promoción salió sin consultar el costo.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "rosa",
+      "name": "Registro de Rosa",
+      "body": "Los proveedores ofrecen plazos y mínimos distintos.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "lucia",
+      "name": "Registro de Lucía",
+      "body": "Prometimos productos que aún no llegaban.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "diego",
+      "name": "Registro de Diego",
+      "body": "Compras y almacén no compartían el mismo registro.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "alberto",
+      "name": "Registro de Alberto",
+      "body": "Casa Aurora necesita crecer con responsabilidades claras.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "areas",
+      "name": "Organiza el organigrama.",
+      "body": "Resultado guardado del ejercicio virtual.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "inventario",
+      "name": "Verifica las existencias en almacén.",
+      "body": "Resultado guardado del ejercicio virtual.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "proveedores",
+      "name": "Compara proveedores en coordinación.",
+      "body": "Resultado guardado del ejercicio virtual.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "precio",
+      "name": "Calcula el precio en Administración.",
+      "body": "Resultado guardado del ejercicio virtual.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "archivo",
+      "name": "Lee los seis documentos del archivo.",
+      "body": "Resultado guardado del ejercicio virtual.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "negocio",
+      "name": "Elige un negocio y dale un nombre.",
+      "body": "Resultado guardado del ejercicio virtual.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "local",
+      "name": "Diseña tu establecimiento.",
+      "body": "Resultado guardado del ejercicio virtual.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "equipo",
+      "name": "Organiza al equipo en coordinación.",
+      "body": "Resultado guardado del ejercicio virtual.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "presupuesto",
+      "name": "Distribuye el capital inicial.",
+      "body": "Resultado guardado del ejercicio virtual.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "semana",
+      "name": "Gestiona siete jornadas en el local.",
+      "body": "Resultado guardado del ejercicio virtual.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "clientes",
+      "name": "Atención al cliente",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "caja",
+      "name": "Libro de caja",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "resultados",
+      "name": "Resultados",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "equilibrio",
+      "name": "Punto de equilibrio",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "problemas",
+      "name": "Problemas del negocio",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "campana",
+      "name": "Campaña comercial",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Centro Comercial Aurora",
+      "icon": "document"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "valentina",
+      "text": "El negocio vendió S/ 30 000. Productos S/ 15 000, personal S/ 8 000, alquiler y servicios S/ 4 000, publicidad S/ 2 000 y otros gastos S/ 2 000. El resultado es una pérdida de S/ 1 000. ¿Dónde investigarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Ingresos y gastos",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "inicio",
+          "items": [
+            "inicio"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Inventarios y compras",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "inicio",
+          "items": [
+            "inicio"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Trabajadores y clientes",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "inicio",
+          "items": [
+            "inicio"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "fernando",
+      "mission": "fuentes",
+      "speaker": "fernando",
+      "text": "El resultado bajó a pesar de vender más.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Revisar la evidencia",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "fernando"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "fernando"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registrar el seguimiento",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "fernando"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "mateo",
+      "mission": "fuentes",
+      "speaker": "mateo",
+      "text": "Las existencias de tres productos difieren del registro.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Revisar la evidencia",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registrar el seguimiento",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "daniela",
+      "mission": "fuentes",
+      "speaker": "daniela",
+      "text": "Una promoción salió sin consultar el costo.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Revisar la evidencia",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "daniela"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "daniela"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registrar el seguimiento",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "daniela"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "rosa",
+      "mission": "fuentes",
+      "speaker": "rosa",
+      "text": "Los proveedores ofrecen plazos y mínimos distintos.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Revisar la evidencia",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registrar el seguimiento",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "lucia",
+      "mission": "fuentes",
+      "speaker": "lucia",
+      "text": "Prometimos productos que aún no llegaban.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Revisar la evidencia",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registrar el seguimiento",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "diego",
+      "mission": "fuentes",
+      "speaker": "diego",
+      "text": "Compras y almacén no compartían el mismo registro.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Revisar la evidencia",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "diego"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "diego"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registrar el seguimiento",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "diego"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "alberto",
+      "mission": "fuentes",
+      "speaker": "alberto",
+      "text": "Casa Aurora necesita crecer con responsabilidades claras.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Revisar la evidencia",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "alberto"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "alberto"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registrar el seguimiento",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "alberto"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "valentina",
+      "text": "El negocio creció y sus áreas dejaron de compartir información. Las compras, las promociones y los pagos se decidían por separado. Elena propone ensayar una gestión coordinada.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Organizar procesos",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Tomar decisiones con registros",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Probar un establecimiento ficticio",
+          "reply": "Guarda el registro y compáralo con los demás.",
+          "event": "giro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "valentina",
+      "text": "Victoria propone una alianza. Alberto pregunta si podemos sostener el local y Fernando trae los resultados. ¿Qué recomendarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Expandir sin revisar los recursos",
+          "reply": "Valentina pospone la ampliación hasta revisar los recursos.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Consolidar el local y crecer por etapas",
+          "reply": "El equipo documentará qué puede sostener el local.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Evaluar una alianza y sus condiciones",
+          "reply": "Revisaremos las condiciones antes de aceptar la alianza.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "corporate",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Entrada comercial",
+      "waiting": "Establecimiento piloto",
+      "valeria": "Oficina administrativa",
+      "archive": "Registros de Aurora",
+      "negotiation": "Coordinación",
+      "library": "Almacén",
+      "junior": "Atención y logística",
+      "interview": "Diseño de locales"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "valentina",
+        "node": "inicio",
+        "only": "inicio",
+        "label": "Valentina Mendoza"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "fernando",
+        "node": "fernando",
+        "only": "fuentes",
+        "label": "Fernando"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "mateo",
+        "node": "mateo",
+        "only": "fuentes",
+        "label": "Mateo"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "daniela",
+        "node": "daniela",
+        "only": "fuentes",
+        "label": "Daniela"
+      },
+      {
+        "x": 121,
+        "y": 461,
+        "person": "rosa",
+        "node": "rosa",
+        "only": "fuentes",
+        "label": "Rosa"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "lucia",
+        "node": "lucia",
+        "only": "fuentes",
+        "label": "Lucía"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "diego",
+        "node": "diego",
+        "only": "fuentes",
+        "label": "Diego"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "alberto",
+        "node": "alberto",
+        "only": "fuentes",
+        "label": "Alberto"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Organiza el organigrama.",
+        "only": "areas",
+        "activity": "enterprise"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Verifica las existencias en almacén.",
+        "only": "inventario",
+        "activity": "enterprise"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Compara proveedores en coordinación.",
+        "only": "proveedores",
+        "activity": "enterprise"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Calcula el precio en Administración.",
+        "only": "precio",
+        "activity": "enterprise"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Lee los seis documentos del archivo.",
+        "only": "archivo",
+        "activity": "enterprise"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "valentina",
+        "node": "giro",
+        "only": "giro",
+        "label": "Valentina Mendoza"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Elige un negocio y dale un nombre.",
+        "only": "negocio",
+        "activity": "enterprise"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Diseña tu establecimiento.",
+        "only": "local",
+        "activity": "enterprise"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Organiza al equipo en coordinación.",
+        "only": "equipo",
+        "activity": "enterprise"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Distribuye el capital inicial.",
+        "only": "presupuesto",
+        "activity": "enterprise"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Gestiona siete jornadas en el local.",
+        "only": "semana",
+        "activity": "enterprise"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "valentina",
+        "node": "decision",
+        "only": "decision",
+        "label": "Valentina Mendoza"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Vender más no siempre significa ganar más"
+    },
+    {
+      "id": "2",
+      "title": "Los problemas detrás del mostrador"
+    },
+    {
+      "id": "3",
+      "title": "El dinero que desaparecía entre departamentos"
+    },
+    {
+      "id": "4",
+      "title": "De cero a empresario"
+    },
+    {
+      "id": "5",
+      "title": "La oportunidad de crecer"
+    }
+  ],
+  "endings": [
+    {
+      "id": "futuro",
+      "title": "Una empresa con futuro",
+      "flags": [
+        "responsable",
+        "verificado"
+      ],
+      "body": "El equipo conserva el saldo, el inventario y el resultado de su semana piloto. Valentina recomienda revisar de nuevo los costos antes de ampliar el negocio."
+    },
+    {
+      "id": "construccion",
+      "title": "Un emprendimiento en construcción",
+      "flags": [
+        "responsable"
+      ],
+      "body": "Valentina propone revisar las obligaciones o el resultado antes de crecer. Conservas el diseño y puedes repetir la semana."
+    },
+    {
+      "id": "sin-preparacion",
+      "title": "Crecer sin estar preparado",
+      "body": "El equipo aplaza la expansión y vuelve a revisar las existencias, la caja y la capacidad del local."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE · 8:30 A. M.",
+      "CENTRO COMERCIAL AURORA",
+      "LAS VENTAS SUBIERON · EL RESULTADO BAJÓ",
+      "DE CERO A EMPRESARIO"
+    ],
+    "epilogue": [
+      {
+        "title": "Proyecto Balance Aurora",
+        "speaker": "fernando",
+        "body": "Hay movimientos en el libro de caja que aún necesitan organizarse en los registros contables."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Administración de Empresas",
+      "body": "Organizaste compras, inventario, ventas, personal y caja en un establecimiento ficticio.",
+      "questions": [
+        "¿Qué actividad disfrutaste más?",
+        "¿Qué decisión cambió el resultado o el efectivo disponible?"
+      ]
+    }
+  }
+}

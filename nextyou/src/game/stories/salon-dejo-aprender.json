@@ -1,0 +1,841 @@
+{
+  "id": "salon-dejo-aprender",
+  "title": "El salón que dejó de aprender",
+  "profession": "Educación",
+  "city": "Ciudad Horizonte",
+  "intro": "Jornada supervisada en Colegio Horizonte.",
+  "guest": "mateo",
+  "education": true,
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "school",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Entrada del colegio",
+      "waiting": "Patio escolar",
+      "valeria": "Dirección académica",
+      "archive": "Biblioteca",
+      "negotiation": "Salón de clases",
+      "library": "Sala de lectura",
+      "junior": "Sala de profesores",
+      "interview": "Laboratorio educativo"
+    },
+    "targets": [
+      {
+        "x": 536,
+        "y": 176,
+        "person": "isabel",
+        "node": "inicio",
+        "only": "inicio",
+        "label": "Profesora Isabel"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "mateo",
+        "node": "mateo",
+        "only": "fuentes",
+        "label": "Mateo"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "lucia",
+        "node": "lucia",
+        "only": "fuentes",
+        "label": "Lucía"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "adrian",
+        "node": "adrian",
+        "only": "fuentes",
+        "label": "Adrián"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "valentina",
+        "node": "valentina",
+        "only": "fuentes",
+        "label": "Valentina"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "diego",
+        "node": "diego",
+        "only": "fuentes",
+        "label": "Diego"
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "person": "clara",
+        "node": "clara",
+        "only": "clara",
+        "label": "Clara"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Archivo de experiencias educativas",
+        "only": "archivo",
+        "activity": "education"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "gabriel",
+        "node": "giro",
+        "only": "giro",
+        "label": "Gabriel"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Planifica una clase de 45 minutos virtuales.",
+        "only": "plan",
+        "activity": "education"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Enseña tu primera clase.",
+        "only": "clase",
+        "activity": "education"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Completa la actividad de la pizarra.",
+        "only": "pizarra",
+        "activity": "education"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Adapta el aula y sus recursos.",
+        "only": "aula",
+        "activity": "education"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Revisa cinco evidencias de aprendizaje.",
+        "only": "evaluacion",
+        "activity": "education"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Distribuye 100 unidades de presupuesto.",
+        "only": "recursos",
+        "activity": "education"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "ernesto",
+        "node": "reunion",
+        "only": "reunion",
+        "label": "Director Ernesto"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "isabel",
+        "node": "decision",
+        "only": "decision",
+        "label": "Profesora Isabel"
+      }
+    ]
+  },
+  "characters": {
+    "gabriel": {
+      "name": "Gabriel",
+      "role": "Orientador educativo",
+      "jacket": "#608977",
+      "hair": "#382a29",
+      "skin": "#c9916b",
+      "long": false
+    },
+    "adrian": {
+      "name": "Adrián",
+      "role": "Estudiante",
+      "jacket": "#5d7ea2",
+      "hair": "#332d46",
+      "skin": "#bc835f",
+      "long": false
+    },
+    "valentina": {
+      "name": "Valentina",
+      "role": "Amiga de Adrián",
+      "jacket": "#c47d77",
+      "hair": "#3a2a3a",
+      "skin": "#9d684f",
+      "long": true
+    },
+    "isabel": {
+      "name": "Profesora Isabel",
+      "role": "Supervisora docente",
+      "jacket": "#477a83",
+      "hair": "#392e42",
+      "skin": "#ae785c",
+      "long": true
+    },
+    "ernesto": {
+      "name": "Director Ernesto",
+      "role": "Dirección académica",
+      "jacket": "#526387",
+      "hair": "#443833",
+      "skin": "#bd8667",
+      "long": false
+    },
+    "clara": {
+      "name": "Clara",
+      "role": "Biblioteca",
+      "jacket": "#73945b",
+      "hair": "#382b42",
+      "skin": "#cb9471",
+      "long": true
+    },
+    "mateo": {
+      "name": "Mateo",
+      "role": "Estudiante",
+      "jacket": "#bc754e",
+      "hair": "#3a2d35",
+      "skin": "#c98e66",
+      "long": false
+    },
+    "lucia": {
+      "name": "Lucía",
+      "role": "Estudiante",
+      "jacket": "#9c68a8",
+      "hair": "#45343a",
+      "skin": "#ac7056",
+      "long": true
+    },
+    "diego": {
+      "name": "Diego",
+      "role": "Estudiante",
+      "jacket": "#538a78",
+      "hair": "#352c38",
+      "skin": "#b77b56",
+      "long": false
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Isabel en la sala de profesores.",
+      "description": "Habla con Isabel en la sala de profesores.",
+      "objective": "Habla con Isabel en la sala de profesores.",
+      "event": "inicio",
+      "npc": "isabel",
+      "items": [
+        "informe"
+      ]
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Escucha a Mateo, Lucía, Adrián, Valentina y Diego.",
+      "description": "Escucha a Mateo, Lucía, Adrián, Valentina y Diego.",
+      "objective": "Escucha a Mateo, Lucía, Adrián, Valentina y Diego.",
+      "event": "fuentes",
+      "items": [
+        "ciencia",
+        "dibujos",
+        "proyectos",
+        "participacion",
+        "colaboracion"
+      ]
+    },
+    {
+      "id": "clara",
+      "chapter": "3",
+      "title": "Consulta a Clara en la biblioteca.",
+      "description": "Consulta a Clara en la biblioteca.",
+      "objective": "Consulta a Clara en la biblioteca.",
+      "event": "clara",
+      "npc": "clara"
+    },
+    {
+      "id": "archivo",
+      "chapter": "3",
+      "title": "Revisa los cinco objetos de la biblioteca.",
+      "description": "Revisa los cinco objetos de la biblioteca.",
+      "objective": "Revisa los cinco objetos de la biblioteca.",
+      "event": "archivo",
+      "items": [
+        "cuaderno"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Habla con Gabriel en Dirección académica.",
+      "description": "Habla con Gabriel en Dirección académica.",
+      "objective": "Habla con Gabriel en Dirección académica.",
+      "event": "giro",
+      "npc": "gabriel"
+    },
+    {
+      "id": "plan",
+      "chapter": "4",
+      "title": "Planifica una clase de 45 minutos virtuales. Ve al salón.",
+      "description": "Planifica una clase de 45 minutos virtuales. Ve al salón.",
+      "objective": "Planifica una clase de 45 minutos virtuales. Ve al salón.",
+      "event": "plan"
+    },
+    {
+      "id": "clase",
+      "chapter": "4",
+      "title": "Enseña tu primera clase. Ve al salón.",
+      "description": "Enseña tu primera clase. Ve al salón.",
+      "objective": "Enseña tu primera clase. Ve al salón.",
+      "event": "clase"
+    },
+    {
+      "id": "pizarra",
+      "chapter": "4",
+      "title": "Completa la actividad de la pizarra. Ve al salón.",
+      "description": "Completa la actividad de la pizarra. Ve al salón.",
+      "objective": "Completa la actividad de la pizarra. Ve al salón.",
+      "event": "pizarra"
+    },
+    {
+      "id": "aula",
+      "chapter": "4",
+      "title": "Adapta el aula y sus recursos. Ve al salón.",
+      "description": "Adapta el aula y sus recursos. Ve al salón.",
+      "objective": "Adapta el aula y sus recursos. Ve al salón.",
+      "event": "aula"
+    },
+    {
+      "id": "evaluacion",
+      "chapter": "4",
+      "title": "Revisa cinco evidencias de aprendizaje. Ve al salón.",
+      "description": "Revisa cinco evidencias de aprendizaje. Ve al salón.",
+      "objective": "Revisa cinco evidencias de aprendizaje. Ve al salón.",
+      "event": "evaluacion",
+      "items": [
+        "evaluacion"
+      ]
+    },
+    {
+      "id": "recursos",
+      "chapter": "4",
+      "title": "Distribuye 100 unidades de presupuesto. Ve al salón.",
+      "description": "Distribuye 100 unidades de presupuesto. Ve al salón.",
+      "objective": "Distribuye 100 unidades de presupuesto. Ve al salón.",
+      "event": "recursos"
+    },
+    {
+      "id": "reunion",
+      "chapter": "5",
+      "title": "Habla con Ernesto en Dirección académica.",
+      "description": "Habla con Ernesto en Dirección académica.",
+      "objective": "Habla con Ernesto en Dirección académica.",
+      "event": "reunion",
+      "npc": "ernesto"
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta tu recomendación a Isabel.",
+      "description": "Presenta tu recomendación a Isabel.",
+      "objective": "Presenta tu recomendación a Isabel.",
+      "event": "decision",
+      "npc": "isabel"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "isabel",
+      "text": "Sumamos materiales, tecnología y evaluaciones. Aun así bajaron la participación y los resultados. Estos datos muestran un cambio, pero necesitamos entender sus causas. ¿Por dónde empezarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Conversar con el salón.",
+          "reply": "Escucha cómo vive cada estudiante esas tareas.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Revisar las estrategias de clase.",
+          "reply": "Fíjate en las oportunidades de participar y aplicar lo aprendido.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Analizar las evaluaciones.",
+          "reply": "Busca qué contenidos necesitan más apoyo.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "mateo",
+      "mission": "fuentes",
+      "speaker": "mateo",
+      "text": "A veces copiamos mucho. Quiero comprobar cómo funcionan las cosas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "¿Qué te gustaría intentar?",
+          "reply": "Empecemos por algo que podamos probar en clase.",
+          "event": "fuentes",
+          "items": [
+            "ciencia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué sucede en otras actividades?",
+          "reply": "Depende de la tarea y del tiempo que tengamos.",
+          "event": "fuentes",
+          "items": [
+            "ciencia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué apoyo te ayudaría?",
+          "reply": "Podemos probar opciones y ver cuál sirve para esta actividad.",
+          "event": "fuentes",
+          "items": [
+            "ciencia"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "lucia",
+      "mission": "fuentes",
+      "speaker": "lucia",
+      "text": "Los dibujos me ayudan a ordenar algunas ideas. En otras tareas me sirve explicarlas con palabras.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "¿Qué te gustaría intentar?",
+          "reply": "Empecemos por algo que podamos probar en clase.",
+          "event": "fuentes",
+          "items": [
+            "dibujos"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué sucede en otras actividades?",
+          "reply": "Depende de la tarea y del tiempo que tengamos.",
+          "event": "fuentes",
+          "items": [
+            "dibujos"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué apoyo te ayudaría?",
+          "reply": "Podemos probar opciones y ver cuál sirve para esta actividad.",
+          "event": "fuentes",
+          "items": [
+            "dibujos"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "adrian",
+      "mission": "fuentes",
+      "speaker": "adrian",
+      "text": "Estoy creando un videojuego. Quiero relacionar lo que hacemos en clase con la matemática y el diseño que uso.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "¿Qué te gustaría intentar?",
+          "reply": "Empecemos por algo que podamos probar en clase.",
+          "event": "fuentes",
+          "items": [
+            "proyectos"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué sucede en otras actividades?",
+          "reply": "Depende de la tarea y del tiempo que tengamos.",
+          "event": "fuentes",
+          "items": [
+            "proyectos"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué apoyo te ayudaría?",
+          "reply": "Podemos probar opciones y ver cuál sirve para esta actividad.",
+          "event": "fuentes",
+          "items": [
+            "proyectos"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "valentina",
+      "mission": "fuentes",
+      "speaker": "valentina",
+      "text": "A veces necesito tiempo para ordenar una respuesta. Quisiera poder escribirla o compartirla después.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "¿Qué te gustaría intentar?",
+          "reply": "Empecemos por algo que podamos probar en clase.",
+          "event": "fuentes",
+          "items": [
+            "participacion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué sucede en otras actividades?",
+          "reply": "Depende de la tarea y del tiempo que tengamos.",
+          "event": "fuentes",
+          "items": [
+            "participacion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué apoyo te ayudaría?",
+          "reply": "Podemos probar opciones y ver cuál sirve para esta actividad.",
+          "event": "fuentes",
+          "items": [
+            "participacion"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "diego",
+      "mission": "fuentes",
+      "speaker": "diego",
+      "text": "Cuando trabajamos juntos intercambiamos ideas. Me gustaría resolver situaciones reales.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "¿Qué te gustaría intentar?",
+          "reply": "Empecemos por algo que podamos probar en clase.",
+          "event": "fuentes",
+          "items": [
+            "colaboracion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué sucede en otras actividades?",
+          "reply": "Depende de la tarea y del tiempo que tengamos.",
+          "event": "fuentes",
+          "items": [
+            "colaboracion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué apoyo te ayudaría?",
+          "reply": "Podemos probar opciones y ver cuál sirve para esta actividad.",
+          "event": "fuentes",
+          "items": [
+            "colaboracion"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "clara",
+      "mission": "clara",
+      "speaker": "clara",
+      "text": "Antes investigábamos preguntas propuestas por el salón. Cuando empezamos a concentrarnos en cubrir contenidos y preparar evaluaciones, muchos proyectos quedaron en el archivo.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Revisaré el archivo.",
+          "reply": "Hay cinco objetos que conservan el recorrido de esos proyectos.",
+          "event": "clara",
+          "conclude": false
+        },
+        {
+          "label": "¿El archivo explica todo?",
+          "reply": "Da pistas sobre cómo cambió la enseñanza. Compáralas con los testimonios.",
+          "event": "clara",
+          "conclude": false
+        },
+        {
+          "label": "¿Podemos recuperar una idea?",
+          "reply": "Sí. Adáptala al propósito y a las necesidades actuales.",
+          "event": "clara",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "gabriel",
+      "text": "Los proyectos y las preguntas muestran que aún hay curiosidad. Isabel propone conectar intereses y contenidos. Ernesto admite que faltó averiguar cómo aprendía el salón. También pueden influir las circunstancias personales, sociales e institucionales.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Planificaré oportunidades para participar.",
+          "reply": "Ofrece maneras distintas de intervenir.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Revisaré qué demuestra cada trabajo.",
+          "reply": "Busca avances y próximos pasos.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Recuperaré una pregunta de los proyectos.",
+          "reply": "Úsala para conectar el objetivo con algo que podamos investigar.",
+          "event": "giro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "reunion",
+      "mission": "reunion",
+      "speaker": "ernesto",
+      "text": "Pensamos que bastaba con sumar materiales y evaluaciones. Gabriel pide escuchar más y Clara propone recuperar proyectos. Isabel necesita tu recomendación.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Mostremos cómo participó el salón.",
+          "reply": "Compáralo con lo que pudo explicar y aplicar.",
+          "event": "reunion",
+          "conclude": false
+        },
+        {
+          "label": "Expliquemos qué apoyos hacen falta.",
+          "reply": "Pensemos cómo comprobar su efecto.",
+          "event": "reunion",
+          "conclude": false
+        },
+        {
+          "label": "Propongamos un piloto.",
+          "reply": "Definamos qué observar y cuándo ajustar.",
+          "event": "reunion",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "isabel",
+      "text": "Ya escuchaste al salón, diseñaste una clase y revisaste evidencias. ¿Cómo continuarías?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Aumentar las evaluaciones sin cambiar las actividades.",
+          "reply": "Todavía debemos revisar cómo enseñamos y qué apoyos ofrecemos.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Diseñar experiencias contextualizadas y accesibles con evaluación formativa.",
+          "reply": "Compartiremos los propósitos y revisaremos los trabajos para ajustar apoyos.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Hacer proyectos piloto, evaluar sus resultados y ajustar.",
+          "reply": "Acordemos qué observar y cómo recoger las voces del salón.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "informe",
+      "name": "Informe académico",
+      "body": "25 estudiantes. Promedio anterior: 15/20. Actual: 11/20. Participación frecuente: 7 estudiantes. Actividades completadas: 60 %. Quince estudiantes manifestaron dificultades con algunos temas.",
+      "kind": "Registro ficticio · Colegio Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "ciencia",
+      "name": "Intereses científicos",
+      "body": "A veces copiamos mucho. Quiero comprobar cómo funcionan las cosas.",
+      "kind": "Registro ficticio · Colegio Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "dibujos",
+      "name": "Cuaderno de representaciones",
+      "body": "Los dibujos me ayudan a ordenar algunas ideas. En otras tareas me sirve explicarlas con palabras.",
+      "kind": "Registro ficticio · Colegio Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "proyectos",
+      "name": "Registro de proyectos personales",
+      "body": "Estoy creando un videojuego. Quiero relacionar lo que hacemos en clase con la matemática y el diseño que uso.",
+      "kind": "Registro ficticio · Colegio Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "participacion",
+      "name": "Necesidades de participación",
+      "body": "A veces necesito tiempo para ordenar una respuesta. Quisiera poder escribirla o compartirla después.",
+      "kind": "Registro ficticio · Colegio Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "colaboracion",
+      "name": "Propuestas colaborativas",
+      "body": "Cuando trabajamos juntos intercambiamos ideas. Me gustaría resolver situaciones reales.",
+      "kind": "Registro ficticio · Colegio Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "cuaderno",
+      "name": "Las preguntas de nuestro salón",
+      "body": "¿Por qué cambia el color del cielo? ¿Cómo cuidamos el agua? ¿Por qué flotan algunos objetos? ¿Cómo se construye un puente? ¿Podemos usar matemáticas para crear videojuegos?",
+      "kind": "Registro ficticio · Colegio Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "evaluacion",
+      "name": "Registro de evaluación formativa",
+      "body": "Comprensión, aplicación, claridad y fundamentación. Los trabajos orientan la retroalimentación y los apoyos.",
+      "kind": "Registro ficticio · Colegio Horizonte",
+      "icon": "document"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "1",
+      "title": "El problema que nadie comprende"
+    },
+    {
+      "id": "2",
+      "title": "Las voces del aula"
+    },
+    {
+      "id": "3",
+      "title": "El cuaderno de las preguntas perdidas"
+    },
+    {
+      "id": "4",
+      "title": "El aula del futuro"
+    },
+    {
+      "id": "5",
+      "title": "Una pregunta puede cambiarlo todo"
+    }
+  ],
+  "endings": [
+    {
+      "id": "preguntar",
+      "title": "El salón vuelve a preguntar",
+      "flags": [
+        "responsable",
+        "coherente"
+      ],
+      "body": "El colegio aprueba una experiencia piloto. Mateo trae otra pregunta, Lucía propone un mural y Adrián comparte una idea para su proyecto. Isabel acuerda observar qué oportunidades de comprensión y participación abre la propuesta."
+    },
+    {
+      "id": "ajustes",
+      "title": "Un aula que sigue aprendiendo",
+      "flags": [
+        "responsable"
+      ],
+      "body": "El equipo probará la propuesta a pequeña escala y revisará qué apoyos faltan. Isabel propone escuchar a quienes participaron menos y ajustar las actividades con sus observaciones."
+    },
+    {
+      "id": "pendiente",
+      "title": "Preguntas todavía pendientes",
+      "body": "El director pide revisar el plan. Isabel propone conectar los contenidos con preguntas del salón y usar los trabajos para decidir qué explicar o practicar después."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "8:15 A. M.",
+      "COLEGIO HORIZONTE",
+      "Cada salón escondía nuevas ideas. Los estudiantes experimentaban y compartían proyectos.",
+      "Con el tiempo se levantaron menos manos y quedaron actividades sin terminar.",
+      "EL SALÓN QUE DEJÓ DE APRENDER"
+    ],
+    "epilogue": [
+      {
+        "title": "Una pregunta nueva",
+        "speaker": "mateo",
+        "body": "Mateo vuelve a abrir el cuaderno. «¿Qué podemos investigar la próxima vez?». Clara reserva un espacio para que el salón comparta sus propuestas."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Educación",
+      "body": "Escuchaste al salón, planificaste una clase, adaptaste sus apoyos y usaste trabajos para orientar la enseñanza.",
+      "questions": [
+        "¿Qué disfrutaste más: planificar, enseñar o dar retroalimentación?",
+        "¿Qué cambio abrió otra manera de participar?"
+      ]
+    }
+  }
+}

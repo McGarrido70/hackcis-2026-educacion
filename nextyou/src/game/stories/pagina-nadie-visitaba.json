@@ -1,0 +1,1040 @@
+{
+  "id": "pagina-nadie-visitaba",
+  "title": "La página que nadie visitaba",
+  "profession": "Diseño y Desarrollo Web",
+  "city": "Ciudad Horizonte",
+  "intro": "Primera jornada en Horizonte Web.",
+  "guest": "lucia",
+  "webDesign": true,
+  "characters": {
+    "lucia": {
+      "name": "Lucía Mendoza",
+      "role": "Supervisora web",
+      "jacket": "#997bc1",
+      "hair": "#422c40",
+      "skin": "#b77c61",
+      "long": true
+    },
+    "bruno": {
+      "name": "Bruno",
+      "role": "Diseño",
+      "jacket": "#dd8a52",
+      "hair": "#423341",
+      "skin": "#bf8769",
+      "long": false
+    },
+    "adrian": {
+      "name": "Adrián",
+      "role": "Desarrollador supervisor",
+      "jacket": "#5d7ea2",
+      "hair": "#332d46",
+      "skin": "#bc835f",
+      "long": false
+    },
+    "rosa": {
+      "name": "Rosa",
+      "role": "Comerciante y representante vecinal",
+      "jacket": "#c18152",
+      "hair": "#392b32",
+      "skin": "#a8674b",
+      "long": true
+    },
+    "daniela": {
+      "name": "Daniela",
+      "role": "Representante comercial",
+      "jacket": "#d08058",
+      "hair": "#503545",
+      "skin": "#b87e60",
+      "long": true
+    },
+    "nicolas": {
+      "name": "Nicolás",
+      "role": "Fotografía y contenido",
+      "jacket": "#648dab",
+      "hair": "#382c38",
+      "skin": "#c08b65",
+      "long": false
+    },
+    "mateo": {
+      "name": "Mateo",
+      "role": "Desarrollo frontend",
+      "jacket": "#528fa3",
+      "hair": "#342d39",
+      "skin": "#ab7859",
+      "long": false
+    },
+    "sofia": {
+      "name": "Sofía",
+      "role": "Marketing",
+      "jacket": "#9862ac",
+      "hair": "#493049",
+      "skin": "#b78261",
+      "long": true
+    },
+    "gabriel": {
+      "name": "Gabriel",
+      "role": "Accesibilidad web",
+      "jacket": "#5d9a83",
+      "hair": "#473436",
+      "skin": "#b78263",
+      "long": false
+    },
+    "valeria": {
+      "name": "Valeria",
+      "role": "Experiencia del usuario",
+      "jacket": "#57946e",
+      "hair": "#392c43",
+      "skin": "#ae7858",
+      "long": true
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Lucía en Dirección de Desarrollo Web.",
+      "description": "Habla con Lucía en Dirección de Desarrollo Web.",
+      "objective": "Habla con Lucía en Dirección de Desarrollo Web.",
+      "event": "inicio",
+      "npc": "lucia",
+      "items": [
+        "informe"
+      ]
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Escucha a Rosa, Bruno, Valeria, Mateo, Nicolás, Gabriel y Sofía.",
+      "description": "Escucha a Rosa, Bruno, Valeria, Mateo, Nicolás, Gabriel y Sofía.",
+      "objective": "Escucha a Rosa, Bruno, Valeria, Mateo, Nicolás, Gabriel y Sofía.",
+      "event": "fuentes",
+      "items": [
+        "rosa",
+        "bruno",
+        "valeria",
+        "mateo",
+        "nicolas",
+        "gabriel",
+        "sofia"
+      ]
+    },
+    {
+      "id": "auditoria",
+      "chapter": "2",
+      "title": "Explora la página anterior en el laboratorio de UX.",
+      "description": "Explora la página anterior en el laboratorio de UX.",
+      "objective": "Explora la página anterior en el laboratorio de UX.",
+      "event": "auditoria",
+      "items": [
+        "auditoria"
+      ]
+    },
+    {
+      "id": "ux",
+      "chapter": "2",
+      "title": "Ordena los recorridos de Andrea, Gabriel y Carmen.",
+      "description": "Ordena los recorridos de Andrea, Gabriel y Carmen.",
+      "objective": "Ordena los recorridos de Andrea, Gabriel y Carmen.",
+      "event": "ux",
+      "items": [
+        "ux"
+      ]
+    },
+    {
+      "id": "wireframe",
+      "chapter": "2",
+      "title": "Organiza las cuatro páginas en el estudio visual.",
+      "description": "Organiza las cuatro páginas en el estudio visual.",
+      "objective": "Organiza las cuatro páginas en el estudio visual.",
+      "event": "wireframe",
+      "items": [
+        "wireframe"
+      ]
+    },
+    {
+      "id": "html",
+      "chapter": "2",
+      "title": "Construye bloques HTML en el laboratorio frontend.",
+      "description": "Construye bloques HTML en el laboratorio frontend.",
+      "objective": "Construye bloques HTML en el laboratorio frontend.",
+      "event": "html",
+      "items": [
+        "html"
+      ]
+    },
+    {
+      "id": "css",
+      "chapter": "2",
+      "title": "Diseña los estilos en el estudio visual.",
+      "description": "Diseña los estilos en el estudio visual.",
+      "objective": "Diseña los estilos en el estudio visual.",
+      "event": "css",
+      "items": [
+        "css"
+      ]
+    },
+    {
+      "id": "archivo",
+      "chapter": "3",
+      "title": "Lee cinco documentos en el repositorio de diseños.",
+      "description": "Lee cinco documentos en el repositorio de diseños.",
+      "objective": "Lee cinco documentos en el repositorio de diseños.",
+      "event": "archivo",
+      "items": [
+        "archivo"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Contrasta los hallazgos con Lucía en Dirección.",
+      "description": "Contrasta los hallazgos con Lucía en Dirección.",
+      "objective": "Contrasta los hallazgos con Lucía en Dirección.",
+      "event": "giro",
+      "npc": "lucia"
+    },
+    {
+      "id": "responsive",
+      "chapter": "3",
+      "title": "Compara tamaños en la sala de pruebas.",
+      "description": "Compara tamaños en la sala de pruebas.",
+      "objective": "Compara tamaños en la sala de pruebas.",
+      "event": "responsive",
+      "items": [
+        "responsive"
+      ]
+    },
+    {
+      "id": "javascript",
+      "chapter": "3",
+      "title": "Programa las interacciones en el laboratorio frontend.",
+      "description": "Programa las interacciones en el laboratorio frontend.",
+      "objective": "Programa las interacciones en el laboratorio frontend.",
+      "event": "javascript",
+      "items": [
+        "javascript"
+      ]
+    },
+    {
+      "id": "accesibilidad",
+      "chapter": "3",
+      "title": "Comprueba seis criterios con el laboratorio de UX.",
+      "description": "Comprueba seis criterios con el laboratorio de UX.",
+      "objective": "Comprueba seis criterios con el laboratorio de UX.",
+      "event": "accesibilidad",
+      "items": [
+        "accesibilidad"
+      ]
+    },
+    {
+      "id": "sitio",
+      "chapter": "4",
+      "title": "Configura y presenta el nuevo sitio en el estudio visual.",
+      "description": "Configura y presenta el nuevo sitio en el estudio visual.",
+      "objective": "Configura y presenta el nuevo sitio en el estudio visual.",
+      "event": "sitio",
+      "items": [
+        "sitio"
+      ]
+    },
+    {
+      "id": "pruebas",
+      "chapter": "4",
+      "title": "Ejecuta las ocho pruebas en la sala de pruebas.",
+      "description": "Ejecuta las ocho pruebas en la sala de pruebas.",
+      "objective": "Ejecuta las ocho pruebas en la sala de pruebas.",
+      "event": "pruebas",
+      "items": [
+        "pruebas"
+      ]
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta la versión a Lucía en Dirección.",
+      "description": "Presenta la versión a Lucía en Dirección.",
+      "objective": "Presenta la versión a Lucía en Dirección.",
+      "event": "decision",
+      "npc": "lucia"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "lucia",
+      "text": "Rosa tiene visitas, pero apenas recibe solicitudes. Daniela propone otro anuncio. Antes de decidir, ¿qué investigarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Probar dispositivos distintos",
+          "reply": "La mayoría de las visitas llega desde celulares.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Revisar las estadísticas",
+          "reply": "Compara visitas con formularios iniciados y completados.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Escuchar a las personas",
+          "reply": "Preguntemos qué intentaron hacer y qué les frenó.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "rosa",
+      "mission": "fuentes",
+      "speaker": "rosa",
+      "text": "Que encuentren productos y precios y puedan enviarme una solicitud sencilla.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la observación",
+          "reply": "Puedes contrastarla con la página anterior.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Probar lo que describes",
+          "reply": "Investiga desde un dispositivo distinto.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué hay que confirmar",
+          "reply": "Guarda un ejemplo para probarlo más adelante.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "bruno",
+      "mission": "fuentes",
+      "speaker": "bruno",
+      "text": "El menú y las tarjetas usan colores y tipografías que cambian entre páginas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la observación",
+          "reply": "Puedes contrastarla con la página anterior.",
+          "event": "fuentes",
+          "items": [
+            "bruno"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Probar lo que describes",
+          "reply": "Investiga desde un dispositivo distinto.",
+          "event": "fuentes",
+          "items": [
+            "bruno"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué hay que confirmar",
+          "reply": "Guarda un ejemplo para probarlo más adelante.",
+          "event": "fuentes",
+          "items": [
+            "bruno"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "valeria",
+      "mission": "fuentes",
+      "speaker": "valeria",
+      "text": "El acceso al catálogo queda enterrado. Algunos visitantes abandonan antes de encontrarlo.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la observación",
+          "reply": "Puedes contrastarla con la página anterior.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Probar lo que describes",
+          "reply": "Investiga desde un dispositivo distinto.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué hay que confirmar",
+          "reply": "Guarda un ejemplo para probarlo más adelante.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "mateo",
+      "mission": "fuentes",
+      "speaker": "mateo",
+      "text": "El menú cambia al reducir la pantalla y deja de abrir en varios tamaños.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la observación",
+          "reply": "Puedes contrastarla con la página anterior.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Probar lo que describes",
+          "reply": "Investiga desde un dispositivo distinto.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué hay que confirmar",
+          "reply": "Guarda un ejemplo para probarlo más adelante.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "nicolas",
+      "mission": "fuentes",
+      "speaker": "nicolas",
+      "text": "La imagen principal pesa 4 MB y las del catálogo, 6 MB.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la observación",
+          "reply": "Puedes contrastarla con la página anterior.",
+          "event": "fuentes",
+          "items": [
+            "nicolas"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Probar lo que describes",
+          "reply": "Investiga desde un dispositivo distinto.",
+          "event": "fuentes",
+          "items": [
+            "nicolas"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué hay que confirmar",
+          "reply": "Guarda un ejemplo para probarlo más adelante.",
+          "event": "fuentes",
+          "items": [
+            "nicolas"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "gabriel",
+      "mission": "fuentes",
+      "speaker": "gabriel",
+      "text": "Hay campos sin etiquetas claras y un control al que no llegué con Tab.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la observación",
+          "reply": "Puedes contrastarla con la página anterior.",
+          "event": "fuentes",
+          "items": [
+            "gabriel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Probar lo que describes",
+          "reply": "Investiga desde un dispositivo distinto.",
+          "event": "fuentes",
+          "items": [
+            "gabriel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué hay que confirmar",
+          "reply": "Guarda un ejemplo para probarlo más adelante.",
+          "event": "fuentes",
+          "items": [
+            "gabriel"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "sofia",
+      "mission": "fuentes",
+      "speaker": "sofia",
+      "text": "La campaña consiguió visitas. Quiero saber qué ocurrió una vez que llegaron.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la observación",
+          "reply": "Puedes contrastarla con la página anterior.",
+          "event": "fuentes",
+          "items": [
+            "sofia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Probar lo que describes",
+          "reply": "Investiga desde un dispositivo distinto.",
+          "event": "fuentes",
+          "items": [
+            "sofia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué hay que confirmar",
+          "reply": "Guarda un ejemplo para probarlo más adelante.",
+          "event": "fuentes",
+          "items": [
+            "sofia"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "lucia",
+      "text": "Sofía consiguió atraer visitantes. Valeria vio dónde se perdían y Mateo confirmó que las pruebas eran casi todas de escritorio. No podemos explicar toda la conversión con un solo dato. ¿Qué probarías ahora?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Rediseñar el recorrido en móvil",
+          "reply": "Vuelve a comprobarlo también en tablet y computadora.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Revisar navegación y formulario",
+          "reply": "Que cada control anticipe lo que hará.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Adaptar los recursos al tamaño de pantalla",
+          "reply": "Nicolás puede ayudar a elegir versiones ligeras.",
+          "event": "giro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "lucia",
+      "text": "Gabriel tiene las notas de accesibilidad, Mateo trae las pruebas y Rosa quiere que los usuarios puedan consultar el catálogo. ¿Qué recomendarías antes de presentar la página?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Publicar todo sin revisar las pruebas",
+          "reply": "El equipo detiene la publicación para comprobar el recorrido.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Aprobar las funciones verificadas y acordar mantenimiento",
+          "reply": "Documentaremos el alcance y las limitaciones.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Hacer un piloto con usuarios y dispositivos distintos",
+          "reply": "Acordaremos qué observar antes de ampliar la publicación.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "informe",
+      "name": "Informe preliminar de Horizonte Web",
+      "body": "10 000 visitas: 7 500 celulares, 2 000 computadoras y 500 tablets. 800 formularios iniciados, 50 completos. Conversión por visita 0,5 %. Finalización de formularios 6,25 %.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    },
+    {
+      "id": "rosa",
+      "name": "Necesidades del negocio",
+      "body": "Que encuentren productos y precios y puedan enviarme una solicitud sencilla.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    },
+    {
+      "id": "bruno",
+      "name": "Informe de identidad visual",
+      "body": "El menú y las tarjetas usan colores y tipografías que cambian entre páginas.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    },
+    {
+      "id": "valeria",
+      "name": "Informe de experiencia del usuario",
+      "body": "El acceso al catálogo queda enterrado. Algunos visitantes abandonan antes de encontrarlo.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    },
+    {
+      "id": "mateo",
+      "name": "Registro de errores frontend",
+      "body": "El menú cambia al reducir la pantalla y deja de abrir en varios tamaños.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    },
+    {
+      "id": "nicolas",
+      "name": "Inventario multimedia",
+      "body": "La imagen principal pesa 4 MB y las del catálogo, 6 MB.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    },
+    {
+      "id": "gabriel",
+      "name": "Informe de accesibilidad",
+      "body": "Hay campos sin etiquetas claras y un control al que no llegué con Tab.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    },
+    {
+      "id": "sofia",
+      "name": "Informe de visitantes",
+      "body": "La campaña consiguió visitas. Quiero saber qué ocurrió una vez que llegaron.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    },
+    {
+      "id": "auditoria",
+      "name": "Auditoría inicial",
+      "body": "Ocho dificultades observables en la página virtual.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    },
+    {
+      "id": "ux",
+      "name": "Mapa de experiencia",
+      "body": "Recorridos para encontrar un producto, consultar sus características y enviar una solicitud.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    },
+    {
+      "id": "wireframe",
+      "name": "Wireframe",
+      "body": "Estructura editable de Inicio, Catálogo, Detalle y Contacto.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    },
+    {
+      "id": "html",
+      "name": "Estructura HTML",
+      "body": "Encabezado, tarjeta y formulario semánticos.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    },
+    {
+      "id": "css",
+      "name": "Estilos CSS",
+      "body": "Paleta, tipografía, espaciado y distribución guardados.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    },
+    {
+      "id": "archivo",
+      "name": "Historial de problemas",
+      "body": "La mayoría de las visitas era móvil. Las pruebas se centraron en pantallas grandes.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    },
+    {
+      "id": "responsive",
+      "name": "Configuración responsive",
+      "body": "Distribución, imágenes, menú y controles en diferentes anchos.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    },
+    {
+      "id": "javascript",
+      "name": "Interacciones JavaScript",
+      "body": "Menú, búsqueda, categorías, validación y confirmación con bloques predefinidos.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    },
+    {
+      "id": "accesibilidad",
+      "name": "Mejoras de accesibilidad",
+      "body": "Contraste, texto alternativo, etiquetas, teclado, jerarquía y foco.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    },
+    {
+      "id": "sitio",
+      "name": "Primera versión funcional",
+      "body": "Catálogo ficticio de seis productos y configuración de la página guardada.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    },
+    {
+      "id": "pruebas",
+      "name": "Informe de pruebas",
+      "body": "Evaluación determinista de los componentes guardados.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    },
+    {
+      "id": "rendimiento",
+      "name": "Informe de optimización",
+      "body": "Configuración de la actividad opcional guardada.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    },
+    {
+      "id": "seo",
+      "name": "Posicionamiento básico",
+      "body": "Configuración de la actividad opcional guardada.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    },
+    {
+      "id": "publicacion",
+      "name": "Plan de publicación",
+      "body": "Configuración de la actividad opcional guardada.",
+      "kind": "Documento ficticio · Horizonte Web",
+      "icon": "document"
+    }
+  ],
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "graphic",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Entrada del estudio creativo",
+      "waiting": "Sala de pruebas responsive",
+      "valeria": "Dirección de Desarrollo Web",
+      "archive": "Repositorio de diseños",
+      "negotiation": "Laboratorio de experiencia del usuario",
+      "library": "Laboratorio frontend",
+      "junior": "Presentación de proyectos",
+      "interview": "Estudio visual"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "lucia",
+        "node": "inicio",
+        "only": "inicio",
+        "label": "Lucía Mendoza"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "rosa",
+        "node": "rosa",
+        "only": "fuentes",
+        "label": "Rosa"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "bruno",
+        "node": "bruno",
+        "only": "fuentes",
+        "label": "Bruno"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "person": "valeria",
+        "node": "valeria",
+        "only": "fuentes",
+        "label": "Valeria"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "mateo",
+        "node": "mateo",
+        "only": "fuentes",
+        "label": "Mateo"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "nicolas",
+        "node": "nicolas",
+        "only": "fuentes",
+        "label": "Nicolás"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "person": "gabriel",
+        "node": "gabriel",
+        "only": "fuentes",
+        "label": "Gabriel"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "sofia",
+        "node": "sofia",
+        "only": "fuentes",
+        "label": "Sofía"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Explora la página anterior en el laboratorio de UX.",
+        "only": "auditoria",
+        "activity": "webDesign"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Ordena los recorridos de Andrea, Gabriel y Carmen.",
+        "only": "ux",
+        "activity": "webDesign"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Organiza las cuatro páginas en el estudio visual.",
+        "only": "wireframe",
+        "activity": "webDesign"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Construye bloques HTML en el laboratorio frontend.",
+        "only": "html",
+        "activity": "webDesign"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Diseña los estilos en el estudio visual.",
+        "only": "css",
+        "activity": "webDesign"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Lee cinco documentos en el repositorio de diseños.",
+        "only": "archivo",
+        "activity": "webDesign"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "lucia",
+        "node": "giro",
+        "only": "giro",
+        "label": "Lucía Mendoza"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Compara tamaños en la sala de pruebas.",
+        "only": "responsive",
+        "activity": "webDesign"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Programa las interacciones en el laboratorio frontend.",
+        "only": "javascript",
+        "activity": "webDesign"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Comprueba seis criterios con el laboratorio de UX.",
+        "only": "accesibilidad",
+        "activity": "webDesign"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Configura y presenta el nuevo sitio en el estudio visual.",
+        "only": "sitio",
+        "activity": "webDesign"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Ejecuta las ocho pruebas en la sala de pruebas.",
+        "only": "pruebas",
+        "activity": "webDesign"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "lucia",
+        "node": "decision",
+        "only": "decision",
+        "label": "Lucía Mendoza"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Miles de visitas, pocas respuestas"
+    },
+    {
+      "id": "2",
+      "title": "La experiencia de los visitantes"
+    },
+    {
+      "id": "3",
+      "title": "El informe que nadie había leído"
+    },
+    {
+      "id": "4",
+      "title": "Construye tu propia página web"
+    },
+    {
+      "id": "5",
+      "title": "Una nueva ventana hacia la ciudad"
+    }
+  ],
+  "endings": [
+    {
+      "id": "todos",
+      "title": "Una página para todos",
+      "flags": [
+        "responsable",
+        "verificado"
+      ],
+      "body": "Rosa prueba el catálogo y revisa una solicitud ficticia. El equipo entrega el prototipo y conserva un plan para seguir mejorándolo."
+    },
+    {
+      "id": "evolucion",
+      "title": "Una página en evolución",
+      "flags": [
+        "responsable"
+      ],
+      "body": "El equipo tiene una base, pero quedan recorridos por verificar. Puedes volver a los editores y repetir las pruebas conservando tu trabajo."
+    },
+    {
+      "id": "atractiva",
+      "title": "Una página atractiva que todavía no funciona",
+      "body": "Durante una demostración aparecen obstáculos. Lucía propone revisar las necesidades y comprobar los recorridos antes de publicar."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE · 10:15 A. M.",
+      "Rosa ve subir las visitas. Alguien busca un producto, otra persona abandona el formulario.",
+      "PROYECTO HORIZONTE WEB · 10 000 VISITAS · 50 SOLICITUDES",
+      "ESTUDIO CREATIVO HORIZONTE WEB",
+      "LA PÁGINA QUE NADIE VISITABA"
+    ],
+    "epilogue": [
+      {
+        "title": "Un nuevo encargo",
+        "speaker": "adrian",
+        "body": "Adrián y Hugo visitan una planta. Gabriela les muestra pantallas cuyos sensores todavía no se comunican con la línea."
+      },
+      {
+        "title": "PROYECTO FÁBRICA INTELIGENTE",
+        "body": "Integración de sensores incompleta. Control automático en desarrollo."
+      },
+      {
+        "title": "CIUDAD HORIZONTE",
+        "body": "La tecnología también transforma la manera en que construimos el mundo."
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Diseño y Desarrollo Web",
+      "body": "Investigaste el sitio, diseñaste sus pantallas y comprobaste cómo cambia la experiencia según el dispositivo.",
+      "questions": [
+        "¿Qué parte disfrutaste más?",
+        "¿Qué cambio facilitó completar una solicitud?"
+      ]
+    }
+  }
+}

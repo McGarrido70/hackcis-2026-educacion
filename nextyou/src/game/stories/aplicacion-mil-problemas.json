@@ -1,0 +1,857 @@
+{
+  "id": "aplicacion-mil-problemas",
+  "title": "La aplicación de los mil problemas",
+  "profession": "Desarrollo de Software",
+  "city": "Ciudad Horizonte",
+  "intro": "Primera jornada de Desarrollo de Software en PixelWorks.",
+  "guest": "adrian",
+  "marketApp": true,
+  "characters": {
+    "adrian": {
+      "name": "Adrián",
+      "role": "Desarrollador supervisor",
+      "jacket": "#5d7ea2",
+      "hair": "#332d46",
+      "skin": "#bc835f",
+      "long": false
+    },
+    "rosa": {
+      "name": "Rosa",
+      "role": "Comerciante y representante vecinal",
+      "jacket": "#c18152",
+      "hair": "#392b32",
+      "skin": "#a8674b",
+      "long": true
+    },
+    "bruno": {
+      "name": "Bruno",
+      "role": "Diseño",
+      "jacket": "#dd8a52",
+      "hair": "#423341",
+      "skin": "#bf8769",
+      "long": false
+    },
+    "sofia": {
+      "name": "Sofía Ramírez",
+      "role": "Supervisora de arquitectura y calidad",
+      "jacket": "#8179c9",
+      "hair": "#432d49",
+      "skin": "#b47b5c",
+      "long": true
+    },
+    "hugo": {
+      "name": "Hugo",
+      "role": "Infraestructura",
+      "jacket": "#5787ac",
+      "hair": "#42313c",
+      "skin": "#a76c53",
+      "long": false
+    },
+    "mateo": {
+      "name": "Mateo",
+      "role": "Funcionalidades",
+      "jacket": "#517ea0",
+      "hair": "#392b38",
+      "skin": "#af785a",
+      "long": false
+    },
+    "lucia": {
+      "name": "Lucía",
+      "role": "Diseño de interfaces",
+      "jacket": "#b782bb",
+      "hair": "#382b42",
+      "skin": "#b37d60",
+      "long": true
+    },
+    "diego": {
+      "name": "Diego",
+      "role": "Bases de datos",
+      "jacket": "#6b9b8f",
+      "hair": "#3c343c",
+      "skin": "#a36f53",
+      "long": false
+    },
+    "valentina": {
+      "name": "Valentina",
+      "role": "Pruebas de aplicaciones",
+      "jacket": "#d99362",
+      "hair": "#3b2c44",
+      "skin": "#b68162",
+      "long": true
+    },
+    "gabriel": {
+      "name": "Gabriel",
+      "role": "Antiguo desarrollador",
+      "jacket": "#7874ae",
+      "hair": "#43303a",
+      "skin": "#b18060",
+      "long": false
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Adrián en Dirección de Desarrollo.",
+      "description": "Habla con Adrián en Dirección de Desarrollo.",
+      "objective": "Habla con Adrián en Dirección de Desarrollo.",
+      "event": "inicio",
+      "npc": "adrian",
+      "items": [
+        "informe"
+      ]
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Consulta a Rosa, Lucía, Mateo, Diego y Valentina.",
+      "description": "Consulta a Rosa, Lucía, Mateo, Diego y Valentina.",
+      "objective": "Consulta a Rosa, Lucía, Mateo, Diego y Valentina.",
+      "event": "fuentes",
+      "items": [
+        "rosa",
+        "lucia",
+        "mateo",
+        "diego",
+        "valentina"
+      ]
+    },
+    {
+      "id": "datos",
+      "chapter": "2",
+      "title": "Organiza la base de datos en el repositorio.",
+      "description": "Organiza la base de datos en el repositorio.",
+      "objective": "Organiza la base de datos en el repositorio.",
+      "event": "datos",
+      "items": [
+        "datos"
+      ]
+    },
+    {
+      "id": "diseno",
+      "chapter": "2",
+      "title": "Construye cuatro pantallas en Diseño de interfaces.",
+      "description": "Construye cuatro pantallas en Diseño de interfaces.",
+      "objective": "Construye cuatro pantallas en Diseño de interfaces.",
+      "event": "diseno",
+      "items": [
+        "diseno"
+      ]
+    },
+    {
+      "id": "codigo",
+      "chapter": "2",
+      "title": "Programa cuatro funciones en el laboratorio.",
+      "description": "Programa cuatro funciones en el laboratorio.",
+      "objective": "Programa cuatro funciones en el laboratorio.",
+      "event": "codigo",
+      "items": [
+        "codigo"
+      ]
+    },
+    {
+      "id": "archivo",
+      "chapter": "3",
+      "title": "Inspecciona los cinco documentos en el repositorio.",
+      "description": "Inspecciona los cinco documentos en el repositorio.",
+      "objective": "Inspecciona los cinco documentos en el repositorio.",
+      "event": "archivo",
+      "items": [
+        "archivo"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Escucha a Gabriel en Dirección.",
+      "description": "Escucha a Gabriel en Dirección.",
+      "objective": "Escucha a Gabriel en Dirección.",
+      "event": "giro",
+      "npc": "gabriel"
+    },
+    {
+      "id": "depurar",
+      "chapter": "3",
+      "title": "Revisa cinco errores en el laboratorio de programación.",
+      "description": "Revisa cinco errores en el laboratorio de programación.",
+      "objective": "Revisa cinco errores en el laboratorio de programación.",
+      "event": "depurar",
+      "items": [
+        "depurar"
+      ]
+    },
+    {
+      "id": "aplicacion",
+      "chapter": "4",
+      "title": "Registra un producto y completa un pedido en la aplicación.",
+      "description": "Registra un producto y completa un pedido en la aplicación.",
+      "objective": "Registra un producto y completa un pedido en la aplicación.",
+      "event": "aplicacion",
+      "items": [
+        "aplicacion"
+      ]
+    },
+    {
+      "id": "pruebas",
+      "chapter": "4",
+      "title": "Ejecuta ocho casos en la sala de pruebas.",
+      "description": "Ejecuta ocho casos en la sala de pruebas.",
+      "objective": "Ejecuta ocho casos en la sala de pruebas.",
+      "event": "pruebas",
+      "items": [
+        "pruebas"
+      ]
+    },
+    {
+      "id": "usuario",
+      "chapter": "4",
+      "title": "Escucha los comentarios de Rosa en el espacio colaborativo.",
+      "description": "Escucha los comentarios de Rosa en el espacio colaborativo.",
+      "objective": "Escucha los comentarios de Rosa en el espacio colaborativo.",
+      "event": "usuario",
+      "items": [
+        "usuario"
+      ]
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta la versión a Adrián en Dirección.",
+      "description": "Presenta la versión a Adrián en Dirección.",
+      "objective": "Presenta la versión a Adrián en Dirección.",
+      "event": "decision",
+      "npc": "adrian"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "adrian",
+      "text": "Rosa necesita recuperar una aplicación para organizar productos, pedidos y ventas. El proyecto se detuvo hace tres meses. ¿Por dónde empezarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Conversar con Rosa",
+          "reply": "Ella conoce el recorrido que necesita completar cada día.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Revisar la aplicación",
+          "reply": "Compara lo que abre con lo que realmente puede hacer.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Investigar funciones pendientes",
+          "reply": "Busca primero las que impiden completar un pedido.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "rosa",
+      "mission": "fuentes",
+      "speaker": "rosa",
+      "text": "Quiero registrar productos y distinguir qué pedidos siguen pendientes. Ahora un pedido aparece como entregado y el cliente dice que no llegó.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la observación",
+          "reply": "Anótala para probarla con un pedido ficticio.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué verificar primero",
+          "reply": "Repite el recorrido desde el catálogo hasta el historial.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Relacionarla con una necesidad de Rosa",
+          "reply": "Veamos qué le impide completar su trabajo.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "lucia",
+      "mission": "fuentes",
+      "speaker": "lucia",
+      "text": "Tengo el dibujo de las pantallas, pero varias no están conectadas. Rosa termina buscando la sección de pedidos en tres menús.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la observación",
+          "reply": "Anótala para probarla con un pedido ficticio.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué verificar primero",
+          "reply": "Repite el recorrido desde el catálogo hasta el historial.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Relacionarla con una necesidad de Rosa",
+          "reply": "Veamos qué le impide completar su trabajo.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "mateo",
+      "mission": "fuentes",
+      "speaker": "mateo",
+      "text": "La suma del importe no coincide con los productos seleccionados.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la observación",
+          "reply": "Anótala para probarla con un pedido ficticio.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué verificar primero",
+          "reply": "Repite el recorrido desde el catálogo hasta el historial.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Relacionarla con una necesidad de Rosa",
+          "reply": "Veamos qué le impide completar su trabajo.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "diego",
+      "mission": "fuentes",
+      "speaker": "diego",
+      "text": "Productos y pedidos viven en tablas distintas. El detalle debe relacionarlos y conservar el precio registrado.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la observación",
+          "reply": "Anótala para probarla con un pedido ficticio.",
+          "event": "fuentes",
+          "items": [
+            "diego"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué verificar primero",
+          "reply": "Repite el recorrido desde el catálogo hasta el historial.",
+          "event": "fuentes",
+          "items": [
+            "diego"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Relacionarla con una necesidad de Rosa",
+          "reply": "Veamos qué le impide completar su trabajo.",
+          "event": "fuentes",
+          "items": [
+            "diego"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "valentina",
+      "mission": "fuentes",
+      "speaker": "valentina",
+      "text": "Confirmé dos veces un pedido y vi dos filas en el historial de pruebas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la observación",
+          "reply": "Anótala para probarla con un pedido ficticio.",
+          "event": "fuentes",
+          "items": [
+            "valentina"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué verificar primero",
+          "reply": "Repite el recorrido desde el catálogo hasta el historial.",
+          "event": "fuentes",
+          "items": [
+            "valentina"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Relacionarla con una necesidad de Rosa",
+          "reply": "Veamos qué le impide completar su trabajo.",
+          "event": "fuentes",
+          "items": [
+            "valentina"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "gabriel",
+      "text": "Cada semana añadíamos una idea. Bruno tenía los materiales listos y Sofía nos pedía comprobar el flujo, pero ninguna pantalla completaba un pedido entero. Rosa solo necesitaba organizar la tienda.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Completar el circuito esencial",
+          "reply": "Probémoslo desde el catálogo hasta la entrega.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Separar mejoras de funciones esenciales",
+          "reply": "Guardemos las promociones para una versión posterior.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Consultar a Rosa sobre la nueva versión",
+          "reply": "Dejemos que pruebe la navegación y nos cuente dónde se pierde.",
+          "event": "giro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "adrian",
+      "text": "Rosa probó su catálogo. Lucía y Diego revisaron pantallas y datos, y Valentina tiene los resultados. ¿Cómo entregarías Mercado Digital?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Entregar incluso las funciones con errores importantes",
+          "reply": "Adrián detiene la entrega. Primero revisaremos qué impide completar pedidos.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Entregar funciones verificadas con documentación y mantenimiento",
+          "reply": "Rosa recibirá una versión acotada y una guía para su equipo.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Hacer un piloto con Rosa y datos ficticios antes de aprobar",
+          "reply": "El equipo observará el recorrido y anotará los cambios necesarios.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "informe",
+      "name": "Informe del Proyecto Mercado Digital",
+      "body": "48 productos registrados, 32 pedidos pendientes, 7 duplicados, 8 funcionalidades solicitadas, 3 completas y 5 pendientes.",
+      "kind": "Documento ficticio · PixelWorks",
+      "icon": "document"
+    },
+    {
+      "id": "rosa",
+      "name": "Lista de necesidades del cliente",
+      "body": "Quiero registrar productos y distinguir qué pedidos siguen pendientes. Ahora un pedido aparece como entregado y el cliente dice que no llegó.",
+      "kind": "Documento ficticio · PixelWorks",
+      "icon": "document"
+    },
+    {
+      "id": "lucia",
+      "name": "Prototipo de interfaz anterior",
+      "body": "Tengo el dibujo de las pantallas, pero varias no están conectadas. Rosa termina buscando la sección de pedidos en tres menús.",
+      "kind": "Documento ficticio · PixelWorks",
+      "icon": "document"
+    },
+    {
+      "id": "mateo",
+      "name": "Registro de funcionalidades pendientes",
+      "body": "La suma del importe no coincide con los productos seleccionados.",
+      "kind": "Documento ficticio · PixelWorks",
+      "icon": "document"
+    },
+    {
+      "id": "diego",
+      "name": "Esquema de base de datos",
+      "body": "Productos y pedidos viven en tablas distintas. El detalle debe relacionarlos y conservar el precio registrado.",
+      "kind": "Documento ficticio · PixelWorks",
+      "icon": "document"
+    },
+    {
+      "id": "valentina",
+      "name": "Informe de errores de la aplicación",
+      "body": "Confirmé dos veces un pedido y vi dos filas en el historial de pruebas.",
+      "kind": "Documento ficticio · PixelWorks",
+      "icon": "document"
+    },
+    {
+      "id": "datos",
+      "name": "Base de datos funcional",
+      "body": "Productos, pedidos y su detalle. Cada registro tiene un identificador y el detalle enlaza las tablas.",
+      "kind": "Documento ficticio · PixelWorks",
+      "icon": "document"
+    },
+    {
+      "id": "diseno",
+      "name": "Interfaz de Mercado Digital",
+      "body": "Navegación funcional con catálogo, pedidos e historial. Se conservan colores y accesos.",
+      "kind": "Documento ficticio · PixelWorks",
+      "icon": "document"
+    },
+    {
+      "id": "codigo",
+      "name": "Módulos funcionales",
+      "body": "Registro, importe, disponibilidad y estado del pedido.",
+      "kind": "Documento ficticio · PixelWorks",
+      "icon": "document"
+    },
+    {
+      "id": "archivo",
+      "name": "Historial del proyecto abandonado",
+      "body": "La aplicación acumuló ampliaciones antes de completar un pedido de principio a fin.",
+      "kind": "Documento ficticio · PixelWorks",
+      "icon": "document"
+    },
+    {
+      "id": "depurar",
+      "name": "Registro de errores revisados",
+      "body": "Importe, identificadores, existencias, campos obligatorios y confirmaciones duplicadas.",
+      "kind": "Documento ficticio · PixelWorks",
+      "icon": "document"
+    },
+    {
+      "id": "aplicacion",
+      "name": "Primera versión funcional",
+      "body": "Operaciones ficticias de catálogo, pedido, actualización de existencias, historial y entrega.",
+      "kind": "Documento ficticio · PixelWorks",
+      "icon": "document"
+    },
+    {
+      "id": "pruebas",
+      "name": "Informe de pruebas de Mercado Digital",
+      "body": "Comprueba formularios, importes, inventario e historial con operaciones reproducibles.",
+      "kind": "Documento ficticio · PixelWorks",
+      "icon": "document"
+    },
+    {
+      "id": "usuario",
+      "name": "Notas de uso de Rosa",
+      "body": "Navegación, claridad de mensajes y futuras peticiones.",
+      "kind": "Documento ficticio · PixelWorks",
+      "icon": "document"
+    },
+    {
+      "id": "tareas",
+      "name": "Plan de desarrollo",
+      "body": "Configuración de la actividad opcional guardada.",
+      "kind": "Documento ficticio · PixelWorks",
+      "icon": "document"
+    },
+    {
+      "id": "personalizar",
+      "name": "Producto digital personalizado",
+      "body": "Configuración de la actividad opcional guardada.",
+      "kind": "Documento ficticio · PixelWorks",
+      "icon": "document"
+    },
+    {
+      "id": "entrega",
+      "name": "Preparación de entrega",
+      "body": "Configuración de la actividad opcional guardada.",
+      "kind": "Documento ficticio · PixelWorks",
+      "icon": "document"
+    }
+  ],
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "technology",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Entrada de PixelWorks",
+      "waiting": "Laboratorio de pruebas",
+      "valeria": "Dirección de Desarrollo",
+      "archive": "Repositorio de proyectos",
+      "negotiation": "Espacio colaborativo y presentación",
+      "library": "Laboratorio de programación",
+      "junior": "Taller de prototipos",
+      "interview": "Diseño de interfaces"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "adrian",
+        "node": "inicio",
+        "only": "inicio",
+        "label": "Adrián"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "rosa",
+        "node": "rosa",
+        "only": "fuentes",
+        "label": "Rosa"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "lucia",
+        "node": "lucia",
+        "only": "fuentes",
+        "label": "Lucía"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "mateo",
+        "node": "mateo",
+        "only": "fuentes",
+        "label": "Mateo"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "diego",
+        "node": "diego",
+        "only": "fuentes",
+        "label": "Diego"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "valentina",
+        "node": "valentina",
+        "only": "fuentes",
+        "label": "Valentina"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Organiza la base de datos en el repositorio.",
+        "only": "datos",
+        "activity": "marketApp"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Construye cuatro pantallas en Diseño de interfaces.",
+        "only": "diseno",
+        "activity": "marketApp"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Programa cuatro funciones en el laboratorio.",
+        "only": "codigo",
+        "activity": "marketApp"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Inspecciona los cinco documentos en el repositorio.",
+        "only": "archivo",
+        "activity": "marketApp"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "gabriel",
+        "node": "giro",
+        "only": "giro",
+        "label": "Gabriel"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Revisa cinco errores en el laboratorio de programación.",
+        "only": "depurar",
+        "activity": "marketApp"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Registra un producto y completa un pedido en la aplicación.",
+        "only": "aplicacion",
+        "activity": "marketApp"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Ejecuta ocho casos en la sala de pruebas.",
+        "only": "pruebas",
+        "activity": "marketApp"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Escucha los comentarios de Rosa en el espacio colaborativo.",
+        "only": "usuario",
+        "activity": "marketApp"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "adrian",
+        "node": "decision",
+        "only": "decision",
+        "label": "Adrián"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "El proyecto abandonado"
+    },
+    {
+      "id": "2",
+      "title": "Una aplicación para personas reales"
+    },
+    {
+      "id": "3",
+      "title": "El archivo que nadie había revisado"
+    },
+    {
+      "id": "4",
+      "title": "Tu primera aplicación funcional"
+    },
+    {
+      "id": "5",
+      "title": "La presentación final"
+    }
+  ],
+  "endings": [
+    {
+      "id": "funciona",
+      "title": "Una aplicación que finalmente funciona",
+      "flags": [
+        "responsable",
+        "verificado"
+      ],
+      "body": "Rosa registra productos y consulta pedidos desde el historial. Adrián prepara las futuras mejoras con el equipo. Tu aplicación sigue disponible para practicar."
+    },
+    {
+      "id": "mejorar",
+      "title": "Una versión que necesita mejorar",
+      "flags": [
+        "responsable"
+      ],
+      "body": "Rosa puede probar el recorrido, pero quedan errores o validaciones antes de la entrega. Revisa el editor o los resultados y vuelve a presentar la versión."
+    },
+    {
+      "id": "detenido",
+      "title": "El proyecto vuelve a detenerse",
+      "body": "La entrega queda en pausa. Adrián y Rosa priorizan las operaciones esenciales antes de sumar nuevas funciones. Puedes ajustar el proyecto conservando tu trabajo."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "NUEVA ESPERANZA · TIENDA DE ROSA",
+      "Este pedido aparece como entregado. El cliente dice que todavía no lo recibió.",
+      "PROYECTO MERCADO DIGITAL · DESARROLLO INCOMPLETO · 90 DÍAS SIN ACTUALIZAR",
+      "9:15 A. M. · ESTUDIO PIXELWORKS",
+      "LA APLICACIÓN DE LOS MIL PROBLEMAS"
+    ],
+    "epilogue": [
+      {
+        "title": "Un pedido desde otro lugar",
+        "speaker": "rosa",
+        "body": "Ya podemos organizar pedidos. ¿Cómo podríamos usar la aplicación desde distintos lugares?"
+      },
+      {
+        "title": "PROYECTO NUBE HORIZONTE",
+        "speaker": "hugo",
+        "body": "Varias empresas necesitan conectar sus aplicaciones y mantener sus servicios disponibles. Una conexión puede llevarlas mucho más lejos."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Desarrollo de Software",
+      "body": "Programaste, ordenaste datos, diseñaste pantallas y probaste el recorrido de una aplicación de principio a fin.",
+      "questions": [
+        "¿Qué actividad disfrutaste más?",
+        "¿Qué cambió después de escuchar a Rosa?"
+      ]
+    }
+  }
+}

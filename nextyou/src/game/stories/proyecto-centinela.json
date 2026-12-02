@@ -1,0 +1,1045 @@
+{
+  "id": "proyecto-centinela",
+  "title": "Proyecto Centinela",
+  "profession": "Ciberseguridad",
+  "city": "Ciudad Horizonte",
+  "intro": "Primera guardia supervisada en el Centro de Operaciones de Seguridad Centinela.",
+  "guest": "samuel",
+  "sentinel": true,
+  "characters": {
+    "daniel": {
+      "name": "Daniel",
+      "role": "Ingeniero supervisor",
+      "jacket": "#355eaa",
+      "hair": "#332a43",
+      "skin": "#b77958",
+      "long": false
+    },
+    "sofia": {
+      "name": "Sofía Ramírez",
+      "role": "Supervisora de arquitectura y calidad",
+      "jacket": "#8179c9",
+      "hair": "#432d49",
+      "skin": "#b47b5c",
+      "long": true
+    },
+    "luciana": {
+      "name": "Luciana Torres",
+      "role": "Supervisora de Ciencia de Datos",
+      "jacket": "#57a69d",
+      "hair": "#392d45",
+      "skin": "#a87356",
+      "long": true
+    },
+    "hugo": {
+      "name": "Hugo",
+      "role": "Infraestructura",
+      "jacket": "#5787ac",
+      "hair": "#42313c",
+      "skin": "#a76c53",
+      "long": false
+    },
+    "marcos": {
+      "name": "Marcos",
+      "role": "Desarrollador principal",
+      "jacket": "#447990",
+      "hair": "#4e3847",
+      "skin": "#b57c58",
+      "long": false
+    },
+    "victoria": {
+      "name": "Victoria",
+      "role": "Representante de Grupo Meridian",
+      "jacket": "#a16d89",
+      "hair": "#372d45",
+      "skin": "#d49871",
+      "long": true
+    },
+    "adrian": {
+      "name": "Adrián",
+      "role": "Estudiante",
+      "jacket": "#5d7ea2",
+      "hair": "#332d46",
+      "skin": "#bc835f",
+      "long": false
+    },
+    "samuel": {
+      "name": "Samuel Vega",
+      "role": "Supervisor de Ciberseguridad",
+      "jacket": "#5da59d",
+      "hair": "#382d42",
+      "skin": "#ae7a60",
+      "long": false
+    },
+    "valeria": {
+      "name": "Valeria",
+      "role": "Analista de riesgos digitales",
+      "jacket": "#9274bc",
+      "hair": "#332d3d",
+      "skin": "#b58061",
+      "long": true
+    },
+    "andrea": {
+      "name": "Andrea",
+      "role": "Coordinación de incidentes",
+      "jacket": "#627eae",
+      "hair": "#432d3b",
+      "skin": "#895e4d",
+      "long": true
+    },
+    "gabriel": {
+      "name": "Gabriel",
+      "role": "Personal de la institución",
+      "jacket": "#b18969",
+      "hair": "#3f3034",
+      "skin": "#bd875e",
+      "long": false
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Samuel en Dirección de Ciberseguridad.",
+      "description": "Habla con Samuel en Dirección de Ciberseguridad.",
+      "objective": "Habla con Samuel en Dirección de Ciberseguridad.",
+      "event": "inicio",
+      "npc": "samuel",
+      "items": [
+        "informe"
+      ]
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Consulta a Daniel, Luciana, Sofía, Hugo y Valeria.",
+      "description": "Consulta a Daniel, Luciana, Sofía, Hugo y Valeria.",
+      "objective": "Consulta a Daniel, Luciana, Sofía, Hugo y Valeria.",
+      "event": "fuentes",
+      "items": [
+        "daniel",
+        "luciana",
+        "sofia",
+        "hugo",
+        "valeria"
+      ]
+    },
+    {
+      "id": "alertas",
+      "chapter": "2",
+      "title": "Clasifica ocho alertas en el centro de monitoreo.",
+      "description": "Clasifica ocho alertas en el centro de monitoreo.",
+      "objective": "Clasifica ocho alertas en el centro de monitoreo.",
+      "event": "alertas",
+      "items": [
+        "alertas"
+      ]
+    },
+    {
+      "id": "principios",
+      "chapter": "2",
+      "title": "Relaciona las situaciones con los principios de seguridad.",
+      "description": "Relaciona las situaciones con los principios de seguridad.",
+      "objective": "Relaciona las situaciones con los principios de seguridad.",
+      "event": "principios",
+      "items": [
+        "principios"
+      ]
+    },
+    {
+      "id": "registros",
+      "chapter": "2",
+      "title": "Ordena y contrasta los registros en el repositorio.",
+      "description": "Ordena y contrasta los registros en el repositorio.",
+      "objective": "Ordena y contrasta los registros en el repositorio.",
+      "event": "registros",
+      "items": [
+        "registros"
+      ]
+    },
+    {
+      "id": "sospecha",
+      "chapter": "3",
+      "title": "Contrasta con Victoria qué demuestra la cuenta asociada.",
+      "description": "Contrasta con Victoria qué demuestra la cuenta asociada.",
+      "objective": "Contrasta con Victoria qué demuestra la cuenta asociada.",
+      "event": "sospecha",
+      "npc": "victoria"
+    },
+    {
+      "id": "gabriel",
+      "chapter": "3",
+      "title": "Escucha a Gabriel en el espacio de coordinación.",
+      "description": "Escucha a Gabriel en el espacio de coordinación.",
+      "objective": "Escucha a Gabriel en el espacio de coordinación.",
+      "event": "gabriel",
+      "npc": "gabriel",
+      "items": [
+        "declaracion"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Revisa el documento histórico con Samuel en el repositorio.",
+      "description": "Revisa el documento histórico con Samuel en el repositorio.",
+      "objective": "Revisa el documento histórico con Samuel en el repositorio.",
+      "event": "giro",
+      "npc": "samuel",
+      "items": [
+        "accesos"
+      ]
+    },
+    {
+      "id": "permisos",
+      "chapter": "3",
+      "title": "Organiza los permisos de cinco roles en Dirección.",
+      "description": "Organiza los permisos de cinco roles en Dirección.",
+      "objective": "Organiza los permisos de cinco roles en Dirección.",
+      "event": "permisos",
+      "items": [
+        "permisos"
+      ]
+    },
+    {
+      "id": "riesgos",
+      "chapter": "3",
+      "title": "Evalúa los riesgos en el centro de respuesta.",
+      "description": "Evalúa los riesgos en el centro de respuesta.",
+      "objective": "Evalúa los riesgos en el centro de respuesta.",
+      "event": "riesgos",
+      "items": [
+        "riesgos"
+      ]
+    },
+    {
+      "id": "andrea",
+      "chapter": "4",
+      "title": "Consulta con Andrea en el centro de respuesta.",
+      "description": "Consulta con Andrea en el centro de respuesta.",
+      "objective": "Consulta con Andrea en el centro de respuesta.",
+      "event": "andrea",
+      "npc": "andrea"
+    },
+    {
+      "id": "respuesta",
+      "chapter": "4",
+      "title": "Organiza el plan de respuesta en la sala de coordinación.",
+      "description": "Organiza el plan de respuesta en la sala de coordinación.",
+      "objective": "Organiza el plan de respuesta en la sala de coordinación.",
+      "event": "respuesta",
+      "items": [
+        "respuesta"
+      ]
+    },
+    {
+      "id": "recuperacion",
+      "chapter": "4",
+      "title": "Compara las tres copias en la sala de servidores.",
+      "description": "Compara las tres copias en la sala de servidores.",
+      "objective": "Compara las tres copias en la sala de servidores.",
+      "event": "recuperacion",
+      "items": [
+        "recuperacion"
+      ]
+    },
+    {
+      "id": "etica",
+      "chapter": "4",
+      "title": "Revisa decisiones de privacidad y transparencia en Dirección.",
+      "description": "Revisa decisiones de privacidad y transparencia en Dirección.",
+      "objective": "Revisa decisiones de privacidad y transparencia en Dirección.",
+      "event": "etica",
+      "items": [
+        "etica"
+      ]
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta tu recomendación a Samuel en el centro de respuesta.",
+      "description": "Presenta tu recomendación a Samuel en el centro de respuesta.",
+      "objective": "Presenta tu recomendación a Samuel en el centro de respuesta.",
+      "event": "decision",
+      "npc": "samuel"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "samuel",
+      "text": "Hay diferencias en registros de varias instituciones. Todavía no sabemos si son errores, cambios autorizados o un incidente. ¿Por dónde empezarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Revisar las evidencias",
+          "reply": "Conserva los originales mientras comparas.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Identificar los sistemas afectados",
+          "reply": "Un alcance claro nos ayuda a coordinar.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Consultar al equipo responsable",
+          "reply": "Cada institución tiene un fragmento de la historia.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "daniel",
+      "mission": "fuentes",
+      "speaker": "daniel",
+      "text": "Las plataformas siguen conectadas. Falta explicar por qué sus registros difieren.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Conservar una copia para el caso",
+          "reply": "Te dejo una referencia para contrastarla.",
+          "event": "fuentes",
+          "items": [
+            "daniel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué falta por revisar",
+          "reply": "Distingue lo confirmado de lo pendiente.",
+          "event": "fuentes",
+          "items": [
+            "daniel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Comparar esta fuente con otra",
+          "reply": "Los registros describen eventos desde perspectivas distintas.",
+          "event": "fuentes",
+          "items": [
+            "daniel"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "luciana",
+      "mission": "fuentes",
+      "speaker": "luciana",
+      "text": "Conservamos copias previas. Los archivos muestran valores diferentes.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Conservar una copia para el caso",
+          "reply": "Te dejo una referencia para contrastarla.",
+          "event": "fuentes",
+          "items": [
+            "luciana"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué falta por revisar",
+          "reply": "Distingue lo confirmado de lo pendiente.",
+          "event": "fuentes",
+          "items": [
+            "luciana"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Comparar esta fuente con otra",
+          "reply": "Los registros describen eventos desde perspectivas distintas.",
+          "event": "fuentes",
+          "items": [
+            "luciana"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "sofia",
+      "mission": "fuentes",
+      "speaker": "sofia",
+      "text": "La actualización de las 02:10 sí estaba aprobada. Otros cambios están sin documentar.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Conservar una copia para el caso",
+          "reply": "Te dejo una referencia para contrastarla.",
+          "event": "fuentes",
+          "items": [
+            "sofia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué falta por revisar",
+          "reply": "Distingue lo confirmado de lo pendiente.",
+          "event": "fuentes",
+          "items": [
+            "sofia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Comparar esta fuente con otra",
+          "reply": "Los registros describen eventos desde perspectivas distintas.",
+          "event": "fuentes",
+          "items": [
+            "sofia"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "hugo",
+      "mission": "fuentes",
+      "speaker": "hugo",
+      "text": "Hay alertas que coinciden con mantenimiento programado. No todas indican incidentes.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Conservar una copia para el caso",
+          "reply": "Te dejo una referencia para contrastarla.",
+          "event": "fuentes",
+          "items": [
+            "hugo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué falta por revisar",
+          "reply": "Distingue lo confirmado de lo pendiente.",
+          "event": "fuentes",
+          "items": [
+            "hugo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Comparar esta fuente con otra",
+          "reply": "Los registros describen eventos desde perspectivas distintas.",
+          "event": "fuentes",
+          "items": [
+            "hugo"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "valeria",
+      "mission": "fuentes",
+      "speaker": "valeria",
+      "text": "Un cambio en un registro privado puede tener consecuencias distintas a un retraso breve.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Conservar una copia para el caso",
+          "reply": "Te dejo una referencia para contrastarla.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué falta por revisar",
+          "reply": "Distingue lo confirmado de lo pendiente.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Comparar esta fuente con otra",
+          "reply": "Los registros describen eventos desde perspectivas distintas.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "sospecha",
+      "mission": "sospecha",
+      "speaker": "victoria",
+      "text": "La cuenta de Gabriel aparece en algunas modificaciones. ¿Podemos señalarlo como responsable?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Acusarlo por el nombre de la cuenta",
+          "reply": "Andrea rechaza atribuir una acción sin evidencias suficientes.",
+          "event": "sospecha",
+          "flags": [
+            "atribucion-apresurada"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Conservar la evidencia y verificar qué más sabemos",
+          "reply": "Una cuenta asociada deja preguntas sobre el contexto.",
+          "event": "sospecha",
+          "conclude": false
+        },
+        {
+          "label": "Solicitar una revisión formal antes de atribuir responsabilidades",
+          "reply": "Andrea mantendrá la revisión confidencial.",
+          "event": "sospecha",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "gabriel",
+      "mission": "gabriel",
+      "speaker": "gabriel",
+      "text": "Hay actividades ahí que no coinciden con mi trabajo habitual. Quiero ayudar a aclarar qué pasó.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Escuchar su versión y documentarla",
+          "reply": "Gracias. Puedo explicar qué tareas cambiaron.",
+          "event": "gabriel",
+          "items": [
+            "declaracion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Consultar qué responsabilidades tenía",
+          "reply": "El equipo puede comparar la declaración con los registros.",
+          "event": "gabriel",
+          "items": [
+            "declaracion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Explicar que la revisión sigue abierta",
+          "reply": "Prefiero que se comprueben los hechos antes de comunicar conclusiones.",
+          "event": "gabriel",
+          "items": [
+            "declaracion"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "samuel",
+      "text": "Sofía encontró un informe de permisos vencidos. Daniel vio que cada plataforma registra las actividades de manera distinta. Luciana confirmó cambios entre copias. Aún falta establecer quién actuó y en qué contexto.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Comparar funciones con permisos",
+          "reply": "Valeria preparó cinco roles ficticios.",
+          "event": "giro",
+          "items": [
+            "accesos"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Conservar los documentos originales",
+          "reply": "Nos servirán cuando validemos la recuperación.",
+          "event": "giro",
+          "items": [
+            "accesos"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Coordinar con Andrea",
+          "reply": "El equipo documentará los límites antes de responder.",
+          "event": "giro",
+          "items": [
+            "accesos"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "andrea",
+      "mission": "andrea",
+      "speaker": "andrea",
+      "text": "Marcos revisará la documentación de cambios. Nosotros construiremos un plan y pediremos que el equipo valide las copias antes de usar alguna.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Organizar la respuesta por etapas",
+          "reply": "Dejemos claro cuándo conservar, revisar y validar.",
+          "event": "andrea",
+          "conclude": false
+        },
+        {
+          "label": "Acordar cómo comunicar lo pendiente",
+          "reply": "Documentemos los límites y protejamos los datos privados.",
+          "event": "andrea",
+          "conclude": false
+        },
+        {
+          "label": "Preparar una recuperación supervisada",
+          "reply": "La mesa de recuperación mantiene los originales como evidencia.",
+          "event": "andrea",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "samuel",
+      "text": "Tenemos un registro de evidencias, una revisión de permisos y un plan. Victoria pregunta qué puede restablecerse. ¿Qué recomiendas mientras quedan verificaciones abiertas?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Cerrar el incidente y atribuir responsabilidades ahora",
+          "reply": "Andrea mantiene el incidente abierto. Faltan verificaciones y evidencias para atribuir acciones.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Continuar la investigación supervisada y validar la recuperación",
+          "reply": "El equipo revisará las copias y acordará medidas de seguimiento.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Restablecer solo servicios verificados y seguir revisando los demás",
+          "reply": "Samuel documenta qué se validó y qué sigue pendiente.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "informe",
+      "name": "Informe preliminar · CENTINELA-026",
+      "body": "12 sistemas supervisados, 48 alertas recibidas, 16 pendientes, 27 diferencias y 4 instituciones. Origen sin confirmar.",
+      "kind": "Evidencia ficticia · CENTINELA-026",
+      "icon": "document"
+    },
+    {
+      "id": "daniel",
+      "name": "Mapa de sistemas conectados",
+      "body": "Las plataformas siguen conectadas. Falta explicar por qué sus registros difieren.",
+      "kind": "Evidencia ficticia · CENTINELA-026",
+      "icon": "document"
+    },
+    {
+      "id": "luciana",
+      "name": "Informe de integridad de datos",
+      "body": "Conservamos copias previas. Los archivos muestran valores diferentes.",
+      "kind": "Evidencia ficticia · CENTINELA-026",
+      "icon": "document"
+    },
+    {
+      "id": "sofia",
+      "name": "Historial de actualizaciones",
+      "body": "La actualización de las 02:10 sí estaba aprobada. Otros cambios están sin documentar.",
+      "kind": "Evidencia ficticia · CENTINELA-026",
+      "icon": "document"
+    },
+    {
+      "id": "hugo",
+      "name": "Registro de alertas tecnológicas",
+      "body": "Hay alertas que coinciden con mantenimiento programado. No todas indican incidentes.",
+      "kind": "Evidencia ficticia · CENTINELA-026",
+      "icon": "document"
+    },
+    {
+      "id": "valeria",
+      "name": "Informe preliminar de riesgos digitales",
+      "body": "Un cambio en un registro privado puede tener consecuencias distintas a un retraso breve.",
+      "kind": "Evidencia ficticia · CENTINELA-026",
+      "icon": "document"
+    },
+    {
+      "id": "alertas",
+      "name": "Registro de clasificación de alertas",
+      "body": "Separa los eventos esperados de los que necesitan revisión y de los casos con datos insuficientes.",
+      "kind": "Evidencia ficticia · CENTINELA-026",
+      "icon": "document"
+    },
+    {
+      "id": "principios",
+      "name": "Informe de principios de seguridad",
+      "body": "Confidencialidad, integridad y disponibilidad pueden coincidir en una misma situación.",
+      "kind": "Evidencia ficticia · CENTINELA-026",
+      "icon": "document"
+    },
+    {
+      "id": "registros",
+      "name": "Línea temporal del incidente",
+      "body": "Conserva los originales. E03, E04 y E05 requieren revisión; la cuenta de un registro no identifica definitivamente a quien actuó.",
+      "kind": "Evidencia ficticia · CENTINELA-026",
+      "icon": "document"
+    },
+    {
+      "id": "declaracion",
+      "name": "Declaración de Gabriel",
+      "body": "Algunas acciones asociadas a la cuenta no coinciden con sus responsabilidades habituales. Ofrece colaborar. El testimonio se contrasta con otras fuentes.",
+      "kind": "Evidencia ficticia · CENTINELA-026",
+      "icon": "document"
+    },
+    {
+      "id": "accesos",
+      "name": "Informe de inconsistencias de acceso",
+      "body": "Revisión anterior de permisos: funciones cambiadas, autorizaciones por actualizar y formatos distintos. El equipo no ha atribuido las modificaciones a una persona.",
+      "kind": "Evidencia ficticia · CENTINELA-026",
+      "icon": "document"
+    },
+    {
+      "id": "permisos",
+      "name": "Propuesta de control de accesos",
+      "body": "Cada rol recibe los permisos necesarios para cumplir la responsabilidad ficticia descrita.",
+      "kind": "Evidencia ficticia · CENTINELA-026",
+      "icon": "document"
+    },
+    {
+      "id": "riesgos",
+      "name": "Matriz de riesgos del Proyecto Centinela",
+      "body": "Cinco situaciones clasificadas por probabilidad e impacto cualitativos, con evidencia y medidas preventivas.",
+      "kind": "Evidencia ficticia · CENTINELA-026",
+      "icon": "document"
+    },
+    {
+      "id": "respuesta",
+      "name": "Plan de respuesta del Proyecto Centinela",
+      "body": "Preparación, identificación, contención supervisada, resolución, recuperación y aprendizaje.",
+      "kind": "Evidencia ficticia · CENTINELA-026",
+      "icon": "document"
+    },
+    {
+      "id": "recuperacion",
+      "name": "Propuesta de recuperación",
+      "body": "Compara la copia actual, la pendiente y la validada. Los originales permanecen como evidencias.",
+      "kind": "Evidencia ficticia · CENTINELA-026",
+      "icon": "document"
+    },
+    {
+      "id": "etica",
+      "name": "Notas de ética informática",
+      "body": "Autorización, atribución responsable, conservación de evidencias y comunicación por canales autorizados.",
+      "kind": "Evidencia ficticia · CENTINELA-026",
+      "icon": "document"
+    },
+    {
+      "id": "red",
+      "name": "Mapa defensivo de infraestructura",
+      "body": "Seis medidas de protección en una red conceptual.",
+      "kind": "Evidencia ficticia · CENTINELA-026",
+      "icon": "document"
+    },
+    {
+      "id": "cripto",
+      "name": "Registro del laboratorio criptográfico",
+      "body": "Confidencialidad, SHA-256 de documentos ficticios, firma y autenticación.",
+      "kind": "Evidencia ficticia · CENTINELA-026",
+      "icon": "document"
+    },
+    {
+      "id": "centro",
+      "name": "Diseño del centro de operaciones",
+      "body": "Presupuesto de 100 unidades y selección de medidas defensivas.",
+      "kind": "Evidencia ficticia · CENTINELA-026",
+      "icon": "document"
+    }
+  ],
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "technology",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Entrada de Centinela",
+      "waiting": "Coordinación tecnológica",
+      "valeria": "Dirección de Ciberseguridad",
+      "archive": "Repositorio de evidencias",
+      "negotiation": "Centro de respuesta",
+      "library": "Centro de monitoreo",
+      "junior": "Laboratorio defensivo",
+      "interview": "Sala de servidores"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "samuel",
+        "node": "inicio",
+        "only": "inicio",
+        "label": "Samuel Vega"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "daniel",
+        "node": "daniel",
+        "only": "fuentes",
+        "label": "Daniel"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "luciana",
+        "node": "luciana",
+        "only": "fuentes",
+        "label": "Luciana Torres"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "sofia",
+        "node": "sofia",
+        "only": "fuentes",
+        "label": "Sofía Ramírez"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "hugo",
+        "node": "hugo",
+        "only": "fuentes",
+        "label": "Hugo"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "valeria",
+        "node": "valeria",
+        "only": "fuentes",
+        "label": "Valeria"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Clasifica ocho alertas en el centro de monitoreo.",
+        "only": "alertas",
+        "activity": "sentinel"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Relaciona las situaciones con los principios de seguridad.",
+        "only": "principios",
+        "activity": "sentinel"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Ordena y contrasta los registros en el repositorio.",
+        "only": "registros",
+        "activity": "sentinel"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "victoria",
+        "node": "sospecha",
+        "only": "sospecha",
+        "label": "Victoria"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "gabriel",
+        "node": "gabriel",
+        "only": "gabriel",
+        "label": "Gabriel"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "person": "samuel",
+        "node": "giro",
+        "only": "giro",
+        "label": "Samuel Vega"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Organiza los permisos de cinco roles en Dirección.",
+        "only": "permisos",
+        "activity": "sentinel"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Evalúa los riesgos en el centro de respuesta.",
+        "only": "riesgos",
+        "activity": "sentinel"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "andrea",
+        "node": "andrea",
+        "only": "andrea",
+        "label": "Andrea"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Organiza el plan de respuesta en la sala de coordinación.",
+        "only": "respuesta",
+        "activity": "sentinel"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Compara las tres copias en la sala de servidores.",
+        "only": "recuperacion",
+        "activity": "sentinel"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Revisa decisiones de privacidad y transparencia en Dirección.",
+        "only": "etica",
+        "activity": "sentinel"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "samuel",
+        "node": "decision",
+        "only": "decision",
+        "label": "Samuel Vega"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "La primera alerta"
+    },
+    {
+      "id": "2",
+      "title": "Las huellas digitales"
+    },
+    {
+      "id": "3",
+      "title": "El principal sospechoso"
+    },
+    {
+      "id": "4",
+      "title": "La respuesta al incidente"
+    },
+    {
+      "id": "5",
+      "title": "El amanecer de Centinela"
+    }
+  ],
+  "endings": [
+    {
+      "id": "vigilante",
+      "title": "Centinela permanece vigilante",
+      "flags": [
+        "responsable",
+        "coherente"
+      ],
+      "body": "El equipo valida los servicios de forma gradual. Gabriel agradece que hayan investigado antes de atribuir responsabilidades. Las revisiones pendientes quedan registradas para el próximo turno."
+    },
+    {
+      "id": "continua",
+      "title": "Una investigación que continúa",
+      "flags": [
+        "responsable"
+      ],
+      "body": "Quedan evidencias o riesgos por revisar. Samuel propone volver al registro, al plan de respuesta o a las copias antes de ampliar la recuperación."
+    },
+    {
+      "id": "falsa",
+      "title": "La falsa sensación de seguridad",
+      "body": "Una revisión encuentra nuevas diferencias. Andrea mantiene el incidente abierto y Samuel te invita a contrastar los registros y ajustar la propuesta."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "2:35 A. M. · CENTRO DE OPERACIONES DE SEGURIDAD",
+      "Hospital, instituto, municipio y Nexus siguen intercambiando información.",
+      "INTEGRIDAD DE REGISTROS · REVISIÓN PENDIENTE",
+      "ACTIVIDAD INUSUAL · ORIGEN SIN CONFIRMAR",
+      "PROYECTO CENTINELA"
+    ],
+    "epilogue": [
+      {
+        "title": "Amanecer sobre Ciudad Horizonte",
+        "body": "El estudio jurídico, el hospital, la fábrica, el colegio y el mercado abren sus puertas. Los equipos de Nexus preparan el siguiente turno."
+      },
+      {
+        "title": "Proyecto Nexus · Nuevas profesiones",
+        "speaker": "adrian",
+        "body": "Aplicaciones, páginas web, redes, automatización y soporte. Todavía quedan muchas personas que hacen posibles los proyectos de la ciudad."
+      },
+      {
+        "title": "CIUDAD HORIZONTE",
+        "body": "Cada profesión es una pieza de una historia mucho más grande."
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Ciberseguridad",
+      "body": "Interpretaste alertas, conservaste evidencias, organizaste permisos y preparaste una recuperación supervisada.",
+      "questions": [
+        "¿Qué disfrutaste más: revisar registros, organizar permisos o coordinar la respuesta?",
+        "¿Qué evidencia te hizo cambiar una conclusión inicial?"
+      ]
+    }
+  }
+}

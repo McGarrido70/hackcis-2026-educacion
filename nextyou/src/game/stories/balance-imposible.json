@@ -1,0 +1,1107 @@
+{
+  "id": "balance-imposible",
+  "title": "El balance imposible",
+  "profession": "Contabilidad (técnica)",
+  "city": "Ciudad Horizonte",
+  "intro": "Primera jornada del Proyecto Balance Aurora.",
+  "guest": "fernando",
+  "balance": true,
+  "characters": {
+    "rosa": {
+      "name": "Rosa",
+      "role": "Comerciante y representante vecinal",
+      "jacket": "#c18152",
+      "hair": "#392b32",
+      "skin": "#a8674b",
+      "long": true
+    },
+    "mariana": {
+      "name": "Mariana Torres",
+      "role": "Supervisora de Trabajo Social",
+      "jacket": "#247c68",
+      "hair": "#3b2936",
+      "skin": "#b57957",
+      "long": true
+    },
+    "miguel": {
+      "name": "Miguel",
+      "role": "Vecino y padre de familia",
+      "jacket": "#437c9c",
+      "hair": "#32272e",
+      "skin": "#99654e",
+      "long": false
+    },
+    "carmen": {
+      "name": "Carmen",
+      "role": "Organizadora vecinal",
+      "jacket": "#b66c50",
+      "hair": "#b0a0a1",
+      "skin": "#be8865",
+      "long": true
+    },
+    "elena": {
+      "name": "Elena",
+      "role": "Propietaria",
+      "jacket": "#946995",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "camila": {
+      "name": "Dra. Camila Torres",
+      "role": "Médica supervisora",
+      "jacket": "#d4ece9",
+      "hair": "#432d48",
+      "skin": "#ae725c",
+      "long": true
+    },
+    "valeria": {
+      "name": "Valeria Mendoza",
+      "role": "Nutricionista supervisora",
+      "jacket": "#57946e",
+      "hair": "#392c43",
+      "skin": "#ae7858",
+      "long": true
+    },
+    "daniela": {
+      "name": "Daniela",
+      "role": "Representante comercial",
+      "jacket": "#d08058",
+      "hair": "#503545",
+      "skin": "#b87e60",
+      "long": true
+    },
+    "nicolas": {
+      "name": "Nicolás",
+      "role": "Comunicación publicitaria",
+      "jacket": "#648dab",
+      "hair": "#382c38",
+      "skin": "#c08b65",
+      "long": false
+    },
+    "alejandro": {
+      "name": "Chef Alejandro",
+      "role": "Supervisor",
+      "jacket": "#bd7655",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": false
+    },
+    "amelia": {
+      "name": "Amelia",
+      "role": "Fundadora",
+      "jacket": "#b88569",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "mateo": {
+      "name": "Mateo",
+      "role": "Cocina",
+      "jacket": "#527f85",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": false
+    },
+    "lucia": {
+      "name": "Lucía",
+      "role": "Presentación",
+      "jacket": "#be756f",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "ernesto": {
+      "name": "Don Ernesto",
+      "role": "Productor",
+      "jacket": "#69906e",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": false
+    },
+    "fernando": {
+      "name": "Fernando",
+      "role": "Costos",
+      "jacket": "#587e9d",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": false
+    },
+    "sofia": {
+      "name": "Sofía",
+      "role": "Marketing",
+      "jacket": "#9d789e",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "victoria": {
+      "name": "Victoria",
+      "role": "Grupo Meridian",
+      "jacket": "#655c88",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "alberto": {
+      "name": "Alberto",
+      "role": "Corporación Aurora",
+      "jacket": "#6e8597",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": false
+    },
+    "valentina": {
+      "name": "Valentina Mendoza",
+      "role": "Supervisora",
+      "jacket": "#935eaa",
+      "hair": "#423039",
+      "skin": "#ae7b5c",
+      "long": true
+    },
+    "diego": {
+      "name": "Diego",
+      "role": "Logística",
+      "jacket": "#4e9191",
+      "hair": "#423039",
+      "skin": "#ae7b5c",
+      "long": false
+    },
+    "gabriel": {
+      "name": "Gabriel",
+      "role": "Cliente",
+      "jacket": "#85996e",
+      "hair": "#423039",
+      "skin": "#ae7b5c",
+      "long": false
+    },
+    "luciana": {
+      "name": "Luciana",
+      "role": "Asistente contable",
+      "jacket": "#477f88",
+      "hair": "#3a283c",
+      "skin": "#a8765d",
+      "long": true
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Fernando.",
+      "description": "Habla con Fernando.",
+      "objective": "Habla con Fernando.",
+      "event": "inicio",
+      "items": [
+        "inicio"
+      ]
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Consulta a las seis fuentes.",
+      "description": "Consulta a las seis fuentes.",
+      "objective": "Consulta a las seis fuentes.",
+      "event": "fuentes",
+      "items": [
+        "daniela",
+        "rosa",
+        "gabriel",
+        "diego",
+        "elena",
+        "luciana"
+      ]
+    },
+    {
+      "id": "documentos",
+      "chapter": "2",
+      "title": "Clasifica los documentos en el archivo.",
+      "description": "Clasifica los documentos en el archivo.",
+      "objective": "Clasifica los documentos en el archivo.",
+      "event": "documentos",
+      "items": [
+        "documentos"
+      ]
+    },
+    {
+      "id": "cuentas",
+      "chapter": "2",
+      "title": "Organiza las cuentas en el área de registros.",
+      "description": "Organiza las cuentas en el área de registros.",
+      "objective": "Organiza las cuentas en el área de registros.",
+      "event": "cuentas",
+      "items": [
+        "cuentas"
+      ]
+    },
+    {
+      "id": "partida",
+      "chapter": "2",
+      "title": "Registra cuatro asientos en el área de registros.",
+      "description": "Registra cuatro asientos en el área de registros.",
+      "objective": "Registra cuatro asientos en el área de registros.",
+      "event": "partida",
+      "items": [
+        "partida"
+      ]
+    },
+    {
+      "id": "venta",
+      "chapter": "2",
+      "title": "Registra la venta y su costo.",
+      "description": "Registra la venta y su costo.",
+      "objective": "Registra la venta y su costo.",
+      "event": "venta",
+      "items": [
+        "venta"
+      ]
+    },
+    {
+      "id": "diario",
+      "chapter": "2",
+      "title": "Completa el libro diario.",
+      "description": "Completa el libro diario.",
+      "objective": "Completa el libro diario.",
+      "event": "diario",
+      "items": [
+        "diario"
+      ]
+    },
+    {
+      "id": "mayor",
+      "chapter": "2",
+      "title": "Comprueba los saldos del libro mayor.",
+      "description": "Comprueba los saldos del libro mayor.",
+      "objective": "Comprueba los saldos del libro mayor.",
+      "event": "mayor",
+      "items": [
+        "mayor"
+      ]
+    },
+    {
+      "id": "archivo",
+      "chapter": "3",
+      "title": "Investiga cinco documentos históricos.",
+      "description": "Investiga cinco documentos históricos.",
+      "objective": "Investiga cinco documentos históricos.",
+      "event": "archivo",
+      "items": [
+        "archivo"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Habla con Fernando.",
+      "description": "Habla con Fernando.",
+      "objective": "Habla con Fernando.",
+      "event": "giro",
+      "items": []
+    },
+    {
+      "id": "bancos",
+      "chapter": "4",
+      "title": "Concilia los dos saldos en el área bancaria.",
+      "description": "Concilia los dos saldos en el área bancaria.",
+      "objective": "Concilia los dos saldos en el área bancaria.",
+      "event": "bancos",
+      "items": [
+        "bancos"
+      ]
+    },
+    {
+      "id": "comprobacion",
+      "chapter": "4",
+      "title": "Revisa el balance de comprobación.",
+      "description": "Revisa el balance de comprobación.",
+      "objective": "Revisa el balance de comprobación.",
+      "event": "comprobacion",
+      "items": [
+        "comprobacion"
+      ]
+    },
+    {
+      "id": "estados",
+      "chapter": "4",
+      "title": "Elabora los dos estados financieros.",
+      "description": "Elabora los dos estados financieros.",
+      "objective": "Elabora los dos estados financieros.",
+      "event": "estados",
+      "items": [
+        "estados"
+      ]
+    },
+    {
+      "id": "errores",
+      "chapter": "4",
+      "title": "Clasifica ocho observaciones.",
+      "description": "Clasifica ocho observaciones.",
+      "objective": "Clasifica ocho observaciones.",
+      "event": "errores",
+      "items": [
+        "errores"
+      ]
+    },
+    {
+      "id": "etica",
+      "chapter": "4",
+      "title": "Revisa las decisiones éticas con Fernando.",
+      "description": "Revisa las decisiones éticas con Fernando.",
+      "objective": "Revisa las decisiones éticas con Fernando.",
+      "event": "etica",
+      "items": [
+        "etica"
+      ]
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Habla con Fernando.",
+      "description": "Habla con Fernando.",
+      "objective": "Habla con Fernando.",
+      "event": "decision",
+      "items": []
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "fernando",
+      "text": "El libro de Casa Aurora cuadra, pero algunos datos no coinciden con los comprobantes. ¿Por dónde empezarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Revisar los comprobantes",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "inicio",
+          "items": [
+            "inicio"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Comparar movimientos bancarios",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "inicio",
+          "items": [
+            "inicio"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Examinar los registros del diario",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "inicio",
+          "items": [
+            "inicio"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "daniela",
+      "mission": "fuentes",
+      "speaker": "daniela",
+      "text": "Hay una venta a crédito que figura como efectivo.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Consultar el respaldo",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "fuentes",
+          "items": [
+            "daniela"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registrar la observación",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "fuentes",
+          "items": [
+            "daniela"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "fuentes",
+          "items": [
+            "daniela"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "rosa",
+      "mission": "fuentes",
+      "speaker": "rosa",
+      "text": "Veo un pago repetido.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Consultar el respaldo",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registrar la observación",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "gabriel",
+      "mission": "fuentes",
+      "speaker": "gabriel",
+      "text": "La caja y los documentos no coinciden.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Consultar el respaldo",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "fuentes",
+          "items": [
+            "gabriel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registrar la observación",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "fuentes",
+          "items": [
+            "gabriel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "fuentes",
+          "items": [
+            "gabriel"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "diego",
+      "mission": "fuentes",
+      "speaker": "diego",
+      "text": "El inventario vendido necesita un registro de costo.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Consultar el respaldo",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "fuentes",
+          "items": [
+            "diego"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registrar la observación",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "fuentes",
+          "items": [
+            "diego"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "fuentes",
+          "items": [
+            "diego"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "elena",
+      "mission": "fuentes",
+      "speaker": "elena",
+      "text": "La computadora es un equipo del negocio.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Consultar el respaldo",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "fuentes",
+          "items": [
+            "elena"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registrar la observación",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "fuentes",
+          "items": [
+            "elena"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "fuentes",
+          "items": [
+            "elena"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "luciana",
+      "mission": "fuentes",
+      "speaker": "luciana",
+      "text": "Un asiento puede cuadrar y aun así usar la cuenta equivocada.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Consultar el respaldo",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "fuentes",
+          "items": [
+            "luciana"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registrar la observación",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "fuentes",
+          "items": [
+            "luciana"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué falta",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "fuentes",
+          "items": [
+            "luciana"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "fernando",
+      "text": "El pago duplicado y la venta mal clasificada podían cuadrar igual. Luciana y Mateo encontraron las fichas originales. Revisemos respaldo, cuentas y fechas antes de cerrar.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Comparar cada comprobante",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Mantener visibles las dudas",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Preparar una conciliación",
+          "reply": "Compáralo con los comprobantes antes de concluir.",
+          "event": "giro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "fernando",
+      "text": "Victoria quiere cerrar el periodo. Elena necesita entender los resultados y Luciana recuerda que cuadrar es solo una comprobación. ¿Qué propones?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Aprobar porque debe y haber coinciden",
+          "reply": "Seguimos revisando el respaldo de los asientos.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Entregar registros verificados y comunicar observaciones",
+          "reply": "Entregaremos el informe al contador responsable.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Preparar un informe preliminar y pedir respaldo",
+          "reply": "Anotaremos qué documentos siguen pendientes.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "inicio",
+      "name": "Informe preliminar",
+      "body": "El libro de Casa Aurora cuadra, pero algunos datos no coinciden con los comprobantes. ¿Por dónde empezarías?",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "daniela",
+      "name": "Registro de Daniela",
+      "body": "Hay una venta a crédito que figura como efectivo.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "rosa",
+      "name": "Registro de Rosa",
+      "body": "Veo un pago repetido.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "gabriel",
+      "name": "Registro de Gabriel",
+      "body": "La caja y los documentos no coinciden.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "diego",
+      "name": "Registro de Diego",
+      "body": "El inventario vendido necesita un registro de costo.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "elena",
+      "name": "Registro de Elena",
+      "body": "La computadora es un equipo del negocio.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "luciana",
+      "name": "Registro de Luciana",
+      "body": "Un asiento puede cuadrar y aun así usar la cuenta equivocada.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "documentos",
+      "name": "Clasifica los documentos en el archivo.",
+      "body": "Resultado guardado del ejercicio ficticio.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "cuentas",
+      "name": "Organiza las cuentas en el área de registros.",
+      "body": "Resultado guardado del ejercicio ficticio.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "partida",
+      "name": "Registra cuatro asientos en el área de registros.",
+      "body": "Resultado guardado del ejercicio ficticio.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "venta",
+      "name": "Registra la venta y su costo.",
+      "body": "Resultado guardado del ejercicio ficticio.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "diario",
+      "name": "Completa el libro diario.",
+      "body": "Resultado guardado del ejercicio ficticio.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "mayor",
+      "name": "Comprueba los saldos del libro mayor.",
+      "body": "Resultado guardado del ejercicio ficticio.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "archivo",
+      "name": "Investiga cinco documentos históricos.",
+      "body": "Resultado guardado del ejercicio ficticio.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "bancos",
+      "name": "Concilia los dos saldos en el área bancaria.",
+      "body": "Resultado guardado del ejercicio ficticio.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "comprobacion",
+      "name": "Revisa el balance de comprobación.",
+      "body": "Resultado guardado del ejercicio ficticio.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "estados",
+      "name": "Elabora los dos estados financieros.",
+      "body": "Resultado guardado del ejercicio ficticio.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "errores",
+      "name": "Clasifica ocho observaciones.",
+      "body": "Resultado guardado del ejercicio ficticio.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "etica",
+      "name": "Revisa las decisiones éticas con Fernando.",
+      "body": "Resultado guardado del ejercicio ficticio.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "cobrar",
+      "name": "Auxiliar de cuentas por cobrar",
+      "body": "Resultado de actividad independiente.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "pagar",
+      "name": "Auxiliar de cuentas por pagar",
+      "body": "Resultado de actividad independiente.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "existencias",
+      "name": "Valoración de existencias",
+      "body": "Resultado de actividad independiente.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "escritorio",
+      "name": "Escritorio contable",
+      "body": "Resultado de actividad independiente.",
+      "kind": "Documento ficticio · Balance Aurora",
+      "icon": "document"
+    }
+  ],
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "corporate",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Recepción contable",
+      "waiting": "Mesa de comprobantes",
+      "valeria": "Despacho de Fernando",
+      "archive": "Archivo documental",
+      "negotiation": "Revisión financiera",
+      "library": "Área de registros",
+      "junior": "Estaciones de trabajo",
+      "interview": "Conciliación bancaria"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "fernando",
+        "node": "inicio",
+        "only": "inicio",
+        "label": "Fernando"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "daniela",
+        "node": "daniela",
+        "only": "fuentes",
+        "label": "Daniela"
+      },
+      {
+        "x": 121,
+        "y": 461,
+        "person": "rosa",
+        "node": "rosa",
+        "only": "fuentes",
+        "label": "Rosa"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "gabriel",
+        "node": "gabriel",
+        "only": "fuentes",
+        "label": "Gabriel"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "diego",
+        "node": "diego",
+        "only": "fuentes",
+        "label": "Diego"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "elena",
+        "node": "elena",
+        "only": "fuentes",
+        "label": "Elena"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "luciana",
+        "node": "luciana",
+        "only": "fuentes",
+        "label": "Luciana"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Clasifica los documentos en el archivo.",
+        "only": "documentos",
+        "activity": "balance"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Organiza las cuentas en el área de registros.",
+        "only": "cuentas",
+        "activity": "balance"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Registra cuatro asientos en el área de registros.",
+        "only": "partida",
+        "activity": "balance"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Registra la venta y su costo.",
+        "only": "venta",
+        "activity": "balance"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Completa el libro diario.",
+        "only": "diario",
+        "activity": "balance"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Comprueba los saldos del libro mayor.",
+        "only": "mayor",
+        "activity": "balance"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Investiga cinco documentos históricos.",
+        "only": "archivo",
+        "activity": "balance"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "fernando",
+        "node": "giro",
+        "only": "giro",
+        "label": "Fernando"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Concilia los dos saldos en el área bancaria.",
+        "only": "bancos",
+        "activity": "balance"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Revisa el balance de comprobación.",
+        "only": "comprobacion",
+        "activity": "balance"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Elabora los dos estados financieros.",
+        "only": "estados",
+        "activity": "balance"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Clasifica ocho observaciones.",
+        "only": "errores",
+        "activity": "balance"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Revisa las decisiones éticas con Fernando.",
+        "only": "etica",
+        "activity": "balance"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "fernando",
+        "node": "decision",
+        "only": "decision",
+        "label": "Fernando"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Los números no cuentan toda la historia"
+    },
+    {
+      "id": "2",
+      "title": "Cada documento tiene una historia"
+    },
+    {
+      "id": "3",
+      "title": "El balance que escondía un error"
+    },
+    {
+      "id": "4",
+      "title": "La conciliación bancaria"
+    },
+    {
+      "id": "5",
+      "title": "La última cifra"
+    }
+  ],
+  "endings": [
+    {
+      "id": "verdad",
+      "title": "Los números finalmente cuentan la verdad",
+      "flags": [
+        "responsable",
+        "verificado"
+      ],
+      "body": "Fernando revisa los estados y explica qué registros los respaldan. Elena puede distinguir el resultado del periodo y el efectivo disponible."
+    },
+    {
+      "id": "pendiente",
+      "title": "Una cifra pendiente",
+      "flags": [
+        "responsable"
+      ],
+      "body": "El informe queda preliminar. Conservas tus asientos y puedes volver a revisar las observaciones."
+    },
+    {
+      "id": "mentir",
+      "title": "El balance que volvió a mentir",
+      "body": "Fernando detiene el cierre. El equipo vuelve a cotejar cuentas y documentos aunque los totales coincidan."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "PROYECTO BALANCE AURORA",
+      "EL LIBRO CUADRA · LOS DOCUMENTOS NO COINCIDEN",
+      "EL BALANCE IMPOSIBLE"
+    ],
+    "epilogue": [
+      {
+        "title": "En el almacén de Casa Aurora",
+        "speaker": "diego",
+        "body": "Los registros contables ya se pueden revisar. Queda investigar por qué varias entregas no coinciden con el recorrido documentado."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Contabilidad Técnica",
+      "body": "Contrastaste comprobantes, registraste operaciones y preparaste informes ficticios bajo supervisión.",
+      "questions": [
+        "¿Qué actividad disfrutaste más?",
+        "¿Qué comprobante te permitió detectar un asiento que cuadraba pero tenía una cuenta incorrecta?"
+      ]
+    }
+  }
+}

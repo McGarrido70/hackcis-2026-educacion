@@ -1,0 +1,882 @@
+{
+  "id": "precio-de-sobrevivir",
+  "title": "El precio de sobrevivir",
+  "profession": "Economía",
+  "city": "Ciudad Horizonte",
+  "intro": "Tu primera jornada en el Instituto de Estudios Económicos.",
+  "guest": "clara",
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "economics",
+    "startInside": true,
+    "roomNames": {
+      "library": "Biblioteca económica",
+      "archive": "Centro de estadísticas",
+      "junior": "Análisis de datos",
+      "valeria": "Oficina de Alejandro",
+      "reception": "Entrada del instituto",
+      "waiting": "Departamento de investigación",
+      "interview": "Sala de entrevistas",
+      "negotiation": "Planificación económica"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Alejandro",
+        "person": "alejandro",
+        "nodes": {
+          "inicio": "inicio",
+          "sintesis": "sintesis",
+          "decision": "decision"
+        }
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Rosa",
+        "person": "rosa",
+        "node": "rosa",
+        "only": "ciudadanos"
+      },
+      {
+        "x": 572,
+        "y": 431,
+        "label": "Miguel",
+        "person": "miguel",
+        "node": "miguel",
+        "only": "ciudadanos"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "label": "Sergio",
+        "person": "sergio",
+        "node": "sergio",
+        "only": "ciudadanos"
+      },
+      {
+        "x": 534,
+        "y": 176,
+        "label": "Elisa",
+        "person": "elisa",
+        "node": "elisa",
+        "only": "elisa"
+      },
+      {
+        "x": 534,
+        "y": 176,
+        "label": "Presupuesto familiar con Elisa",
+        "activity": "household",
+        "only": "hogar"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Series del centro de estadísticas",
+        "activity": "gallery",
+        "only": "series"
+      },
+      {
+        "x": 590,
+        "y": 177,
+        "label": "Mapa de la crisis",
+        "activity": "diagram",
+        "only": "relaciones"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "label": "Clara",
+        "person": "clara",
+        "node": "clara",
+        "only": "clara"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Mesa de planificación",
+        "activity": "policy",
+        "only": "politica"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Una ciudad en crisis"
+    },
+    {
+      "id": "2",
+      "title": "Las personas detrás de las cifras"
+    },
+    {
+      "id": "3",
+      "title": "El dinero alcanza menos"
+    },
+    {
+      "id": "4",
+      "title": "El origen de la crisis"
+    }
+  ],
+  "characters": {
+    "martin": {
+      "name": "Martín",
+      "role": "Editor",
+      "jacket": "#305b98",
+      "hair": "#493633",
+      "skin": "#c98c64",
+      "long": false
+    },
+    "alejandro": {
+      "name": "Alejandro",
+      "role": "Economista supervisor",
+      "jacket": "#396578",
+      "hair": "#403329",
+      "skin": "#be865f",
+      "long": false
+    },
+    "elisa": {
+      "name": "Elisa",
+      "role": "Analista económica",
+      "jacket": "#617e62",
+      "hair": "#4f2e39",
+      "skin": "#c28665",
+      "long": true
+    },
+    "rosa": {
+      "name": "Rosa",
+      "role": "Comerciante",
+      "jacket": "#c18152",
+      "hair": "#392b32",
+      "skin": "#a8674b",
+      "long": true
+    },
+    "miguel": {
+      "name": "Miguel",
+      "role": "Padre de familia",
+      "jacket": "#53728d",
+      "hair": "#362e39",
+      "skin": "#d6a078",
+      "long": false
+    },
+    "sergio": {
+      "name": "Sergio",
+      "role": "Asociación de transportistas",
+      "jacket": "#7f664f",
+      "hair": "#424032",
+      "skin": "#b37b55",
+      "long": false
+    },
+    "clara": {
+      "name": "Clara",
+      "role": "Presupuesto municipal",
+      "jacket": "#8d6794",
+      "hair": "#473042",
+      "skin": "#bb7b5b",
+      "long": true
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Recibe el informe preliminar",
+      "description": "Habla con Alejandro en su oficina.",
+      "objective": "Habla con Alejandro en su oficina.",
+      "npc": "alejandro",
+      "items": [
+        "preliminar"
+      ],
+      "event": "inicio"
+    },
+    {
+      "id": "ciudadanos",
+      "chapter": "2",
+      "title": "Escucha tres perspectivas",
+      "description": "Habla con Rosa, Miguel y Sergio en cualquier orden.",
+      "objective": "Habla con Rosa, Miguel y Sergio en cualquier orden.",
+      "items": [
+        "costos",
+        "familia",
+        "rutas"
+      ],
+      "event": "ciudadanos",
+      "completion": "Reuniste las perspectivas de hogares, comercios y transportistas."
+    },
+    {
+      "id": "elisa",
+      "chapter": "3",
+      "title": "Compara dos meses",
+      "description": "Habla con Elisa en Análisis de datos.",
+      "objective": "Habla con Elisa en Análisis de datos.",
+      "npc": "elisa",
+      "event": "elisa"
+    },
+    {
+      "id": "hogar",
+      "chapter": "3",
+      "title": "Calcula los gastos y el saldo",
+      "description": "Abre el presupuesto junto al escritorio de Elisa.",
+      "objective": "Abre el presupuesto junto al escritorio de Elisa.",
+      "event": "hogar",
+      "completion": "Con el mismo ingreso, el hogar pasó de ahorrar S/ 150 a tener un déficit de S/ 50."
+    },
+    {
+      "id": "series",
+      "chapter": "4",
+      "title": "Revisa las estadísticas",
+      "description": "Abre los tres gráficos en el centro de estadísticas.",
+      "objective": "Abre los tres gráficos en el centro de estadísticas.",
+      "items": [
+        "series"
+      ],
+      "event": "series"
+    },
+    {
+      "id": "relaciones",
+      "chapter": "4",
+      "title": "Relaciona los indicadores",
+      "description": "Inspecciona el mapa de la crisis en Análisis de datos.",
+      "objective": "Inspecciona el mapa de la crisis en Análisis de datos.",
+      "event": "relaciones"
+    },
+    {
+      "id": "sintesis",
+      "chapter": "4",
+      "title": "Contrasta la hipótesis",
+      "description": "Reúnete con Alejandro en su oficina.",
+      "objective": "Reúnete con Alejandro en su oficina.",
+      "npc": "alejandro",
+      "event": "sintesis"
+    },
+    {
+      "id": "clara",
+      "chapter": "4",
+      "title": "Conoce el límite municipal",
+      "description": "Habla con Clara en Planificación económica.",
+      "objective": "Habla con Clara en Planificación económica.",
+      "npc": "clara",
+      "items": [
+        "municipal"
+      ],
+      "event": "clara"
+    },
+    {
+      "id": "politica",
+      "chapter": "4",
+      "title": "Diseña una política",
+      "description": "Abre la mesa de planificación y distribuye el presupuesto.",
+      "objective": "Abre la mesa de planificación y distribuye el presupuesto.",
+      "event": "politica"
+    },
+    {
+      "id": "decision",
+      "chapter": "4",
+      "title": "Justifica la estrategia",
+      "description": "Presenta tu propuesta a Alejandro.",
+      "objective": "Presenta tu propuesta a Alejandro.",
+      "npc": "alejandro",
+      "event": "decision"
+    }
+  ],
+  "items": [
+    {
+      "id": "preliminar",
+      "name": "Informe económico preliminar",
+      "body": "Inflación anual: 9,2 %. Desempleo: 8,5 %. Combustible: +25 %. Alimentos: +18 %. Crecimiento anual: 0,8 %. Datos ficticios de Ciudad Horizonte.",
+      "kind": "Documento ficticio · Instituto de Estudios Económicos",
+      "icon": "document"
+    },
+    {
+      "id": "costos",
+      "name": "Registro de costos comerciales",
+      "body": "Rosa registra mayores precios de proveedores y distribución. Sus clientes compran porciones menores.",
+      "kind": "Documento ficticio · Instituto de Estudios Económicos",
+      "icon": "document"
+    },
+    {
+      "id": "familia",
+      "name": "Presupuesto familiar",
+      "body": "Ingreso de ambos meses: S/ 2 000. Alimentación: S/ 600 y S/ 720. Vivienda: S/ 650 en ambos. Transporte: S/ 250 y S/ 310. Servicios: S/ 200 y S/ 220. Otros: S/ 150 en ambos.",
+      "kind": "Documento ficticio · Instituto de Estudios Económicos",
+      "icon": "document"
+    },
+    {
+      "id": "rutas",
+      "name": "Informe de transporte y abastecimiento",
+      "body": "Combustible más caro, desvíos por cierre parcial y retrasos en las entregas. Los efectos varían por trayecto.",
+      "kind": "Documento ficticio · Instituto de Estudios Económicos",
+      "icon": "document"
+    },
+    {
+      "id": "series",
+      "name": "Series del centro de estadísticas",
+      "body": "Tres índices ficticios con base 100. Combustible: 100 → 125. Abastecimiento de alimentos: 100 → 86. Compras no esenciales: 100 → 91.",
+      "kind": "Documento ficticio · Instituto de Estudios Económicos",
+      "icon": "document"
+    },
+    {
+      "id": "municipal",
+      "name": "Informe presupuestario municipal",
+      "body": "S/ 10 000 000 extraordinarios. Los programas pueden financiarse parcialmente. Los efectos dependen de la ejecución y deben evaluarse.",
+      "kind": "Documento ficticio · Instituto de Estudios Económicos",
+      "icon": "document"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "alejandro",
+      "text": "La municipalidad solicita un informe urgente. Varios productos esenciales subieron de precio. Los indicadores muestran el cambio, pero necesitamos investigar las causas. ¿Por dónde empezarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Investigar los costos de producción y transporte.",
+          "reply": "Contrasta cómo cambió el costo de llevar alimentos a la ciudad.",
+          "event": "inicio",
+          "items": [
+            "preliminar"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Analizar los ingresos y el consumo familiar.",
+          "reply": "Pregunta qué compras tuvieron que cambiar las familias.",
+          "event": "inicio",
+          "items": [
+            "preliminar"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Revisar estadísticas de precios y actividad.",
+          "reply": "Distingue qué periodo y qué bienes mide cada indicador.",
+          "event": "inicio",
+          "items": [
+            "preliminar"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "rosa",
+      "mission": "ciudadanos",
+      "speaker": "rosa",
+      "text": "Los proveedores cobran más y transportar la mercadería también cuesta más. Si subo demasiado el precio pierdo clientes. Si lo mantengo, apenas cubro mis gastos.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "duda",
+      "choices": [
+        {
+          "label": "¿Qué costos variaron?",
+          "reply": "Sobre todo entregas y mercadería. Aquí está mi registro.",
+          "event": "ciudadanos",
+          "items": [
+            "costos"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Cómo reaccionaron tus clientes?",
+          "reply": "Compran porciones más pequeñas y comparan precios.",
+          "event": "ciudadanos",
+          "items": [
+            "costos"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué haría más previsible tu trabajo?",
+          "reply": "Entregas regulares y poder comparar alternativas entre proveedores.",
+          "event": "ciudadanos",
+          "items": [
+            "costos"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "miguel",
+      "mission": "ciudadanos",
+      "speaker": "miguel",
+      "text": "Mi sueldo sigue igual, pero compro menos. Antes ahorrábamos un poco. Ahora volvemos a revisar cada gasto.",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "preocupado",
+      "choices": [
+        {
+          "label": "¿Podemos comparar dos meses?",
+          "reply": "Sí, aquí está una copia de nuestro presupuesto.",
+          "event": "ciudadanos",
+          "items": [
+            "familia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué gasto se nota más?",
+          "reply": "Alimentación y transporte. La vivienda no cambió.",
+          "event": "ciudadanos",
+          "items": [
+            "familia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué dejaron de comprar?",
+          "reply": "Pospusimos ropa y salidas para cubrir lo necesario.",
+          "event": "ciudadanos",
+          "items": [
+            "familia"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "sergio",
+      "mission": "ciudadanos",
+      "speaker": "sergio",
+      "text": "Subió el combustible y una carretera lleva semanas parcialmente cerrada. Los desvíos encarecen los trayectos y retrasan entregas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Cuándo empezó el retraso?",
+          "reply": "Con el cierre parcial. Está registrado en el informe.",
+          "event": "ciudadanos",
+          "items": [
+            "rutas"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Todos los trayectos se encarecieron igual?",
+          "reply": "No. El efecto depende de cuánto se alarga cada recorrido.",
+          "event": "ciudadanos",
+          "items": [
+            "rutas"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué ayudaría a restablecer entregas?",
+          "reply": "Un plan para recuperar la ruta y coordinar los horarios.",
+          "event": "ciudadanos",
+          "items": [
+            "rutas"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "elisa",
+      "mission": "elisa",
+      "speaker": "elisa",
+      "text": "Los indicadores parecen abstractos. Compara los dos meses del presupuesto familiar. El ingreso siguió igual. La diferencia está en los gastos.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Sumaré los gastos del mes actual.",
+          "reply": "Después réstalos del ingreso para conocer el saldo.",
+          "event": "elisa",
+          "conclude": false
+        },
+        {
+          "label": "Compararé los gastos uno por uno.",
+          "reply": "Empieza por los rubros que cambiaron.",
+          "event": "elisa",
+          "conclude": false
+        },
+        {
+          "label": "¿Puedo usar la calculadora?",
+          "reply": "Sí. Puedes comprobar las sumas sin límite de intentos.",
+          "event": "elisa",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "sintesis",
+      "mission": "sintesis",
+      "speaker": "alejandro",
+      "text": "Los desvíos y el combustible elevaron costos, llegaron menos productos y los comercios ajustaron precios. Con el mismo ingreso, los hogares redujeron otras compras. Es una hipótesis para esta ciudad, y conviene seguirla contrastando.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Cómo afecta esto al empleo?",
+          "reply": "Si cae la demanda, algunos comercios pueden reducir turnos. Tendríamos que verificarlo.",
+          "event": "sintesis",
+          "conclude": false
+        },
+        {
+          "label": "¿Cuál es el siguiente paso?",
+          "reply": "Clara espera en Planificación con el presupuesto disponible.",
+          "event": "sintesis",
+          "conclude": false
+        },
+        {
+          "label": "¿Se explica toda el alza?",
+          "reply": "Los datos apoyan un mecanismo. Aún pueden intervenir otros factores.",
+          "event": "sintesis",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "clara",
+      "mission": "clara",
+      "speaker": "clara",
+      "text": "Hay quienes piden precios máximos, otros subsidios o mejores rutas. Tenemos S/ 10 millones extraordinarios. Cada programa tiene un tope y tomaría tiempo distinto en dar resultados.",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué sectores podemos atender?",
+          "reply": "Hogares, rutas, transportistas y pequeños negocios.",
+          "event": "clara",
+          "items": [
+            "municipal"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Podemos financiar varios programas?",
+          "reply": "Sí. Decide cuánto asignar a cada uno sin exceder los topes.",
+          "event": "clara",
+          "items": [
+            "municipal"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué efecto podemos garantizar?",
+          "reply": "Ninguno. Define qué se quiere evaluar y qué dificultades pueden surgir.",
+          "event": "clara",
+          "items": [
+            "municipal"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "alejandro",
+      "text": "La propuesta debe explicar quién recibe apoyo, qué queda fuera y cómo podríamos evaluar los resultados. ¿Qué prioridad defenderías?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Aliviar primero el gasto de los hogares y explicar los límites.",
+          "reply": "La prioridad es el alivio inmediato. Revisemos cómo identificar a los hogares y cuándo termina el programa.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Recuperar el abastecimiento y reducir los costos logísticos.",
+          "reply": "La prioridad es mejorar las entregas. Expliquemos los plazos y cómo se verificarán los costos.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Combinar apoyo temporal con inversión para recuperar las rutas.",
+          "reply": "Expliquemos qué se atiende de inmediato y qué debe evaluarse a más largo plazo.",
+          "event": "decision",
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "economics": {
+    "household": {
+      "mission": "hogar",
+      "income": 2000,
+      "rows": [
+        {
+          "name": "Alimentación",
+          "before": 600,
+          "after": 720
+        },
+        {
+          "name": "Vivienda",
+          "before": 650,
+          "after": 650
+        },
+        {
+          "name": "Transporte",
+          "before": 250,
+          "after": 310
+        },
+        {
+          "name": "Servicios",
+          "before": 200,
+          "after": 220
+        },
+        {
+          "name": "Otros gastos",
+          "before": 150,
+          "after": 150
+        }
+      ]
+    },
+    "policy": {
+      "mission": "politica",
+      "limit": 10000000,
+      "step": 100000,
+      "programs": [
+        {
+          "id": "alimentos",
+          "name": "Apoyo alimentario focalizado",
+          "sector": "Hogares vulnerables",
+          "max": 4000000,
+          "benefit": "Alivia temporalmente el gasto de hogares con menos recursos.",
+          "limit": "Requiere identificar beneficiarios y no mejora directamente el abastecimiento."
+        },
+        {
+          "id": "rutas",
+          "name": "Recuperación de rutas comerciales",
+          "sector": "Mercados y productores",
+          "max": 5000000,
+          "benefit": "Puede reducir costos logísticos y mejorar la disponibilidad de alimentos.",
+          "limit": "Los efectos requieren tiempo y dependen de la ejecución de las obras."
+        },
+        {
+          "id": "transporte",
+          "name": "Apoyo temporal al transporte",
+          "sector": "Transportistas y distribuidores",
+          "max": 4000000,
+          "benefit": "Puede aliviar costos de distribución mientras se recuperan las rutas.",
+          "limit": "El beneficio podría no llegar al consumidor. Mantenerlo indefinidamente crea dependencia."
+        },
+        {
+          "id": "negocios",
+          "name": "Apoyo a pequeños negocios",
+          "sector": "Comercios y trabajadores",
+          "max": 3000000,
+          "benefit": "Puede ayudar a mantener negocios y empleos durante la crisis.",
+          "limit": "Exige criterios de selección y no beneficia de forma directa a todos los hogares."
+        }
+      ],
+      "strategies": [
+        {
+          "programs": [
+            "alimentos"
+          ],
+          "required": [
+            "alimentos"
+          ]
+        },
+        {
+          "programs": [
+            "rutas",
+            "transporte"
+          ],
+          "required": [
+            "rutas",
+            "transporte"
+          ]
+        },
+        {
+          "programs": [
+            "alimentos",
+            "rutas",
+            "transporte",
+            "negocios"
+          ],
+          "required": [
+            "alimentos",
+            "rutas"
+          ],
+          "balanced": true
+        }
+      ]
+    }
+  },
+  "gallery": {
+    "mission": "series",
+    "title": "Indicadores del centro de estadísticas",
+    "award": "series",
+    "style": "series",
+    "photos": [
+      {
+        "id": "combustible",
+        "title": "Evolución del combustible",
+        "body": "Índice con base 100. Pasó de 100 a 125 durante el periodo: un aumento del 25 %.",
+        "values": [
+          100,
+          125
+        ]
+      },
+      {
+        "id": "abastecimiento",
+        "title": "Abastecimiento de alimentos",
+        "body": "Índice del volumen que llega a los mercados. Los registros muestran menos entregas en el periodo actual.",
+        "values": [
+          100,
+          86
+        ]
+      },
+      {
+        "id": "consumo",
+        "title": "Consumo de los hogares",
+        "body": "Índice de compras no esenciales. La encuesta ficticia registra una caída frente al periodo anterior.",
+        "values": [
+          100,
+          91
+        ]
+      }
+    ]
+  },
+  "diagram": {
+    "mission": "relaciones",
+    "title": "Mapa de la crisis",
+    "prompt": "Lee las seis fichas. Marca los dos datos que respaldan directamente la hipótesis de una presión logística sobre la oferta.",
+    "completeFlag": "causas",
+    "actionLabel": "Vincular con la presión logística",
+    "components": [
+      {
+        "id": "fuel",
+        "title": "Aumento del combustible",
+        "body": "El índice subió de 100 a 125 en el periodo ficticio."
+      },
+      {
+        "id": "cost",
+        "title": "Mayores costos de transporte",
+        "body": "Sergio compara trayectos y explica que el combustible y los desvíos subieron los costos de distribución."
+      },
+      {
+        "id": "supply",
+        "title": "Menor abastecimiento",
+        "body": "El centro registró menos volumen en los mercados durante el cierre parcial."
+      },
+      {
+        "id": "prices",
+        "title": "Presión sobre los precios",
+        "body": "Con menos entregas y costos mayores, Rosa enfrenta presión para subir precios. También importa lo que puedan pagar sus clientes."
+      },
+      {
+        "id": "power",
+        "title": "Menor poder adquisitivo",
+        "body": "Con el mismo ingreso, el hogar de Miguel puede comprar menos."
+      },
+      {
+        "id": "demand",
+        "title": "Caída del consumo",
+        "body": "Parte de los hogares redujo las compras no esenciales."
+      }
+    ],
+    "connections": [
+      {
+        "from": "fuel",
+        "to": "cost"
+      },
+      {
+        "from": "cost",
+        "to": "prices"
+      },
+      {
+        "from": "supply",
+        "to": "prices"
+      },
+      {
+        "from": "prices",
+        "to": "power"
+      },
+      {
+        "from": "power",
+        "to": "demand"
+      }
+    ],
+    "related": [
+      "cost",
+      "supply"
+    ]
+  },
+  "endings": [
+    {
+      "id": "recuperacion",
+      "title": "Una ciudad que comienza a recuperarse",
+      "flags": [
+        "causas",
+        "propuesta-equilibrada"
+      ],
+      "body": "La municipalidad aprueba una evaluación técnica. El equipo estudiará criterios para el apoyo temporal y plazos para recuperar las rutas. Alejandro pide medir resultados antes de ampliar los programas."
+    },
+    {
+      "id": "prioridad",
+      "title": "Una prioridad difícil",
+      "flags": [
+        "causas",
+        "propuesta-coherente"
+      ],
+      "body": "La municipalidad reconoce el alcance de la prioridad elegida y pide evaluar qué sectores quedaron fuera. Alejandro explica que dedicar recursos a un programa reduce lo disponible para otros."
+    },
+    {
+      "id": "respaldo",
+      "title": "Una propuesta sin suficiente respaldo",
+      "body": "Alejandro devuelve el borrador. Antes de enviarlo, el equipo debe respaldar la hipótesis con datos y comprobar que el gasto propuesto corresponde a la prioridad que se quiere defender."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "LOS PRECIOS CONTINÚAN SUBIENDO",
+      "COMERCIANTES REPORTAN CAÍDA DE VENTAS",
+      "FAMILIAS EXIGEN SOLUCIONES",
+      "CIUDAD HORIZONTE",
+      "9:45 A. M.",
+      "INSTITUTO DE ESTUDIOS ECONÓMICOS",
+      "Hace tres meses, la ciudad parecía prosperar.",
+      "Ahora, comprar los mismos productos cuesta mucho más.",
+      "Todos exigen una solución. Pero nadie se pone de acuerdo sobre las causas.",
+      "EL PRECIO DE SOBREVIVIR"
+    ],
+    "epilogue": [
+      {
+        "title": "El Horizonte · Informe empresarial",
+        "speaker": "elisa",
+        "file": true,
+        "body": "Elisa: «Grupo Meridian anuncia ganancias y todavía hay trabajadores que esperan su salario».\n\nAlejandro: «Tendremos que revisar cómo se distribuyen los beneficios».\n\nEn la pantalla aparece una nota de Martín, editor de El Horizonte: «Meridian anuncia ganancias mientras siguen pendientes los salarios»."
+      },
+      {
+        "title": "Detrás de cada cifra existe una historia."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Economía",
+      "body": "Practicaste interpretación de indicadores, análisis de inflación y de oferta y demanda, razonamiento matemático, evaluación de políticas públicas, distribución de recursos y pensamiento crítico sobre problemas sociales.",
+      "questions": [
+        "¿Qué disfrutaste más: entrevistar, calcular o distribuir recursos?",
+        "¿Qué dato cambió tu manera de entender el problema?",
+        "¿Qué comprobarías antes de ampliar un programa?"
+      ]
+    }
+  }
+}

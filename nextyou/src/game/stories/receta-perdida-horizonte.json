@@ -1,0 +1,1020 @@
+{
+  "id": "receta-perdida-horizonte",
+  "title": "La receta perdida de Horizonte",
+  "profession": "Gastronomía",
+  "city": "Ciudad Horizonte",
+  "intro": "Primera jornada en Restaurante Casa Aurora.",
+  "guest": "alejandro",
+  "gastronomy": true,
+  "characters": {
+    "rosa": {
+      "name": "Rosa",
+      "role": "Comerciante y representante vecinal",
+      "jacket": "#c18152",
+      "hair": "#392b32",
+      "skin": "#a8674b",
+      "long": true
+    },
+    "mariana": {
+      "name": "Mariana Torres",
+      "role": "Supervisora de Trabajo Social",
+      "jacket": "#247c68",
+      "hair": "#3b2936",
+      "skin": "#b57957",
+      "long": true
+    },
+    "miguel": {
+      "name": "Miguel",
+      "role": "Vecino y padre de familia",
+      "jacket": "#437c9c",
+      "hair": "#32272e",
+      "skin": "#99654e",
+      "long": false
+    },
+    "carmen": {
+      "name": "Carmen",
+      "role": "Organizadora vecinal",
+      "jacket": "#b66c50",
+      "hair": "#b0a0a1",
+      "skin": "#be8865",
+      "long": true
+    },
+    "elena": {
+      "name": "Elena",
+      "role": "Propietaria",
+      "jacket": "#946995",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "camila": {
+      "name": "Dra. Camila Torres",
+      "role": "Médica supervisora",
+      "jacket": "#d4ece9",
+      "hair": "#432d48",
+      "skin": "#ae725c",
+      "long": true
+    },
+    "valeria": {
+      "name": "Valeria Mendoza",
+      "role": "Nutricionista supervisora",
+      "jacket": "#57946e",
+      "hair": "#392c43",
+      "skin": "#ae7858",
+      "long": true
+    },
+    "daniela": {
+      "name": "Daniela",
+      "role": "Representante comercial",
+      "jacket": "#d08058",
+      "hair": "#503545",
+      "skin": "#b87e60",
+      "long": true
+    },
+    "nicolas": {
+      "name": "Nicolás",
+      "role": "Comunicación publicitaria",
+      "jacket": "#648dab",
+      "hair": "#382c38",
+      "skin": "#c08b65",
+      "long": false
+    },
+    "alejandro": {
+      "name": "Chef Alejandro",
+      "role": "Supervisor",
+      "jacket": "#bd7655",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": false
+    },
+    "amelia": {
+      "name": "Amelia",
+      "role": "Fundadora",
+      "jacket": "#b88569",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "mateo": {
+      "name": "Mateo",
+      "role": "Cocina",
+      "jacket": "#527f85",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": false
+    },
+    "lucia": {
+      "name": "Lucía",
+      "role": "Presentación",
+      "jacket": "#be756f",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "ernesto": {
+      "name": "Don Ernesto",
+      "role": "Productor",
+      "jacket": "#69906e",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": false
+    },
+    "fernando": {
+      "name": "Fernando",
+      "role": "Costos",
+      "jacket": "#587e9d",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": false
+    },
+    "sofia": {
+      "name": "Sofía",
+      "role": "Marketing",
+      "jacket": "#9d789e",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "victoria": {
+      "name": "Victoria",
+      "role": "Grupo Meridian",
+      "jacket": "#655c88",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "alberto": {
+      "name": "Alberto",
+      "role": "Corporación Aurora",
+      "jacket": "#6e8597",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": false
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Alejandro en el despacho del chef.",
+      "description": "Habla con Alejandro en el despacho del chef.",
+      "objective": "Habla con Alejandro en el despacho del chef.",
+      "event": "inicio",
+      "npc": "alejandro",
+      "items": [
+        "informe"
+      ]
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Escucha a Elena, Mateo, Rosa, Don Ernesto, Valeria y Lucía.",
+      "description": "Escucha a Elena, Mateo, Rosa, Don Ernesto, Valeria y Lucía.",
+      "objective": "Escucha a Elena, Mateo, Rosa, Don Ernesto, Valeria y Lucía.",
+      "event": "fuentes",
+      "items": [
+        "elena",
+        "mateo",
+        "rosa",
+        "ernesto",
+        "valeria",
+        "lucia"
+      ]
+    },
+    {
+      "id": "mercado",
+      "chapter": "2",
+      "title": "Visita los cinco puestos del mercado.",
+      "description": "Visita los cinco puestos del mercado.",
+      "objective": "Visita los cinco puestos del mercado.",
+      "event": "mercado",
+      "items": [
+        "mercado"
+      ]
+    },
+    {
+      "id": "cocina",
+      "chapter": "2",
+      "title": "Prueba una combinación en la cocina virtual.",
+      "description": "Prueba una combinación en la cocina virtual.",
+      "objective": "Prueba una combinación en la cocina virtual.",
+      "event": "cocina",
+      "items": [
+        "cocina"
+      ]
+    },
+    {
+      "id": "archivo",
+      "chapter": "3",
+      "title": "Reúne las cinco páginas en el almacén de recetas.",
+      "description": "Reúne las cinco páginas en el almacén de recetas.",
+      "objective": "Reúne las cinco páginas en el almacén de recetas.",
+      "event": "archivo",
+      "items": [
+        "archivo"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Conversa con Elena sobre la carta.",
+      "description": "Conversa con Elena sobre la carta.",
+      "objective": "Conversa con Elena sobre la carta.",
+      "event": "giro",
+      "npc": "elena"
+    },
+    {
+      "id": "creacion",
+      "chapter": "4",
+      "title": "Diseña el plato insignia en la cocina.",
+      "description": "Diseña el plato insignia en la cocina.",
+      "objective": "Diseña el plato insignia en la cocina.",
+      "event": "creacion",
+      "items": [
+        "creacion"
+      ]
+    },
+    {
+      "id": "emplatado",
+      "chapter": "4",
+      "title": "Organiza la presentación en el estudio.",
+      "description": "Organiza la presentación en el estudio.",
+      "objective": "Organiza la presentación en el estudio.",
+      "event": "emplatado",
+      "items": [
+        "emplatado"
+      ]
+    },
+    {
+      "id": "costos",
+      "chapter": "4",
+      "title": "Revisa los costos con Fernando en el despacho.",
+      "description": "Revisa los costos con Fernando en el despacho.",
+      "objective": "Revisa los costos con Fernando en el despacho.",
+      "event": "costos",
+      "items": [
+        "costos"
+      ]
+    },
+    {
+      "id": "menu",
+      "chapter": "4",
+      "title": "Diseña el menú en el comedor.",
+      "description": "Diseña el menú en el comedor.",
+      "objective": "Diseña el menú en el comedor.",
+      "event": "menu",
+      "items": [
+        "menu"
+      ]
+    },
+    {
+      "id": "higiene",
+      "chapter": "4",
+      "title": "Revisa tres situaciones con el equipo de cocina.",
+      "description": "Revisa tres situaciones con el equipo de cocina.",
+      "objective": "Revisa tres situaciones con el equipo de cocina.",
+      "event": "higiene",
+      "items": [
+        "higiene"
+      ]
+    },
+    {
+      "id": "festival",
+      "chapter": "5",
+      "title": "Presenta tu plato en el festival del comedor.",
+      "description": "Presenta tu plato en el festival del comedor.",
+      "objective": "Presenta tu plato en el festival del comedor.",
+      "event": "festival",
+      "items": [
+        "festival"
+      ]
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta tu recomendación a Elena en la feria.",
+      "description": "Presenta tu recomendación a Elena en la feria.",
+      "objective": "Presenta tu recomendación a Elena en la feria.",
+      "event": "decision",
+      "npc": "elena"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "alejandro",
+      "text": "Elena busca el cuaderno rojo de Amelia. Antes venían unas ochenta personas al día, ahora veinticinco. Tenemos el festival cerca y tres recetas sueltas. ¿Por dónde empezarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Investigar las recetas",
+          "reply": "El archivo tiene referencias de varias temporadas.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Escuchar a los clientes",
+          "reply": "Algunos recuerdan más que el nombre de un plato.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Explorar los ingredientes del mercado",
+          "reply": "Rosa conoce a quienes cultivaban para Amelia.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "elena",
+      "mission": "fuentes",
+      "speaker": "elena",
+      "text": "Mi abuela guardaba un cuaderno rojo. Recuerdo que siempre preguntaba qué había llegado al mercado.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la pista",
+          "reply": "Compárala con el cuaderno.",
+          "event": "fuentes",
+          "items": [
+            "elena"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué cambió",
+          "reply": "La temporada influía en las elecciones.",
+          "event": "fuentes",
+          "items": [
+            "elena"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Conservar este recuerdo",
+          "reply": "Podemos contarlo en el festival.",
+          "event": "fuentes",
+          "items": [
+            "elena"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "mateo",
+      "mission": "fuentes",
+      "speaker": "mateo",
+      "text": "Encontré tres versiones de una preparación, con ingredientes distintos.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la pista",
+          "reply": "Compárala con el cuaderno.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué cambió",
+          "reply": "La temporada influía en las elecciones.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Conservar este recuerdo",
+          "reply": "Podemos contarlo en el festival.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "rosa",
+      "mission": "fuentes",
+      "speaker": "rosa",
+      "text": "Amelia volvía cada semana. Cuando la cosecha cambiaba, probaba otra combinación.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la pista",
+          "reply": "Compárala con el cuaderno.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué cambió",
+          "reply": "La temporada influía en las elecciones.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Conservar este recuerdo",
+          "reply": "Podemos contarlo en el festival.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "ernesto",
+      "mission": "fuentes",
+      "speaker": "ernesto",
+      "text": "Ella anotaba nuestras historias junto a las recetas. Nunca pedía exactamente lo mismo.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la pista",
+          "reply": "Compárala con el cuaderno.",
+          "event": "fuentes",
+          "items": [
+            "ernesto"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué cambió",
+          "reply": "La temporada influía en las elecciones.",
+          "event": "fuentes",
+          "items": [
+            "ernesto"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Conservar este recuerdo",
+          "reply": "Podemos contarlo en el festival.",
+          "event": "fuentes",
+          "items": [
+            "ernesto"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "valeria",
+      "mission": "fuentes",
+      "speaker": "valeria",
+      "text": "Un menú puede contar una historia y ayudar a consultar ingredientes y alérgenos con el equipo.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la pista",
+          "reply": "Compárala con el cuaderno.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué cambió",
+          "reply": "La temporada influía en las elecciones.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Conservar este recuerdo",
+          "reply": "Podemos contarlo en el festival.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "lucia",
+      "mission": "fuentes",
+      "speaker": "lucia",
+      "text": "La vajilla contaba algo del lugar. Podemos conservar esa idea con un plato nuevo.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la pista",
+          "reply": "Compárala con el cuaderno.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué cambió",
+          "reply": "La temporada influía en las elecciones.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Conservar este recuerdo",
+          "reply": "Podemos contarlo en el festival.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "elena",
+      "text": "Buscaba una receta secreta. Ernesto me mostró que el plato cambiaba con la cosecha y con quienes se sentaban a comer. La última página nos pide seguir creando con esas personas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Dar espacio a los productores",
+          "reply": "Rosa puede contar quién cultivó cada ingrediente.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Crear un plato que recuerde a Amelia",
+          "reply": "Lucía te espera en la estación de presentación.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Contar la historia de la mesa",
+          "reply": "El festival puede reunir recuerdos y sabores.",
+          "event": "giro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "elena",
+      "text": "Victoria quiere saber si Casa Aurora está lista para cambiar. Fernando revisó los costos y Sofía escuchó a los visitantes. ¿Cómo seguimos?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Cambiar todo por un menú genérico",
+          "reply": "Elena deja pendiente cómo conservar la historia del restaurante.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Recuperar tradiciones y crear con productores",
+          "reply": "Rosa y Ernesto invitarán a quienes cultivan los ingredientes.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Modernizar por etapas y revisar costos",
+          "reply": "Fernando documentará qué cambios podemos sostener sin perder la identidad.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "informe",
+      "name": "Informe de Casa Aurora",
+      "body": "50 años. 12 platos. Antes: 80 clientes diarios. Ahora: 25. Tres recetas recuperadas; el cuaderno original falta. Festival el próximo fin de semana.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "elena",
+      "name": "Fotografía de Amelia",
+      "body": "Mi abuela guardaba un cuaderno rojo. Recuerdo que siempre preguntaba qué había llegado al mercado.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "mateo",
+      "name": "Nota de cocina",
+      "body": "Encontré tres versiones de una preparación, con ingredientes distintos.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "rosa",
+      "name": "Canasta de temporada",
+      "body": "Amelia volvía cada semana. Cuando la cosecha cambiaba, probaba otra combinación.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "ernesto",
+      "name": "Recuerdo del productor",
+      "body": "Ella anotaba nuestras historias junto a las recetas. Nunca pedía exactamente lo mismo.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "valeria",
+      "name": "Ficha de información al cliente",
+      "body": "Un menú puede contar una historia y ayudar a consultar ingredientes y alérgenos con el equipo.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "lucia",
+      "name": "Boceto de presentación",
+      "body": "La vajilla contaba algo del lugar. Podemos conservar esa idea con un plato nuevo.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "mercado",
+      "name": "Registro del mercado",
+      "body": "Ingredientes, sabores, usos y disponibilidad.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "cocina",
+      "name": "Ensayo de cocina",
+      "body": "Ingredientes y transformaciones representados dentro del juego.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "archivo",
+      "name": "Cuaderno rojo reconstruido",
+      "body": "Menú de 1976, fotografías, recuerdos, recetas de temporada y carta de Amelia.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "creacion",
+      "name": "Plato insignia",
+      "body": "Nombre, inspiración, ingredientes y sabores guardados.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "emplatado",
+      "name": "Emplatado personalizado",
+      "body": "Posiciones, tamaño, rotación y vajilla.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "costos",
+      "name": "Ficha de costos",
+      "body": "Ingredientes, otros costos, precio y margen estimado.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "menu",
+      "name": "Menú Casa Aurora",
+      "body": "Cinco secciones e información de ingredientes.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "higiene",
+      "name": "Responsabilidad alimentaria",
+      "body": "Consulta, comunicación y comprobaciones antes del servicio.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "festival",
+      "name": "Exposición Sabores de Horizonte",
+      "body": "Presentación del plato y el menú del jugador.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "sabores",
+      "name": "Laboratorio de sabores",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "tradiciones",
+      "name": "Galería peruana",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "pedidos",
+      "name": "Registro de pedidos",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "despensa",
+      "name": "Inventario de compras",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "restaurante",
+      "name": "Diseño del restaurante",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    },
+    {
+      "id": "clientes",
+      "name": "Comentarios de clientes",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Recuerdo ficticio · Casa Aurora",
+      "icon": "document"
+    }
+  ],
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "school",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Entrada de Casa Aurora",
+      "waiting": "Comedor · Sabores de Horizonte",
+      "valeria": "Despacho del chef",
+      "archive": "Almacén de recetas históricas",
+      "negotiation": "Cocina principal",
+      "library": "Mercado peruano",
+      "junior": "Despensa",
+      "interview": "Estación de presentación"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "alejandro",
+        "node": "inicio",
+        "only": "inicio",
+        "label": "Chef Alejandro"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "elena",
+        "node": "elena",
+        "only": "fuentes",
+        "label": "Elena"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "mateo",
+        "node": "mateo",
+        "only": "fuentes",
+        "label": "Mateo"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "rosa",
+        "node": "rosa",
+        "only": "fuentes",
+        "label": "Rosa"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "ernesto",
+        "node": "ernesto",
+        "only": "fuentes",
+        "label": "Don Ernesto"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "valeria",
+        "node": "valeria",
+        "only": "fuentes",
+        "label": "Valeria Mendoza"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "lucia",
+        "node": "lucia",
+        "only": "fuentes",
+        "label": "Lucía"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Visita los cinco puestos del mercado.",
+        "only": "mercado",
+        "activity": "gastronomy"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Prueba una combinación en la cocina virtual.",
+        "only": "cocina",
+        "activity": "gastronomy"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Reúne las cinco páginas en el almacén de recetas.",
+        "only": "archivo",
+        "activity": "gastronomy"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "elena",
+        "node": "giro",
+        "only": "giro",
+        "label": "Elena"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Diseña el plato insignia en la cocina.",
+        "only": "creacion",
+        "activity": "gastronomy"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Organiza la presentación en el estudio.",
+        "only": "emplatado",
+        "activity": "gastronomy"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Revisa los costos con Fernando en el despacho.",
+        "only": "costos",
+        "activity": "gastronomy"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Diseña el menú en el comedor.",
+        "only": "menu",
+        "activity": "gastronomy"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Revisa tres situaciones con el equipo de cocina.",
+        "only": "higiene",
+        "activity": "gastronomy"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Presenta tu plato en el festival del comedor.",
+        "only": "festival",
+        "activity": "gastronomy"
+      },
+      {
+        "x": 350,
+        "y": 430,
+        "person": "elena",
+        "node": "decision",
+        "only": "decision",
+        "label": "Elena"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Un restaurante que olvidó su identidad"
+    },
+    {
+      "id": "2",
+      "title": "Los sabores de la ciudad"
+    },
+    {
+      "id": "3",
+      "title": "El cuaderno desaparecido"
+    },
+    {
+      "id": "4",
+      "title": "Tu propia creación gastronómica"
+    },
+    {
+      "id": "5",
+      "title": "El festival Sabores de Horizonte"
+    }
+  ],
+  "endings": [
+    {
+      "id": "sabores",
+      "title": "Los sabores nunca desaparecieron",
+      "flags": [
+        "responsable",
+        "verificado"
+      ],
+      "body": "Familias y productores comparten el plato del festival. Elena coloca la fotografía de Amelia junto al menú y conserva los comentarios para la siguiente temporada."
+    },
+    {
+      "id": "comenzando",
+      "title": "Una nueva receta está comenzando",
+      "flags": [
+        "responsable"
+      ],
+      "body": "Elena conserva el plato y pide revisar el precio o el servicio antes de ampliar el menú."
+    },
+    {
+      "id": "sin-historia",
+      "title": "Un restaurante sin historia",
+      "body": "El equipo propone volver a escuchar a los productores y revisar la presentación antes de cambiar la carta."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE · 9:30 A. M.",
+      "Restaurante Casa Aurora. Cincuenta años de cosechas y mesas compartidas.",
+      "FESTIVAL SABORES DE HORIZONTE · CUADERNO ROJO DESAPARECIDO",
+      "LA RECETA PERDIDA DE HORIZONTE"
+    ],
+    "epilogue": [
+      {
+        "title": "Casa Aurora después del festival",
+        "speaker": "elena",
+        "body": "Queremos crecer sin perder la mesa compartida. Fernando tiene los registros de compras y ventas."
+      },
+      {
+        "title": "Una nueva etapa",
+        "speaker": "alberto",
+        "body": "Organizar el trabajo, escuchar al equipo y revisar los costos permitirá que la idea siga creciendo."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Gastronomía",
+      "body": "Exploraste ingredientes y tradiciones, creaste un plato y presentaste una propuesta de servicio.",
+      "questions": [
+        "¿Qué actividad disfrutaste más?",
+        "¿Qué historia del mercado incorporaste a tu creación?"
+      ]
+    }
+  }
+}

@@ -1,0 +1,854 @@
+{
+  "id": "patron-invisible",
+  "title": "El patrón invisible",
+  "profession": "Ciencia de Datos",
+  "city": "Ciudad Horizonte",
+  "intro": "Primera jornada en el Instituto de Investigación de Datos Nexus.",
+  "guest": "luciana",
+  "dataScience": true,
+  "characters": {
+    "daniel": {
+      "name": "Daniel",
+      "role": "Ingeniero supervisor",
+      "jacket": "#355eaa",
+      "hair": "#332a43",
+      "skin": "#b77958",
+      "long": false
+    },
+    "sofia": {
+      "name": "Sofía Ramírez",
+      "role": "Supervisora de arquitectura y calidad",
+      "jacket": "#8179c9",
+      "hair": "#432d49",
+      "skin": "#b47b5c",
+      "long": true
+    },
+    "alejandro": {
+      "name": "Alejandro",
+      "role": "Economista supervisor",
+      "jacket": "#396578",
+      "hair": "#403329",
+      "skin": "#be865f",
+      "long": false
+    },
+    "clara": {
+      "name": "Clara",
+      "role": "Presupuesto municipal",
+      "jacket": "#8d6794",
+      "hair": "#473042",
+      "skin": "#bb7b5b",
+      "long": true
+    },
+    "adrian": {
+      "name": "Adrián",
+      "role": "Estudiante",
+      "jacket": "#5d7ea2",
+      "hair": "#332d46",
+      "skin": "#bc835f",
+      "long": false
+    },
+    "victoria": {
+      "name": "Victoria",
+      "role": "Representante de Grupo Meridian",
+      "jacket": "#a16d89",
+      "hair": "#372d45",
+      "skin": "#d49871",
+      "long": true
+    },
+    "luciana": {
+      "name": "Luciana Torres",
+      "role": "Supervisora de Ciencia de Datos",
+      "jacket": "#57a69d",
+      "hair": "#392d45",
+      "skin": "#a87356",
+      "long": true
+    },
+    "valeria": {
+      "name": "Valeria",
+      "role": "Visualización",
+      "jacket": "#a079bb",
+      "hair": "#382c3d",
+      "skin": "#b88162",
+      "long": true
+    },
+    "gabriel": {
+      "name": "Gabriel",
+      "role": "Investigación estadística",
+      "jacket": "#5682a4",
+      "hair": "#393544",
+      "skin": "#a97156",
+      "long": false
+    },
+    "diego": {
+      "name": "Diego",
+      "role": "Información de transporte",
+      "jacket": "#c18b59",
+      "hair": "#422d37",
+      "skin": "#bf8767",
+      "long": false
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Luciana en Dirección de Ciencia de Datos.",
+      "description": "Habla con Luciana en Dirección de Ciencia de Datos.",
+      "objective": "Habla con Luciana en Dirección de Ciencia de Datos.",
+      "event": "inicio",
+      "npc": "luciana",
+      "items": [
+        "informe"
+      ]
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Consulta a Daniel, Diego, Alejandro, Valeria y Clara.",
+      "description": "Consulta a Daniel, Diego, Alejandro, Valeria y Clara.",
+      "objective": "Consulta a Daniel, Diego, Alejandro, Valeria y Clara.",
+      "event": "fuentes",
+      "items": [
+        "daniel",
+        "diego",
+        "alejandro",
+        "valeria",
+        "clara"
+      ]
+    },
+    {
+      "id": "limpieza",
+      "chapter": "2",
+      "title": "Revisa los registros en el laboratorio estadístico.",
+      "description": "Revisa los registros en el laboratorio estadístico.",
+      "objective": "Revisa los registros en el laboratorio estadístico.",
+      "event": "limpieza",
+      "items": [
+        "limpieza"
+      ]
+    },
+    {
+      "id": "graficos",
+      "chapter": "2",
+      "title": "Crea una visualización en el centro de visualización.",
+      "description": "Crea una visualización en el centro de visualización.",
+      "objective": "Crea una visualización en el centro de visualización.",
+      "event": "graficos",
+      "items": [
+        "graficos"
+      ]
+    },
+    {
+      "id": "hipotesis",
+      "chapter": "3",
+      "title": "Investiga el informe preliminar con Victoria en el repositorio.",
+      "description": "Investiga el informe preliminar con Victoria en el repositorio.",
+      "objective": "Investiga el informe preliminar con Victoria en el repositorio.",
+      "event": "hipotesis",
+      "npc": "victoria",
+      "items": [
+        "hipotesis"
+      ]
+    },
+    {
+      "id": "obras",
+      "chapter": "3",
+      "title": "Compara el registro de obras y cierres en el repositorio.",
+      "description": "Compara el registro de obras y cierres en el repositorio.",
+      "objective": "Compara el registro de obras y cierres en el repositorio.",
+      "event": "obras",
+      "items": [
+        "obras"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Contrasta tu hipótesis con Luciana en Dirección.",
+      "description": "Contrasta tu hipótesis con Luciana en Dirección.",
+      "objective": "Contrasta tu hipótesis con Luciana en Dirección.",
+      "event": "giro",
+      "npc": "luciana"
+    },
+    {
+      "id": "modelo",
+      "chapter": "4",
+      "title": "Entrena y evalúa un modelo en el laboratorio predictivo.",
+      "description": "Entrena y evalúa un modelo en el laboratorio predictivo.",
+      "objective": "Entrena y evalúa un modelo en el laboratorio predictivo.",
+      "event": "modelo",
+      "items": [
+        "modelo"
+      ]
+    },
+    {
+      "id": "tablero",
+      "chapter": "4",
+      "title": "Monta el tablero de movilidad en el centro de visualización.",
+      "description": "Monta el tablero de movilidad en el centro de visualización.",
+      "objective": "Monta el tablero de movilidad en el centro de visualización.",
+      "event": "tablero",
+      "items": [
+        "tablero"
+      ]
+    },
+    {
+      "id": "etica",
+      "chapter": "4",
+      "title": "Revisa tres decisiones de privacidad y transparencia en Dirección.",
+      "description": "Revisa tres decisiones de privacidad y transparencia en Dirección.",
+      "objective": "Revisa tres decisiones de privacidad y transparencia en Dirección.",
+      "event": "etica",
+      "items": [
+        "etica"
+      ]
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta tus resultados a Clara en el centro de visualización.",
+      "description": "Presenta tus resultados a Clara en el centro de visualización.",
+      "objective": "Presenta tus resultados a Clara en el centro de visualización.",
+      "event": "decision",
+      "npc": "clara"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "luciana",
+      "text": "Tres instituciones ven retrasos en Ciudad Horizonte, pero sus informes discrepan. Tenemos seis meses de registros. ¿Qué revisarías primero?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "La calidad de los registros",
+          "reply": "Una fila duplicada puede afectar el resultado.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Las variables disponibles",
+          "reply": "Veamos qué pueden explicar y qué dejan fuera.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Cómo se recopilaron los datos",
+          "reply": "Las fuentes usan métodos y horarios distintos.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "daniel",
+      "mission": "fuentes",
+      "speaker": "daniel",
+      "text": "Dos plataformas almacenan la tarde en formatos diferentes.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Registrar la fuente",
+          "reply": "Guarda una copia para poder contrastarla.",
+          "event": "fuentes",
+          "items": [
+            "daniel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué falta comprobar",
+          "reply": "Así podremos explicar de dónde salen los resultados.",
+          "event": "fuentes",
+          "items": [
+            "daniel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Contrastar con otro informe",
+          "reply": "Es posible que estemos comparando fuentes distintas.",
+          "event": "fuentes",
+          "items": [
+            "daniel"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "diego",
+      "mission": "fuentes",
+      "speaker": "diego",
+      "text": "Hay periodos en los que los sensores dejaron de registrar tiempos.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Registrar la fuente",
+          "reply": "Guarda una copia para poder contrastarla.",
+          "event": "fuentes",
+          "items": [
+            "diego"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué falta comprobar",
+          "reply": "Así podremos explicar de dónde salen los resultados.",
+          "event": "fuentes",
+          "items": [
+            "diego"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Contrastar con otro informe",
+          "reply": "Es posible que estemos comparando fuentes distintas.",
+          "event": "fuentes",
+          "items": [
+            "diego"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "alejandro",
+      "mission": "fuentes",
+      "speaker": "alejandro",
+      "text": "Los cambios económicos podrían estar relacionados con la movilidad. Falta contrastar esa hipótesis.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Registrar la fuente",
+          "reply": "Guarda una copia para poder contrastarla.",
+          "event": "fuentes",
+          "items": [
+            "alejandro"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué falta comprobar",
+          "reply": "Así podremos explicar de dónde salen los resultados.",
+          "event": "fuentes",
+          "items": [
+            "alejandro"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Contrastar con otro informe",
+          "reply": "Es posible que estemos comparando fuentes distintas.",
+          "event": "fuentes",
+          "items": [
+            "alejandro"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "valeria",
+      "mission": "fuentes",
+      "speaker": "valeria",
+      "text": "Los mismos valores se ven distintos cuando dos gráficos usan escalas diferentes.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Registrar la fuente",
+          "reply": "Guarda una copia para poder contrastarla.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué falta comprobar",
+          "reply": "Así podremos explicar de dónde salen los resultados.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Contrastar con otro informe",
+          "reply": "Es posible que estemos comparando fuentes distintas.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "clara",
+      "mission": "fuentes",
+      "speaker": "clara",
+      "text": "Necesitamos saber qué sectores revisar y dónde conviene recolectar más información.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Registrar la fuente",
+          "reply": "Guarda una copia para poder contrastarla.",
+          "event": "fuentes",
+          "items": [
+            "clara"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué falta comprobar",
+          "reply": "Así podremos explicar de dónde salen los resultados.",
+          "event": "fuentes",
+          "items": [
+            "clara"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Contrastar con otro informe",
+          "reply": "Es posible que estemos comparando fuentes distintas.",
+          "event": "fuentes",
+          "items": [
+            "clara"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "hipotesis",
+      "mission": "hipotesis",
+      "speaker": "victoria",
+      "text": "Informe de Movilidad Urbana. Los sectores con más pasajeros también muestran más retrasos. ¿Eso establece la causa principal?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Sí, porque varían juntas",
+          "reply": "Luciana pide comprobar otras variables antes de presentar la conclusión.",
+          "event": "hipotesis",
+          "items": [
+            "hipotesis"
+          ],
+          "flags": [
+            "causa-apresurada"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Investigar qué otras variables podrían intervenir",
+          "reply": "Abramos la carpeta de cierres parciales.",
+          "event": "hipotesis",
+          "items": [
+            "hipotesis"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Comunicar la asociación y seguir investigando",
+          "reply": "Distinguir qué observamos de por qué ocurre nos ayudará en la reunión.",
+          "event": "hipotesis",
+          "items": [
+            "hipotesis"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "luciana",
+      "text": "Diego registró desvíos y cambios de ruta. Varios sectores con muchos pasajeros también tenían cierres. Alejandro propone comparar condiciones antes de atribuirles los retrasos.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Comparar viajes con condiciones similares",
+          "reply": "Separaremos el estado de la vía de otras variables.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Preparar un modelo con varias entradas",
+          "reply": "Adrián te espera en el laboratorio. Reserva datos separados para evaluarlo.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Anotar los límites de esta investigación",
+          "reply": "El análisis orientará qué observar en el piloto.",
+          "event": "giro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "clara",
+      "text": "Victoria quiere una decisión, Valeria preparó el tablero y Alejandro nos recuerda los límites. ¿Qué propones con la evidencia disponible?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Declarar una causa definitiva y aplicar la medida en toda la ciudad",
+          "reply": "Luciana pide revisar los registros nuevos antes de adoptar una medida general.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Presentar resultados y límites, y ampliar la investigación",
+          "reply": "La municipalidad revisará nuevas fuentes antes de ampliar las medidas.",
+          "event": "decision",
+          "flags": [
+            "prudente"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Proponer un piloto y evaluar sus resultados",
+          "reply": "Acordaremos qué comparar y cuándo volver a consultar a los sectores.",
+          "event": "decision",
+          "flags": [
+            "prudente"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "informe",
+      "name": "Informe preliminar · Patrones de Horizonte",
+      "body": "12 480 registros ficticios, 347 con inconsistencias, 5 fuentes, 8 sectores y 6 meses de investigación.",
+      "kind": "Registro ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "daniel",
+      "name": "Informe de integración de datos",
+      "body": "Dos plataformas almacenan la tarde en formatos diferentes.",
+      "kind": "Registro ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "diego",
+      "name": "Base de datos de transporte",
+      "body": "Hay periodos en los que los sensores dejaron de registrar tiempos.",
+      "kind": "Registro ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "alejandro",
+      "name": "Informe de variables económicas",
+      "body": "Los cambios económicos podrían estar relacionados con la movilidad. Falta contrastar esa hipótesis.",
+      "kind": "Registro ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "valeria",
+      "name": "Informe de visualizaciones anteriores",
+      "body": "Los mismos valores se ven distintos cuando dos gráficos usan escalas diferentes.",
+      "kind": "Registro ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "clara",
+      "name": "Documento de necesidades municipales",
+      "body": "Necesitamos saber qué sectores revisar y dónde conviene recolectar más información.",
+      "kind": "Registro ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "limpieza",
+      "name": "Base de datos depurada",
+      "body": "Copia exacta retirada, ausencia marcada, hora normalizada, valor imposible marcado y desvío confirmado conservado.",
+      "kind": "Registro ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "graficos",
+      "name": "Panel de visualización",
+      "body": "Cinco tipos de gráficos y la configuración guardada del panel.",
+      "kind": "Registro ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "hipotesis",
+      "name": "Hipótesis de investigación pendiente",
+      "body": "El informe preliminar asocia pasajeros y tiempo. Queda por investigar el papel de otras variables.",
+      "kind": "Registro ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "obras",
+      "name": "Descubrimiento del patrón invisible",
+      "body": "Con 200 pasajeros, los ejemplos con vía abierta duran 24 min y los de cierre parcial, 36 min. El contexto explica una diferencia observada; hace falta más evidencia para atribuirla a una causa.",
+      "kind": "Registro ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "modelo",
+      "name": "Primer modelo predictivo de Horizonte",
+      "body": "Modelo ajustado a datos sintéticos con conjuntos separados de entrenamiento, validación y prueba final. Usa error absoluto medio en minutos.",
+      "kind": "Registro ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "tablero",
+      "name": "Dashboard de movilidad de Ciudad Horizonte",
+      "body": "Panel de datos sintéticos con filtros, indicadores y configuración guardada.",
+      "kind": "Registro ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "etica",
+      "name": "Notas de responsabilidad profesional",
+      "body": "Finalidad de los datos, representatividad de las fuentes y comunicación fiel de resultados.",
+      "kind": "Registro ficticio · Nexus",
+      "icon": "document"
+    }
+  ],
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "technology",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Entrada del instituto",
+      "waiting": "Colaboración científica",
+      "valeria": "Dirección de Ciencia de Datos",
+      "archive": "Repositorio de bases de datos",
+      "negotiation": "Centro de visualización",
+      "library": "Laboratorio estadístico",
+      "junior": "Archivo de investigación",
+      "interview": "Laboratorio predictivo"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "luciana",
+        "node": "inicio",
+        "only": "inicio",
+        "label": "Luciana Torres"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "daniel",
+        "node": "daniel",
+        "only": "fuentes",
+        "label": "Daniel"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "diego",
+        "node": "diego",
+        "only": "fuentes",
+        "label": "Diego"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "alejandro",
+        "node": "alejandro",
+        "only": "fuentes",
+        "label": "Alejandro"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "valeria",
+        "node": "valeria",
+        "only": "fuentes",
+        "label": "Valeria"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "clara",
+        "node": "clara",
+        "only": "fuentes",
+        "label": "Clara"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Revisa los registros en el laboratorio estadístico.",
+        "only": "limpieza",
+        "activity": "dataScience"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Crea una visualización en el centro de visualización.",
+        "only": "graficos",
+        "activity": "dataScience"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "person": "victoria",
+        "node": "hipotesis",
+        "only": "hipotesis",
+        "label": "Victoria"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Compara el registro de obras y cierres en el repositorio.",
+        "only": "obras",
+        "activity": "dataScience"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "luciana",
+        "node": "giro",
+        "only": "giro",
+        "label": "Luciana Torres"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Entrena y evalúa un modelo en el laboratorio predictivo.",
+        "only": "modelo",
+        "activity": "dataScience"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Monta el tablero de movilidad en el centro de visualización.",
+        "only": "tablero",
+        "activity": "dataScience"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Revisa tres decisiones de privacidad y transparencia en Dirección.",
+        "only": "etica",
+        "activity": "dataScience"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "clara",
+        "node": "decision",
+        "only": "decision",
+        "label": "Clara"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Los datos que no coincidían"
+    },
+    {
+      "id": "2",
+      "title": "Las fuentes del misterio"
+    },
+    {
+      "id": "3",
+      "title": "Una conclusión demasiado rápida"
+    },
+    {
+      "id": "4",
+      "title": "Entrena tu primer modelo predictivo"
+    },
+    {
+      "id": "5",
+      "title": "La decisión basada en evidencia"
+    }
+  ],
+  "endings": [
+    {
+      "id": "revelado",
+      "title": "El patrón finalmente revelado",
+      "flags": [
+        "prudente",
+        "evidencia"
+      ],
+      "body": "Clara aprueba una investigación complementaria y un piloto. Los analistas contrastarán nuevos registros y usarán el tablero para explorar qué condiciones aún quedan sin explicar."
+    },
+    {
+      "id": "hipotesis",
+      "title": "Una hipótesis por comprobar",
+      "flags": [
+        "prudente"
+      ],
+      "body": "Luciana propone mejorar la cobertura o volver a evaluar el modelo. Puedes revisar los laboratorios conservando lo que ya hiciste."
+    },
+    {
+      "id": "equivocada",
+      "title": "La conclusión equivocada",
+      "body": "Nuevos registros contradicen parte de la conclusión. Luciana pide volver a contrastar las hipótesis con las fuentes y presentar qué límites siguen pendientes."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "7:20 P. M. · INSTITUTO NEXUS",
+      "PROYECTO PATRONES DE HORIZONTE",
+      "12 480 REGISTROS · 347 INCONSISTENCIAS",
+      "Los desplazamientos dejan puntos luminosos en el mapa. Algunos se conectan de formas que el equipo todavía no entiende.",
+      "EL PATRÓN INVISIBLE"
+    ],
+    "epilogue": [
+      {
+        "title": "Integridad de datos · Revisión pendiente",
+        "speaker": "daniel",
+        "body": "Daniel encuentra cambios sin autorización documentada. Sofía pide conservar los originales y solicitar una revisión de seguridad."
+      },
+      {
+        "title": "PROYECTO CENTINELA",
+        "body": "Los datos pueden revelar la verdad, pero también necesitan ser protegidos."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Ciencia de Datos",
+      "body": "Investigaste fuentes, limpiaste registros, construiste gráficos y evaluaste un modelo local antes de comunicar los resultados.",
+      "questions": [
+        "¿Qué actividad disfrutaste más: investigar, calcular, visualizar o modelar?",
+        "¿Qué evidencia cambió tu interpretación de los retrasos?"
+      ]
+    }
+  }
+}

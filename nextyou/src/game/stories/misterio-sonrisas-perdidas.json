@@ -1,0 +1,845 @@
+{
+  "id": "misterio-sonrisas-perdidas",
+  "title": "El misterio de las sonrisas perdidas",
+  "profession": "Odontología",
+  "intro": "Primera jornada supervisada en el Centro Odontológico Horizonte.",
+  "city": "Ciudad Horizonte",
+  "guest": "alejandro",
+  "dental": true,
+  "characters": {
+    "rosa": {
+      "name": "Rosa",
+      "role": "Comerciante y representante vecinal",
+      "jacket": "#c18152",
+      "hair": "#392b32",
+      "skin": "#a8674b",
+      "long": true
+    },
+    "mariana": {
+      "name": "Mariana Torres",
+      "role": "Supervisora de Trabajo Social",
+      "jacket": "#247c68",
+      "hair": "#3b2936",
+      "skin": "#b57957",
+      "long": true
+    },
+    "carmen": {
+      "name": "Carmen",
+      "role": "Habitación 101",
+      "jacket": "#b77e73",
+      "hair": "#bbb0ba",
+      "skin": "#be8865",
+      "long": true
+    },
+    "elena": {
+      "name": "Elena Morales",
+      "role": "Enfermera supervisora",
+      "jacket": "#61c9bd",
+      "hair": "#422c3d",
+      "skin": "#bd8562",
+      "long": true
+    },
+    "valeria": {
+      "name": "Valeria Mendoza",
+      "role": "Nutricionista supervisora",
+      "jacket": "#57946e",
+      "hair": "#392c43",
+      "skin": "#ae7858",
+      "long": true
+    },
+    "alejandro": {
+      "name": "Alejandro Mendoza",
+      "role": "Odontólogo supervisor",
+      "jacket": "#6aa6a1",
+      "hair": "#443240",
+      "skin": "#b47b5c",
+      "long": false
+    },
+    "lucia": {
+      "name": "Lucía",
+      "role": "Recepción y citas",
+      "jacket": "#7c8eba",
+      "hair": "#4e3847",
+      "skin": "#b57c58",
+      "long": true
+    },
+    "sofia": {
+      "name": "Sofía",
+      "role": "Educación preventiva",
+      "jacket": "#8e9fc8",
+      "hair": "#392d45",
+      "skin": "#a87356",
+      "long": true
+    },
+    "daniel": {
+      "name": "Daniel",
+      "role": "Registro odontológico",
+      "jacket": "#6498b2",
+      "hair": "#342c38",
+      "skin": "#bb8358",
+      "long": false
+    },
+    "mateo": {
+      "name": "Mateo",
+      "role": "Paciente",
+      "jacket": "#8379a8",
+      "hair": "#42313c",
+      "skin": "#a76c53",
+      "long": false
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Alejandro en el consultorio principal.",
+      "description": "Habla con Alejandro en el consultorio principal.",
+      "objective": "Habla con Alejandro en el consultorio principal.",
+      "event": "inicio",
+      "npc": "alejandro",
+      "items": [
+        "informe"
+      ]
+    },
+    {
+      "id": "voces",
+      "chapter": "2",
+      "title": "Escucha a Mateo, Carmen, Rosa, Lucía y Mariana.",
+      "description": "Escucha a Mateo, Carmen, Rosa, Lucía y Mariana.",
+      "objective": "Escucha a Mateo, Carmen, Rosa, Lucía y Mariana.",
+      "event": "voces",
+      "items": [
+        "mateo",
+        "carmen",
+        "rosa",
+        "lucia",
+        "mariana"
+      ]
+    },
+    {
+      "id": "anatomia",
+      "chapter": "2",
+      "title": "Explora el modelo anatómico en el laboratorio.",
+      "description": "Explora el modelo anatómico en el laboratorio.",
+      "objective": "Explora el modelo anatómico en el laboratorio.",
+      "event": "anatomia",
+      "items": [
+        "atlas"
+      ]
+    },
+    {
+      "id": "daniel",
+      "chapter": "3",
+      "title": "Habla con Daniel en el registro odontológico.",
+      "description": "Habla con Daniel en el registro odontológico.",
+      "objective": "Habla con Daniel en el registro odontológico.",
+      "event": "daniel",
+      "npc": "daniel"
+    },
+    {
+      "id": "archivo",
+      "chapter": "3",
+      "title": "Inspecciona los cinco documentos del registro.",
+      "description": "Inspecciona los cinco documentos del registro.",
+      "objective": "Inspecciona los cinco documentos del registro.",
+      "event": "archivo",
+      "items": [
+        "proyecto"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Reúne al equipo en el laboratorio educativo.",
+      "description": "Reúne al equipo en el laboratorio educativo.",
+      "objective": "Reúne al equipo en el laboratorio educativo.",
+      "event": "giro",
+      "npc": "sofia"
+    },
+    {
+      "id": "odontograma",
+      "chapter": "3",
+      "title": "Organiza tres registros en el odontograma del laboratorio.",
+      "description": "Organiza tres registros en el odontograma del laboratorio.",
+      "objective": "Organiza tres registros en el odontograma del laboratorio.",
+      "event": "odontograma",
+      "items": [
+        "registro"
+      ]
+    },
+    {
+      "id": "comunicacion",
+      "chapter": "4",
+      "title": "Practica tres conversaciones en el espacio de orientación.",
+      "description": "Practica tres conversaciones en el espacio de orientación.",
+      "objective": "Practica tres conversaciones en el espacio de orientación.",
+      "event": "comunicacion"
+    },
+    {
+      "id": "prevencion",
+      "chapter": "4",
+      "title": "Diseña un material para Sonrisas de Horizonte en el laboratorio.",
+      "description": "Diseña un material para Sonrisas de Horizonte en el laboratorio.",
+      "objective": "Diseña un material para Sonrisas de Horizonte en el laboratorio.",
+      "event": "prevencion",
+      "items": [
+        "material"
+      ]
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta a Alejandro tu propuesta en el consultorio principal.",
+      "description": "Presenta a Alejandro tu propuesta en el consultorio principal.",
+      "objective": "Presenta a Alejandro tu propuesta en el consultorio principal.",
+      "event": "decision",
+      "npc": "alejandro"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "alejandro",
+      "text": "Abrimos el centro para acercar la atención al barrio. Sin embargo, la mitad de los seguimientos programados quedó sin asistencia. Busquemos qué dificultades encontró cada persona. ¿Por dónde empezarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Conversar con pacientes",
+          "reply": "Escuchemos cómo fue pedir una cita y venir.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Revisar los registros",
+          "reply": "Comparemos las cifras con los testimonios.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Investigar barreras de acceso",
+          "reply": "Preguntemos qué papel tienen el transporte y los horarios.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "mateo",
+      "mission": "voces",
+      "speaker": "mateo",
+      "text": "Una consulta anterior me hizo sentir incómodo. Me gustaría saber mejor qué sucede durante una revisión.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "preocupada",
+      "choices": [
+        {
+          "label": "Escuchar y coordinar una explicación",
+          "reply": "Me ayudaría saber a quién puedo preguntar.",
+          "event": "voces",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué información necesita",
+          "reply": "Quiero poder conversar antes y decidir si estoy preparado.",
+          "event": "voces",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Asumir que el equipo moderno resuelve su preocupación",
+          "reply": "Alejandro te invita a escuchar primero qué le preocupa a Mateo.",
+          "event": "voces",
+          "items": [
+            "mateo"
+          ],
+          "flags": [
+            "requiere-escucha"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "carmen",
+      "mission": "voces",
+      "speaker": "carmen",
+      "text": "Quiero volver. El bus que tomo no siempre coincide con el horario de la cita.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Investigar opciones de horario",
+          "reply": "Podría consultar qué días pasa el bus más temprano.",
+          "event": "voces",
+          "items": [
+            "carmen"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Coordinar con Trabajo Social",
+          "reply": "Mariana puede ayudarnos a comparar opciones.",
+          "event": "voces",
+          "items": [
+            "carmen"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Suponer que perdió interés",
+          "reply": "El registro deja fuera lo que Carmen explicó sobre el transporte.",
+          "event": "voces",
+          "items": [
+            "carmen"
+          ],
+          "flags": [
+            "requiere-escucha"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "rosa",
+      "mission": "voces",
+      "speaker": "rosa",
+      "text": "Encontramos consejos distintos en el barrio. Quisiera saber cómo reconocer información confiable.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Consultar de dónde vienen las recomendaciones",
+          "reply": "Reuniré ejemplos de lo que circula en el barrio.",
+          "event": "voces",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preparar un espacio de preguntas",
+          "reply": "Podemos darlo a conocer en el mercado.",
+          "event": "voces",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Invitar a Sofía a conversar",
+          "reply": "Así podremos escuchar a quienes tienen dudas.",
+          "event": "voces",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "lucia",
+      "mission": "voces",
+      "speaker": "lucia",
+      "text": "Varias personas piden información al confirmar su cita. Las preguntas quedan anotadas en sitios distintos.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Comparar las notas",
+          "reply": "Algunas se quedan en el calendario.",
+          "event": "voces",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Buscar preguntas que se repiten",
+          "reply": "Muchas personas quieren saber a quién consultar antes de acudir.",
+          "event": "voces",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Organizar un seguimiento",
+          "reply": "Necesitamos registrar quién responderá y cuándo.",
+          "event": "voces",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "mariana",
+      "mission": "voces",
+      "speaker": "mariana",
+      "text": "El costo del traslado, los horarios y las experiencias previas afectan de maneras distintas a cada persona.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Preguntar a las familias",
+          "reply": "Pueden mostrar barreras que no aparecen en el calendario.",
+          "event": "voces",
+          "items": [
+            "mariana"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Explorar horarios con el barrio",
+          "reply": "Podemos contrastarlos con los del transporte.",
+          "event": "voces",
+          "items": [
+            "mariana"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Consultar al equipo comunitario",
+          "reply": "Rosa puede ayudarnos a organizar la conversación.",
+          "event": "voces",
+          "items": [
+            "mariana"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "daniel",
+      "mission": "daniel",
+      "speaker": "daniel",
+      "text": "Hay notas de citas, encuestas y dudas. Encontré además una carpeta de la inauguración. Quizá valga la pena compararla con las barreras actuales.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Leer las cinco fichas",
+          "reply": "La última contiene un programa que se quedó a medias.",
+          "event": "daniel",
+          "conclude": false
+        },
+        {
+          "label": "Contrastar con los testimonios",
+          "reply": "Busca dónde coinciden y qué dudas quedan.",
+          "event": "daniel",
+          "conclude": false
+        },
+        {
+          "label": "Revisar qué pasó con el seguimiento",
+          "reply": "El calendario indica si hubo una cita, pero rara vez explica qué pasó.",
+          "event": "daniel",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "sofia",
+      "text": "El programa Sonrisas de Horizonte incluía sesiones de orientación. Lucía recogió preguntas, Daniel anotó seguimientos y Mariana encontró barreras fuera del consultorio. Esas piezas nunca se leyeron juntas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Vincular las fuentes",
+          "reply": "Una pregunta sin respuesta y una dificultad de transporte necesitan soluciones distintas.",
+          "next": "giro-alejandro",
+          "conclude": false
+        },
+        {
+          "label": "Dar seguimiento a las dudas",
+          "reply": "Podemos acordar quién responde antes de la próxima cita.",
+          "next": "giro-alejandro",
+          "conclude": false
+        },
+        {
+          "label": "Recuperar la prevención",
+          "reply": "Invitemos a los vecinos a revisar los materiales.",
+          "next": "giro-alejandro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro-alejandro",
+      "mission": "giro",
+      "speaker": "alejandro",
+      "text": "Teníamos el equipo listo y aún nos faltaba escuchar. Revisemos cómo registrar observaciones y coordinar la información, sin sacar conclusiones con fragmentos aislados.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Organizar los casos",
+          "reply": "Distingue lo que sabemos de lo que falta evaluar.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Verificar lo que se registró",
+          "reply": "Comprueba la fuente antes de pasar un dato al seguimiento.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Escuchar qué orientación necesita cada persona",
+          "reply": "La confianza empieza con una explicación que pueda usar.",
+          "event": "giro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "alejandro",
+      "text": "Sofía revisó los materiales con Valeria. Elena ofreció coordinar con el centro médico, y Mariana, Lucía y Daniel prepararon un seguimiento de las preguntas. ¿Cómo recomiendas retomar el programa?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Invertir solo en equipos nuevos",
+          "reply": "El equipo aún necesita conocer las barreras que dejan citas vacías.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Fortalecer la prevención, la comunicación y el seguimiento",
+          "reply": "Acordemos cómo recoger las preguntas y quién dará seguimiento.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Probar un piloto educativo y accesible, y ajustarlo",
+          "reply": "Revisaremos si los materiales y horarios sirven a quienes participan.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "informe",
+      "name": "Informe de atención odontológica",
+      "body": "Último mes ficticio. 120 pacientes registrados; 90 asistieron a la primera consulta. De 90 seguimientos programados, 45 asistieron y 45 no llegaron. Hay 18 solicitudes de orientación pendientes.",
+      "kind": "Material ficticio · Centro Odontológico Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "mateo",
+      "name": "Registro de necesidades de comunicación",
+      "body": "Una consulta anterior me hizo sentir incómodo. Me gustaría saber mejor qué sucede durante una revisión.",
+      "kind": "Material ficticio · Centro Odontológico Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "carmen",
+      "name": "Registro de dificultades de acceso",
+      "body": "Quiero volver. El bus que tomo no siempre coincide con el horario de la cita.",
+      "kind": "Material ficticio · Centro Odontológico Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "rosa",
+      "name": "Registro de educación bucal",
+      "body": "Encontramos consejos distintos en el barrio. Quisiera saber cómo reconocer información confiable.",
+      "kind": "Material ficticio · Centro Odontológico Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "lucia",
+      "name": "Informe de comunicación con pacientes",
+      "body": "Varias personas piden información al confirmar su cita. Las preguntas quedan anotadas en sitios distintos.",
+      "kind": "Material ficticio · Centro Odontológico Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "mariana",
+      "name": "Informe de accesibilidad odontológica",
+      "body": "El costo del traslado, los horarios y las experiencias previas afectan de maneras distintas a cada persona.",
+      "kind": "Material ficticio · Centro Odontológico Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "atlas",
+      "name": "Atlas interactivo de anatomía dental",
+      "body": "Dentición adulta y corte de un diente. Incluye grupos dentales y estructuras de la corona, raíz y tejidos de soporte.",
+      "kind": "Material ficticio · Centro Odontológico Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "instrumental",
+      "name": "Registro de reconocimiento del consultorio",
+      "body": "Finalidad general de los instrumentos, protección, equipo y materiales educativos.",
+      "kind": "Material ficticio · Centro Odontológico Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "proyecto",
+      "name": "Proyecto preventivo pendiente",
+      "body": "El programa original contemplaba orientación previa, prevención, materiales accesibles, coordinación vecinal y seguimiento. Buena parte quedó pendiente.",
+      "kind": "Material ficticio · Centro Odontológico Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "registro",
+      "name": "Registro odontológico educativo",
+      "body": "Clasificación conceptual de la información disponible, observaciones pendientes, orientación, seguimiento y verificación.",
+      "kind": "Material ficticio · Centro Odontológico Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "observaciones",
+      "name": "Informe de observaciones dentales",
+      "body": "Clasificación de esquemas y registros previos. Una observación aislada no determina su causa.",
+      "kind": "Material ficticio · Centro Odontológico Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "material",
+      "name": "Material educativo personalizado",
+      "body": "El material guardado reúne un formato, una ilustración y un mensaje revisado por el equipo. Puedes verlo en el editor o en la reflexión final.",
+      "kind": "Material ficticio · Centro Odontológico Horizonte",
+      "icon": "document"
+    }
+  ],
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "dental",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Admisión odontológica",
+      "waiting": "Orientación a pacientes",
+      "valeria": "Consultorio principal",
+      "archive": "Registro odontológico",
+      "negotiation": "Laboratorio educativo dental",
+      "library": "Consultorio de seguimiento",
+      "junior": "Consultorio preventivo",
+      "interview": "Prevención comunitaria"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "alejandro",
+        "node": "inicio",
+        "only": "inicio",
+        "label": "Alejandro Mendoza"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "mateo",
+        "node": "mateo",
+        "only": "voces",
+        "label": "Mateo"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "carmen",
+        "node": "carmen",
+        "only": "voces",
+        "label": "Carmen"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "rosa",
+        "node": "rosa",
+        "only": "voces",
+        "label": "Rosa"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "lucia",
+        "node": "lucia",
+        "only": "voces",
+        "label": "Lucía"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "mariana",
+        "node": "mariana",
+        "only": "voces",
+        "label": "Mariana Torres"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Explora el modelo anatómico en el laboratorio.",
+        "only": "anatomia",
+        "activity": "dental"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "person": "daniel",
+        "node": "daniel",
+        "only": "daniel",
+        "label": "Daniel"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Inspecciona los cinco documentos del registro.",
+        "only": "archivo",
+        "activity": "dental"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "sofia",
+        "node": "giro",
+        "only": "giro",
+        "label": "Sofía"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Organiza tres registros en el odontograma del laboratorio.",
+        "only": "odontograma",
+        "activity": "dental"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Practica tres conversaciones en el espacio de orientación.",
+        "only": "comunicacion",
+        "activity": "dental"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Diseña un material para Sonrisas de Horizonte en el laboratorio.",
+        "only": "prevencion",
+        "activity": "dental"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "alejandro",
+        "node": "decision",
+        "only": "decision",
+        "label": "Alejandro Mendoza"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Las citas que quedaron vacías"
+    },
+    {
+      "id": "2",
+      "title": "Las historias detrás de cada consulta"
+    },
+    {
+      "id": "3",
+      "title": "Los expedientes olvidados"
+    },
+    {
+      "id": "4",
+      "title": "Proyecto Sonrisas de Horizonte"
+    },
+    {
+      "id": "5",
+      "title": "Una nueva oportunidad para cuidar"
+    }
+  ],
+  "endings": [
+    {
+      "id": "puertas",
+      "title": "Las puertas vuelven a abrirse",
+      "flags": [
+        "responsable",
+        "coherente"
+      ],
+      "body": "El centro aprueba una primera etapa. Mateo cuenta con una explicación antes de la consulta y Carmen conoce un horario que puede considerar. El equipo recogerá qué barreras siguen pendientes."
+    },
+    {
+      "id": "transformacion",
+      "title": "Un consultorio en transformación",
+      "flags": [
+        "responsable"
+      ],
+      "body": "Alejandro reconoce el avance y propone ajustar el registro, los materiales y el seguimiento antes de ampliar el programa."
+    },
+    {
+      "id": "espera",
+      "title": "Las citas que siguen esperando",
+      "body": "Las barreras de transporte, horarios y comunicación siguen presentes. Alejandro propone revisar la propuesta con las personas que encontraron esas dificultades."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "8:30 A. M. · CENTRO ODONTOLÓGICO HORIZONTE",
+      "Foto de la inauguración. Sofía presenta los materiales mientras los primeros pacientes entran en el consultorio.",
+      "Un mes después. Lucía repasa citas canceladas y Alejandro encuentra preguntas sin respuesta.",
+      "EL MISTERIO DE LAS SONRISAS PERDIDAS"
+    ],
+    "epilogue": [
+      {
+        "title": "Daniel revisa los registros",
+        "speaker": "daniel",
+        "body": "Odontología, Medicina, Enfermería y los equipos comunitarios usan sistemas diferentes. Daniel propone conectar el seguimiento con Nutrición y Trabajo Social, respetando la privacidad de las personas."
+      },
+      {
+        "title": "PROYECTO HISTORIA DIGITAL HORIZONTE",
+        "body": "Boceto para un equipo de Ingeniería de Software y Ciencia de Datos. Cada persona tiene una historia que merece ser escuchada."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Odontología",
+      "body": "Exploraste anatomía, observación, registros y comunicación. Practicaste prevención, confidencialidad y coordinación comunitaria.",
+      "questions": [
+        "¿Qué actividad disfrutaste más?",
+        "¿Qué cambió cuando escuchaste las preocupaciones y barreras de los pacientes?"
+      ]
+    }
+  }
+}

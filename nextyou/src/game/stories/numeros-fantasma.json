@@ -1,0 +1,722 @@
+{
+  "id": "numeros-fantasma",
+  "title": "Los números fantasma",
+  "profession": "Contabilidad",
+  "city": "Ciudad Horizonte",
+  "intro": "Tu primera jornada en Contabilidad de Grupo Meridian.",
+  "guest": "fernando",
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "corporate",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Entrada corporativa",
+      "waiting": "Departamento administrativo",
+      "valeria": "Oficina de Contabilidad",
+      "archive": "Archivo financiero",
+      "negotiation": "Sala de auditoría",
+      "library": "Contratos",
+      "junior": "Control interno",
+      "interview": "Sala de revisión"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Fernando",
+        "person": "fernando",
+        "nodes": {
+          "inicio": "inicio"
+        },
+        "hiddenDuring": "decision"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Carlos",
+        "person": "carlos",
+        "node": "carlos"
+      },
+      {
+        "x": 358,
+        "y": 432,
+        "label": "Luciana",
+        "person": "luciana",
+        "nodes": {
+          "luciana": "luciana"
+        },
+        "hiddenDuring": "giro"
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "label": "Emilio",
+        "person": "emilio",
+        "node": "emilio"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Operaciones autorizadas",
+        "activity": "gallery",
+        "only": "archivo"
+      },
+      {
+        "x": 380,
+        "y": 190,
+        "label": "Luciana · Archivo",
+        "person": "luciana",
+        "node": "giro",
+        "only": "giro"
+      },
+      {
+        "x": 741,
+        "y": 158,
+        "label": "Simulación con Fernando",
+        "activity": "calculation",
+        "only": "calculo"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "label": "Victoria",
+        "person": "victoria",
+        "node": "reunion",
+        "only": "reunion"
+      },
+      {
+        "x": 756,
+        "y": 427,
+        "label": "Ricardo",
+        "person": "ricardo",
+        "only": "reunion"
+      },
+      {
+        "x": 800,
+        "y": 421,
+        "label": "Fernando · Auditoría",
+        "person": "fernando",
+        "node": "decision",
+        "only": "decision"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Una empresa aparentemente exitosa"
+    },
+    {
+      "id": "2",
+      "title": "Los trabajadores olvidados"
+    },
+    {
+      "id": "3",
+      "title": "Las facturas que no cuadran"
+    },
+    {
+      "id": "4",
+      "title": "Los números fantasma"
+    },
+    {
+      "id": "5",
+      "title": "Una petición incómoda"
+    }
+  ],
+  "characters": {
+    "ricardo": {
+      "name": "Ricardo",
+      "role": "Representante de la propiedad",
+      "jacket": "#52647d",
+      "hair": "#49404f",
+      "skin": "#bc866c",
+      "long": false
+    },
+    "fernando": {
+      "name": "Fernando",
+      "role": "Contador supervisor",
+      "jacket": "#376961",
+      "hair": "#47372c",
+      "skin": "#bb825b",
+      "long": false
+    },
+    "luciana": {
+      "name": "Luciana",
+      "role": "Asistente contable",
+      "jacket": "#8b4f9d",
+      "hair": "#272341",
+      "skin": "#d39271",
+      "long": true
+    },
+    "carlos": {
+      "name": "Carlos",
+      "role": "Trabajador",
+      "jacket": "#5175a0",
+      "hair": "#312d29",
+      "skin": "#a66e4d",
+      "long": false
+    },
+    "victoria": {
+      "name": "Victoria",
+      "role": "Gerente financiera",
+      "jacket": "#8b6441",
+      "hair": "#453049",
+      "skin": "#cd9376",
+      "long": true
+    },
+    "emilio": {
+      "name": "Emilio",
+      "role": "Archivo financiero",
+      "jacket": "#677c44",
+      "hair": "#36342f",
+      "skin": "#cf9b71",
+      "long": false
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Recibe el estado preliminar",
+      "description": "Habla con Fernando en la oficina de Contabilidad.",
+      "objective": "Habla con Fernando en la oficina de Contabilidad.",
+      "npc": "fernando",
+      "items": [
+        "estado"
+      ],
+      "event": "inicio"
+    },
+    {
+      "id": "carlos",
+      "chapter": "2",
+      "title": "Escucha a Carlos",
+      "description": "Busca a Carlos en el departamento administrativo.",
+      "objective": "Busca a Carlos en el departamento administrativo.",
+      "npc": "carlos",
+      "items": [
+        "remuneraciones"
+      ],
+      "event": "carlos"
+    },
+    {
+      "id": "luciana",
+      "chapter": "2",
+      "title": "Revisa el registro con Luciana",
+      "description": "Habla con Luciana en el departamento administrativo.",
+      "objective": "Habla con Luciana en el departamento administrativo.",
+      "npc": "luciana",
+      "items": [
+        "operaciones"
+      ],
+      "event": "luciana"
+    },
+    {
+      "id": "emilio",
+      "chapter": "3",
+      "title": "Solicita acceso",
+      "description": "Habla con Emilio en el archivo financiero.",
+      "objective": "Habla con Emilio en el archivo financiero.",
+      "npc": "emilio",
+      "event": "emilio"
+    },
+    {
+      "id": "archivo",
+      "chapter": "3",
+      "title": "Inspecciona seis registros",
+      "description": "Abre las operaciones autorizadas en el archivo financiero.",
+      "objective": "Abre las operaciones autorizadas en el archivo financiero.",
+      "items": [
+        "expediente"
+      ],
+      "event": "archivo",
+      "completion": "Revisaste los seis registros y guardaste el expediente."
+    },
+    {
+      "id": "giro",
+      "chapter": "4",
+      "title": "Contrasta los importes",
+      "description": "Habla con Luciana en el archivo.",
+      "objective": "Habla con Luciana en el archivo.",
+      "npc": "luciana",
+      "event": "giro"
+    },
+    {
+      "id": "calculo",
+      "chapter": "4",
+      "title": "Compara ambos escenarios",
+      "description": "Regresa a Contabilidad y haz la simulación con Fernando.",
+      "objective": "Regresa a Contabilidad y haz la simulación con Fernando.",
+      "event": "calculo"
+    },
+    {
+      "id": "reunion",
+      "chapter": "5",
+      "title": "Escucha a Victoria y Ricardo",
+      "description": "Ve a la sala de auditoría y escucha la petición.",
+      "objective": "Ve a la sala de auditoría y escucha la petición.",
+      "npc": "victoria",
+      "event": "reunion"
+    },
+    {
+      "id": "auditoria",
+      "chapter": "5",
+      "title": "Organiza la mesa de auditoría",
+      "description": "Abre la mesa de auditoría desde el inventario.",
+      "objective": "Abre la mesa de auditoría desde el inventario.",
+      "event": "auditoria"
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta tu recomendación",
+      "description": "Habla con Fernando en la sala de auditoría.",
+      "objective": "Habla con Fernando en la sala de auditoría.",
+      "npc": "fernando",
+      "event": "decision"
+    }
+  ],
+  "items": [
+    {
+      "id": "estado",
+      "name": "Estado financiero preliminar",
+      "body": "Ingresos reconocidos · S/ 850 000\nGastos reconocidos · S/ 520 000\nResultado del periodo · S/ 330 000\nSaldo disponible en bancos · S/ 25 000\nRemuneraciones pendientes · S/ 80 000",
+      "kind": "Registro ficticio · Grupo Meridian",
+      "icon": "document"
+    },
+    {
+      "id": "remuneraciones",
+      "name": "Comunicado de remuneraciones",
+      "body": "La empresa informa que S/ 80 000 en remuneraciones siguen pendientes. Aún no se confirma una nueva fecha.",
+      "kind": "Registro ficticio · Grupo Meridian",
+      "icon": "document"
+    },
+    {
+      "id": "operaciones",
+      "name": "Registro de operaciones pendientes de revisión",
+      "body": "Hay ventas pendientes de respaldo, diferencias de fechas y una transferencia con documentación incompleta.",
+      "kind": "Registro ficticio · Grupo Meridian",
+      "icon": "document"
+    },
+    {
+      "id": "expediente",
+      "name": "Expediente de operaciones observadas",
+      "body": "Seis documentos autorizados. Abre el expediente para volver a leerlos.",
+      "kind": "Registro ficticio · Grupo Meridian",
+      "icon": "folder"
+    },
+    {
+      "id": "d1",
+      "name": "Factura por servicios",
+      "body": "S/ 45 000 · Cuenta con contrato y documentos de respaldo.",
+      "topic": "respaldo",
+      "kind": "Registro ficticio · Grupo Meridian",
+      "icon": "document"
+    },
+    {
+      "id": "d2",
+      "name": "Factura con confirmación del cliente",
+      "body": "S/ 60 000 · El servicio cuenta con respaldo y confirmación del cliente.",
+      "topic": "respaldo",
+      "kind": "Registro ficticio · Grupo Meridian",
+      "icon": "document"
+    },
+    {
+      "id": "d3",
+      "name": "Ingreso con respaldo insuficiente",
+      "body": "S/ 120 000 · Falta acreditar que el servicio se realizó.",
+      "topic": "revision",
+      "kind": "Registro ficticio · Grupo Meridian",
+      "icon": "document"
+    },
+    {
+      "id": "d4",
+      "name": "Transferencia bancaria",
+      "body": "S/ 95 000 · Está autorizada. El respaldo documental de la transferencia está incompleto.",
+      "topic": "revision",
+      "kind": "Registro ficticio · Grupo Meridian",
+      "icon": "document"
+    },
+    {
+      "id": "d5",
+      "name": "Remuneraciones pendientes",
+      "body": "S/ 80 000 · Obligación pendiente de pago a los trabajadores.",
+      "topic": "obligacion",
+      "kind": "Registro ficticio · Grupo Meridian",
+      "icon": "document"
+    },
+    {
+      "id": "d6",
+      "name": "Ingreso con fechas inconsistentes",
+      "body": "S/ 150 000 · La fecha contractual se debe contrastar con el periodo del registro.",
+      "topic": "revision",
+      "kind": "Registro ficticio · Grupo Meridian",
+      "icon": "document"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "fernando",
+      "text": "Mañana presentaremos los resultados. El estado preliminar muestra ganancias por S/ 330 000, pero tenemos S/ 25 000 en bancos y S/ 80 000 en remuneraciones pendientes. ¿Qué revisarías primero?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Los movimientos de efectivo y las cuentas por cobrar.",
+          "reply": "Una venta registrada puede seguir pendiente de cobro. Revisa cuándo entró el dinero.",
+          "event": "inicio",
+          "items": [
+            "estado"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Los gastos y las obligaciones pendientes de pago.",
+          "reply": "Entender cuándo vence cada pago ayuda a explicar la presión sobre el efectivo.",
+          "event": "inicio",
+          "items": [
+            "estado"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Los documentos que respaldan los ingresos.",
+          "reply": "Comprueba si el servicio se realizó y cuándo corresponde reconocerlo. Ganancia y efectivo disponible son cifras distintas.",
+          "event": "inicio",
+          "items": [
+            "estado"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "carlos",
+      "mission": "carlos",
+      "speaker": "carlos",
+      "text": "Nos dijeron que pagarían la semana pasada, después que sería hoy. Seguimos esperando. ¿Cómo pueden anunciar ganancias y no pagarnos?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "preocupado",
+      "choices": [
+        {
+          "label": "¿Hay un aviso por escrito?",
+          "reply": "Sí. Te dejo la copia que nos enviaron.",
+          "event": "carlos",
+          "items": [
+            "remuneraciones"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué necesita saber tu equipo?",
+          "reply": "Cuándo nos pagarán y quién responderá por el retraso.",
+          "event": "carlos",
+          "items": [
+            "remuneraciones"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué fechas les informaron?",
+          "reply": "Las cambiaron dos veces. Aquí tienes la comunicación interna.",
+          "event": "carlos",
+          "items": [
+            "remuneraciones"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "luciana",
+      "mission": "luciana",
+      "speaker": "luciana",
+      "text": "Hay ventas registradas que no consigo conciliar con los documentos. Podría ser un error administrativo. Antes de interpretar las cifras, hay que comprobarlas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Dónde están los documentos?",
+          "reply": "Emilio tiene los comprobantes autorizados.",
+          "event": "luciana",
+          "items": [
+            "operaciones"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Encontraste diferencias de fechas?",
+          "reply": "Sí. Compara la fecha de cada contrato con el periodo del registro.",
+          "event": "luciana",
+          "items": [
+            "operaciones"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Dejaste anotadas las diferencias?",
+          "reply": "Aquí tienes el registro de operaciones pendientes de revisión.",
+          "event": "luciana",
+          "items": [
+            "operaciones"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "emilio",
+      "mission": "emilio",
+      "speaker": "emilio",
+      "text": "Puedes revisar los seis documentos que autorizó Fernando. Distingue qué respalda cada comprobante y qué respaldo falta.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Revisaré los seis documentos.",
+          "reply": "Están juntos, sobre el escritorio del archivo.",
+          "event": "emilio",
+          "conclude": false
+        },
+        {
+          "label": "¿Puedo revisar otros contratos?",
+          "reply": "Limítate a los documentos autorizados por Fernando.",
+          "event": "emilio",
+          "conclude": false
+        },
+        {
+          "label": "¿Hay confirmaciones de clientes?",
+          "reply": "En algunas operaciones sí. Revisa la ficha de cada una.",
+          "event": "emilio",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "luciana",
+      "text": "Los ingresos observados suman S/ 270 000. Todavía estamos comprobando si corresponden al periodo. Si se confirma que deben excluirse, el resultado cambiará.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué registros sumaste?",
+          "reply": "El ingreso de S/ 120 000 y el de S/ 150 000.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "¿Incluiste la transferencia?",
+          "reply": "No. Tiene respaldo incompleto, pero no forma parte de esos dos ingresos.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "¿Cómo vemos el impacto?",
+          "reply": "Fernando preparó una simulación en su oficina.",
+          "event": "giro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "reunion",
+      "mission": "reunion",
+      "speaker": "victoria",
+      "text": "La presentación es mañana. Si cambiamos las cifras ahora, los inversionistas se preocuparán. ¿Podemos presentar primero y revisar después?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "preocupado",
+      "choices": [
+        {
+          "label": "¿Qué información está verificada?",
+          "reply": "Ricardo pide discreción. Fernando propone separar las cifras verificadas de las observaciones.",
+          "event": "reunion",
+          "conclude": false
+        },
+        {
+          "label": "¿Qué pasa con las remuneraciones?",
+          "reply": "Ricardo recuerda que la reputación de Meridian importa. Fernando insiste en explicar los pagos pendientes.",
+          "event": "reunion",
+          "conclude": false
+        },
+        {
+          "label": "¿Quién debe recibir las observaciones?",
+          "reply": "Ricardo pide tratarlas con discreción. Fernando te pide documentarlas en la mesa de auditoría.",
+          "event": "reunion",
+          "conclude": false
+        }
+      ],
+      "followUp": "Ricardo: «La reputación de Meridian importa. Debemos manejar esto con discreción». Fernando: «Primero organiza la documentación. Después revisaremos tu recomendación»."
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "fernando",
+      "text": "La información contable debe reflejar las operaciones. La simulación muestra cuánto puede cambiar la lectura del resultado. ¿Qué propones para la presentación?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Presentar los resultados originales sin mencionar las observaciones.",
+          "reply": "Eso ocultaría información relevante para quienes toman decisiones.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Documentar los hallazgos, comunicarlos a los responsables y verificar antes de presentar cifras definitivas.",
+          "reply": "Presentaremos las observaciones y pediremos que se compruebe el respaldo.",
+          "flags": [
+            "responsable"
+          ],
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Presentar solo información verificada e indicar qué cifras siguen en revisión.",
+          "reply": "La presentación tendrá ese alcance y un informe identificará las partidas pendientes.",
+          "flags": [
+            "responsable"
+          ],
+          "event": "decision",
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "calculation": {
+    "mission": "calculo",
+    "revenue": 850000,
+    "observed": 270000,
+    "expenses": 520000,
+    "completeFlag": "calculo-revisado"
+  },
+  "gallery": {
+    "mission": "archivo",
+    "title": "Registros autorizados por Fernando",
+    "award": "expediente",
+    "style": "records",
+    "photos": [
+      {
+        "id": "d1",
+        "title": "Factura por servicios",
+        "body": "S/ 45 000 · Cuenta con contrato y documentos de respaldo."
+      },
+      {
+        "id": "d2",
+        "title": "Factura con confirmación del cliente",
+        "body": "S/ 60 000 · El servicio cuenta con respaldo y confirmación del cliente."
+      },
+      {
+        "id": "d3",
+        "title": "Ingreso con respaldo insuficiente",
+        "body": "S/ 120 000 · Falta acreditar que el servicio se realizó."
+      },
+      {
+        "id": "d4",
+        "title": "Transferencia bancaria",
+        "body": "S/ 95 000 · Está autorizada. El respaldo documental de la transferencia está incompleto."
+      },
+      {
+        "id": "d5",
+        "title": "Remuneraciones pendientes",
+        "body": "S/ 80 000 · Obligación pendiente de pago a los trabajadores."
+      },
+      {
+        "id": "d6",
+        "title": "Ingreso con fechas inconsistentes",
+        "body": "S/ 150 000 · La fecha contractual se debe contrastar con el periodo del registro."
+      }
+    ]
+  },
+  "board": {
+    "mission": "auditoria",
+    "title": "Mesa de auditoría",
+    "prompt": "Revisa los comprobantes y asigna cada operación a una categoría. Puedes dejar puntos pendientes para el informe preliminar.",
+    "topics": {
+      "respaldo": "Operaciones respaldadas",
+      "revision": "Operaciones pendientes de verificación",
+      "obligacion": "Obligaciones financieras pendientes"
+    },
+    "requires": [
+      "calculo-revisado"
+    ],
+    "completeFlag": "conciliado"
+  },
+  "endings": [
+    {
+      "id": "claras",
+      "title": "Las cuentas claras",
+      "flags": [
+        "responsable",
+        "conciliado"
+      ],
+      "body": "Fernando comunica las observaciones y documenta el respaldo de cada operación. La presentación distingue las cifras verificadas de los registros que siguen en revisión.\n\n«Trabajadores e inversionistas toman decisiones con esta información. Nuestro trabajo es ayudarles a hacerlo con transparencia»."
+    },
+    {
+      "id": "pendiente",
+      "title": "Un informe pendiente",
+      "flags": [
+        "responsable"
+      ],
+      "body": "Fernando prepara un informe preliminar y detalla qué documentos faltan y quién debe revisarlos. «Es preferible explicar una incertidumbre que presentar una certeza sin respaldo»."
+    },
+    {
+      "id": "costo",
+      "title": "El costo de una cifra",
+      "body": "Fernando detiene la aprobación. Una cifra sin respaldo puede llevar a los inversionistas a sobrestimar la situación de Meridian y dejar fuera las necesidades de los trabajadores. El equipo deberá revisar los registros antes de aprobar el informe."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "6:10 P. M.",
+      "GRUPO MERIDIAN",
+      "La empresa acababa de anunciar uno de sus mejores resultados financieros.",
+      "Sus ingresos parecían crecer.",
+      "Sus inversionistas estaban satisfechos.",
+      "Pero sus trabajadores llevaban semanas sin cobrar.",
+      "Algo no cuadraba.",
+      "LOS NÚMEROS FANTASMA"
+    ],
+    "epilogue": [
+      {
+        "title": "MERIDIAN — 027",
+        "speaker": "luciana",
+        "file": true,
+        "body": "Luciana encuentra un gasto del festival que cubrió El Horizonte. La copia guardada en Nexus incluye una referencia al Centro Médico Horizonte y a un expediente legal: MERIDIAN — 027. Fernando pide comprobar el origen antes de relacionar los documentos."
+      },
+      {
+        "title": "Los números también cuentan historias."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Contabilidad",
+      "body": "Practicaste análisis financiero, revisión documental, interpretación de estados financieros, conciliación, razonamiento matemático, identificación de inconsistencias, elaboración de informes y ética profesional.",
+      "questions": [
+        "¿Qué disfrutaste más: revisar documentos, calcular escenarios o explicar los hallazgos?",
+        "¿Cómo le explicarías a Carlos la diferencia entre ganancias registradas y dinero disponible?",
+        "¿Qué pedirías verificar antes de cerrar el informe?"
+      ]
+    }
+  }
+}

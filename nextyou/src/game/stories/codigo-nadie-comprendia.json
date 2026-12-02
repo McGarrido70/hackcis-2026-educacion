@@ -1,0 +1,887 @@
+{
+  "id": "codigo-nadie-comprendia",
+  "title": "El código que nadie comprendía",
+  "profession": "Ingeniería de Software",
+  "city": "Ciudad Horizonte",
+  "intro": "Primera jornada en el Centro de Desarrollo Tecnológico Nexus.",
+  "guest": "sofia",
+  "software": true,
+  "characters": {
+    "daniel": {
+      "name": "Daniel",
+      "role": "Ingeniero supervisor",
+      "jacket": "#355eaa",
+      "hair": "#332a43",
+      "skin": "#b77958",
+      "long": false
+    },
+    "bruno": {
+      "name": "Bruno",
+      "role": "Diseño",
+      "jacket": "#dd8a52",
+      "hair": "#423341",
+      "skin": "#bf8769",
+      "long": false
+    },
+    "camila": {
+      "name": "Dra. Camila Torres",
+      "role": "Médica supervisora",
+      "jacket": "#d4ece9",
+      "hair": "#432d48",
+      "skin": "#ae725c",
+      "long": true
+    },
+    "victoria": {
+      "name": "Victoria",
+      "role": "Representante de Grupo Meridian",
+      "jacket": "#a16d89",
+      "hair": "#372d45",
+      "skin": "#d49871",
+      "long": true
+    },
+    "adrian": {
+      "name": "Adrián",
+      "role": "Estudiante",
+      "jacket": "#5d7ea2",
+      "hair": "#332d46",
+      "skin": "#bc835f",
+      "long": false
+    },
+    "sofia": {
+      "name": "Sofía Ramírez",
+      "role": "Supervisora de arquitectura y calidad",
+      "jacket": "#8179c9",
+      "hair": "#432d49",
+      "skin": "#b47b5c",
+      "long": true
+    },
+    "marcos": {
+      "name": "Marcos",
+      "role": "Desarrollador principal",
+      "jacket": "#447990",
+      "hair": "#4e3847",
+      "skin": "#b57c58",
+      "long": false
+    },
+    "luciana": {
+      "name": "Luciana",
+      "role": "Pruebas automatizadas",
+      "jacket": "#56a89e",
+      "hair": "#392d45",
+      "skin": "#a87356",
+      "long": true
+    },
+    "valeria": {
+      "name": "Valeria",
+      "role": "Producto y requisitos",
+      "jacket": "#916eb1",
+      "hair": "#342c38",
+      "skin": "#bb8358",
+      "long": true
+    },
+    "hugo": {
+      "name": "Hugo",
+      "role": "Infraestructura",
+      "jacket": "#5787ac",
+      "hair": "#42313c",
+      "skin": "#a76c53",
+      "long": false
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Sofía en Dirección de Ingeniería de Software.",
+      "description": "Habla con Sofía en Dirección de Ingeniería de Software.",
+      "objective": "Habla con Sofía en Dirección de Ingeniería de Software.",
+      "event": "inicio",
+      "npc": "sofia",
+      "items": [
+        "informe"
+      ]
+    },
+    {
+      "id": "equipo",
+      "chapter": "2",
+      "title": "Consulta a Marcos, Luciana, Bruno, Valeria y Hugo.",
+      "description": "Consulta a Marcos, Luciana, Bruno, Valeria y Hugo.",
+      "objective": "Consulta a Marcos, Luciana, Bruno, Valeria y Hugo.",
+      "event": "equipo",
+      "items": [
+        "marcos",
+        "luciana",
+        "bruno",
+        "valeria",
+        "hugo"
+      ]
+    },
+    {
+      "id": "requisitos",
+      "chapter": "2",
+      "title": "Aclara los requisitos en el centro de planificación.",
+      "description": "Aclara los requisitos en el centro de planificación.",
+      "objective": "Aclara los requisitos en el centro de planificación.",
+      "event": "requisitos",
+      "items": [
+        "requisitos"
+      ]
+    },
+    {
+      "id": "codigo",
+      "chapter": "2",
+      "title": "Construye tres funciones en el laboratorio de programación.",
+      "description": "Construye tres funciones en el laboratorio de programación.",
+      "objective": "Construye tres funciones en el laboratorio de programación.",
+      "event": "codigo",
+      "items": [
+        "codigo"
+      ]
+    },
+    {
+      "id": "repositorio",
+      "chapter": "3",
+      "title": "Investiga las cinco versiones en el repositorio histórico.",
+      "description": "Investiga las cinco versiones en el repositorio histórico.",
+      "objective": "Investiga las cinco versiones en el repositorio histórico.",
+      "event": "repositorio",
+      "items": [
+        "repositorio"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Conversa con Daniel en el centro de planificación.",
+      "description": "Conversa con Daniel en el centro de planificación.",
+      "objective": "Conversa con Daniel en el centro de planificación.",
+      "event": "giro",
+      "npc": "daniel"
+    },
+    {
+      "id": "depurar",
+      "chapter": "3",
+      "title": "Corrige los cuatro comportamientos en el laboratorio de programación.",
+      "description": "Corrige los cuatro comportamientos en el laboratorio de programación.",
+      "objective": "Corrige los cuatro comportamientos en el laboratorio de programación.",
+      "event": "depurar",
+      "items": [
+        "depurar"
+      ]
+    },
+    {
+      "id": "arquitectura",
+      "chapter": "3",
+      "title": "Diseña la arquitectura en el centro de planificación.",
+      "description": "Diseña la arquitectura en el centro de planificación.",
+      "objective": "Diseña la arquitectura en el centro de planificación.",
+      "event": "arquitectura",
+      "items": [
+        "arquitectura"
+      ]
+    },
+    {
+      "id": "pruebas",
+      "chapter": "3",
+      "title": "Ejecuta las ocho pruebas en el laboratorio de calidad.",
+      "description": "Ejecuta las ocho pruebas en el laboratorio de calidad.",
+      "objective": "Ejecuta las ocho pruebas en el laboratorio de calidad.",
+      "event": "pruebas",
+      "items": [
+        "pruebas"
+      ]
+    },
+    {
+      "id": "versiones",
+      "chapter": "3",
+      "title": "Organiza una revisión de cambios en el repositorio.",
+      "description": "Organiza una revisión de cambios en el repositorio.",
+      "objective": "Organiza una revisión de cambios en el repositorio.",
+      "event": "versiones",
+      "items": [
+        "versiones"
+      ]
+    },
+    {
+      "id": "prototipo",
+      "chapter": "4",
+      "title": "Construye y prueba una aplicación en Diseño de interfaces.",
+      "description": "Construye y prueba una aplicación en Diseño de interfaces.",
+      "objective": "Construye y prueba una aplicación en Diseño de interfaces.",
+      "event": "prototipo",
+      "items": [
+        "prototipo"
+      ]
+    },
+    {
+      "id": "kanban",
+      "chapter": "4",
+      "title": "Ordena tareas y capacidad en el centro de planificación.",
+      "description": "Ordena tareas y capacidad en el centro de planificación.",
+      "objective": "Ordena tareas y capacidad en el centro de planificación.",
+      "event": "kanban",
+      "items": [
+        "kanban"
+      ]
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta a Victoria y Sofía tu recomendación en Dirección.",
+      "description": "Presenta a Victoria y Sofía tu recomendación en Dirección.",
+      "objective": "Presenta a Victoria y Sofía tu recomendación en Dirección.",
+      "event": "decision",
+      "npc": "victoria"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "sofia",
+      "text": "Mañana presentamos Nexus a varias instituciones. La compilación termina, pero dieciocho pruebas fallan. Antes de corregir a ciegas, ¿qué revisarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Los requisitos originales",
+          "reply": "Busquemos qué debía hacer la plataforma.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Las pruebas fallidas",
+          "reply": "Tomemos un caso concreto y contrastemos el resultado esperado.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Las relaciones entre módulos",
+          "reply": "Veamos quién depende de quién.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "marcos",
+      "mission": "equipo",
+      "speaker": "marcos",
+      "text": "Al principio cambiábamos citas sin tocar el resto. Ahora una modificación en agenda también cambia lo que muestra el panel.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar esta observación",
+          "reply": "Te dejo el registro para que puedas contrastarlo.",
+          "event": "equipo",
+          "items": [
+            "marcos"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Comparar con otra fuente",
+          "reply": "Contrástalo con los requisitos y con un caso de prueba.",
+          "event": "equipo",
+          "items": [
+            "marcos"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué queda pendiente",
+          "reply": "Hay que reproducir el comportamiento en el ejercicio antes de sacar conclusiones.",
+          "event": "equipo",
+          "items": [
+            "marcos"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "luciana",
+      "mission": "equipo",
+      "speaker": "luciana",
+      "text": "Las funciones aisladas pasan. Cuando las conectamos aparecen errores que ninguna prueba individual detecta.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar esta observación",
+          "reply": "Te dejo el registro para que puedas contrastarlo.",
+          "event": "equipo",
+          "items": [
+            "luciana"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Comparar con otra fuente",
+          "reply": "Contrástalo con los requisitos y con un caso de prueba.",
+          "event": "equipo",
+          "items": [
+            "luciana"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué queda pendiente",
+          "reply": "Hay que reproducir el comportamiento en el ejercicio antes de sacar conclusiones.",
+          "event": "equipo",
+          "items": [
+            "luciana"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "bruno",
+      "mission": "equipo",
+      "speaker": "bruno",
+      "text": "Dos pantallas muestran confirmaciones distintas para la misma cita.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar esta observación",
+          "reply": "Te dejo el registro para que puedas contrastarlo.",
+          "event": "equipo",
+          "items": [
+            "bruno"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Comparar con otra fuente",
+          "reply": "Contrástalo con los requisitos y con un caso de prueba.",
+          "event": "equipo",
+          "items": [
+            "bruno"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué queda pendiente",
+          "reply": "Hay que reproducir el comportamiento en el ejercicio antes de sacar conclusiones.",
+          "event": "equipo",
+          "items": [
+            "bruno"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "valeria",
+      "mission": "equipo",
+      "speaker": "valeria",
+      "text": "Varias instituciones pidieron cambios. Algunos quedaron en notas de reuniones y nunca llegaron a la documentación.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar esta observación",
+          "reply": "Te dejo el registro para que puedas contrastarlo.",
+          "event": "equipo",
+          "items": [
+            "valeria"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Comparar con otra fuente",
+          "reply": "Contrástalo con los requisitos y con un caso de prueba.",
+          "event": "equipo",
+          "items": [
+            "valeria"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué queda pendiente",
+          "reply": "Hay que reproducir el comportamiento en el ejercicio antes de sacar conclusiones.",
+          "event": "equipo",
+          "items": [
+            "valeria"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "hugo",
+      "mission": "equipo",
+      "speaker": "hugo",
+      "text": "El entorno de prueba se mantiene estable. Los fallos aparecen cuando ciertas funciones de la aplicación trabajan juntas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar esta observación",
+          "reply": "Te dejo el registro para que puedas contrastarlo.",
+          "event": "equipo",
+          "items": [
+            "hugo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Comparar con otra fuente",
+          "reply": "Contrástalo con los requisitos y con un caso de prueba.",
+          "event": "equipo",
+          "items": [
+            "hugo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Anotar qué queda pendiente",
+          "reply": "Hay que reproducir el comportamiento en el ejercicio antes de sacar conclusiones.",
+          "event": "equipo",
+          "items": [
+            "hugo"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "daniel",
+      "text": "Los cambios rápidos mantuvieron el proyecto en marcha, pero ahora una regla aparece en tres lugares. Adrián encontró la propuesta antigua mientras preparaba un prototipo educativo.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Revisar las dependencias",
+          "reply": "Veamos qué conexión hace que un cambio se propague.",
+          "next": "giro-sofia",
+          "conclude": false
+        },
+        {
+          "label": "Contrastar con las pruebas",
+          "reply": "Las pruebas de integración muestran relaciones que antes no verificábamos.",
+          "next": "giro-sofia",
+          "conclude": false
+        },
+        {
+          "label": "Entender la deuda técnica",
+          "reply": "Arreglar un resultado no resuelve por sí solo la estructura que lo produce.",
+          "next": "giro-sofia",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro-sofia",
+      "mission": "giro",
+      "speaker": "sofia",
+      "text": "El equipo corrigió síntomas durante meses. Ahora debemos entender qué partes conviene separar y qué requisitos cambiaron.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Comenzar con un caso reproducible",
+          "reply": "Corrige primero la operación y vuelve a probarla.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Separar responsabilidades",
+          "reply": "Luego revisaremos qué módulos deben conocer cada regla.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Documentar la decisión",
+          "reply": "Es importante que el próximo equipo entienda por qué cambiamos el diseño.",
+          "event": "giro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "victoria",
+      "text": "Mañana llegan las instituciones. Camila puede evaluar una demostración con registros ficticios. Luciana tiene los resultados y Sofía necesita una recomendación con sus límites. ¿Qué propones?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Publicar todas las funciones de inmediato",
+          "reply": "Sofía bloquea la publicación. Las revisiones pendientes deben resolverse primero.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Posponer el lanzamiento para corregir y revisar",
+          "reply": "Presentaremos el estado del proyecto y acordaremos una nueva revisión.",
+          "event": "decision",
+          "flags": [
+            "aplazar"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Presentar una demostración controlada con datos ficticios",
+          "reply": "Podemos mostrar solo los flujos comprobados y mantener cerrada la publicación.",
+          "event": "decision",
+          "flags": [
+            "demo"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "informe",
+      "name": "Informe técnico 4.8.2",
+      "body": "12 módulos. De 100 pruebas automatizadas, 82 pasan y 18 fallan. 27 errores reportados. Documentación parcialmente actualizada. Lanzamiento pendiente de aprobación.",
+      "kind": "Documento ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "marcos",
+      "name": "Registro de dependencias del código",
+      "body": "Al principio cambiábamos citas sin tocar el resto. Ahora una modificación en agenda también cambia lo que muestra el panel.",
+      "kind": "Documento ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "luciana",
+      "name": "Informe de pruebas automatizadas",
+      "body": "Las funciones aisladas pasan. Cuando las conectamos aparecen errores que ninguna prueba individual detecta.",
+      "kind": "Documento ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "bruno",
+      "name": "Informe de inconsistencias de interfaz",
+      "body": "Dos pantallas muestran confirmaciones distintas para la misma cita.",
+      "kind": "Documento ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "valeria",
+      "name": "Historial de requisitos del proyecto",
+      "body": "Varias instituciones pidieron cambios. Algunos quedaron en notas de reuniones y nunca llegaron a la documentación.",
+      "kind": "Documento ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "hugo",
+      "name": "Informe de infraestructura tecnológica",
+      "body": "El entorno de prueba se mantiene estable. Los fallos aparecen cuando ciertas funciones de la aplicación trabajan juntas.",
+      "kind": "Documento ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "requisitos",
+      "name": "Documento actualizado de requisitos",
+      "body": "Distingue acciones de la plataforma y características de calidad. Incluye un criterio verificable.",
+      "kind": "Documento ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "codigo",
+      "name": "Primer módulo funcional",
+      "body": "Funciones de registro ficticio, consulta de horarios y cálculo de materiales. Los bloques se pueden revisar.",
+      "kind": "Documento ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "repositorio",
+      "name": "Informe de deuda técnica acumulada",
+      "body": "Una propuesta aplazada recomendaba separar responsabilidades, documentar los cambios y fortalecer las pruebas.",
+      "kind": "Documento ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "depurar",
+      "name": "Registro de depuración",
+      "body": "Operación, condición, actualización duplicada y datos incompletos, con resultados verificables.",
+      "kind": "Documento ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "arquitectura",
+      "name": "Propuesta de arquitectura modular",
+      "body": "Distribución de seis módulos con responsabilidades explícitas y enlaces revisables.",
+      "kind": "Documento ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "pruebas",
+      "name": "Informe de calidad del software",
+      "body": "Resultados determinados por los bloques, las correcciones y las conexiones del ejercicio.",
+      "kind": "Documento ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "versiones",
+      "name": "Historial de desarrollo organizado",
+      "body": "Tres cambios descritos y revisados en una rama ficticia antes de pasar al historial principal.",
+      "kind": "Documento ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "prototipo",
+      "name": "Prototipo de software funcional",
+      "body": "Aplicación de Salud, Educación o Comunidad con dos funciones seleccionadas y datos de demostración.",
+      "kind": "Documento ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "kanban",
+      "name": "Plan de trabajo de Nexus",
+      "body": "Ocho tareas y capacidad ficticia. Una revisión pendiente de privacidad impide autorizar el lanzamiento.",
+      "kind": "Documento ficticio · Nexus",
+      "icon": "document"
+    }
+  ],
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "technology",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Entrada de Nexus",
+      "waiting": "Laboratorio de calidad",
+      "valeria": "Dirección de Ingeniería de Software",
+      "archive": "Repositorio histórico",
+      "negotiation": "Planificación tecnológica",
+      "library": "Laboratorio de programación",
+      "junior": "Espacio de colaboración",
+      "interview": "Diseño de interfaces"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "sofia",
+        "node": "inicio",
+        "only": "inicio",
+        "label": "Sofía Ramírez"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "marcos",
+        "node": "marcos",
+        "only": "equipo",
+        "label": "Marcos"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "luciana",
+        "node": "luciana",
+        "only": "equipo",
+        "label": "Luciana"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "bruno",
+        "node": "bruno",
+        "only": "equipo",
+        "label": "Bruno"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "valeria",
+        "node": "valeria",
+        "only": "equipo",
+        "label": "Valeria"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "hugo",
+        "node": "hugo",
+        "only": "equipo",
+        "label": "Hugo"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Aclara los requisitos en el centro de planificación.",
+        "only": "requisitos",
+        "activity": "software"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Construye tres funciones en el laboratorio de programación.",
+        "only": "codigo",
+        "activity": "software"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Investiga las cinco versiones en el repositorio histórico.",
+        "only": "repositorio",
+        "activity": "software"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "daniel",
+        "node": "giro",
+        "only": "giro",
+        "label": "Daniel"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Corrige los cuatro comportamientos en el laboratorio de programación.",
+        "only": "depurar",
+        "activity": "software"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Diseña la arquitectura en el centro de planificación.",
+        "only": "arquitectura",
+        "activity": "software"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Ejecuta las ocho pruebas en el laboratorio de calidad.",
+        "only": "pruebas",
+        "activity": "software"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Organiza una revisión de cambios en el repositorio.",
+        "only": "versiones",
+        "activity": "software"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Construye y prueba una aplicación en Diseño de interfaces.",
+        "only": "prototipo",
+        "activity": "software"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Ordena tareas y capacidad en el centro de planificación.",
+        "only": "kanban",
+        "activity": "software"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "victoria",
+        "node": "decision",
+        "only": "decision",
+        "label": "Victoria"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "La última actualización"
+    },
+    {
+      "id": "2",
+      "title": "Las piezas de un programa"
+    },
+    {
+      "id": "3",
+      "title": "El repositorio olvidado"
+    },
+    {
+      "id": "4",
+      "title": "Construye tu propia aplicación"
+    },
+    {
+      "id": "5",
+      "title": "La decisión del lanzamiento"
+    }
+  ],
+  "endings": [
+    {
+      "id": "demostracion",
+      "title": "Una demostración con límites claros",
+      "flags": [
+        "demo",
+        "listo"
+      ],
+      "body": "Camila prueba los flujos verificados con datos ficticios. El equipo explica qué queda por revisar antes de publicar y apunta las preguntas de las instituciones."
+    },
+    {
+      "id": "revision",
+      "title": "Una versión que necesita tiempo",
+      "any": [
+        "aplazar",
+        "demo"
+      ],
+      "body": "El lanzamiento queda pospuesto. Sofía comparte los resultados y ordena la revisión antes de mostrar funciones sin comprobar."
+    },
+    {
+      "id": "bloqueado",
+      "title": "El lanzamiento queda bloqueado",
+      "body": "Sofía mantiene la plataforma cerrada. El equipo necesita atender los riesgos y explicar a las instituciones qué funciona y qué sigue pendiente."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "10:45 P. M. · CENTRO TECNOLÓGICO NEXUS",
+      "VERSIÓN 4.8.2 · COMPILACIÓN COMPLETADA",
+      "18 PRUEBAS FALLIDAS · LANZAMIENTO PROGRAMADO PARA MAÑANA",
+      "Una aplicación pequeña creció para atender a toda la ciudad. Ahora un cambio en un módulo altera pantallas inesperadas.",
+      "EL CÓDIGO QUE NADIE COMPRENDÍA"
+    ],
+    "epilogue": [
+      {
+        "title": "Historia Digital Horizonte",
+        "speaker": "camila",
+        "body": "Camila deja una pregunta para el siguiente equipo. ¿Cómo han de organizarse los datos ficticios para que podamos entenderlos sin exponer información personal?"
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Ingeniería de Software",
+      "body": "Aclaraste requisitos, usaste bloques, depuraste funciones y contrastaste los resultados antes de recomendar qué hacer con el lanzamiento.",
+      "questions": [
+        "¿Qué disfrutaste más: programar, probar, organizar módulos o diseñar la interfaz?",
+        "¿Qué evidencia usaste para decidir qué funciones mostrar?"
+      ]
+    }
+  }
+}

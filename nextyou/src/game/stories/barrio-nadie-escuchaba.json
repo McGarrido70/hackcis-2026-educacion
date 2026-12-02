@@ -1,0 +1,831 @@
+{
+  "id": "barrio-nadie-escuchaba",
+  "title": "El barrio que nadie escuchaba",
+  "profession": "Trabajo Social",
+  "city": "Ciudad Horizonte",
+  "intro": "Primera jornada supervisada en el Centro Comunitario Nueva Esperanza.",
+  "guest": "mariana",
+  "social": true,
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "community",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Atención comunitaria",
+      "waiting": "Encuentro vecinal",
+      "valeria": "Coordinación de Trabajo Social",
+      "archive": "Archivo comunitario",
+      "negotiation": "Salón de asambleas",
+      "library": "Orientación laboral",
+      "junior": "Orientación educativa",
+      "interview": "Orientación familiar"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "mariana",
+        "node": "inicio",
+        "only": "inicio",
+        "label": "Mariana Torres"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "rosa",
+        "node": "rosa",
+        "only": "voces",
+        "label": "Rosa"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "miguel",
+        "node": "miguel",
+        "only": "voces",
+        "label": "Miguel"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "carmen",
+        "node": "carmen",
+        "only": "voces",
+        "label": "Carmen"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "lucia",
+        "node": "lucia",
+        "only": "voces",
+        "label": "Lucía"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "andres",
+        "node": "andres",
+        "only": "voces",
+        "label": "Andrés"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Practica la entrevista social en Coordinación.",
+        "only": "entrevista",
+        "activity": "social"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Consulta los cinco documentos del archivo comunitario.",
+        "only": "archivo",
+        "activity": "social"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "mariana",
+        "node": "giro",
+        "only": "giro",
+        "label": "Mariana Torres"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Relaciona necesidades y recursos en el salón de asambleas.",
+        "only": "mapa",
+        "activity": "social"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Clasifica los hallazgos en el tablero de asambleas.",
+        "only": "diagnostico",
+        "activity": "social"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Diseña un proyecto con el equipo de Coordinación.",
+        "only": "proyecto",
+        "activity": "social"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Distribuye los recursos en Coordinación.",
+        "only": "presupuesto",
+        "activity": "social"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Presenta tu propuesta en el salón de asambleas.",
+        "only": "asamblea",
+        "activity": "social"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Prepara el seguimiento en el salón de asambleas.",
+        "only": "evaluacion",
+        "activity": "social"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "mariana",
+        "node": "decision",
+        "only": "decision",
+        "label": "Mariana Torres"
+      }
+    ]
+  },
+  "characters": {
+    "mariana": {
+      "name": "Mariana Torres",
+      "role": "Supervisora de Trabajo Social",
+      "jacket": "#247c68",
+      "hair": "#3b2936",
+      "skin": "#b57957",
+      "long": true
+    },
+    "rosa": {
+      "name": "Rosa",
+      "role": "Comerciante y representante vecinal",
+      "jacket": "#c18152",
+      "hair": "#392b32",
+      "skin": "#a8674b",
+      "long": true
+    },
+    "miguel": {
+      "name": "Miguel",
+      "role": "Vecino y padre de familia",
+      "jacket": "#437c9c",
+      "hair": "#32272e",
+      "skin": "#99654e",
+      "long": false
+    },
+    "carmen": {
+      "name": "Carmen",
+      "role": "Organizadora vecinal",
+      "jacket": "#b66c50",
+      "hair": "#b0a0a1",
+      "skin": "#be8865",
+      "long": true
+    },
+    "lucia": {
+      "name": "Lucía",
+      "role": "Estudiante",
+      "jacket": "#9c68a8",
+      "hair": "#45343a",
+      "skin": "#ac7056",
+      "long": true
+    },
+    "gabriel": {
+      "name": "Gabriel",
+      "role": "Orientador educativo",
+      "jacket": "#608977",
+      "hair": "#382a29",
+      "skin": "#c9916b",
+      "long": false
+    },
+    "clara": {
+      "name": "Clara",
+      "role": "Representante municipal",
+      "jacket": "#8d6794",
+      "hair": "#473042",
+      "skin": "#bb7b5b",
+      "long": true
+    },
+    "andres": {
+      "name": "Andrés",
+      "role": "Coordinador del centro comunitario",
+      "jacket": "#548968",
+      "hair": "#3c2b27",
+      "skin": "#c19068",
+      "long": false
+    },
+    "victoria": {
+      "name": "Victoria",
+      "role": "Representante de Grupo Meridian",
+      "jacket": "#a16d89",
+      "hair": "#372d45",
+      "skin": "#d49871",
+      "long": true
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Mariana en Coordinación de Trabajo Social.",
+      "description": "Habla con Mariana en Coordinación de Trabajo Social.",
+      "objective": "Habla con Mariana en Coordinación de Trabajo Social.",
+      "event": "inicio",
+      "npc": "mariana",
+      "items": [
+        "informe"
+      ]
+    },
+    {
+      "id": "voces",
+      "chapter": "2",
+      "title": "Escucha a Rosa, Miguel, Carmen, Lucía y Andrés.",
+      "description": "Escucha a Rosa, Miguel, Carmen, Lucía y Andrés.",
+      "objective": "Escucha a Rosa, Miguel, Carmen, Lucía y Andrés.",
+      "event": "voces",
+      "items": [
+        "rosa",
+        "miguel",
+        "carmen",
+        "lucia",
+        "andres"
+      ]
+    },
+    {
+      "id": "entrevista",
+      "chapter": "2",
+      "title": "Practica la entrevista social en Coordinación.",
+      "description": "Practica la entrevista social en Coordinación.",
+      "objective": "Practica la entrevista social en Coordinación.",
+      "event": "entrevista"
+    },
+    {
+      "id": "archivo",
+      "chapter": "3",
+      "title": "Consulta los cinco documentos del archivo comunitario.",
+      "description": "Consulta los cinco documentos del archivo comunitario.",
+      "objective": "Consulta los cinco documentos del archivo comunitario.",
+      "event": "archivo",
+      "items": [
+        "propuesta"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Comenta el hallazgo con Mariana en Coordinación.",
+      "description": "Comenta el hallazgo con Mariana en Coordinación.",
+      "objective": "Comenta el hallazgo con Mariana en Coordinación.",
+      "event": "giro",
+      "npc": "mariana"
+    },
+    {
+      "id": "mapa",
+      "chapter": "3",
+      "title": "Relaciona necesidades y recursos en el salón de asambleas.",
+      "description": "Relaciona necesidades y recursos en el salón de asambleas.",
+      "objective": "Relaciona necesidades y recursos en el salón de asambleas.",
+      "event": "mapa",
+      "items": [
+        "mapa"
+      ]
+    },
+    {
+      "id": "diagnostico",
+      "chapter": "3",
+      "title": "Clasifica los hallazgos en el tablero de asambleas.",
+      "description": "Clasifica los hallazgos en el tablero de asambleas.",
+      "objective": "Clasifica los hallazgos en el tablero de asambleas.",
+      "event": "diagnostico",
+      "items": [
+        "diagnostico"
+      ]
+    },
+    {
+      "id": "proyecto",
+      "chapter": "4",
+      "title": "Diseña un proyecto con el equipo de Coordinación.",
+      "description": "Diseña un proyecto con el equipo de Coordinación.",
+      "objective": "Diseña un proyecto con el equipo de Coordinación.",
+      "event": "proyecto"
+    },
+    {
+      "id": "presupuesto",
+      "chapter": "4",
+      "title": "Distribuye los recursos en Coordinación.",
+      "description": "Distribuye los recursos en Coordinación.",
+      "objective": "Distribuye los recursos en Coordinación.",
+      "event": "presupuesto"
+    },
+    {
+      "id": "asamblea",
+      "chapter": "4",
+      "title": "Presenta tu propuesta en el salón de asambleas.",
+      "description": "Presenta tu propuesta en el salón de asambleas.",
+      "objective": "Presenta tu propuesta en el salón de asambleas.",
+      "event": "asamblea"
+    },
+    {
+      "id": "evaluacion",
+      "chapter": "4",
+      "title": "Prepara el seguimiento en el salón de asambleas.",
+      "description": "Prepara el seguimiento en el salón de asambleas.",
+      "objective": "Prepara el seguimiento en el salón de asambleas.",
+      "event": "evaluacion"
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Habla con Mariana en el salón de asambleas.",
+      "description": "Habla con Mariana en el salón de asambleas.",
+      "objective": "Habla con Mariana en el salón de asambleas.",
+      "event": "decision",
+      "npc": "mariana"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "mariana",
+      "text": "Soy Mariana, tu supervisora. Aquí está el informe. Llegaron recursos al barrio, pero solo dos proyectos siguen funcionando. Los datos muestran por dónde empezar. Para entender qué pasó tendremos que conversar. ¿Qué harías primero?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Entrevistar a los habitantes",
+          "reply": "Empecemos por quienes viven aquí y pidamos permiso para registrar ideas.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Revisar proyectos anteriores",
+          "reply": "Será útil comparar lo que se propuso con lo que pudo usar la gente.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Identificar servicios y recursos",
+          "reply": "Así encontraremos apoyos antes de proponer otros. Recorramos el centro.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "rosa",
+      "mission": "voces",
+      "speaker": "rosa",
+      "text": "Quisimos ir a los talleres, pero se hacían justo cuando abríamos el mercado.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Gracias por compartirlo. ¿Puedo anotar la idea?",
+          "reply": "Sí, registra la idea para el diagnóstico.",
+          "event": "voces",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué turno les permitiría asistir?",
+          "reply": "Podríamos turnarnos después del cierre.",
+          "event": "voces",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué podrían aportar los comerciantes?",
+          "reply": "Sabemos de compras y ventas. Podemos compartir lo que aprendimos.",
+          "event": "voces",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "miguel",
+      "mission": "voces",
+      "speaker": "miguel",
+      "text": "Entre los buses, el trabajo y cuidar a mi familia, casi nunca llego a los talleres.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Gracias por compartirlo. ¿Puedo anotar la idea?",
+          "reply": "Sí, registra la idea para el diagnóstico.",
+          "event": "voces",
+          "items": [
+            "miguel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué parte del trayecto complica más las cosas?",
+          "reply": "Cambiar de bus cuando salgo tarde.",
+          "event": "voces",
+          "items": [
+            "miguel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Te serviría una sede más cercana?",
+          "reply": "Sí, especialmente si ofrece dos turnos.",
+          "event": "voces",
+          "items": [
+            "miguel"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "carmen",
+      "mission": "voces",
+      "speaker": "carmen",
+      "text": "Nos dieron un salón, pero luego dejaron de publicar la agenda. Nos gustaría volver a encontrarnos.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Gracias por compartirlo. ¿Puedo anotar la idea?",
+          "reply": "Sí, registra la idea para el diagnóstico.",
+          "event": "voces",
+          "items": [
+            "carmen"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué ocurrió con las reuniones?",
+          "reply": "Cuando terminó el proyecto, perdimos el contacto con quienes abrían el salón.",
+          "event": "voces",
+          "items": [
+            "carmen"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué les gustaría organizar?",
+          "reply": "Cocina, huerto y cuentos. Podemos hacerlo con jóvenes.",
+          "event": "voces",
+          "items": [
+            "carmen"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "lucia",
+      "mission": "voces",
+      "speaker": "lucia",
+      "text": "Quiero seguir estudiando, pero mis amigos y yo no sabemos dónde comparar becas e institutos.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Gracias por compartirlo. ¿Puedo anotar la idea?",
+          "reply": "Sí, registra la idea para el diagnóstico.",
+          "event": "voces",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Dónde buscas ahora?",
+          "reply": "En mensajes del colegio, pero a veces la información llega tarde.",
+          "event": "voces",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué propondrías?",
+          "reply": "Una jornada que también puedan visitar nuestras familias.",
+          "event": "voces",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "andres",
+      "mission": "voces",
+      "speaker": "andres",
+      "text": "Tenemos salones, materiales y voluntarios. El mes pasado dos organizaciones hicieron el mismo taller sin hablarse.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Gracias por compartirlo. ¿Puedo anotar la idea?",
+          "reply": "Sí, registra la idea para el diagnóstico.",
+          "event": "voces",
+          "items": [
+            "andres"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué recursos podríamos compartir?",
+          "reply": "Salones, biblioteca y carteleras.",
+          "event": "voces",
+          "items": [
+            "andres"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Cómo evitarías duplicar actividades?",
+          "reply": "Creemos un calendario con organizaciones y vecinos.",
+          "event": "voces",
+          "items": [
+            "andres"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "mariana",
+      "text": "La comunidad identificó varias barreras hace tres años. Escuchemos qué ocurrió con sus propuestas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Escuchar a Rosa",
+          "reply": "Rosa guardó una copia de la propuesta.",
+          "next": "giro-rosa",
+          "conclude": false
+        },
+        {
+          "label": "Comparar lo hallado con los registros",
+          "reply": "Los testimonios ayudan a interpretar el archivo.",
+          "next": "giro-rosa",
+          "conclude": false
+        },
+        {
+          "label": "Usar la propuesta en el diagnóstico",
+          "reply": "Preguntemos cómo quieren participar ahora.",
+          "next": "giro-rosa",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro-rosa",
+      "mission": "giro",
+      "speaker": "rosa",
+      "text": "Presentamos ideas después de varias reuniones. No recibimos una respuesta clara.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Dar seguimiento público",
+          "reply": "Así sabremos cuándo y quién responde.",
+          "next": "giro-clara",
+          "conclude": false
+        },
+        {
+          "label": "Acordar una nueva reunión",
+          "reply": "Llevaremos el documento y las actas.",
+          "next": "giro-clara",
+          "conclude": false
+        },
+        {
+          "label": "Mantener horarios flexibles",
+          "reply": "Consultaremos qué turnos sirven hoy.",
+          "next": "giro-clara",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro-clara",
+      "mission": "giro",
+      "speaker": "clara",
+      "text": "Andrés mostró que repetíamos actividades. Desde el municipio podemos compartir calendarios y responder a las propuestas con fechas claras.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Empezar con un mapa de recursos",
+          "reply": "Así veremos quién puede aportar y dónde hay barreras.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Coordinar con Gabriel y la biblioteca",
+          "reply": "Podemos compartir materiales de orientación.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Dar un lugar a la propuesta vecinal",
+          "reply": "Debe guiar las decisiones junto con las entrevistas.",
+          "event": "giro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "mariana",
+      "text": "Clara quiere que el municipio responda a las propuestas. Miguel necesita oportunidades que pueda usar, Lucía quiere participar y Carmen y Rosa ofrecen organizar encuentros. Con lo que aprendiste, ¿cómo recomendarías continuar?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Aplicar proyectos definidos solo por las instituciones",
+          "reply": "Queda pendiente cómo incorporar las voces y las barreras detectadas.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Desarrollar una intervención participativa y coordinada",
+          "reply": "La asamblea acordará responsables, horarios y seguimiento.",
+          "event": "decision",
+          "flags": [
+            "participativo"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Probar un piloto con los vecinos y ajustar con sus resultados",
+          "reply": "Empezaremos a pequeña escala y volveremos a reunirnos con evidencias.",
+          "event": "decision",
+          "flags": [
+            "participativo"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "informe",
+      "name": "Informe social preliminar de Nueva Esperanza",
+      "body": "120 familias registradas. 45 familias reportan dificultades de acceso a servicios. 38 personas buscan capacitación laboral. 26 estudiantes requieren acompañamiento educativo. 18 adultos mayores solicitan actividades. Se implementaron 6 proyectos y 2 siguen en funcionamiento. Las necesidades pueden coincidir dentro de una familia.",
+      "kind": "Registro ficticio · Nueva Esperanza",
+      "icon": "document"
+    },
+    {
+      "id": "rosa",
+      "name": "Registro de necesidades de comerciantes",
+      "body": "Quisimos ir a los talleres, pero se hacían justo cuando abríamos el mercado. Podríamos turnarnos después del cierre. Sabemos de compras y ventas. Podemos compartir lo que aprendimos.",
+      "kind": "Registro ficticio · Nueva Esperanza",
+      "icon": "document"
+    },
+    {
+      "id": "miguel",
+      "name": "Registro de barreras laborales",
+      "body": "Entre los buses, el trabajo y cuidar a mi familia, casi nunca llego a los talleres. Cambiar de bus cuando salgo tarde. Sí, especialmente si ofrece dos turnos.",
+      "kind": "Registro ficticio · Nueva Esperanza",
+      "icon": "document"
+    },
+    {
+      "id": "carmen",
+      "name": "Registro de participación comunitaria",
+      "body": "Nos dieron un salón, pero luego dejaron de publicar la agenda. Nos gustaría volver a encontrarnos. Cuando terminó el proyecto, perdimos el contacto con quienes abrían el salón. Cocina, huerto y cuentos. Podemos hacerlo con jóvenes.",
+      "kind": "Registro ficticio · Nueva Esperanza",
+      "icon": "document"
+    },
+    {
+      "id": "lucia",
+      "name": "Registro de orientación educativa",
+      "body": "Quiero seguir estudiando, pero mis amigos y yo no sabemos dónde comparar becas e institutos. En mensajes del colegio, pero a veces la información llega tarde. Una jornada que también puedan visitar nuestras familias.",
+      "kind": "Registro ficticio · Nueva Esperanza",
+      "icon": "document"
+    },
+    {
+      "id": "andres",
+      "name": "Inventario de recursos comunitarios",
+      "body": "Tenemos salones, materiales y voluntarios. El mes pasado dos organizaciones hicieron el mismo taller sin hablarse. Salones, biblioteca y carteleras. Creemos un calendario con organizaciones y vecinos.",
+      "kind": "Registro ficticio · Nueva Esperanza",
+      "icon": "document"
+    },
+    {
+      "id": "propuesta",
+      "name": "Propuesta comunitaria olvidada",
+      "body": "Hace tres años los vecinos propusieron horarios flexibles, actividades dirigidas por vecinos, orientación educativa cercana, capacitación laboral, coordinación y recuperación de espacios.",
+      "kind": "Registro ficticio · Nueva Esperanza",
+      "icon": "document"
+    },
+    {
+      "id": "mapa",
+      "name": "Mapa de recursos y necesidades comunitarias",
+      "body": "El mapa conecta seis necesidades con espacios existentes. Las conexiones indican opciones para conversar y coordinar, sujetas a los horarios y barreras de cada sede.",
+      "kind": "Registro ficticio · Nueva Esperanza",
+      "icon": "document"
+    },
+    {
+      "id": "diagnostico",
+      "name": "Diagnóstico social participativo",
+      "body": "Distingue necesidades, barreras de acceso, capacidades y propuestas vecinales. El proyecto se discutirá en asamblea a partir de este diagnóstico.",
+      "kind": "Registro ficticio · Nueva Esperanza",
+      "icon": "document"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Un problema que no aparece en los informes"
+    },
+    {
+      "id": "2",
+      "title": "Las historias detrás de los números"
+    },
+    {
+      "id": "3",
+      "title": "El proyecto que nunca fue leído"
+    },
+    {
+      "id": "4",
+      "title": "La asamblea comunitaria"
+    },
+    {
+      "id": "5",
+      "title": "Una comunidad que decide"
+    }
+  ],
+  "endings": [
+    {
+      "id": "acuerdo",
+      "title": "El barrio decide",
+      "flags": [
+        "participativo",
+        "seguimiento"
+      ],
+      "body": "La asamblea acuerda probar la propuesta con los vecinos. Rosa comparte los turnos, Andrés publica el calendario y Clara coordina una devolución pública. La comunidad evaluará qué barreras siguen presentes."
+    },
+    {
+      "id": "piloto",
+      "title": "Primero, escuchemos otra vez",
+      "flags": [
+        "participativo"
+      ],
+      "body": "Mariana propone ajustar el presupuesto y revisar cómo se tomaron las decisiones antes de ampliar el proyecto. La próxima asamblea recogerá las voces que faltaron."
+    },
+    {
+      "id": "pendiente",
+      "title": "La propuesta sigue esperando",
+      "body": "Las instituciones anuncian actividades, pero varias barreras quedarían intactas. Mariana convoca otra asamblea para incorporar las propuestas vecinales."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "9:00 A. M. · NUEVA ESPERANZA",
+      "Los comercios levantan sus puertas. Camino al colegio, dos estudiantes se detienen a leer la cartelera. En el parque ya se organiza una reunión vecinal.",
+      "Las fotografías del centro muestran talleres concurridos y espacios que hoy esperan un nuevo calendario.",
+      "El barrio tenía conocimientos y propuestas. Pocas instituciones se habían detenido a escucharlos.",
+      "EL BARRIO QUE NADIE ESCUCHABA"
+    ],
+    "epilogue": [
+      {
+        "title": "El próximo encuentro",
+        "body": "En la cartelera común aparece la fecha de la siguiente asamblea. Al lado hay espacio para nuevas propuestas."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Trabajo Social",
+      "body": "Contrastaste testimonios y registros, identificaste recursos y barreras, y defendiste una propuesta ante la comunidad.",
+      "questions": [
+        "¿Qué cambió en tu propuesta después de escuchar a los vecinos?",
+        "¿Cómo sabrías si una barrera de acceso realmente disminuyó?"
+      ]
+    }
+  }
+}

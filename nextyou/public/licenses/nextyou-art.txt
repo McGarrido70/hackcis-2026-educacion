@@ -1,0 +1,58 @@
+Ciudad Horizonte (src/orientador/images/horizonte.png) was generated with the
+built-in OpenAI image tool for NextYou. It contains no imported game assets.
+
+Prompt: Original NextYou handheld indie RPG environment illustration, horizontal
+16:9 coherent authentic 32-bit pixel art. Ciudad Horizonte, terraced
+Peruvian-inspired metropolitan valley at dusk, large observatory and transit
+viaduct with amber windows, cyan river, plazas and dark foliage silhouettes,
+coral and violet sunset sky, large dark low-detail open sky in center upper
+third for overlay UI. Rich architectural detail, controlled contrast, crisp
+pixel clusters, no text, no characters, no robot, no logos. Source bitmap for
+title background.
+
+References consulted: the pret Pokémon Ruby, Emerald and FireRed repositories,
+the Phaser example index, and Kenney's UI Pack - Pixel Adventure listing
+(CC0). This update incorporates no files from those references.
+
+The NextYou logo (src/orientador/images/nextyou-mark.svg) and the reusable
+panel texture (src/rpg-frame.svg) are original vector assets drawn on a pixel
+grid for the project. No external font or graphics are embedded in them.
+
+The contemporary title artwork (src/orientador/images/horizonte-dia.png)
+was generated with the built-in OpenAI image tool for NextYou. The former
+sunset remains in the source tree as an archived illustration.
+
+Prompt brief: an original contemporary Peruvian coastal city in crisp pixel
+art, with Lima-inspired glass towers, a university, a hospital, an innovation
+hub, parks, red-white pennants, bright blue skies and a horizontal bus avenue.
+Clouds, transit, walkers and environmental highlights are game-rendered layers.
+No logos, characters, streets or sprites were imported from reference games.
+
+The active title city is drawn in Canvas by titleAssets.ts and titleCity.ts.
+The two generated city illustrations remain archived and are not requested
+by the title scene. The programmatically drawn city, metro, clouds, tree and
+fountain are original NextYou work. The character frames use the existing
+NextYou avatar drawing function and the existing character palette system.
+
+The pre-game Horizon panel (src/orientador/images/horizon-panel.svg) is original
+NextYou artwork. Its stepped corners are rendered as a nine-slice border.
+
+Pre-game bitmap typography rasterizes the bundled VT323 in memory. See
+vt323-ofl.txt for the font copyright and SIL Open Font License.
+src/orientador/bitmapText.ts adapts the glyph blitter from Phaser 3.90.0
+src/gameobjects/bitmaptext/static/BitmapTextCanvasRenderer.js under MIT.
+See phaser-mit.txt for the complete notice.
+
+Technical references for this change: Impact's lib/impact/font.js
+(ig.Font._loadMetrics and _drawChar), CrossCode reference documentation
+ENGINE-NOTES.md and its study-only impact.base.font.js (ig.MultiFont and
+ig.TextBlock) and impact.feature.camera.camera.js (camera target tweening).
+No code from the CrossCode repositories was included in NextYou.
+
+The waterfront title scene uses original layered drawings in
+titleWaterfrontArt.ts and the original waterfront-mark.svg and
+waterfront-icons.svg. The separate student portraits waterfront-leo.png and
+waterfront-iris.png were created with the built-in OpenAI image tool for
+NextYou: two isolated transparent rear three-quarter RPG student sprites,
+in pixel art, with branded backpacks, navy and white uniforms, and no scenery.
+The title does not use the user reference as a texture.

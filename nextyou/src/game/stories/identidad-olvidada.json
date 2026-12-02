@@ -1,0 +1,808 @@
+{
+  "id": "identidad-olvidada",
+  "title": "La identidad olvidada",
+  "profession": "Diseño Gráfico",
+  "city": "Ciudad Horizonte",
+  "intro": "Jornada de diseño en Estudio Creativo Prisma.",
+  "guest": "amelia",
+  "graphic": true,
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "graphic",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Galería de proyectos",
+      "waiting": "Estudio de ilustración",
+      "valeria": "Dirección artística",
+      "archive": "Colección histórica",
+      "negotiation": "Taller de composición",
+      "library": "Estudio de fotografía",
+      "junior": "Laboratorio de impresión",
+      "interview": "Sala de entrevistas"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "bruno",
+        "label": "Bruno",
+        "nodes": {
+          "inicio": "inicio",
+          "giro": "giro",
+          "decision": "decision"
+        }
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "elena",
+        "node": "elena",
+        "only": "fuentes",
+        "label": "Elena"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "nicolas",
+        "node": "nicolas",
+        "only": "fuentes",
+        "label": "Nicolás"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "clara",
+        "node": "clara",
+        "only": "fuentes",
+        "label": "Clara"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "adrian",
+        "node": "adrian",
+        "only": "fuentes",
+        "label": "Adrián"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "amelia",
+        "node": "amelia",
+        "only": "fuentes",
+        "label": "Amelia"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Mesa del archivo histórico",
+        "only": "archivo",
+        "activity": "graphic"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Experimenta con la paleta",
+        "only": "color",
+        "activity": "graphic"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Configura la jerarquía tipográfica",
+        "only": "tipo",
+        "activity": "graphic"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Diseña el logotipo",
+        "only": "logo",
+        "activity": "graphic"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Compón el cartel",
+        "only": "cartel",
+        "activity": "graphic"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Adapta dos formatos",
+        "only": "formatos",
+        "activity": "graphic"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Genera el manual",
+        "only": "manual",
+        "activity": "graphic"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Prepara la presentación",
+        "only": "presentacion",
+        "activity": "graphic"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "elena",
+        "node": "reunion",
+        "only": "reunion",
+        "label": "Elena"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Aplicaciones en la ciudad",
+        "only": "ciudad",
+        "activity": "graphic"
+      }
+    ]
+  },
+  "characters": {
+    "bruno": {
+      "name": "Bruno",
+      "role": "Diseño",
+      "jacket": "#dd8a52",
+      "hair": "#423341",
+      "skin": "#bf8769",
+      "long": false
+    },
+    "nicolas": {
+      "name": "Nicolás",
+      "role": "Audiovisual",
+      "jacket": "#526991",
+      "hair": "#342637",
+      "skin": "#daa276",
+      "long": false
+    },
+    "sofia": {
+      "name": "Sofía Mendoza",
+      "role": "Dirección de Marketing",
+      "jacket": "#9862ac",
+      "hair": "#493049",
+      "skin": "#b78261",
+      "long": true
+    },
+    "elena": {
+      "name": "Elena",
+      "role": "Directora cultural",
+      "jacket": "#ad6e80",
+      "hair": "#483643",
+      "skin": "#cd986e",
+      "long": true
+    },
+    "amelia": {
+      "name": "Amelia",
+      "role": "Artista",
+      "jacket": "#527f78",
+      "hair": "#63545b",
+      "skin": "#b47c5f",
+      "long": false
+    },
+    "clara": {
+      "name": "Clara",
+      "role": "Diseño editorial",
+      "jacket": "#b9854b",
+      "hair": "#2d3651",
+      "skin": "#c59173",
+      "long": true
+    },
+    "adrian": {
+      "name": "Adrián",
+      "role": "Ilustración",
+      "jacket": "#5d7ea2",
+      "hair": "#332d46",
+      "skin": "#bc835f",
+      "long": false
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Bruno en Dirección artística.",
+      "description": "Habla con Bruno en Dirección artística.",
+      "objective": "Habla con Bruno en Dirección artística.",
+      "event": "inicio",
+      "npc": "bruno",
+      "items": [
+        "brief"
+      ]
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Consulta a Elena, Nicolás, Clara, Adrián y Amelia.",
+      "description": "Consulta a Elena, Nicolás, Clara, Adrián y Amelia.",
+      "objective": "Consulta a Elena, Nicolás, Clara, Adrián y Amelia.",
+      "event": "fuentes",
+      "items": [
+        "coleccion",
+        "fotografias",
+        "jerarquia",
+        "propuestas",
+        "pista"
+      ]
+    },
+    {
+      "id": "archivo",
+      "chapter": "3",
+      "title": "Revisa cinco objetos y reconstruye el cartel en la colección histórica.",
+      "description": "Revisa cinco objetos y reconstruye el cartel en la colección histórica.",
+      "objective": "Revisa cinco objetos y reconstruye el cartel en la colección histórica.",
+      "event": "archivo",
+      "items": [
+        "original"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Habla con Bruno en Dirección artística.",
+      "description": "Habla con Bruno en Dirección artística.",
+      "objective": "Habla con Bruno en Dirección artística.",
+      "event": "giro",
+      "npc": "bruno"
+    },
+    {
+      "id": "color",
+      "chapter": "4",
+      "title": "Experimenta con la paleta en el Taller de composición.",
+      "description": "Experimenta con la paleta en el Taller de composición.",
+      "objective": "Experimenta con la paleta en el Taller de composición.",
+      "event": "color"
+    },
+    {
+      "id": "tipo",
+      "chapter": "4",
+      "title": "Configura la jerarquía tipográfica en el Taller de composición.",
+      "description": "Configura la jerarquía tipográfica en el Taller de composición.",
+      "objective": "Configura la jerarquía tipográfica en el Taller de composición.",
+      "event": "tipo"
+    },
+    {
+      "id": "logo",
+      "chapter": "4",
+      "title": "Diseña el logotipo en el Taller de composición.",
+      "description": "Diseña el logotipo en el Taller de composición.",
+      "objective": "Diseña el logotipo en el Taller de composición.",
+      "event": "logo"
+    },
+    {
+      "id": "cartel",
+      "chapter": "4",
+      "title": "Compón el cartel en el Taller de composición.",
+      "description": "Compón el cartel en el Taller de composición.",
+      "objective": "Compón el cartel en el Taller de composición.",
+      "event": "cartel"
+    },
+    {
+      "id": "formatos",
+      "chapter": "4",
+      "title": "Adapta dos formatos en el Taller de composición.",
+      "description": "Adapta dos formatos en el Taller de composición.",
+      "objective": "Adapta dos formatos en el Taller de composición.",
+      "event": "formatos"
+    },
+    {
+      "id": "manual",
+      "chapter": "4",
+      "title": "Genera el manual en el Taller de composición.",
+      "description": "Genera el manual en el Taller de composición.",
+      "objective": "Genera el manual en el Taller de composición.",
+      "event": "manual",
+      "items": [
+        "guia"
+      ]
+    },
+    {
+      "id": "presentacion",
+      "chapter": "4",
+      "title": "Prepara la presentación en el Taller de composición.",
+      "description": "Prepara la presentación en el Taller de composición.",
+      "objective": "Prepara la presentación en el Taller de composición.",
+      "event": "presentacion"
+    },
+    {
+      "id": "reunion",
+      "chapter": "4",
+      "title": "Presenta la propuesta a Elena en el Taller.",
+      "description": "Presenta la propuesta a Elena en el Taller.",
+      "objective": "Presenta la propuesta a Elena en el Taller.",
+      "event": "reunion",
+      "npc": "elena"
+    },
+    {
+      "id": "ciudad",
+      "chapter": "5",
+      "title": "Revisa la exposición conceptual en el Taller.",
+      "description": "Revisa la exposición conceptual en el Taller.",
+      "objective": "Revisa la exposición conceptual en el Taller.",
+      "event": "ciudad"
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Habla con Bruno en Dirección artística.",
+      "description": "Habla con Bruno en Dirección artística.",
+      "objective": "Habla con Bruno en Dirección artística.",
+      "event": "decision",
+      "npc": "bruno"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "bruno",
+      "text": "El Centro Cultural Horizonte cumple cincuenta años. Quiere recuperar una identidad reconocible. ¿Qué investigarías primero?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "La historia visual.",
+          "reply": "Empieza por símbolos y archivos.",
+          "event": "inicio",
+          "items": [
+            "brief"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Las necesidades de los visitantes.",
+          "reply": "Piensa en cómo se orientan y se informan.",
+          "event": "inicio",
+          "items": [
+            "brief"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Los problemas actuales.",
+          "reply": "Busca qué información cuesta encontrar.",
+          "event": "inicio",
+          "items": [
+            "brief"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "elena",
+      "mission": "fuentes",
+      "speaker": "elena",
+      "text": "Cambiaron colores y símbolos cada vez que cambiaba la dirección. Hoy los materiales parecen de instituciones distintas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "¿Qué debemos conservar?",
+          "reply": "Recuerda el sentido de la pieza, y comprueba que funcione en el formato actual.",
+          "event": "fuentes",
+          "items": [
+            "coleccion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué necesita cambiar?",
+          "reply": "Jerarquiza la información y prueba su lectura.",
+          "event": "fuentes",
+          "items": [
+            "coleccion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué sabemos gracias a este registro?",
+          "reply": "Contiene una parte de la historia; contrástalo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "coleccion"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "nicolas",
+      "mission": "fuentes",
+      "speaker": "nicolas",
+      "text": "Las primeras exposiciones compartían un símbolo reconocible. Las fotografías conservan pistas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "¿Qué debemos conservar?",
+          "reply": "Recuerda el sentido de la pieza, y comprueba que funcione en el formato actual.",
+          "event": "fuentes",
+          "items": [
+            "fotografias"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué necesita cambiar?",
+          "reply": "Jerarquiza la información y prueba su lectura.",
+          "event": "fuentes",
+          "items": [
+            "fotografias"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué sabemos gracias a este registro?",
+          "reply": "Contiene una parte de la historia; contrástalo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "fotografias"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "clara",
+      "mission": "fuentes",
+      "speaker": "clara",
+      "text": "Los títulos compiten con las imágenes y el lugar y la fecha quedan escondidos.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "¿Qué debemos conservar?",
+          "reply": "Recuerda el sentido de la pieza, y comprueba que funcione en el formato actual.",
+          "event": "fuentes",
+          "items": [
+            "jerarquia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué necesita cambiar?",
+          "reply": "Jerarquiza la información y prueba su lectura.",
+          "event": "fuentes",
+          "items": [
+            "jerarquia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué sabemos gracias a este registro?",
+          "reply": "Contiene una parte de la historia; contrástalo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "jerarquia"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "adrian",
+      "mission": "fuentes",
+      "speaker": "adrian",
+      "text": "Podemos usar otro lenguaje visual y conservar el significado de la historia.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "¿Qué debemos conservar?",
+          "reply": "Recuerda el sentido de la pieza, y comprueba que funcione en el formato actual.",
+          "event": "fuentes",
+          "items": [
+            "propuestas"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué necesita cambiar?",
+          "reply": "Jerarquiza la información y prueba su lectura.",
+          "event": "fuentes",
+          "items": [
+            "propuestas"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué sabemos gracias a este registro?",
+          "reply": "Contiene una parte de la historia; contrástalo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "propuestas"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "amelia",
+      "mission": "fuentes",
+      "speaker": "amelia",
+      "text": "El primer símbolo unía música, pintura, literatura y comunidad. Busca el cartel en la colección histórica.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "¿Qué debemos conservar?",
+          "reply": "Recuerda el sentido de la pieza, y comprueba que funcione en el formato actual.",
+          "event": "fuentes",
+          "items": [
+            "pista"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué necesita cambiar?",
+          "reply": "Jerarquiza la información y prueba su lectura.",
+          "event": "fuentes",
+          "items": [
+            "pista"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué sabemos gracias a este registro?",
+          "reply": "Contiene una parte de la historia; contrástalo con los demás.",
+          "event": "fuentes",
+          "items": [
+            "pista"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "bruno",
+      "text": "Amelia reconoció el primer símbolo. Elena dijo que modernizar parecía exigir empezar de cero. Ahora podemos reinterpretar el sentido original con un lenguaje actual.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "¿Qué debemos conservar?",
+          "reply": "Recuerda el sentido de la pieza, y comprueba que funcione en el formato actual.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "¿Qué necesita cambiar?",
+          "reply": "Jerarquiza la información y prueba su lectura.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "¿Qué sabemos gracias a este registro?",
+          "reply": "Contiene una parte de la historia; contrástalo con los demás.",
+          "event": "giro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "reunion",
+      "mission": "reunion",
+      "speaker": "elena",
+      "text": "Amelia quiere reconocer la historia. Clara pide comprobar la lectura. ¿Qué quisiste comunicar?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Memoria histórica con lenguaje contemporáneo.",
+          "reply": "Explica qué sentido del símbolo recuperaste.",
+          "event": "reunion",
+          "flags": [
+            "memoria"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Creatividad y participación de nuevas generaciones.",
+          "reply": "Explica a quién quieres invitar a participar.",
+          "event": "reunion",
+          "flags": [
+            "creatividad"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Flexibilidad para distintas actividades culturales.",
+          "reply": "Compara qué elementos mantuviste en los formatos.",
+          "event": "reunion",
+          "flags": [
+            "flexibilidad"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "bruno",
+      "text": "Antes de implementar la identidad necesitamos escuchar opiniones. ¿Cómo continuarías?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Implementarla sin revisar la comunicación.",
+          "reply": "Conviene verificar primero cómo se lee la información.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Probar legibilidad con públicos diferentes.",
+          "reply": "Prepararemos una evaluación de lectura.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Hacer una exposición piloto y ajustar el sistema.",
+          "reply": "Recojamos observaciones en distintos formatos.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "brief",
+      "name": "Brief creativo",
+      "body": "50 años del Centro Cultural Horizonte. Público de distintas generaciones. Valores: cultura, memoria, creatividad y comunidad. Aplicaciones: carteles, exposiciones, publicaciones digitales y señalización.",
+      "kind": "Archivo ficticio · Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "coleccion",
+      "name": "Identidades anteriores",
+      "body": "Cambiaron colores y símbolos cada vez que cambiaba la dirección. Hoy los materiales parecen de instituciones distintas.",
+      "kind": "Archivo ficticio · Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "fotografias",
+      "name": "Archivo fotográfico histórico",
+      "body": "Las primeras exposiciones compartían un símbolo reconocible. Las fotografías conservan pistas.",
+      "kind": "Archivo ficticio · Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "jerarquia",
+      "name": "Informe de comunicación visual",
+      "body": "Los títulos compiten con las imágenes y el lugar y la fecha quedan escondidos.",
+      "kind": "Archivo ficticio · Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "propuestas",
+      "name": "Propuestas creativas",
+      "body": "Podemos usar otro lenguaje visual y conservar el significado de la historia.",
+      "kind": "Archivo ficticio · Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "pista",
+      "name": "Testimonio de Amelia",
+      "body": "El primer símbolo unía música, pintura, literatura y comunidad. Busca el cartel en la colección histórica.",
+      "kind": "Archivo ficticio · Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "original",
+      "name": "Cartel original",
+      "body": "Cuatro figuras geométricas representan música, pintura, literatura y comunidad.",
+      "kind": "Archivo ficticio · Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "guia",
+      "name": "Manual de identidad visual",
+      "body": "Guía personalizada de logotipo, contraste, tipografía y aplicaciones. Puedes abrirla en la galería final.",
+      "kind": "Archivo ficticio · Prisma",
+      "icon": "document"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Una institución sin rostro"
+    },
+    {
+      "id": "2",
+      "title": "Fragmentos de una identidad"
+    },
+    {
+      "id": "3",
+      "title": "El cartel perdido"
+    },
+    {
+      "id": "4",
+      "title": "La presentación creativa"
+    },
+    {
+      "id": "5",
+      "title": "La ciudad vuelve a mirar"
+    }
+  ],
+  "endings": [
+    {
+      "id": "vive",
+      "title": "Una identidad que vuelve a vivir",
+      "flags": [
+        "claridad",
+        "responsable"
+      ],
+      "body": "El centro cultural selecciona el diseño para una exposición piloto. Amelia reconoce la unión entre expresiones artísticas en la nueva propuesta."
+    },
+    {
+      "id": "obra",
+      "title": "Una obra en construcción",
+      "flags": [
+        "responsable"
+      ],
+      "body": "Bruno propone revisar contraste, jerarquía y formatos. La galería conserva tu trabajo para que puedas ajustar los detalles."
+    },
+    {
+      "id": "mensaje",
+      "title": "Un mensaje difícil de comprender",
+      "body": "El equipo conserva tus ideas. Bruno propone comprobar cómo las personas leen la información antes de implementar la identidad."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "4:30 P. M.",
+      "ESTUDIO CREATIVO PRISMA",
+      "Durante cincuenta años el centro cultural conservó historias de la ciudad.",
+      "Pasaron las décadas. Sus símbolos y mensajes perdieron continuidad.",
+      "LA IDENTIDAD OLVIDADA"
+    ],
+    "epilogue": [
+      {
+        "title": "PROYECTO GALERÍA VIRTUAL",
+        "speaker": "adrian",
+        "body": "Adrián: «¿Y si cualquiera pudiera recorrer las obras desde cualquier lugar?». Bruno y Sofía abren el boceto de una exposición digital."
+      },
+      {
+        "title": "Toda imagen puede contar una historia."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Diseño Gráfico",
+      "body": "Practicaste investigación visual, color, tipografía, composición, identidad, diseño editorial y adaptación de formatos.",
+      "questions": [
+        "¿Qué actividad disfrutaste más?",
+        "¿Qué cambiaste para comunicar con mayor claridad?"
+      ]
+    }
+  }
+}

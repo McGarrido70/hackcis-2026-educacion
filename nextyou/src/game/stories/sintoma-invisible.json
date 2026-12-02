@@ -1,0 +1,690 @@
+{
+  "id": "sintoma-invisible",
+  "title": "El síntoma invisible",
+  "city": "Ciudad Horizonte",
+  "intro": "Tu primera jornada de observación clínica en el Centro Médico Horizonte.",
+  "guest": "camila",
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "clinic",
+    "startInside": true,
+    "interviewAfter": "mateo",
+    "roomNames": {
+      "library": "Sala de personal",
+      "archive": "Registros clínicos",
+      "junior": "Área de enfermería",
+      "valeria": "Consultorio médico",
+      "reception": "Recepción médica",
+      "waiting": "Sala de pacientes",
+      "interview": "Consultorio de observación",
+      "negotiation": "Sala de evaluación médica"
+    },
+    "targets": [
+      {
+        "x": 109,
+        "y": 437,
+        "person": "camila",
+        "label": "Dra. Camila Torres",
+        "node": "bienvenida",
+        "only": "bienvenida"
+      },
+      {
+        "x": 169,
+        "y": 431,
+        "person": "lucia",
+        "label": "Lucía",
+        "hiddenDuring": "aviso"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "camila",
+        "label": "Dra. Camila Torres",
+        "unlock": "mateo",
+        "nodes": {
+          "camila": "camila",
+          "decision": "decision"
+        }
+      },
+      {
+        "x": 732,
+        "y": 149,
+        "person": "mateo",
+        "label": "Mateo",
+        "node": "mateo",
+        "only": "mateo"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "isabel",
+        "label": "Isabel",
+        "node": "isabel",
+        "only": "isabel"
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "person": "andres",
+        "label": "Andrés",
+        "node": "andres",
+        "unlock": "andres"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "sofia",
+        "label": "Sofía",
+        "node": "sofia",
+        "unlock": "sofia"
+      },
+      {
+        "x": 586,
+        "y": 435,
+        "person": "lucia",
+        "label": "Lucía",
+        "only": "aviso",
+        "node": "aviso"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "La primera consulta"
+    },
+    {
+      "id": "2",
+      "title": "Una coincidencia extraña"
+    },
+    {
+      "id": "3",
+      "title": "El tercer registro"
+    },
+    {
+      "id": "4",
+      "title": "El síntoma invisible"
+    }
+  ],
+  "characters": {
+    "camila": {
+      "name": "Dra. Camila Torres",
+      "role": "Médica supervisora",
+      "jacket": "#d4ece9",
+      "hair": "#432d48",
+      "skin": "#ae725c",
+      "long": true
+    },
+    "lucia": {
+      "name": "Lucía",
+      "role": "Recepción",
+      "jacket": "#24928a",
+      "hair": "#553728",
+      "skin": "#dba279",
+      "long": true
+    },
+    "mateo": {
+      "name": "Mateo",
+      "role": "Paciente",
+      "jacket": "#b27447",
+      "hair": "#382a2f",
+      "skin": "#c9936a",
+      "long": false
+    },
+    "isabel": {
+      "name": "Isabel",
+      "role": "Paciente",
+      "jacket": "#a26291",
+      "hair": "#312842",
+      "skin": "#a56950",
+      "long": true
+    },
+    "andres": {
+      "name": "Andrés",
+      "role": "Laboratorio",
+      "jacket": "#92c1d0",
+      "hair": "#493222",
+      "skin": "#dca985",
+      "long": false
+    },
+    "sofia": {
+      "name": "Sofía",
+      "role": "Vigilancia epidemiológica",
+      "jacket": "#427775",
+      "hair": "#292335",
+      "skin": "#ba805f",
+      "long": false
+    }
+  },
+  "missions": [
+    {
+      "id": "bienvenida",
+      "chapter": "1",
+      "title": "Conoce a Camila",
+      "description": "Habla con la doctora Camila en recepción.",
+      "objective": "Habla con la doctora Camila en recepción.",
+      "npc": "camila",
+      "event": "bienvenida"
+    },
+    {
+      "id": "mateo",
+      "chapter": "1",
+      "title": "Escucha a Mateo",
+      "description": "Dirígete al consultorio y escucha a Mateo.",
+      "objective": "Dirígete al consultorio y escucha a Mateo.",
+      "npc": "mateo",
+      "event": "mateo",
+      "items": [
+        "registro-mateo"
+      ]
+    },
+    {
+      "id": "isabel",
+      "chapter": "2",
+      "title": "Escucha a Isabel",
+      "description": "Acompaña la segunda consulta en el consultorio de observación.",
+      "objective": "Acompaña la segunda consulta en el consultorio de observación.",
+      "npc": "isabel",
+      "event": "isabel",
+      "items": [
+        "registro-isabel"
+      ]
+    },
+    {
+      "id": "comparar",
+      "chapter": "2",
+      "title": "Compara los registros",
+      "description": "Abre y lee los registros de Mateo e Isabel en el inventario.",
+      "objective": "Abre y lee los registros de Mateo e Isabel en el inventario.",
+      "event": "comparar",
+      "inspections": [
+        "registro-mateo",
+        "registro-isabel"
+      ],
+      "completion": "Los dos registros mencionan el mismo festival."
+    },
+    {
+      "id": "aviso",
+      "chapter": "3",
+      "title": "Escucha a Lucía",
+      "description": "Habla con Lucía en el consultorio de observación.",
+      "objective": "Habla con Lucía en el consultorio de observación.",
+      "npc": "lucia",
+      "event": "aviso",
+      "items": [
+        "informe-centro"
+      ]
+    },
+    {
+      "id": "andres",
+      "chapter": "3",
+      "title": "Consulta a Andrés",
+      "description": "Busca a Andrés en Registros clínicos.",
+      "objective": "Busca a Andrés en Registros clínicos.",
+      "npc": "andres",
+      "event": "andres",
+      "items": [
+        "laboratorio"
+      ]
+    },
+    {
+      "id": "camila",
+      "chapter": "3",
+      "title": "Comunica el hallazgo",
+      "description": "Vuelve al consultorio y comparte tus observaciones con Camila.",
+      "objective": "Vuelve al consultorio y comparte tus observaciones con Camila.",
+      "npc": "camila",
+      "event": "camila"
+    },
+    {
+      "id": "sofia",
+      "chapter": "4",
+      "title": "Coordina con Sofía",
+      "description": "Habla con Sofía en la sala de evaluación médica.",
+      "objective": "Habla con Sofía en la sala de evaluación médica.",
+      "npc": "sofia",
+      "event": "sofia",
+      "items": [
+        "festival"
+      ]
+    },
+    {
+      "id": "tablero",
+      "chapter": "4",
+      "title": "Relaciona las evidencias",
+      "description": "Abre el tablero desde el inventario y prepara tus observaciones.",
+      "objective": "Abre el tablero desde el inventario y prepara tus observaciones.",
+      "event": "tablero"
+    },
+    {
+      "id": "decision",
+      "chapter": "4",
+      "title": "Presenta tus conclusiones",
+      "description": "Vuelve con Camila y explica qué propones.",
+      "objective": "Vuelve con Camila y explica qué propones.",
+      "npc": "camila",
+      "event": "decision"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "bienvenida",
+      "mission": "bienvenida",
+      "speaker": "camila",
+      "text": "Bienvenido. Hoy me acompañarás en las consultas. Escuchar a un paciente es tan importante como revisar sus resultados. Mateo nos espera en el consultorio.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "neutral",
+      "choices": [
+        {
+          "label": "Te acompaño al consultorio.",
+          "reply": "Adelante. Le diré que estás aquí como estudiante en observación.",
+          "event": "bienvenida",
+          "conclude": false
+        },
+        {
+          "label": "¿Puedo hacerle preguntas?",
+          "reply": "Sí, cuando él esté de acuerdo y yo te dé la palabra.",
+          "event": "bienvenida",
+          "conclude": false
+        },
+        {
+          "label": "¿Qué debo anotar?",
+          "reply": "Escribe lo que te cuente con sus propias palabras. Anota las dudas para revisarlas conmigo.",
+          "event": "bienvenida",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "mateo",
+      "mission": "mateo",
+      "speaker": "mateo",
+      "text": "Llevo varios días con dolor de cabeza, malestar estomacal y mucho cansancio. Pensé que se me pasaría, pero me siento peor. La doctora me dijo que puedes hacerme una pregunta.",
+      "scene": "interview",
+      "mode": "importante",
+      "expression": "preocupado",
+      "portrait": "preocupado",
+      "choices": [
+        {
+          "label": "¿Desde cuándo te sientes así y qué hiciste antes?",
+          "reply": "Empezó el lunes. El domingo estuve en el Festival Gastronómico de Horizonte. Me quedé casi toda la tarde.",
+          "flags": [
+            "cronologia-mateo"
+          ],
+          "event": "mateo",
+          "items": [
+            "registro-mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Crees que puede estar relacionado con el estrés?",
+          "reply": "He trabajado bastante, pero el cansancio se sintió distinto después del Festival Gastronómico de Horizonte.",
+          "event": "mateo",
+          "items": [
+            "registro-mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Te habías sentido así alguna otra vez?",
+          "reply": "No recuerdo algo parecido. El domingo fui al Festival Gastronómico de Horizonte y al día siguiente ya me sentía mal.",
+          "event": "mateo",
+          "items": [
+            "registro-mateo"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "isabel",
+      "mission": "isabel",
+      "speaker": "isabel",
+      "text": "Llevo dos días con malestar estomacal y cansancio. Pensé que pasaría solo, pero no he mejorado.",
+      "scene": "interview",
+      "mode": "importante",
+      "expression": "preocupado",
+      "portrait": "preocupado",
+      "choices": [
+        {
+          "label": "¿Dónde estuviste antes de que empezara?",
+          "reply": "El domingo fui al Festival Gastronómico de Horizonte. Fui con mi hermana, pero ella llegó más tarde.",
+          "flags": [
+            "cronologia-isabel"
+          ],
+          "event": "isabel",
+          "items": [
+            "registro-isabel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Cómo cambió tu rutina desde entonces?",
+          "reply": "El domingo estuve en el Festival Gastronómico de Horizonte. Esta semana he faltado a clases por el cansancio.",
+          "event": "isabel",
+          "items": [
+            "registro-isabel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Hay algún detalle que no te hayamos preguntado?",
+          "reply": "Fui al Festival Gastronómico de Horizonte. No sé si tenga relación. Camila dice que dos síntomas parecidos pueden tener causas distintas.",
+          "event": "isabel",
+          "items": [
+            "registro-isabel"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "aviso",
+      "mission": "aviso",
+      "speaker": "lucia",
+      "text": "Acaba de llamar otro centro médico. También ha atendido pacientes con síntomas similares y nos envió un registro preliminar sin nombres. Andrés tiene una copia.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "sorpresa",
+      "choices": [
+        {
+          "label": "¿Qué coincidencia anotaron?",
+          "reply": "Una tercera persona también estuvo en el festival. Aquí está el resumen para el equipo.",
+          "event": "aviso",
+          "items": [
+            "informe-centro"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Tiene los nombres de los pacientes?",
+          "reply": "El resumen se compartió sin nombres. Solo incluye lo necesario para la revisión.",
+          "event": "aviso",
+          "items": [
+            "informe-centro"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Confirmaron la causa?",
+          "reply": "Todavía no. Andrés está reuniendo la información para que Camila la revise.",
+          "event": "aviso",
+          "items": [
+            "informe-centro"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "andres",
+      "mission": "andres",
+      "speaker": "andres",
+      "text": "Todavía no tenemos resultados concluyentes. Lo que sí aparece en los antecedentes es que los tres pacientes estuvieron en el mismo festival. ¿Qué harías con esa observación?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "duda",
+      "choices": [
+        {
+          "label": "Investigar si compartieron una exposición.",
+          "reply": "Es una hipótesis razonable. Compárala con las fechas, los lugares y los resultados que aún faltan.",
+          "flags": [
+            "hipotesis"
+          ],
+          "event": "andres",
+          "items": [
+            "laboratorio"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Concluir que todos tienen la misma enfermedad.",
+          "reply": "Los síntomas pueden coincidir por distintas razones. El informe todavía no permite llegar a esa conclusión.",
+          "event": "andres",
+          "items": [
+            "laboratorio"
+          ],
+          "conclude": false,
+          "flags": [
+            "afirmacion"
+          ]
+        },
+        {
+          "label": "Descartar la coincidencia.",
+          "reply": "Vale la pena registrarla. Si aparece en más consultas, puede orientar una investigación.",
+          "event": "andres",
+          "items": [
+            "laboratorio"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "camila",
+      "mission": "camila",
+      "speaker": "camila",
+      "text": "Vemos un patrón, pero todavía desconocemos su origen. Puede haber una exposición compartida relacionada con alimentos, agua u otro factor. En la sala de evaluación está Sofía, de vigilancia epidemiológica.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Le explicaré cómo encontramos el patrón.",
+          "reply": "Usa el resumen sin datos identificables y aclara qué falta confirmar.",
+          "event": "camila",
+          "conclude": false
+        },
+        {
+          "label": "¿Podemos saber ya qué causó el malestar?",
+          "reply": "Aún falta información. Comparemos dónde estuvieron, cuándo y qué tienen en común con otros casos.",
+          "event": "camila",
+          "conclude": false
+        },
+        {
+          "label": "¿Qué puede aportar salud pública?",
+          "reply": "Puede comparar reportes y coordinar la investigación con los centros que atendieron a más personas.",
+          "event": "camila",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "sofia",
+      "mission": "sofia",
+      "speaker": "sofia",
+      "text": "El festival recibió a cientos de personas. Si hay una exposición común, tenemos que investigar pronto. Antes de comunicar algo al público, debemos comprobar qué sabemos y qué sigue abierto.",
+      "scene": "interview",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Puedo revisar la información del evento?",
+          "reply": "Aquí tienes el resumen del festival. Relaciónalo con los registros y los informes del equipo.",
+          "event": "sofia",
+          "items": [
+            "festival"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Cómo se protege a los pacientes?",
+          "reply": "Compartimos los datos indispensables dentro del equipo autorizado y trabajamos con resúmenes sin nombres.",
+          "event": "sofia",
+          "items": [
+            "festival"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué necesita el equipo para continuar?",
+          "reply": "Un resumen que distinga lo observado de lo que falta confirmar. Usa el tablero del inventario para prepararlo.",
+          "event": "sofia",
+          "items": [
+            "festival"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "camila",
+      "text": "El equipo tiene tu resumen. Como estudiante, ¿qué recomendarías que hagamos con esta información?",
+      "scene": "interview",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "tranquilo",
+      "choices": [
+        {
+          "label": "Comunicar la posible exposición al equipo, proteger los datos y solicitar una evaluación coordinada.",
+          "reply": "Compartiremos el resumen dentro del equipo y verificaremos la hipótesis con salud pública.",
+          "flags": [
+            "responsable"
+          ],
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Afirmar públicamente que el festival causó una enfermedad.",
+          "reply": "Aún no sabemos la causa. Difundir esa conclusión podría alarmar y desviar la investigación.",
+          "flags": [
+            "afirmacion"
+          ],
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Tratar cada consulta por separado e ignorar las coincidencias.",
+          "reply": "Cada paciente merece su evaluación. También debemos conservar la información que permite estudiar el patrón.",
+          "flags": [
+            "ignorar"
+          ],
+          "event": "decision",
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "registro-mateo",
+      "name": "Registro clínico de Mateo",
+      "body": "Martes, 9 de junio · Consulta de observación.\nSíntomas registrados: dolor de cabeza, malestar estomacal y cansancio. Refiere inicio el lunes.\nActividad y lugar recientes: Festival Gastronómico de Horizonte, el domingo, en el Parque Central.",
+      "topic": "clinica",
+      "kind": "Registro ficticio · Uso del equipo",
+      "icon": "document"
+    },
+    {
+      "id": "registro-isabel",
+      "name": "Registro clínico de Isabel",
+      "body": "Martes, 9 de junio · Consulta de observación.\nSíntomas registrados: malestar estomacal y cansancio de dos días de duración.\nActividad y lugar recientes: visitó el Festival Gastronómico de Horizonte, en el Parque Central, el domingo.",
+      "topic": "clinica",
+      "kind": "Registro ficticio · Uso del equipo",
+      "icon": "document"
+    },
+    {
+      "id": "informe-centro",
+      "name": "Informe del segundo centro médico",
+      "body": "Resumen sin datos identificables. Una tercera persona consultó por malestar estomacal y cansancio. El registro preliminar también menciona el festival del domingo. La hora y los lugares precisos todavía deben verificarse.",
+      "topic": "exposicion",
+      "kind": "Registro ficticio · Uso del equipo",
+      "icon": "document"
+    },
+    {
+      "id": "festival",
+      "name": "Información sobre el festival",
+      "body": "Domingo 7 de junio, Parque Central de Ciudad Horizonte. Hubo varios sectores de alimentos, puntos de agua y actividades al aire libre. El resumen permite ubicar el evento. Los recorridos de cada paciente siguen por confirmar.",
+      "topic": "exposicion",
+      "kind": "Registro ficticio · Uso del equipo",
+      "icon": "document"
+    },
+    {
+      "id": "laboratorio",
+      "name": "Informe preliminar del laboratorio",
+      "body": "Los registros y resultados disponibles siguen en revisión. No hay evidencia suficiente para identificar una causa. El equipo debe integrar los resultados con los antecedentes y los reportes de ambos centros.",
+      "topic": "laboratorio",
+      "kind": "Registro ficticio · Uso del equipo",
+      "icon": "document"
+    }
+  ],
+  "board": {
+    "mission": "tablero",
+    "topics": {
+      "clinica": "Coincidencias clínicas",
+      "exposicion": "Exposición compartida",
+      "laboratorio": "Información por confirmar"
+    },
+    "requires": [
+      "hipotesis"
+    ],
+    "completeFlag": "informe"
+  },
+  "endings": [
+    {
+      "id": "precipitado",
+      "title": "Conclusiones precipitadas",
+      "any": [
+        "afirmacion",
+        "ignorar"
+      ],
+      "body": "Camila detiene la comunicación y revisa contigo qué puede sostener el informe. Una coincidencia orienta la investigación. Afirmar una causa sin respaldo o ignorar el patrón puede perjudicar a las personas."
+    },
+    {
+      "id": "coordinado",
+      "title": "Más allá de los síntomas",
+      "flags": [
+        "informe",
+        "responsable"
+      ],
+      "body": "El equipo coordina una investigación con salud pública y protege los datos de los pacientes.\n\nCamila: «Hoy escuchaste, reconociste un patrón y supiste cuándo pedir ayuda. Una observación bien comunicada puede ayudar a proteger a muchas personas»."
+    },
+    {
+      "id": "faltante",
+      "title": "Una pieza faltante",
+      "body": "Camila conserva el informe y señala qué falta contrastar: las consultas del otro centro, el momento de la exposición y el alcance de los resultados preliminares. El equipo puede seguir investigando con esos datos."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "8:30 A. M.",
+      "CENTRO MÉDICO HORIZONTE",
+      "Tu primera jornada de prácticas parecía una mañana cualquiera.",
+      "Hasta que tres pacientes llegaron con algo en común.",
+      "EL SÍNTOMA INVISIBLE"
+    ],
+    "epilogue": [
+      {
+        "title": "Oficina de vigilancia epidemiológica",
+        "body": "Sofía: «Doctora, revisé el registro de organización del festival. Figura Grupo Meridian. Voy a pedir los datos del evento para que el equipo pueda verificarlos».",
+        "file": true,
+        "speaker": "sofia"
+      },
+      {
+        "title": "Una ciudad. Muchas historias."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Medicina",
+      "body": "Practicaste la escucha activa, la comunicación con pacientes, la observación clínica, el análisis de información, el razonamiento científico, el trabajo en equipo y la responsabilidad profesional.",
+      "questions": [
+        "¿Qué actividad disfrutaste más: escuchar a pacientes, comparar registros o trabajar con el equipo?",
+        "¿Qué pregunta ayudó a que un paciente contara algo importante?",
+        "¿Qué información te habría gustado verificar con el equipo?"
+      ]
+    }
+  }
+}

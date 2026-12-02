@@ -1,0 +1,779 @@
+{
+  "id": "noticia-nadie-publico",
+  "title": "La noticia que nadie publicó",
+  "profession": "Ciencias de la Comunicación",
+  "city": "Ciudad Horizonte",
+  "intro": "Comienza tu jornada de prácticas en el diario El Horizonte.",
+  "guest": "julia",
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "newsroom",
+    "startInside": true,
+    "roomNames": {
+      "library": "Sala de documentación",
+      "archive": "Hemeroteca",
+      "junior": "Edición audiovisual",
+      "valeria": "Oficina de Martín",
+      "reception": "Entrada del periódico",
+      "waiting": "Redacción periodística",
+      "interview": "Sala de entrevistas",
+      "negotiation": "Estudio de grabación"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Martín",
+        "person": "martin",
+        "nodes": {
+          "encargo": "martin",
+          "publicacion": "publicacion"
+        }
+      },
+      {
+        "x": 781,
+        "y": 247,
+        "label": "Julia",
+        "person": "julia",
+        "node": "pista",
+        "only": "pista"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Claudia",
+        "person": "claudia",
+        "node": "claudia",
+        "only": "claudia"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Nicolás",
+        "person": "nicolas",
+        "node": "nicolas",
+        "only": "nicolas"
+      },
+      {
+        "x": 590,
+        "y": 170,
+        "label": "Archivo de fotografías",
+        "activity": "gallery",
+        "only": "fotos"
+      },
+      {
+        "x": 800,
+        "y": 428,
+        "label": "Entrevista digital con Camila",
+        "node": "camila",
+        "only": "fuentes"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Publicaciones del festival",
+        "doc": "publicaciones",
+        "only": "fuentes"
+      },
+      {
+        "x": 784,
+        "y": 412,
+        "label": "Esteban",
+        "person": "esteban",
+        "node": "esteban",
+        "only": "fuentes"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Julia · Redacción",
+        "person": "julia",
+        "node": "giro",
+        "only": "giro"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Una noticia cualquiera"
+    },
+    {
+      "id": "2",
+      "title": "Una versión diferente"
+    },
+    {
+      "id": "3",
+      "title": "La fotografía olvidada"
+    },
+    {
+      "id": "4",
+      "title": "La información que faltaba"
+    }
+  ],
+  "characters": {
+    "martin": {
+      "name": "Martín",
+      "role": "Editor",
+      "jacket": "#305b98",
+      "hair": "#493633",
+      "skin": "#c98c64",
+      "long": false
+    },
+    "julia": {
+      "name": "Julia",
+      "role": "Periodista de investigación",
+      "jacket": "#d97440",
+      "hair": "#30223b",
+      "skin": "#aa6c53",
+      "long": true
+    },
+    "nicolas": {
+      "name": "Nicolás",
+      "role": "Fotógrafo",
+      "jacket": "#526991",
+      "hair": "#342637",
+      "skin": "#daa276",
+      "long": false
+    },
+    "claudia": {
+      "name": "Claudia",
+      "role": "Ciudadana",
+      "jacket": "#a85479",
+      "hair": "#493027",
+      "skin": "#a96746",
+      "long": true
+    },
+    "esteban": {
+      "name": "Esteban",
+      "role": "Grupo Meridian",
+      "jacket": "#626078",
+      "hair": "#322c34",
+      "skin": "#d7a082",
+      "long": false
+    },
+    "camila": {
+      "name": "Dra. Camila Torres",
+      "role": "Médica supervisora",
+      "jacket": "#d4ece9",
+      "hair": "#432d48",
+      "skin": "#ae725c",
+      "long": true
+    }
+  },
+  "missions": [
+    {
+      "id": "encargo",
+      "chapter": "1",
+      "title": "Recibe el encargo",
+      "description": "Habla con Martín en su oficina.",
+      "objective": "Habla con Martín en su oficina.",
+      "npc": "martin",
+      "items": [
+        "comunicado"
+      ],
+      "event": "encargo"
+    },
+    {
+      "id": "pista",
+      "chapter": "1",
+      "title": "Escucha a Julia",
+      "description": "Habla con Julia al salir de la oficina.",
+      "objective": "Habla con Julia al salir de la oficina.",
+      "npc": "julia",
+      "event": "pista"
+    },
+    {
+      "id": "claudia",
+      "chapter": "2",
+      "title": "Entrevista a Claudia",
+      "description": "Busca a Claudia en la sala de entrevistas.",
+      "objective": "Busca a Claudia en la sala de entrevistas.",
+      "npc": "claudia",
+      "items": [
+        "testimonio",
+        "foto"
+      ],
+      "event": "claudia",
+      "completion": "Terminaste la entrevista y guardaste el testimonio y la fotografía de Claudia."
+    },
+    {
+      "id": "nicolas",
+      "chapter": "3",
+      "title": "Busca a Nicolás",
+      "description": "Habla con Nicolás en la redacción.",
+      "objective": "Habla con Nicolás en la redacción.",
+      "npc": "nicolas",
+      "event": "nicolas"
+    },
+    {
+      "id": "fotos",
+      "chapter": "3",
+      "title": "Examina las fotografías",
+      "description": "Abre el archivo en Edición audiovisual y revisa las seis fotos.",
+      "objective": "Abre el archivo en Edición audiovisual y revisa las seis fotos.",
+      "items": [
+        "archivo"
+      ],
+      "event": "fotos",
+      "completion": "Guardaste el archivo fotográfico. Una toma muestra asistencia y otra un cierre temporal. Aún falta comprobar por qué ocurrieron."
+    },
+    {
+      "id": "fuentes",
+      "chapter": "4",
+      "title": "Contrasta tres fuentes",
+      "description": "Consulta a Camila y Esteban en el estudio y busca la publicación en la hemeroteca.",
+      "objective": "Consulta a Camila y Esteban en el estudio y busca la publicación en la hemeroteca.",
+      "items": [
+        "medica",
+        "publicaciones",
+        "meridian"
+      ],
+      "event": "fuentes",
+      "completion": "Reuniste la declaración médica, el registro de publicación y la versión de Meridian."
+    },
+    {
+      "id": "giro",
+      "chapter": "4",
+      "title": "Revisa el cambio editorial",
+      "description": "Habla con Julia en la redacción.",
+      "objective": "Habla con Julia en la redacción.",
+      "npc": "julia",
+      "event": "giro"
+    },
+    {
+      "id": "redaccion",
+      "chapter": "4",
+      "title": "Construye la noticia",
+      "description": "Abre la mesa de redacción desde el inventario.",
+      "objective": "Abre la mesa de redacción desde el inventario.",
+      "event": "redaccion"
+    },
+    {
+      "id": "publicacion",
+      "chapter": "4",
+      "title": "Presenta tu propuesta",
+      "description": "Regresa con Martín y decide cómo proceder.",
+      "objective": "Regresa con Martín y decide cómo proceder.",
+      "npc": "martin",
+      "event": "publicacion"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "martin",
+      "mission": "encargo",
+      "speaker": "martin",
+      "text": "Necesitamos una nota de seguimiento sobre el festival gastronómico. Los organizadores dicen que hubo miles de asistentes y ninguna incidencia importante. Revisa su comunicado y propón un enfoque.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "remote": false,
+      "choices": [
+        {
+          "label": "¿Qué confirmó nuestra redacción?",
+          "reply": "Por ahora solo tenemos el comunicado. Consigue fuentes antes de redactar.",
+          "event": "encargo",
+          "items": [
+            "comunicado"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿A quién puedo entrevistar?",
+          "reply": "Julia ha recibido mensajes de asistentes. Habla con ella al salir.",
+          "event": "encargo",
+          "items": [
+            "comunicado"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Quieres una nota sobre la asistencia?",
+          "reply": "Es un punto de partida. Revisa qué otros hechos merecen cobertura.",
+          "event": "encargo",
+          "items": [
+            "comunicado"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "pista",
+      "mission": "pista",
+      "speaker": "julia",
+      "text": "Hace unas horas nos escribió Claudia. Estuvo en el festival y dice que lo que vio no coincide con el comunicado. Te espera en la sala de entrevistas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "neutral",
+      "remote": false,
+      "choices": [
+        {
+          "label": "Le preguntaré qué vio personalmente.",
+          "reply": "Anota lo que observó y lo que conoce por terceros.",
+          "event": "pista",
+          "conclude": false
+        },
+        {
+          "label": "¿Hay algún documento que respalde su versión?",
+          "reply": "Pregúntale si conservó algo del evento.",
+          "event": "pista",
+          "conclude": false
+        },
+        {
+          "label": "¿Cómo protegemos sus datos?",
+          "reply": "Acordemos cómo se la citará. Pide permiso antes de usar cualquier material.",
+          "event": "pista",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "claudia",
+      "mission": "claudia",
+      "speaker": "claudia",
+      "text": "Fui al festival con varios amigos. Vi a personas que se sentían mal y buscaban asistencia. Después leí noticias que decían que no hubo ningún problema.",
+      "scene": "interview",
+      "mode": "importante",
+      "expression": "preocupado",
+      "portrait": "preocupado",
+      "remote": false,
+      "choices": [
+        {
+          "label": "¿Qué observaste personalmente?",
+          "reply": "Vi a una persona pedir ayuda y al personal acercarse. No sé qué le pasó.",
+          "next": "repregunta",
+          "conclude": false
+        },
+        {
+          "label": "¿Conoces a alguien que pueda corroborarlo?",
+          "reply": "Una amiga vio el cierre de un lateral. Puedo preguntarle si acepta hablar.",
+          "next": "repregunta",
+          "conclude": false
+        },
+        {
+          "label": "¿Qué encontraste después del evento?",
+          "reply": "Encontré una nota que repetía el comunicado. No mencionaba la asistencia.",
+          "next": "repregunta",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "repregunta",
+      "mission": "claudia",
+      "speaker": "claudia",
+      "text": "Tengo una foto. La tomé cuando nos pidieron que usáramos otro paso. Puedes revisarla con Nicolás.",
+      "scene": "interview",
+      "mode": "importante",
+      "expression": "preocupado",
+      "portrait": "preocupado",
+      "remote": false,
+      "choices": [
+        {
+          "label": "¿A qué hora la tomaste?",
+          "reply": "Poco después de las dos. El archivo conserva la hora exacta.",
+          "event": "claudia",
+          "items": [
+            "testimonio",
+            "foto"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué quedó fuera del encuadre?",
+          "reply": "El personal de asistencia. En la imagen se ve el lateral y parte de la fila.",
+          "event": "claudia",
+          "items": [
+            "testimonio",
+            "foto"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Podemos usarla sin identificar a nadie?",
+          "reply": "Sí, con esa condición. Prefiero que el equipo la revise antes de publicarla.",
+          "event": "claudia",
+          "items": [
+            "testimonio",
+            "foto"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "nicolas",
+      "mission": "nicolas",
+      "speaker": "nicolas",
+      "text": "Cubrí el festival. Tomé cientos de fotos y recuerdo que varias personas pidieron asistencia. La nota que nos encargaron solo mostraba la apertura. Dejé seis imágenes en el archivo de edición.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "neutral",
+      "remote": false,
+      "choices": [
+        {
+          "label": "¿Cómo las reviso?",
+          "reply": "Abre el archivo en Edición audiovisual. Mira la hora y el contexto de cada toma.",
+          "event": "nicolas",
+          "conclude": false
+        },
+        {
+          "label": "¿Las imágenes demuestran qué ocurrió?",
+          "reply": "Muestran lo que quedó en el encuadre. Necesitamos otras fuentes para explicar el motivo.",
+          "event": "nicolas",
+          "conclude": false
+        },
+        {
+          "label": "¿Hay imágenes que quedaron fuera de la nota?",
+          "reply": "Sí. La selección original no incluyó el puesto de asistencia ni el lateral cerrado.",
+          "event": "nicolas",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "camila",
+      "mission": "fuentes",
+      "speaker": "camila",
+      "text": "Hemos atendido a pacientes que estuvieron en el festival. Investigamos una posible relación entre algunos casos. Todavía desconocemos el origen y debemos proteger la privacidad de las personas atendidas.",
+      "scene": "interview",
+      "mode": "importante",
+      "expression": "preocupado",
+      "portrait": "preocupado",
+      "remote": true,
+      "choices": [
+        {
+          "label": "¿Qué puedo citar?",
+          "reply": "Que existe una investigación y que el origen sigue por confirmar.",
+          "event": "fuentes",
+          "items": [
+            "medica"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Puedo ver registros de pacientes?",
+          "reply": "Solo podemos compartir una declaración pública sin datos de pacientes.",
+          "event": "fuentes",
+          "items": [
+            "medica"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué información sigue en revisión?",
+          "reply": "El Centro Médico está cotejando los reportes. Por ahora la coincidencia orienta la investigación.",
+          "event": "fuentes",
+          "items": [
+            "medica"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "esteban",
+      "mission": "fuentes",
+      "speaker": "esteban",
+      "text": "El evento cumplió los requisitos establecidos, según nuestra revisión. No tenemos información concluyente que vincule al festival con los casos médicos. Una especulación podría perjudicar a la empresa.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "remote": false,
+      "choices": [
+        {
+          "label": "¿Qué información respalda su declaración?",
+          "reply": "Podemos entregar nuestra versión por escrito. La investigación médica corresponde al centro de salud.",
+          "event": "fuentes",
+          "items": [
+            "meridian"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué sabe de la zona cerrada?",
+          "reply": "Debo confirmarlo con el equipo del evento.",
+          "event": "fuentes",
+          "items": [
+            "meridian"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Autoriza que incluyamos su versión?",
+          "reply": "Sí. Citen la declaración completa y aclaren qué revisiones siguen pendientes.",
+          "event": "fuentes",
+          "items": [
+            "meridian"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "julia",
+      "text": "La primera versión mencionaba incidencias y luego cambió. Todavía no sabemos quién pidió el cambio ni por qué. Meridian es uno de nuestros principales anunciantes. Eso plantea una pregunta, pero no demuestra que hayan intervenido.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "duda",
+      "remote": false,
+      "choices": [
+        {
+          "label": "Pediré el historial a edición.",
+          "reply": "Buena idea. Investiga qué cambió y quién tenía a cargo el texto.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "¿Debemos aclarar la relación comercial?",
+          "reply": "Plantéalo con Martín. La redacción debe decidir con independencia y explicar su método.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Separaré lo comprobado de lo pendiente.",
+          "reply": "Organiza tus fuentes y propón un titular.",
+          "event": "giro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "publicacion",
+      "mission": "publicacion",
+      "speaker": "martin",
+      "text": "Tenemos testimonios, documentos y declaraciones. La causa sigue en investigación y Meridian también es anunciante. ¿Qué le propones a la redacción?",
+      "scene": "interview",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "serio",
+      "remote": false,
+      "choices": [
+        {
+          "label": "Publicar un texto sensacionalista para atraer lectores y presionar.",
+          "reply": "No voy a publicar afirmaciones que el material no respalda.",
+          "event": "publicacion",
+          "conclude": true
+        },
+        {
+          "label": "Publicar con las versiones contrastadas y explicar qué sigue en investigación.",
+          "reply": "Revisaré que cada afirmación tenga respaldo y que la incertidumbre quede clara.",
+          "event": "publicacion",
+          "flags": [
+            "publicar"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Fijar un plazo para verificar las contradicciones antes de publicar.",
+          "reply": "Acordemos qué falta verificar y cuándo volveremos a decidir. La pauta comercial queda fuera de esa decisión.",
+          "event": "publicacion",
+          "flags": [
+            "plazo"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "comunicado",
+      "name": "Comunicado oficial del festival",
+      "body": "Meridian sostiene que el festival terminó sin incidencias importantes. Es una versión atribuida a la organización y requiere contraste independiente.",
+      "topic": "pendiente",
+      "kind": "Material ficticio · El Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "testimonio",
+      "name": "Testimonio de Claudia",
+      "body": "Claudia vio a una persona pedir asistencia y leyó una nota que omitió las incidencias. Su relato tiene un alcance concreto. No conoce la causa del malestar.",
+      "topic": "pendiente",
+      "kind": "Material ficticio · El Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "foto",
+      "name": "Fotografía del festival",
+      "body": "Registro aportado por Claudia. El lateral aparece cercado, pero el encuadre no explica el motivo del cierre.",
+      "kind": "Material ficticio · El Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "archivo",
+      "name": "Archivo fotográfico del festival",
+      "body": "Seis tomas de Nicolás. La asistencia y el cierre se ven en imágenes distintas. Hace falta contexto para interpretar su relación.",
+      "topic": "contexto",
+      "kind": "Material ficticio · El Horizonte",
+      "icon": "folder"
+    },
+    {
+      "id": "medica",
+      "name": "Declaración médica",
+      "body": "El Centro Médico confirma que atiende casos y que investiga una posible coincidencia. El origen se mantiene abierto y se protege la identidad de los pacientes.",
+      "topic": "hechos",
+      "kind": "Material ficticio · El Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "publicaciones",
+      "name": "Registro de publicaciones anteriores",
+      "body": "Dos copias verificadas. La nota preliminar mencionaba asistencia y un cierre. La publicada omitió ese párrafo. El historial no identifica el motivo ni confirma intervención externa. La copia archivada identifica un respaldo de Centro Tecnológico Nexus. La etiqueta indica dónde se guardó la copia, sin atribuir la edición a Nexus.",
+      "topic": "hechos",
+      "event": "fuentes",
+      "kind": "Material ficticio · El Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "meridian",
+      "name": "Declaración de Grupo Meridian",
+      "body": "La empresa sostiene que cumplió los requisitos y que no cuenta con información concluyente sobre los casos. Su papel como organizadora y anunciante da contexto a esa versión.",
+      "topic": "contexto",
+      "kind": "Material ficticio · El Horizonte",
+      "icon": "document"
+    }
+  ],
+  "gallery": {
+    "mission": "fotos",
+    "title": "Archivo fotográfico del festival",
+    "award": "archivo",
+    "photos": [
+      {
+        "id": "opening",
+        "title": "Inauguración del festival",
+        "body": "12:05 · El escenario se abre al público. Esta toma documenta la inauguración y el lugar."
+      },
+      {
+        "id": "stalls",
+        "title": "Visitantes comprando alimentos",
+        "body": "12:48 · Se ven filas frente a varios puestos. La imagen no permite identificar qué consumió cada persona."
+      },
+      {
+        "id": "music",
+        "title": "Presentación musical",
+        "body": "13:26 · Una banda toca ante el público. El encuadre no muestra la zona próxima a los puestos."
+      },
+      {
+        "id": "aid",
+        "title": "Asistencia a un visitante",
+        "body": "14:17 · Personal de asistencia atiende a un visitante. La fotografía confirma que hubo asistencia, sin mostrar su motivo ni establecer un diagnóstico."
+      },
+      {
+        "id": "closed",
+        "title": "Zona temporalmente cerrada",
+        "body": "14:32 · Una cinta restringe el paso en el lateral este. La imagen no indica quién cerró la zona ni por qué."
+      },
+      {
+        "id": "team",
+        "title": "Fotografía de los organizadores",
+        "body": "16:10 · Representantes del evento posan frente al escenario. La imagen documenta su presencia."
+      }
+    ]
+  },
+  "board": {
+    "mission": "redaccion",
+    "title": "Mesa de redacción",
+    "prompt": "Prepara un borrador. Clasifica lo que aporta cada tarjeta y elige el titular que presentarás a Martín.",
+    "topics": {
+      "hechos": "Hechos confirmados",
+      "pendiente": "Afirmaciones pendientes de verificación",
+      "contexto": "Información que requiere contexto adicional"
+    },
+    "completeFlag": "fuentes-verificadas",
+    "reviewNode": "publicacion",
+    "headlines": [
+      {
+        "id": "a",
+        "title": "El festival que ocultó una crisis sanitaria",
+        "reaction": "Ese titular atribuye un ocultamiento y da por confirmada una crisis. Tus fuentes aún no sostienen ninguna de esas afirmaciones."
+      },
+      {
+        "id": "b",
+        "title": "Investigan posibles casos de malestar entre asistentes a festival gastronómico",
+        "reaction": "El titular refleja lo que Camila confirmó sobre la investigación y deja abierta la causa."
+      },
+      {
+        "id": "c",
+        "title": "Festival gastronómico terminó sin incidentes",
+        "reaction": "El titular repite el comunicado y deja fuera lo documentado sobre la asistencia y las consultas posteriores."
+      }
+    ],
+    "headlineCorrect": "b",
+    "headlineFlag": "titular-prudente"
+  },
+  "endings": [
+    {
+      "id": "publicada",
+      "title": "La verdad merece ser contada",
+      "flags": [
+        "publicar",
+        "fuentes-verificadas",
+        "titular-prudente"
+      ],
+      "body": "El Horizonte publica una nota que distingue lo confirmado, las versiones de las fuentes y las preguntas pendientes. La redacción seguirá investigando.\n\nMartín: «Nuestro trabajo consiste en ayudar a comprender qué ocurrió. Una buena noticia necesita evidencias, contexto y responsabilidad»."
+    },
+    {
+      "id": "continua",
+      "title": "Una investigación que continúa",
+      "flags": [
+        "plazo"
+      ],
+      "body": "Martín acuerda revisar las contradicciones en 48 horas. Julia propone entrevistar al personal de asistencia y cotejar las versiones de la nota. El plazo responde a esas verificaciones, sin intervención de la pauta comercial.\n\nJulia: «Algunas historias necesitan tiempo. Lo importante es que las preguntas difíciles no queden olvidadas»."
+    },
+    {
+      "id": "detenida",
+      "title": "El precio de la desinformación",
+      "body": "Martín detiene la publicación. Antes de proponer otro titular debes distinguir lo comprobado de lo que dijeron las fuentes, contextualizar las fotografías y responder las preguntas abiertas.\n\nMartín: «Una noticia puede llegar a miles de personas en minutos. Piensa en las consecuencias de cada afirmación»."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "5:30 P. M.",
+      "DIARIO EL HORIZONTE",
+      "Miles de personas habían leído la misma noticia.",
+      "Todos parecían conocer la verdad.",
+      "Pero alguien decidió contarte una versión diferente.",
+      "LA NOTICIA QUE NADIE PUBLICÓ"
+    ],
+    "edition": {
+      "ending": "publicada",
+      "title": "El Horizonte",
+      "body": "Investigan posibles casos de malestar entre asistentes a festival gastronómico."
+    },
+    "epilogue": [
+      {
+        "title": "Buzón de la redacción",
+        "speaker": "julia",
+        "file": true,
+        "body": "Mensaje anónimo: «Si realmente quieren investigar a Meridian, deberían revisar algo más que el festival».\n\nAdjunto: EXPEDIENTE 027.\n\nJulia: «Martín… creo que encontramos otra historia»."
+      },
+      {
+        "title": "No todas las verdades aparecen en los titulares."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Ciencias de la Comunicación",
+      "body": "Practicaste entrevistas, investigación periodística, verificación de fuentes, interpretación de fotografías, redacción de titulares, pensamiento crítico, comunicación audiovisual y ética periodística.",
+      "questions": [
+        "¿Qué disfrutaste más: entrevistar, investigar imágenes o redactar?",
+        "¿Qué fuente te hizo replantear el enfoque?",
+        "¿Qué comprobarías antes de sacar una segunda nota?"
+      ]
+    }
+  }
+}

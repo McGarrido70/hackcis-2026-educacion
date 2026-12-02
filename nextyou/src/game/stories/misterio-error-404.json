@@ -1,0 +1,934 @@
+{
+  "id": "misterio-error-404",
+  "title": "El misterio del error 404",
+  "profession": "Soporte de Tecnologías de la Información",
+  "city": "Ciudad Horizonte",
+  "intro": "Primera jornada en el Centro de Asistencia Tecnológica Horizonte.",
+  "guest": "andrea",
+  "support": true,
+  "characters": {
+    "andrea": {
+      "name": "Andrea Mendoza",
+      "role": "Supervisora de soporte",
+      "jacket": "#627eae",
+      "hair": "#432d3b",
+      "skin": "#895e4d",
+      "long": true
+    },
+    "hugo": {
+      "name": "Hugo Mendoza",
+      "role": "Supervisor de infraestructura",
+      "jacket": "#5787ac",
+      "hair": "#42313c",
+      "skin": "#a76c53",
+      "long": false
+    },
+    "rosa": {
+      "name": "Rosa",
+      "role": "Comerciante y representante vecinal",
+      "jacket": "#c18152",
+      "hair": "#392b32",
+      "skin": "#a8674b",
+      "long": true
+    },
+    "clara": {
+      "name": "Clara",
+      "role": "Presupuesto municipal",
+      "jacket": "#8d6794",
+      "hair": "#473042",
+      "skin": "#bb7b5b",
+      "long": true
+    },
+    "adrian": {
+      "name": "Adrián",
+      "role": "Desarrollador supervisor",
+      "jacket": "#5d7ea2",
+      "hair": "#332d46",
+      "skin": "#bc835f",
+      "long": false
+    },
+    "samuel": {
+      "name": "Samuel Vega",
+      "role": "Supervisor de Ciberseguridad",
+      "jacket": "#5da59d",
+      "hair": "#382d42",
+      "skin": "#ae7a60",
+      "long": false
+    },
+    "bruno": {
+      "name": "Bruno",
+      "role": "Diseño",
+      "jacket": "#dd8a52",
+      "hair": "#423341",
+      "skin": "#bf8769",
+      "long": false
+    },
+    "mateo": {
+      "name": "Mateo",
+      "role": "Técnico de hardware",
+      "jacket": "#528fa3",
+      "hair": "#342d39",
+      "skin": "#ab7859",
+      "long": false
+    },
+    "lucia": {
+      "name": "Lucía",
+      "role": "Sistemas y aplicaciones",
+      "jacket": "#997bc1",
+      "hair": "#422c40",
+      "skin": "#b77c61",
+      "long": true
+    },
+    "valentina": {
+      "name": "Valentina",
+      "role": "Mesa de solicitudes",
+      "jacket": "#d59357",
+      "hair": "#382d42",
+      "skin": "#ab7a5c",
+      "long": true
+    },
+    "gabriel": {
+      "name": "Gabriel",
+      "role": "Usuario administrativo",
+      "jacket": "#5d9a83",
+      "hair": "#473436",
+      "skin": "#b78263",
+      "long": false
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Andrea en la mesa de ayuda.",
+      "description": "Habla con Andrea en la mesa de ayuda.",
+      "objective": "Habla con Andrea en la mesa de ayuda.",
+      "event": "inicio",
+      "npc": "andrea",
+      "items": [
+        "informe"
+      ]
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Consulta a Gabriel, Rosa, Clara, Mateo, Lucía y Hugo.",
+      "description": "Consulta a Gabriel, Rosa, Clara, Mateo, Lucía y Hugo.",
+      "objective": "Consulta a Gabriel, Rosa, Clara, Mateo, Lucía y Hugo.",
+      "event": "fuentes",
+      "items": [
+        "gabriel",
+        "rosa",
+        "clara",
+        "mateo",
+        "lucia",
+        "hugo"
+      ]
+    },
+    {
+      "id": "hardware",
+      "chapter": "2",
+      "title": "Explora la computadora virtual en el taller.",
+      "description": "Explora la computadora virtual en el taller.",
+      "objective": "Explora la computadora virtual en el taller.",
+      "event": "hardware",
+      "items": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "diagnostico",
+      "chapter": "2",
+      "title": "Clasifica seis síntomas en coordinación.",
+      "description": "Clasifica seis síntomas en coordinación.",
+      "objective": "Clasifica seis síntomas en coordinación.",
+      "event": "diagnostico",
+      "items": [
+        "diagnostico"
+      ]
+    },
+    {
+      "id": "archivo",
+      "chapter": "3",
+      "title": "Inspecciona las cinco fichas en el repositorio.",
+      "description": "Inspecciona las cinco fichas en el repositorio.",
+      "objective": "Inspecciona las cinco fichas en el repositorio.",
+      "event": "archivo",
+      "items": [
+        "archivo"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Contrasta los cambios con Andrea en Dirección.",
+      "description": "Contrasta los cambios con Andrea en Dirección.",
+      "objective": "Contrasta los cambios con Andrea en Dirección.",
+      "event": "giro",
+      "npc": "andrea"
+    },
+    {
+      "id": "web",
+      "chapter": "3",
+      "title": "Investiga el error 404 en el laboratorio de software.",
+      "description": "Investiga el error 404 en el laboratorio de software.",
+      "objective": "Investiga el error 404 en el laboratorio de software.",
+      "event": "web",
+      "items": [
+        "web"
+      ]
+    },
+    {
+      "id": "impresora",
+      "chapter": "3",
+      "title": "Resuelve la solicitud de Rosa en atención a usuarios.",
+      "description": "Resuelve la solicitud de Rosa en atención a usuarios.",
+      "objective": "Resuelve la solicitud de Rosa en atención a usuarios.",
+      "event": "impresora",
+      "items": [
+        "impresora"
+      ]
+    },
+    {
+      "id": "tickets",
+      "chapter": "4",
+      "title": "Ordena ocho solicitudes en el centro de coordinación.",
+      "description": "Ordena ocho solicitudes en el centro de coordinación.",
+      "objective": "Ordena ocho solicitudes en el centro de coordinación.",
+      "event": "tickets",
+      "items": [
+        "tickets"
+      ]
+    },
+    {
+      "id": "usuario",
+      "chapter": "4",
+      "title": "Practica tres respuestas en atención a usuarios.",
+      "description": "Practica tres respuestas en atención a usuarios.",
+      "objective": "Practica tres respuestas en atención a usuarios.",
+      "event": "usuario",
+      "items": [
+        "usuario"
+      ]
+    },
+    {
+      "id": "informes",
+      "chapter": "4",
+      "title": "Documenta dos soluciones en el repositorio.",
+      "description": "Documenta dos soluciones en el repositorio.",
+      "objective": "Documenta dos soluciones en el repositorio.",
+      "event": "informes",
+      "items": [
+        "informes"
+      ]
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta los resultados a Andrea en coordinación.",
+      "description": "Presenta los resultados a Andrea en coordinación.",
+      "objective": "Presenta los resultados a Andrea en coordinación.",
+      "event": "decision",
+      "npc": "andrea"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "andrea",
+      "text": "Hoy entraron 37 solicitudes. Hay impresoras detenidas, programas lentos y gente que no encuentra sus aplicaciones. ¿Por dónde empezarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Revisar la cola de solicitudes",
+          "reply": "Compara cuántas personas afecta cada caso.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Escuchar a los usuarios",
+          "reply": "Preguntemos qué cambió y qué pueden seguir haciendo.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Investigar modificaciones recientes",
+          "reply": "Compáralas con cada síntoma antes de concluir.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "gabriel",
+      "mission": "fuentes",
+      "speaker": "gabriel",
+      "text": "La computadora inicia, pero los programas tardan mucho en abrir.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar lo observado",
+          "reply": "Gracias. Así podrás contrastarlo con otras solicitudes.",
+          "event": "fuentes",
+          "items": [
+            "gabriel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué sigue funcionando",
+          "reply": "Eso ayuda a delimitar qué debemos comprobar.",
+          "event": "fuentes",
+          "items": [
+            "gabriel"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registrar qué cambió",
+          "reply": "Compara lo que ocurrió antes y después.",
+          "event": "fuentes",
+          "items": [
+            "gabriel"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "rosa",
+      "mission": "fuentes",
+      "speaker": "rosa",
+      "text": "Puedo registrar los pedidos. El comprobante no sale por la impresora de mi tienda.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar lo observado",
+          "reply": "Gracias. Así podrás contrastarlo con otras solicitudes.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué sigue funcionando",
+          "reply": "Eso ayuda a delimitar qué debemos comprobar.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registrar qué cambió",
+          "reply": "Compara lo que ocurrió antes y después.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "clara",
+      "mission": "fuentes",
+      "speaker": "clara",
+      "text": "Varias oficinas ven un error 404 cuando usan el mismo marcador.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar lo observado",
+          "reply": "Gracias. Así podrás contrastarlo con otras solicitudes.",
+          "event": "fuentes",
+          "items": [
+            "clara"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué sigue funcionando",
+          "reply": "Eso ayuda a delimitar qué debemos comprobar.",
+          "event": "fuentes",
+          "items": [
+            "clara"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registrar qué cambió",
+          "reply": "Compara lo que ocurrió antes y después.",
+          "event": "fuentes",
+          "items": [
+            "clara"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "mateo",
+      "mission": "fuentes",
+      "speaker": "mateo",
+      "text": "Tenemos varios equipos en revisión. Todavía no sabemos cuáles necesitan mantenimiento físico.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar lo observado",
+          "reply": "Gracias. Así podrás contrastarlo con otras solicitudes.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué sigue funcionando",
+          "reply": "Eso ayuda a delimitar qué debemos comprobar.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registrar qué cambió",
+          "reply": "Compara lo que ocurrió antes y después.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "lucia",
+      "mission": "fuentes",
+      "speaker": "lucia",
+      "text": "El fin de semana se actualizaron aplicaciones; algunas configuraciones anteriores siguen en uso.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar lo observado",
+          "reply": "Gracias. Así podrás contrastarlo con otras solicitudes.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué sigue funcionando",
+          "reply": "Eso ayuda a delimitar qué debemos comprobar.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registrar qué cambió",
+          "reply": "Compara lo que ocurrió antes y después.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "hugo",
+      "mission": "fuentes",
+      "speaker": "hugo",
+      "text": "La infraestructura principal responde. Debemos revisar cada equipo y servicio por separado.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar lo observado",
+          "reply": "Gracias. Así podrás contrastarlo con otras solicitudes.",
+          "event": "fuentes",
+          "items": [
+            "hugo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué sigue funcionando",
+          "reply": "Eso ayuda a delimitar qué debemos comprobar.",
+          "event": "fuentes",
+          "items": [
+            "hugo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registrar qué cambió",
+          "reply": "Compara lo que ocurrió antes y después.",
+          "event": "fuentes",
+          "items": [
+            "hugo"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "andrea",
+      "text": "Lucía encontró versiones distintas. Mateo comprobó que varios equipos funcionaban bien y Hugo confirmó la conectividad general. La actualización común podría explicar parte del aumento, pero debemos verificar cada caso.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Comparar las ubicaciones de la aplicación",
+          "reply": "Revisa el marcador de Clara con la documentación.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Separar las incidencias de impresión",
+          "reply": "Rosa necesita comprobar destino, cola y versión.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Registrar lo que todavía no sabemos",
+          "reply": "Así evitaremos declarar resuelto un caso sin evidencias.",
+          "event": "giro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "andrea",
+      "text": "Rosa probó su comprobante, Valentina organizó la cola y Clara quiere evitar que se repita el problema. ¿Cómo prepararías las próximas actualizaciones?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Cerrar todas las solicitudes y repetir la actualización común",
+          "reply": "Andrea mantiene abiertos los casos que faltan comprobar.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Verificar soluciones, documentar y probar compatibilidad",
+          "reply": "El equipo incorporará las comprobaciones al mantenimiento.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Probar por grupos y acompañar a los usuarios",
+          "reply": "Mediremos qué funcionó antes de ampliar la actualización.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "informe",
+      "name": "Informe de solicitudes",
+      "body": "37 solicitudes recibidas, 5 resueltas, 32 pendientes. 12 de aplicaciones, 8 de periféricos, 7 de rendimiento, 6 de conectividad y 4 de otros tipos.",
+      "kind": "Documento ficticio · Mesa de Ayuda Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "gabriel",
+      "name": "Solicitud de rendimiento",
+      "body": "La computadora inicia, pero los programas tardan mucho en abrir.",
+      "kind": "Documento ficticio · Mesa de Ayuda Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "rosa",
+      "name": "Solicitud de impresión",
+      "body": "Puedo registrar los pedidos. El comprobante no sale por la impresora de mi tienda.",
+      "kind": "Documento ficticio · Mesa de Ayuda Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "clara",
+      "name": "Solicitud de acceso",
+      "body": "Varias oficinas ven un error 404 cuando usan el mismo marcador.",
+      "kind": "Documento ficticio · Mesa de Ayuda Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "mateo",
+      "name": "Inventario de equipos pendientes",
+      "body": "Tenemos varios equipos en revisión. Todavía no sabemos cuáles necesitan mantenimiento físico.",
+      "kind": "Documento ficticio · Mesa de Ayuda Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "lucia",
+      "name": "Registro de actualizaciones",
+      "body": "El fin de semana se actualizaron aplicaciones; algunas configuraciones anteriores siguen en uso.",
+      "kind": "Documento ficticio · Mesa de Ayuda Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "hugo",
+      "name": "Informe de conectividad",
+      "body": "La infraestructura principal responde. Debemos revisar cada equipo y servicio por separado.",
+      "kind": "Documento ficticio · Mesa de Ayuda Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "hardware",
+      "name": "Catálogo de componentes",
+      "body": "Nueve piezas virtuales y sus funciones.",
+      "kind": "Documento ficticio · Mesa de Ayuda Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "diagnostico",
+      "name": "Informe de diagnóstico inicial",
+      "body": "Un mismo síntoma puede tener causas de hardware, software, configuración o conectividad.",
+      "kind": "Documento ficticio · Mesa de Ayuda Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "archivo",
+      "name": "Historial de modificaciones tecnológicas",
+      "body": "Cronología ficticia y comprobaciones de compatibilidad pendientes.",
+      "kind": "Documento ficticio · Mesa de Ayuda Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "web",
+      "name": "Resultado de la solicitud de acceso",
+      "body": "Marcador antiguo, recurso documentado y resultado verificado o derivado.",
+      "kind": "Documento ficticio · Mesa de Ayuda Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "impresora",
+      "name": "Solicitud de impresión resuelta",
+      "body": "Comprobante ficticio tras revisar destino, cola y compatibilidad.",
+      "kind": "Documento ficticio · Mesa de Ayuda Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "tickets",
+      "name": "Mesa de ayuda organizada",
+      "body": "Estado, impacto y responsable para cada solicitud.",
+      "kind": "Documento ficticio · Mesa de Ayuda Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "usuario",
+      "name": "Registro de atención al usuario",
+      "body": "Escucha, claridad, guía y respeto por la privacidad.",
+      "kind": "Documento ficticio · Mesa de Ayuda Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "informes",
+      "name": "Base de conocimiento",
+      "body": "Evidencias, comprobaciones y resultados de acceso e impresión.",
+      "kind": "Documento ficticio · Mesa de Ayuda Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "ensamblaje",
+      "name": "Computadora virtual personalizada",
+      "body": "Configuración guardada del entorno virtual.",
+      "kind": "Documento ficticio · Mesa de Ayuda Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "escritorio",
+      "name": "Revisión del sistema operativo",
+      "body": "Configuración guardada del entorno virtual.",
+      "kind": "Documento ficticio · Mesa de Ayuda Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "rendimiento",
+      "name": "Informe de rendimiento",
+      "body": "Configuración guardada del entorno virtual.",
+      "kind": "Documento ficticio · Mesa de Ayuda Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "mantenimiento",
+      "name": "Plan preventivo",
+      "body": "Configuración guardada del entorno virtual.",
+      "kind": "Documento ficticio · Mesa de Ayuda Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "taller",
+      "name": "Taller personalizado",
+      "body": "Configuración guardada del entorno virtual.",
+      "kind": "Documento ficticio · Mesa de Ayuda Horizonte",
+      "icon": "document"
+    }
+  ],
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "technology",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Mesa de ayuda informática",
+      "waiting": "Atención a usuarios",
+      "valeria": "Dirección de soporte",
+      "archive": "Documentación técnica",
+      "negotiation": "Coordinación de incidencias",
+      "library": "Taller de computadoras",
+      "junior": "Almacén de componentes",
+      "interview": "Laboratorio de software"
+    },
+    "targets": [
+      {
+        "x": 121,
+        "y": 461,
+        "person": "andrea",
+        "node": "inicio",
+        "only": "inicio",
+        "label": "Andrea Mendoza"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "gabriel",
+        "node": "gabriel",
+        "only": "fuentes",
+        "label": "Gabriel"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "rosa",
+        "node": "rosa",
+        "only": "fuentes",
+        "label": "Rosa"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "clara",
+        "node": "clara",
+        "only": "fuentes",
+        "label": "Clara"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "mateo",
+        "node": "mateo",
+        "only": "fuentes",
+        "label": "Mateo"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "lucia",
+        "node": "lucia",
+        "only": "fuentes",
+        "label": "Lucía"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "hugo",
+        "node": "hugo",
+        "only": "fuentes",
+        "label": "Hugo Mendoza"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Explora la computadora virtual en el taller.",
+        "only": "hardware",
+        "activity": "support"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Clasifica seis síntomas en coordinación.",
+        "only": "diagnostico",
+        "activity": "support"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Inspecciona las cinco fichas en el repositorio.",
+        "only": "archivo",
+        "activity": "support"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "andrea",
+        "node": "giro",
+        "only": "giro",
+        "label": "Andrea Mendoza"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Investiga el error 404 en el laboratorio de software.",
+        "only": "web",
+        "activity": "support"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Resuelve la solicitud de Rosa en atención a usuarios.",
+        "only": "impresora",
+        "activity": "support"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Ordena ocho solicitudes en el centro de coordinación.",
+        "only": "tickets",
+        "activity": "support"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Practica tres respuestas en atención a usuarios.",
+        "only": "usuario",
+        "activity": "support"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Documenta dos soluciones en el repositorio.",
+        "only": "informes",
+        "activity": "support"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "andrea",
+        "node": "decision",
+        "only": "decision",
+        "label": "Andrea Mendoza"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Una mañana imposible"
+    },
+    {
+      "id": "2",
+      "title": "Cada usuario tiene una historia"
+    },
+    {
+      "id": "3",
+      "title": "El archivo del fin de semana"
+    },
+    {
+      "id": "4",
+      "title": "La mesa de ayuda"
+    },
+    {
+      "id": "5",
+      "title": "La última solicitud"
+    }
+  ],
+  "endings": [
+    {
+      "id": "funciona",
+      "title": "Todo vuelve a funcionar",
+      "flags": [
+        "responsable",
+        "verificado"
+      ],
+      "body": "Gabriel retoma su trabajo y Rosa imprime un comprobante. Andrea incorpora pasos de comprobación y seguimiento antes de extender cambios a otras oficinas."
+    },
+    {
+      "id": "pendientes",
+      "title": "Algunas solicitudes pendientes",
+      "flags": [
+        "responsable"
+      ],
+      "body": "El equipo resolvió varios casos. Otros necesitan comprobaciones o una revisión especializada. Puedes volver a las herramientas y conservar tus evidencias."
+    },
+    {
+      "id": "regresaron",
+      "title": "Los errores regresaron",
+      "body": "Gabriel vuelve a informar una dificultad. Andrea propone confirmar cada solución con sus evidencias antes de cerrar la solicitud."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE · 8:05 A. M.",
+      "ERROR 404 · RECURSO NO ENCONTRADO",
+      "Rosa mira la impresora. Ayer funcionaba. ¿Qué pudo haber cambiado?",
+      "37 RECIBIDAS · 5 RESUELTAS · 32 PENDIENTES",
+      "EL MISTERIO DEL ERROR 404"
+    ],
+    "epilogue": [
+      {
+        "title": "Un escaparate para la tienda",
+        "speaker": "rosa",
+        "body": "Mis clientes preguntan si pueden consultar los productos desde una página web."
+      },
+      {
+        "title": "PROYECTO HORIZONTE WEB",
+        "speaker": "bruno",
+        "body": "Adrián tiene el catálogo. Podemos combinar diseño y desarrollo para presentarlo de manera clara y accesible."
+      },
+      {
+        "title": "CIUDAD HORIZONTE",
+        "body": "Resolver problemas mantiene la tecnología funcionando. Crear nuevas experiencias permite que llegue a más personas."
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Soporte de Tecnologías de la Información",
+      "body": "Escuchaste a los usuarios, contrastaste evidencias y documentaste soluciones de equipos y aplicaciones virtuales.",
+      "questions": [
+        "¿Qué actividad disfrutaste más?",
+        "¿Qué cambió al comprobar la solución con la persona que pidió ayuda?"
+      ]
+    }
+  }
+}

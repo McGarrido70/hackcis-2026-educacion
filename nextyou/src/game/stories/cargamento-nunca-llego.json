@@ -1,0 +1,969 @@
+{
+  "id": "cargamento-nunca-llego",
+  "title": "El cargamento que nunca llegó",
+  "profession": "Negocios Internacionales",
+  "city": "Ciudad Horizonte",
+  "intro": "Jornada supervisada en el Centro de Comercio Internacional Atlas.",
+  "guest": "alberto",
+  "trade": true,
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "trade",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Atención comercial",
+      "waiting": "Comercio exterior",
+      "valeria": "Dirección internacional",
+      "archive": "Documentación aduanera",
+      "negotiation": "Negociación internacional",
+      "library": "Logística",
+      "junior": "Investigación de mercados",
+      "interview": "Sala de videollamadas"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "gabriela",
+        "label": "Gabriela Torres",
+        "nodes": {
+          "inicio": "inicio",
+          "giro": "giro",
+          "decision": "decision"
+        }
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "daniela",
+        "node": "daniela",
+        "only": "fuentes",
+        "label": "Daniela"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "diego",
+        "node": "diego",
+        "only": "fuentes",
+        "label": "Diego"
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "person": "camila",
+        "node": "camila",
+        "only": "fuentes",
+        "label": "Camila"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "fernando",
+        "node": "fernando",
+        "only": "fuentes",
+        "label": "Fernando"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "oliver",
+        "node": "oliver",
+        "only": "fuentes",
+        "label": "Oliver"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Mesa documental",
+        "only": "documentos",
+        "activity": "trade"
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "person": "camila",
+        "node": "original",
+        "only": "original",
+        "label": "Camila"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Compara FCA, FOB y CIF.",
+        "only": "condiciones",
+        "activity": "trade"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "label": "Compara mercados con Valeria.",
+        "only": "mercados",
+        "activity": "trade"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Compara las rutas en Logística.",
+        "only": "ruta",
+        "activity": "trade"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Calcula los costos en Logística.",
+        "only": "calculos",
+        "activity": "trade"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "oliver",
+        "node": "llamada",
+        "only": "llamada",
+        "label": "Oliver"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Completa la matriz de riesgos.",
+        "only": "riesgos",
+        "activity": "trade"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Distribuye los recursos para futuras exportaciones.",
+        "only": "presupuesto",
+        "activity": "trade"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "alberto",
+        "node": "reunion",
+        "only": "reunion",
+        "label": "Alberto"
+      }
+    ]
+  },
+  "characters": {
+    "daniela": {
+      "name": "Daniela",
+      "role": "Marketing y ventas",
+      "jacket": "#b16f4d",
+      "hair": "#392b37",
+      "skin": "#d09770",
+      "long": true
+    },
+    "alberto": {
+      "name": "Alberto",
+      "role": "Fundador",
+      "jacket": "#585879",
+      "hair": "#51443b",
+      "skin": "#cf9b73",
+      "long": false
+    },
+    "fernando": {
+      "name": "Fernando",
+      "role": "Contador supervisor",
+      "jacket": "#376961",
+      "hair": "#47372c",
+      "skin": "#bb825b",
+      "long": false
+    },
+    "victoria": {
+      "name": "Victoria",
+      "role": "Grupo Meridian",
+      "jacket": "#8b6441",
+      "hair": "#453049",
+      "skin": "#cd9376",
+      "long": true
+    },
+    "gabriela": {
+      "name": "Gabriela Torres",
+      "role": "Supervisora de comercio exterior",
+      "jacket": "#347b86",
+      "hair": "#392c45",
+      "skin": "#b77556",
+      "long": true
+    },
+    "diego": {
+      "name": "Diego",
+      "role": "Coordinación logística",
+      "jacket": "#4b6791",
+      "hair": "#322e3a",
+      "skin": "#c18c66",
+      "long": false
+    },
+    "camila": {
+      "name": "Camila",
+      "role": "Documentación comercial",
+      "jacket": "#c78254",
+      "hair": "#382d39",
+      "skin": "#bf805f",
+      "long": true
+    },
+    "valeria": {
+      "name": "Valeria",
+      "role": "Investigación de mercados",
+      "jacket": "#6872a1",
+      "hair": "#352b39",
+      "skin": "#d09c78",
+      "long": true
+    },
+    "oliver": {
+      "name": "Oliver",
+      "role": "Representante del comprador",
+      "jacket": "#547a72",
+      "hair": "#45362c",
+      "skin": "#cfa182",
+      "long": false
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Gabriela en Dirección internacional.",
+      "description": "Habla con Gabriela en Dirección internacional.",
+      "objective": "Habla con Gabriela en Dirección internacional.",
+      "npc": "gabriela",
+      "items": [
+        "contrato"
+      ],
+      "event": "inicio"
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Consulta a Daniela, Diego, Camila, Fernando y Oliver.",
+      "description": "Consulta a Daniela, Diego, Camila, Fernando y Oliver.",
+      "objective": "Consulta a Daniela, Diego, Camila, Fernando y Oliver.",
+      "items": [
+        "negociacion-inicial",
+        "logistica",
+        "expediente",
+        "costos",
+        "solicitud"
+      ],
+      "event": "fuentes"
+    },
+    {
+      "id": "documentos",
+      "chapter": "3",
+      "title": "Compara los documentos en Documentación aduanera.",
+      "description": "Compara los documentos en Documentación aduanera.",
+      "objective": "Compara los documentos en Documentación aduanera.",
+      "items": [
+        "inconsistencias"
+      ],
+      "event": "documentos"
+    },
+    {
+      "id": "original",
+      "chapter": "3",
+      "title": "Consulta el registro original con Camila.",
+      "description": "Consulta el registro original con Camila.",
+      "objective": "Consulta el registro original con Camila.",
+      "npc": "camila",
+      "event": "original"
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Revisa las responsabilidades con Gabriela.",
+      "description": "Revisa las responsabilidades con Gabriela.",
+      "objective": "Revisa las responsabilidades con Gabriela.",
+      "npc": "gabriela",
+      "event": "giro"
+    },
+    {
+      "id": "condiciones",
+      "chapter": "4",
+      "title": "Compara FCA, FOB y CIF.",
+      "description": "Compara FCA, FOB y CIF.",
+      "objective": "Compara FCA, FOB y CIF.",
+      "event": "condiciones"
+    },
+    {
+      "id": "mercados",
+      "chapter": "4",
+      "title": "Compara mercados con Valeria.",
+      "description": "Compara mercados con Valeria.",
+      "objective": "Compara mercados con Valeria.",
+      "items": [
+        "mercado"
+      ],
+      "event": "mercados"
+    },
+    {
+      "id": "ruta",
+      "chapter": "4",
+      "title": "Compara las rutas en Logística.",
+      "description": "Compara las rutas en Logística.",
+      "objective": "Compara las rutas en Logística.",
+      "event": "ruta"
+    },
+    {
+      "id": "calculos",
+      "chapter": "4",
+      "title": "Calcula los costos en Logística.",
+      "description": "Calcula los costos en Logística.",
+      "objective": "Calcula los costos en Logística.",
+      "event": "calculos"
+    },
+    {
+      "id": "llamada",
+      "chapter": "4",
+      "title": "Negocia con Oliver en la sala de videollamadas.",
+      "description": "Negocia con Oliver en la sala de videollamadas.",
+      "objective": "Negocia con Oliver en la sala de videollamadas.",
+      "npc": "oliver",
+      "items": [
+        "propuesta"
+      ],
+      "event": "llamada"
+    },
+    {
+      "id": "riesgos",
+      "chapter": "4",
+      "title": "Completa la matriz de riesgos.",
+      "description": "Completa la matriz de riesgos.",
+      "objective": "Completa la matriz de riesgos.",
+      "items": [
+        "riesgos"
+      ],
+      "event": "riesgos"
+    },
+    {
+      "id": "presupuesto",
+      "chapter": "4",
+      "title": "Distribuye los recursos para futuras exportaciones.",
+      "description": "Distribuye los recursos para futuras exportaciones.",
+      "objective": "Distribuye los recursos para futuras exportaciones.",
+      "event": "presupuesto"
+    },
+    {
+      "id": "reunion",
+      "chapter": "5",
+      "title": "Escucha a Alberto en Negociación internacional.",
+      "description": "Escucha a Alberto en Negociación internacional.",
+      "objective": "Escucha a Alberto en Negociación internacional.",
+      "npc": "alberto",
+      "event": "reunion"
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta tu recomendación a Gabriela.",
+      "description": "Presenta tu recomendación a Gabriela.",
+      "objective": "Presenta tu recomendación a Gabriela.",
+      "npc": "gabriela",
+      "event": "decision"
+    }
+  ],
+  "items": [
+    {
+      "id": "contrato",
+      "name": "Contrato comercial internacional",
+      "body": "2 000 mochilas a USD 25. Valor USD 50 000. Plazo: 30 días; transcurrieron 8 y quedan 22.",
+      "kind": "Registro ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "negociacion-inicial",
+      "name": "Registro de negociación",
+      "body": "Aurora acordó abastecer al comprador. Debemos cumplir las condiciones.",
+      "kind": "Registro ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "logistica",
+      "name": "Informe logístico",
+      "body": "La reserva está confirmada. Documentación y cantidades siguen en revisión.",
+      "kind": "Registro ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "expediente",
+      "name": "Expediente documental",
+      "body": "Hay cantidades distintas. Compara factura, lista, almacén, contrato y reserva.",
+      "kind": "Registro ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "costos",
+      "name": "Informe de costos",
+      "body": "El retraso aumenta los costos. Compara el resultado de cada ruta.",
+      "kind": "Registro ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "solicitud",
+      "name": "Solicitud del comprador",
+      "body": "Los establecimientos esperan las mochilas. Necesitamos información verificable y una nueva propuesta.",
+      "kind": "Registro ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "inconsistencias",
+      "name": "Informe de inconsistencias",
+      "body": "La lista de empaque anterior anotaba 1 900 mochilas y 190 cajas; almacén registra 2 000 y 200. Diferencia: 100 mochilas y 10 cajas.",
+      "kind": "Registro ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "mercado",
+      "name": "Evaluación de mercados",
+      "body": "Comparación ficticia de demanda, competencia, distancia y adaptación en tres regiones.",
+      "kind": "Registro ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "propuesta",
+      "name": "Propuesta de negociación",
+      "body": "Se revisaron problemas verificados, alternativas de entrega, cronograma y responsabilidades.",
+      "kind": "Registro ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "riesgos",
+      "name": "Plan de gestión de riesgos",
+      "body": "Matriz de probabilidad e impacto. Sus medidas ayudan a gestionar incertidumbres.",
+      "kind": "Registro ficticio · Atlas",
+      "icon": "document"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "gabriela",
+      "text": "Aurora tiene dos mil mochilas listas, pero el envío sigue retenido por revisión documental. ¿Por dónde empezarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "remote": false,
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Los documentos comerciales",
+          "reply": "Contrasta las cantidades de cada versión.",
+          "event": "inicio",
+          "items": [
+            "contrato"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "El transporte",
+          "reply": "Revisa costos y el tiempo que queda.",
+          "event": "inicio",
+          "items": [
+            "contrato"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Los compromisos con el comprador",
+          "reply": "Distingue lo acordado de lo que aún debemos confirmar.",
+          "event": "inicio",
+          "items": [
+            "contrato"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "daniela",
+      "mission": "fuentes",
+      "speaker": "daniela",
+      "text": "Aurora acordó abastecer al comprador. Debemos cumplir las condiciones.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "remote": false,
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué sigue pendiente?",
+          "reply": "Comprueba los datos con el equipo.",
+          "event": "fuentes",
+          "items": [
+            "negociacion-inicial"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué podemos confirmar?",
+          "reply": "Aquí está la información que tenemos por escrito.",
+          "event": "fuentes",
+          "items": [
+            "negociacion-inicial"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Cómo afecta al plazo?",
+          "reply": "Contrasta el cronograma antes de comunicar una fecha.",
+          "event": "fuentes",
+          "items": [
+            "negociacion-inicial"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "diego",
+      "mission": "fuentes",
+      "speaker": "diego",
+      "text": "La reserva está confirmada. Documentación y cantidades siguen en revisión.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "remote": false,
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué sigue pendiente?",
+          "reply": "Comprueba los datos con el equipo.",
+          "event": "fuentes",
+          "items": [
+            "logistica"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué podemos confirmar?",
+          "reply": "Aquí está la información que tenemos por escrito.",
+          "event": "fuentes",
+          "items": [
+            "logistica"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Cómo afecta al plazo?",
+          "reply": "Contrasta el cronograma antes de comunicar una fecha.",
+          "event": "fuentes",
+          "items": [
+            "logistica"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "camila",
+      "mission": "fuentes",
+      "speaker": "camila",
+      "text": "Hay cantidades distintas. Compara factura, lista, almacén, contrato y reserva.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "remote": false,
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué sigue pendiente?",
+          "reply": "Comprueba los datos con el equipo.",
+          "event": "fuentes",
+          "items": [
+            "expediente"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué podemos confirmar?",
+          "reply": "Aquí está la información que tenemos por escrito.",
+          "event": "fuentes",
+          "items": [
+            "expediente"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Cómo afecta al plazo?",
+          "reply": "Contrasta el cronograma antes de comunicar una fecha.",
+          "event": "fuentes",
+          "items": [
+            "expediente"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "fernando",
+      "mission": "fuentes",
+      "speaker": "fernando",
+      "text": "El retraso aumenta los costos. Compara el resultado de cada ruta.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "remote": false,
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué sigue pendiente?",
+          "reply": "Comprueba los datos con el equipo.",
+          "event": "fuentes",
+          "items": [
+            "costos"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué podemos confirmar?",
+          "reply": "Aquí está la información que tenemos por escrito.",
+          "event": "fuentes",
+          "items": [
+            "costos"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Cómo afecta al plazo?",
+          "reply": "Contrasta el cronograma antes de comunicar una fecha.",
+          "event": "fuentes",
+          "items": [
+            "costos"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "oliver",
+      "mission": "fuentes",
+      "speaker": "oliver",
+      "text": "Los establecimientos esperan las mochilas. Necesitamos información verificable y una nueva propuesta.",
+      "scene": "negotiation",
+      "mode": "importante",
+      "remote": true,
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué sigue pendiente?",
+          "reply": "Comprueba los datos con el equipo.",
+          "event": "fuentes",
+          "items": [
+            "solicitud"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué podemos confirmar?",
+          "reply": "Aquí está la información que tenemos por escrito.",
+          "event": "fuentes",
+          "items": [
+            "solicitud"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Cómo afecta al plazo?",
+          "reply": "Contrasta el cronograma antes de comunicar una fecha.",
+          "event": "fuentes",
+          "items": [
+            "solicitud"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "original",
+      "mission": "original",
+      "speaker": "camila",
+      "text": "La lista corresponde a una versión anterior a las últimas 100 unidades. El equipo autorizado debe cotejar el lote y validar cualquier corrección.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "remote": false,
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Guardaré las dos versiones.",
+          "reply": "Conservar el historial ayuda a verificar los cambios.",
+          "event": "original",
+          "conclude": false
+        },
+        {
+          "label": "¿Modificamos la lista ahora?",
+          "reply": "Los responsables validarán los datos primero.",
+          "event": "original",
+          "conclude": false
+        },
+        {
+          "label": "¿Ya podemos confirmar el envío?",
+          "reply": "Todavía debemos revisar las condiciones comerciales.",
+          "event": "original",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "gabriela",
+      "text": "Daniela y Diego calcularon con distribuciones distintas de gastos. Fernando pide revisar quién paga cada tramo antes de confirmar el resultado.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "remote": false,
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Compararé las condiciones.",
+          "reply": "Distingue entrega, costos y riesgo.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "¿El precio resuelve la diferencia?",
+          "reply": "El precio no aclara por sí mismo quién asume cada costo.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "¿Hubo mala fe?",
+          "reply": "Encontramos interpretaciones diferentes. Hay que confirmarlas con el comprador.",
+          "event": "giro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "llamada",
+      "mission": "llamada",
+      "speaker": "oliver",
+      "text": "¿Qué solución puede ofrecernos Aurora?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "remote": true,
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Garantizar una fecha todavía sin confirmar.",
+          "reply": "Necesito evidencia antes de comprometer a los establecimientos.",
+          "next": "terminos",
+          "conclude": false
+        },
+        {
+          "label": "Explicar el retraso y proponer otra ruta.",
+          "reply": "Revisemos el nuevo calendario.",
+          "next": "terminos",
+          "flags": [
+            "transparencia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Negociar entrega parcial o una ampliación.",
+          "reply": "Evaluemos los términos y la capacidad.",
+          "next": "terminos",
+          "flags": [
+            "transparencia"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "terminos",
+      "mission": "llamada",
+      "speaker": "oliver",
+      "text": "Si aceptamos un cambio, ¿cómo definimos sus condiciones?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "remote": true,
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Proponer un calendario y responsabilidades claras.",
+          "reply": "Podemos revisar compromisos concretos.",
+          "event": "llamada",
+          "items": [
+            "propuesta"
+          ],
+          "flags": [
+            "acuerdo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Evaluar una entrega dividida y acordar gastos.",
+          "reply": "Llevemos la propuesta a los responsables.",
+          "event": "llamada",
+          "items": [
+            "propuesta"
+          ],
+          "flags": [
+            "acuerdo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Conservar el acuerdo sin revisar su viabilidad.",
+          "reply": "Queda pendiente confirmar si podemos cumplirlo.",
+          "event": "llamada",
+          "items": [
+            "propuesta"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "reunion",
+      "mission": "reunion",
+      "speaker": "alberto",
+      "text": "Daniela ve una oportunidad. Diego necesita confirmar el calendario y Fernando, los costos. Victoria pregunta cómo podremos sostener otras exportaciones. ¿Qué compartirías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "remote": false,
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "El expediente verificado.",
+          "reply": "Eso ayuda a coordinar las áreas.",
+          "event": "reunion",
+          "conclude": false
+        },
+        {
+          "label": "La comparación de rutas.",
+          "reply": "Aclara el margen y los plazos.",
+          "event": "reunion",
+          "conclude": false
+        },
+        {
+          "label": "El resultado de la negociación.",
+          "reply": "Gabriela integrará los compromisos pendientes.",
+          "event": "reunion",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "gabriela",
+      "text": "Ya comparamos documentos, mercados, rutas y costos. ¿Qué recomiendas?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "remote": false,
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Enviar sin completar la revisión.",
+          "reply": "El despacho sigue condicionado a la validación.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Validar documentos, elegir una ruta viable y confirmar los términos.",
+          "reply": "Presentaremos el plan al comprador y a los responsables.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Negociar un cambio o una entrega progresiva, sustentada en costos y capacidad.",
+          "reply": "Compararemos los términos antes de comprometernos.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Una oportunidad en peligro"
+    },
+    {
+      "id": "2",
+      "title": "Una cadena de errores"
+    },
+    {
+      "id": "3",
+      "title": "El documento que no coincidía"
+    },
+    {
+      "id": "4",
+      "title": "Construye la operación internacional"
+    },
+    {
+      "id": "5",
+      "title": "El destino de Aurora"
+    }
+  ],
+  "endings": [
+    {
+      "id": "horizonte",
+      "title": "Un nuevo horizonte",
+      "flags": [
+        "fundamentado",
+        "responsable"
+      ],
+      "body": "Los profesionales validan la documentación y Oliver acepta las condiciones revisadas. El envío inicia su recorrido. Diego mantiene el seguimiento de las etapas pendientes."
+    },
+    {
+      "id": "pendiente",
+      "title": "Una negociación pendiente",
+      "flags": [
+        "responsable"
+      ],
+      "body": "Oliver acepta seguir conversando. Gabriela pide contrastar costos y confirmar el plazo y las responsabilidades antes de despachar."
+    },
+    {
+      "id": "detenido",
+      "title": "Un envío sin respaldo",
+      "body": "El equipo mantiene el cargamento en revisión. Gabriela propone validar los documentos y confirmar qué puede cumplir Aurora antes de prometer la salida."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "PUERTO DE CIUDAD HORIZONTE",
+      "ENVÍO PENDIENTE DE REVISIÓN",
+      "EL COMPRADOR SOLICITA UNA RESPUESTA",
+      "7:45 A. M. · CENTRO DE COMERCIO INTERNACIONAL ATLAS",
+      "Aurora consiguió su primer gran contrato internacional.",
+      "Dos mil mochilas estaban listas. El cargamento nunca salió del puerto.",
+      "EL CARGAMENTO QUE NUNCA LLEGÓ"
+    ],
+    "epilogue": [
+      {
+        "title": "La próxima operación",
+        "speaker": "valeria",
+        "body": "Valeria propone guardar lo aprendido para evaluar otros mercados. Aurora quiere saber qué debe preparar antes de comprometer otro envío."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Negocios Internacionales",
+      "body": "Contrastaste documentos, comparaste mercados y rutas, calculaste costos, negociaste y evaluaste riesgos.",
+      "questions": [
+        "¿Qué disfrutaste más: revisar documentos, comparar rutas o negociar?",
+        "¿Qué cambiarías antes de aceptar el próximo pedido?"
+      ]
+    }
+  }
+}

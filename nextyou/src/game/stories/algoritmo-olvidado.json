@@ -1,0 +1,1078 @@
+{
+  "id": "algoritmo-olvidado",
+  "title": "El algoritmo olvidado",
+  "profession": "Marketing Digital y Publicidad",
+  "city": "Ciudad Horizonte",
+  "intro": "8:45 a. m. · Agencia Digital Prisma",
+  "guest": "sofia",
+  "digital": true,
+  "characters": {
+    "sofia": {
+      "name": "Sofía Mendoza",
+      "role": "Directora de estrategia digital",
+      "jacket": "#9d789e",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "nicolas": {
+      "name": "Nicolás",
+      "role": "Fotografía y producción audiovisual",
+      "jacket": "#648dab",
+      "hair": "#382c38",
+      "skin": "#c08b65",
+      "long": false
+    },
+    "bruno": {
+      "jacket": "#6b65b1",
+      "hair": "#34263a",
+      "skin": "#956749",
+      "long": false,
+      "name": "Bruno",
+      "role": "Diseño gráfico"
+    },
+    "luciana": {
+      "name": "Luciana",
+      "role": "Análisis de métricas",
+      "jacket": "#477f88",
+      "hair": "#3a283c",
+      "skin": "#a8765d",
+      "long": true
+    },
+    "valeria": {
+      "name": "Valeria",
+      "role": "Investigación de audiencias",
+      "jacket": "#498d8d",
+      "hair": "#332a48",
+      "skin": "#ab725a",
+      "long": true
+    },
+    "adrian": {
+      "jacket": "#427bb0",
+      "hair": "#3b2b41",
+      "skin": "#af7555",
+      "long": false,
+      "name": "Adrián",
+      "role": "Experiencias digitales"
+    },
+    "mateo": {
+      "name": "Mateo",
+      "role": "Comunidades digitales",
+      "jacket": "#527f85",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": false
+    },
+    "daniela": {
+      "name": "Daniela",
+      "role": "Representante de Casa Aurora",
+      "jacket": "#d08058",
+      "hair": "#503545",
+      "skin": "#b87e60",
+      "long": true
+    },
+    "rosa": {
+      "name": "Rosa",
+      "role": "Comerciante local",
+      "jacket": "#c18152",
+      "hair": "#392b32",
+      "skin": "#a8674b",
+      "long": true
+    },
+    "elena": {
+      "name": "Elena",
+      "role": "Propietaria de Casa Aurora",
+      "jacket": "#946995",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "diego": {
+      "name": "Diego",
+      "role": "Distribución",
+      "jacket": "#4e9191",
+      "hair": "#423039",
+      "skin": "#ae7b5c",
+      "long": false
+    },
+    "victoria": {
+      "name": "Victoria",
+      "role": "Grupo Meridian",
+      "jacket": "#655c88",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    }
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "La ilusión de la popularidad"
+    },
+    {
+      "id": "2",
+      "title": "Detrás de las pantallas"
+    },
+    {
+      "id": "3",
+      "title": "El contenido que todos recordaban"
+    },
+    {
+      "id": "4",
+      "title": "Diseña una campaña para Aurora"
+    },
+    {
+      "id": "5",
+      "title": "Más allá de las visualizaciones"
+    }
+  ],
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Sofía en la oficina creativa.",
+      "description": "Habla con Sofía en la oficina creativa.",
+      "objective": "Habla con Sofía en la oficina creativa.",
+      "event": "inicio",
+      "items": [
+        "inicio"
+      ]
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Investiga la campaña Conexión Digital con las siete fuentes.",
+      "description": "Investiga la campaña Conexión Digital con las siete fuentes.",
+      "objective": "Investiga la campaña Conexión Digital con las siete fuentes.",
+      "event": "fuentes",
+      "items": [
+        "nicolas",
+        "bruno",
+        "luciana",
+        "valeria",
+        "adrian",
+        "mateo",
+        "daniela"
+      ]
+    },
+    {
+      "id": "metricas",
+      "chapter": "2",
+      "title": "Calcula las seis métricas de la campaña original.",
+      "description": "Calcula las seis métricas de la campaña original.",
+      "objective": "Calcula las seis métricas de la campaña original.",
+      "event": "metricas",
+      "items": [
+        "metricas"
+      ]
+    },
+    {
+      "id": "audiencia",
+      "chapter": "2",
+      "title": "Selecciona dos audiencias para Casa Aurora.",
+      "description": "Selecciona dos audiencias para Casa Aurora.",
+      "objective": "Selecciona dos audiencias para Casa Aurora.",
+      "event": "audiencia",
+      "items": [
+        "audiencia"
+      ]
+    },
+    {
+      "id": "archivo",
+      "chapter": "3",
+      "title": "Revisa las publicaciones y la encuesta de reconocimiento.",
+      "description": "Revisa las publicaciones y la encuesta de reconocimiento.",
+      "objective": "Revisa las publicaciones y la encuesta de reconocimiento.",
+      "event": "archivo",
+      "items": [
+        "archivo"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Presenta tus hallazgos a Sofía.",
+      "description": "Presenta tus hallazgos a Sofía.",
+      "objective": "Presenta tus hallazgos a Sofía.",
+      "event": "giro",
+      "items": []
+    },
+    {
+      "id": "identidad",
+      "chapter": "4",
+      "title": "Crea la identidad de tu nueva campaña.",
+      "description": "Crea la identidad de tu nueva campaña.",
+      "objective": "Crea la identidad de tu nueva campaña.",
+      "event": "identidad",
+      "items": [
+        "identidad"
+      ]
+    },
+    {
+      "id": "publicacion",
+      "chapter": "4",
+      "title": "Diseña una publicación para Aurora Urban.",
+      "description": "Diseña una publicación para Aurora Urban.",
+      "objective": "Diseña una publicación para Aurora Urban.",
+      "event": "publicacion",
+      "items": [
+        "publicacion"
+      ]
+    },
+    {
+      "id": "mensaje",
+      "chapter": "4",
+      "title": "Escribe un mensaje con un beneficio comprobable.",
+      "description": "Escribe un mensaje con un beneficio comprobable.",
+      "objective": "Escribe un mensaje con un beneficio comprobable.",
+      "event": "mensaje",
+      "items": [
+        "mensaje"
+      ]
+    },
+    {
+      "id": "video",
+      "chapter": "4",
+      "title": "Monta un video de 15 segundos.",
+      "description": "Monta un video de 15 segundos.",
+      "objective": "Monta un video de 15 segundos.",
+      "event": "video",
+      "items": [
+        "video"
+      ]
+    },
+    {
+      "id": "campana",
+      "chapter": "4",
+      "title": "Configura el objetivo, el destino y el presupuesto.",
+      "description": "Configura el objetivo, el destino y el presupuesto.",
+      "objective": "Configura el objetivo, el destino y el presupuesto.",
+      "event": "campana",
+      "items": [
+        "campana"
+      ]
+    },
+    {
+      "id": "lanzamiento",
+      "chapter": "4",
+      "title": "Simula la campaña y examina los resultados.",
+      "description": "Simula la campaña y examina los resultados.",
+      "objective": "Simula la campaña y examina los resultados.",
+      "event": "lanzamiento",
+      "items": [
+        "lanzamiento"
+      ]
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta los resultados a Sofía.",
+      "description": "Presenta los resultados a Sofía.",
+      "objective": "Presenta los resultados a Sofía.",
+      "event": "decision",
+      "items": []
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "sofia",
+      "text": "Soy Sofía. En Prisma estamos celebrando 250 000 vistas, pero Elena acaba de enviarnos 15 compras. ¿Por dónde empezarías?",
+      "choices": [
+        {
+          "label": "Analizar las métricas",
+          "reply": "Aclara primero qué mide cada tasa. Luciana te enseña el panel.",
+          "event": "inicio",
+          "items": [
+            "inicio"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Investigar a la audiencia",
+          "reply": "Valeria tiene preguntas que pueden cambiar el mensaje.",
+          "event": "inicio",
+          "items": [
+            "inicio"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Revisar anuncios y catálogo",
+          "reply": "Adrián puede acompañarte a recorrer lo que ve una persona tras pulsar el anuncio.",
+          "event": "inicio",
+          "items": [
+            "inicio"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ],
+      "scene": "valeria",
+      "mode": "cotidiana",
+      "expression": "serena"
+    },
+    {
+      "id": "nicolas",
+      "mission": "fuentes",
+      "speaker": "nicolas",
+      "text": "La broma funcionó. La mochila aparece dos segundos al final y en los comentarios nadie le pone nombre.",
+      "choices": [
+        {
+          "label": "Ver dónde aparece el producto",
+          "reply": "Aquí tienes el registro. Compáralo con lo que ven las otras áreas.",
+          "event": "fuentes",
+          "items": [
+            "nicolas"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Revisar las escenas en contexto",
+          "reply": "Te dejo una copia para que puedas volver a los detalles.",
+          "event": "fuentes",
+          "items": [
+            "nicolas"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Comparar las preguntas de los espectadores",
+          "reply": "Vale la pena contrastar eso con la campaña original. Guarda este informe.",
+          "event": "fuentes",
+          "items": [
+            "nicolas"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ],
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena"
+    },
+    {
+      "id": "bruno",
+      "mission": "fuentes",
+      "speaker": "bruno",
+      "text": "Si tapo el nombre, cuesta saber que estas piezas son de la misma marca. Los colores y mensajes cambian cada semana.",
+      "choices": [
+        {
+          "label": "Comparar la paleta",
+          "reply": "Aquí tienes el registro. Compáralo con lo que ven las otras áreas.",
+          "event": "fuentes",
+          "items": [
+            "bruno"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Examinar los titulares",
+          "reply": "Te dejo una copia para que puedas volver a los detalles.",
+          "event": "fuentes",
+          "items": [
+            "bruno"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Revisar la jerarquía",
+          "reply": "Vale la pena contrastar eso con la campaña original. Guarda este informe.",
+          "event": "fuentes",
+          "items": [
+            "bruno"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ],
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena"
+    },
+    {
+      "id": "luciana",
+      "mission": "fuentes",
+      "speaker": "luciana",
+      "text": "El video sube cada hora. Para las visitas al catálogo, la línea apenas se mueve. ¿Qué denominador usarías para estudiar ese salto?",
+      "choices": [
+        {
+          "label": "Comparar vistas y visitas",
+          "reply": "Aquí tienes el registro. Compáralo con lo que ven las otras áreas.",
+          "event": "fuentes",
+          "items": [
+            "luciana"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Estudiar visitas frente a compras",
+          "reply": "Te dejo una copia para que puedas volver a los detalles.",
+          "event": "fuentes",
+          "items": [
+            "luciana"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Pedir registros por publicación",
+          "reply": "Vale la pena contrastar eso con la campaña original. Guarda este informe.",
+          "event": "fuentes",
+          "items": [
+            "luciana"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ],
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena"
+    },
+    {
+      "id": "valeria",
+      "mission": "fuentes",
+      "speaker": "valeria",
+      "text": "Quien busca una mochila para trabajar pregunta por el tamaño. Quien viaja quiere saber cuánto cabe. Les estamos mostrando el mismo chiste.",
+      "choices": [
+        {
+          "label": "Comparar necesidades",
+          "reply": "Aquí tienes el registro. Compáralo con lo que ven las otras áreas.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Revisar la información del producto",
+          "reply": "Te dejo una copia para que puedas volver a los detalles.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Investigar situaciones de uso",
+          "reply": "Vale la pena contrastar eso con la campaña original. Guarda este informe.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ],
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena"
+    },
+    {
+      "id": "adrian",
+      "mission": "fuentes",
+      "speaker": "adrian",
+      "text": "El anuncio promete una mochila azul, pero abre el catálogo completo. Hay que buscar de nuevo y el precio no siempre aparece.",
+      "choices": [
+        {
+          "label": "Abrir la ficha desde el anuncio",
+          "reply": "Aquí tienes el registro. Compáralo con lo que ven las otras áreas.",
+          "event": "fuentes",
+          "items": [
+            "adrian"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Comparar el mensaje de llegada",
+          "reply": "Te dejo una copia para que puedas volver a los detalles.",
+          "event": "fuentes",
+          "items": [
+            "adrian"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Evaluar el recorrido en celular",
+          "reply": "Vale la pena contrastar eso con la campaña original. Guarda este informe.",
+          "event": "fuentes",
+          "items": [
+            "adrian"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ],
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena"
+    },
+    {
+      "id": "mateo",
+      "mission": "fuentes",
+      "speaker": "mateo",
+      "text": "Una persona preguntó si cabía su portátil. Otra volvió tres veces por el precio. Ambas se quedaron sin respuesta.",
+      "choices": [
+        {
+          "label": "Buscar especificaciones verificadas",
+          "reply": "Aquí tienes el registro. Compáralo con lo que ven las otras áreas.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Agrupar preguntas frecuentes",
+          "reply": "Te dejo una copia para que puedas volver a los detalles.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Revisar el tiempo de respuesta",
+          "reply": "Vale la pena contrastar eso con la campaña original. Guarda este informe.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ],
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena"
+    },
+    {
+      "id": "daniela",
+      "mission": "fuentes",
+      "speaker": "daniela",
+      "text": "Tenemos mercancía disponible y ya organizamos el reparto con Diego. Quiero que las personas sepan qué ofrecemos antes de comprar.",
+      "choices": [
+        {
+          "label": "Aclarar qué ofreces",
+          "reply": "Aquí tienes el registro. Compáralo con lo que ven las otras áreas.",
+          "event": "fuentes",
+          "items": [
+            "daniela"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Acordar un indicador comercial",
+          "reply": "Te dejo una copia para que puedas volver a los detalles.",
+          "event": "fuentes",
+          "items": [
+            "daniela"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Revisar las dudas del catálogo",
+          "reply": "Vale la pena contrastar eso con la campaña original. Guarda este informe.",
+          "event": "fuentes",
+          "items": [
+            "daniela"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ],
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena"
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "sofia",
+      "text": "La encuesta no prueba que el algoritmo causara el problema. Nicolás encontró una mochila casi invisible, Valeria vio preguntas sin respuesta y Adrián comprobó que el anuncio abría un catálogo genérico. Podemos corregir esos puntos y medir.",
+      "choices": [
+        {
+          "label": "Mostrar el producto en uso",
+          "reply": "Quien vea el video debe poder reconocer la mochila y entender para qué le sirve.",
+          "event": "giro",
+          "items": [],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Comprobar el recorrido hasta la ficha",
+          "reply": "Hagamos que el anuncio llegue directamente a lo que promete.",
+          "event": "giro",
+          "items": [],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Acordar primero qué mediremos",
+          "reply": "Compara las visitas y las compras junto a las vistas. Son etapas distintas.",
+          "event": "giro",
+          "items": [],
+          "flags": [],
+          "conclude": false
+        }
+      ],
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "preocupada"
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "sofia",
+      "text": "Victoria pregunta si debe aumentar la inversión. Rosa quiere saber qué parte de la campaña explica mejor el producto. Con tus resultados delante, ¿qué recomiendas?",
+      "choices": [
+        {
+          "label": "Aumentar la difusión por las vistas",
+          "reply": "Antes de invertir más necesitamos comprobar qué ocurre después del anuncio.",
+          "event": "decision",
+          "items": [],
+          "flags": [],
+          "conclude": true
+        },
+        {
+          "label": "Escalar por etapas y revisar las conversiones",
+          "reply": "Presenta el resultado, el costo y qué seguiríamos midiendo.",
+          "event": "decision",
+          "items": [],
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Probar un nuevo ajuste con presupuesto controlado",
+          "reply": "Mantén una referencia y cambia una variable para aprender del siguiente ensayo.",
+          "event": "decision",
+          "items": [],
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ],
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena"
+    }
+  ],
+  "items": [
+    {
+      "id": "inicio",
+      "name": "Informe de campaña digital",
+      "body": "250 000 visualizaciones, 12 500 interacciones, 800 visitas y 15 compras. Inversión S/ 3000. Precio medio S/ 80.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "metricas",
+      "name": "Informe de rendimiento",
+      "body": "Interacción 5 %, visitas 0,32 %, conversión sobre visitas 1,875 %, S/ 200 por compra, S/ 1200 de ingresos y ROAS 0,4.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "audiencia",
+      "name": "Perfil de audiencias",
+      "body": "Consulta tu actividad guardada en las herramientas de Prisma.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "archivo",
+      "name": "Expediente de reconocimiento",
+      "body": "De 100 personas, 82 recordaron la broma, 60 los personajes, 24 la mochila, 15 la marca y 10 cómo llegar al catálogo. Las respuestas podían superponerse.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "identidad",
+      "name": "Identidad personalizada",
+      "body": "Consulta tu actividad guardada en las herramientas de Prisma.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "publicacion",
+      "name": "Publicación publicitaria",
+      "body": "Consulta tu actividad guardada en las herramientas de Prisma.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "mensaje",
+      "name": "Mensaje para el catálogo",
+      "body": "Consulta tu actividad guardada en las herramientas de Prisma.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "video",
+      "name": "Video publicitario",
+      "body": "Consulta tu actividad guardada en las herramientas de Prisma.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "campana",
+      "name": "Campaña configurada",
+      "body": "Consulta tu actividad guardada en las herramientas de Prisma.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "lanzamiento",
+      "name": "Dashboard de campaña",
+      "body": "Las métricas de tu partida se calculan con reglas fijas a partir de la configuración guardada.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "redes",
+      "name": "Mapa de plataformas",
+      "body": "Consulta tu actividad guardada en las herramientas de Prisma.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "embudo",
+      "name": "Diagnóstico del embudo",
+      "body": "Consulta tu actividad guardada en las herramientas de Prisma.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "foto",
+      "name": "Galería publicitaria",
+      "body": "Consulta tu actividad guardada en las herramientas de Prisma.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "calendario",
+      "name": "Calendario de contenido",
+      "body": "Consulta tu actividad guardada en las herramientas de Prisma.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "ab",
+      "name": "Informe de experimentación",
+      "body": "Consulta tu actividad guardada en las herramientas de Prisma.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "comunidad",
+      "name": "Bandeja de comunidad",
+      "body": "Consulta tu actividad guardada en las herramientas de Prisma.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "pagina",
+      "name": "Revisión de página de destino",
+      "body": "Consulta tu actividad guardada en las herramientas de Prisma.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "optimizacion",
+      "name": "Comparación de campañas",
+      "body": "Consulta tu actividad guardada en las herramientas de Prisma.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "etica",
+      "name": "Registro de ética publicitaria",
+      "body": "Consulta tu actividad guardada en las herramientas de Prisma.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "nicolas",
+      "name": "Archivo audiovisual",
+      "body": "La broma funcionó. La mochila aparece dos segundos al final y en los comentarios nadie le pone nombre.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "bruno",
+      "name": "Informe de identidad",
+      "body": "Si tapo el nombre, cuesta saber que estas piezas son de la misma marca. Los colores y mensajes cambian cada semana.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "luciana",
+      "name": "Panel de métricas",
+      "body": "El video sube cada hora. Para las visitas al catálogo, la línea apenas se mueve. ¿Qué denominador usarías para estudiar ese salto?",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "valeria",
+      "name": "Investigación de audiencias",
+      "body": "Quien busca una mochila para trabajar pregunta por el tamaño. Quien viaja quiere saber cuánto cabe. Les estamos mostrando el mismo chiste.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "adrian",
+      "name": "Informe de recorrido",
+      "body": "El anuncio promete una mochila azul, pero abre el catálogo completo. Hay que buscar de nuevo y el precio no siempre aparece.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "mateo",
+      "name": "Registro de comunidad",
+      "body": "Una persona preguntó si cabía su portátil. Otra volvió tres veces por el precio. Ambas se quedaron sin respuesta.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    },
+    {
+      "id": "daniela",
+      "name": "Objetivos comerciales de Casa Aurora",
+      "body": "Tenemos mercancía disponible y ya organizamos el reparto con Diego. Quiero que las personas sepan qué ofrecemos antes de comprar.",
+      "kind": "Documento ficticio · Agencia Digital Prisma",
+      "icon": "document"
+    }
+  ],
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "prisma",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Entrada de Prisma",
+      "waiting": "Estudio fotográfico",
+      "valeria": "Dirección creativa",
+      "archive": "Archivo de campañas",
+      "negotiation": "Sala de presentación",
+      "library": "Laboratorio de métricas",
+      "junior": "Estudio de diseño",
+      "interview": "Gestor de campañas"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "sofia",
+        "node": "inicio",
+        "only": "inicio",
+        "label": "Sofía"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "sofia",
+        "node": "giro",
+        "only": "giro",
+        "label": "Sofía"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "sofia",
+        "node": "decision",
+        "only": "decision",
+        "label": "Sofía"
+      },
+      {
+        "x": 121,
+        "y": 461,
+        "person": "nicolas",
+        "node": "nicolas",
+        "only": "fuentes",
+        "label": "Nicolás"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "bruno",
+        "node": "bruno",
+        "only": "fuentes",
+        "label": "Bruno"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "luciana",
+        "node": "luciana",
+        "only": "fuentes",
+        "label": "Luciana"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "valeria",
+        "node": "valeria",
+        "only": "fuentes",
+        "label": "Valeria"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "adrian",
+        "node": "adrian",
+        "only": "fuentes",
+        "label": "Adrián"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "mateo",
+        "node": "mateo",
+        "only": "fuentes",
+        "label": "Mateo"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "person": "daniela",
+        "node": "daniela",
+        "only": "fuentes",
+        "label": "Daniela"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "only": "metricas",
+        "activity": "digital",
+        "label": "Calcula las seis métricas de la campaña original."
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "only": "audiencia",
+        "activity": "digital",
+        "label": "Selecciona dos audiencias para Casa Aurora."
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "only": "archivo",
+        "activity": "digital",
+        "label": "Revisa las publicaciones y la encuesta de reconocimiento."
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "only": "identidad",
+        "activity": "digital",
+        "label": "Crea la identidad de tu nueva campaña."
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "only": "publicacion",
+        "activity": "digital",
+        "label": "Diseña una publicación para Aurora Urban."
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "only": "mensaje",
+        "activity": "digital",
+        "label": "Escribe un mensaje con un beneficio comprobable."
+      },
+      {
+        "x": 121,
+        "y": 461,
+        "only": "video",
+        "activity": "digital",
+        "label": "Monta un video de 15 segundos."
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "only": "campana",
+        "activity": "digital",
+        "label": "Configura el objetivo, el destino y el presupuesto."
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "only": "lanzamiento",
+        "activity": "digital",
+        "label": "Simula la campaña y examina los resultados."
+      }
+    ]
+  },
+  "endings": [
+    {
+      "id": "conecta",
+      "title": "Una historia que conecta",
+      "flags": [
+        "responsable",
+        "verificado"
+      ],
+      "body": "El equipo presenta un mensaje claro y una campaña que supera las compras iniciales en el modelo. Sofía propone probar cambios de forma gradual."
+    },
+    {
+      "id": "evolucion",
+      "title": "Una campaña en evolución",
+      "flags": [
+        "responsable"
+      ],
+      "body": "La propuesta tiene un objetivo claro. El equipo conserva las piezas y puede revisar la pauta y el destino antes de aumentar la inversión."
+    },
+    {
+      "id": "miradas",
+      "title": "Millones de miradas, ninguna dirección",
+      "body": "Las vistas no bastan para aprobar una ampliación. Sofía abre el tablero para que puedas comparar la campaña y volver al estudio."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE · 8:45 A. M.",
+      "10 000 vistas · 50 000 vistas · 100 000 vistas",
+      "Casa Aurora. «Entonces, ¿por qué nadie compra?»",
+      "PROYECTO CONEXIÓN DIGITAL · 250 000 vistas / 12 500 interacciones / 800 visitas / 15 compras",
+      "EL ALGORITMO OLVIDADO"
+    ],
+    "epilogue": [
+      {
+        "title": "Atardecer en Ciudad Horizonte",
+        "speaker": "daniela",
+        "body": "La gente empieza a reconocer Aurora Urban. Otros negocios quieren contar la historia de sus barrios."
+      },
+      {
+        "title": "Proyecto Destino Horizonte",
+        "speaker": "sofia",
+        "body": "La próxima carpeta reúne comercios, alojamientos y recorridos. Tendremos que diseñar una experiencia para quienes visitan la ciudad."
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Marketing Digital y Publicidad",
+      "body": "Investigaste audiencias, diseñaste contenido, montaste un video y comparaste campañas. Este recorrido no determina tu aptitud vocacional.",
+      "questions": [
+        "¿Qué parte disfrutaste más: investigar, diseñar, producir el video o interpretar los resultados?",
+        "¿Qué indicador elegirías para tu próxima campaña y por qué?"
+      ]
+    }
+  }
+}

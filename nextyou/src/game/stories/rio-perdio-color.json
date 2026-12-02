@@ -1,0 +1,924 @@
+{
+  "id": "rio-perdio-color",
+  "title": "El río que perdió su color",
+  "profession": "Ingeniería Ambiental",
+  "city": "Ciudad Horizonte",
+  "intro": "Primera jornada supervisada en el Centro de Investigación Ambiental Terra.",
+  "guest": "gabriel",
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "terra",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Entrada de Terra",
+      "waiting": "Investigación ecológica",
+      "valeria": "Oficina de Isabel",
+      "archive": "Análisis ambiental",
+      "negotiation": "Monitoreo territorial",
+      "library": "Biblioteca científica",
+      "junior": "Cartografía",
+      "interview": "Coordinación"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "isabel",
+        "label": "Isabel",
+        "nodes": {
+          "inicio": "inicio",
+          "decision": "decision"
+        }
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "rosa",
+        "node": "rosa",
+        "only": "fuentes",
+        "label": "Rosa"
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "person": "gabriel",
+        "node": "gabriel",
+        "only": "fuentes",
+        "label": "Gabriel"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "camila",
+        "node": "camila",
+        "only": "fuentes",
+        "label": "Dra. Camila Torres"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "esteban",
+        "node": "esteban",
+        "only": "fuentes",
+        "label": "Esteban"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Mapa de monitoreo con Gabriel",
+        "only": "mapa",
+        "activity": "river"
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "person": "mariana",
+        "node": "mariana",
+        "only": "mariana",
+        "label": "Mariana"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Laboratorio virtual",
+        "only": "laboratorio",
+        "activity": "river"
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "person": "mariana",
+        "node": "metodo",
+        "only": "metodo",
+        "label": "Mariana"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Red de monitoreo",
+        "only": "red",
+        "activity": "river"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Propuesta de recuperación",
+        "only": "recuperacion",
+        "activity": "river"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "martin",
+        "node": "reunion",
+        "only": "reunion",
+        "label": "Martín"
+      }
+    ]
+  },
+  "characters": {
+    "rosa": {
+      "name": "Rosa",
+      "role": "Comerciante",
+      "jacket": "#c18152",
+      "hair": "#392b32",
+      "skin": "#a8674b",
+      "long": true
+    },
+    "martin": {
+      "name": "Martín",
+      "role": "Editor",
+      "jacket": "#305b98",
+      "hair": "#493633",
+      "skin": "#c98c64",
+      "long": false
+    },
+    "esteban": {
+      "name": "Esteban",
+      "role": "Grupo Meridian",
+      "jacket": "#626078",
+      "hair": "#322c34",
+      "skin": "#d7a082",
+      "long": false
+    },
+    "camila": {
+      "name": "Dra. Camila Torres",
+      "role": "Médica supervisora",
+      "jacket": "#d4ece9",
+      "hair": "#432d48",
+      "skin": "#ae725c",
+      "long": true
+    },
+    "isabel": {
+      "name": "Isabel",
+      "role": "Ingeniera supervisora",
+      "jacket": "#287c69",
+      "hair": "#453141",
+      "skin": "#b87858",
+      "long": true
+    },
+    "mariana": {
+      "name": "Mariana",
+      "role": "Investigadora ambiental",
+      "jacket": "#53859a",
+      "hair": "#372b39",
+      "skin": "#d29872",
+      "long": true
+    },
+    "gabriel": {
+      "name": "Gabriel",
+      "role": "Monitoreo de ecosistemas",
+      "jacket": "#66844b",
+      "hair": "#3c302c",
+      "skin": "#be805d",
+      "long": false
+    }
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Algo está cambiando"
+    },
+    {
+      "id": "2",
+      "title": "Las voces del río"
+    },
+    {
+      "id": "3",
+      "title": "El mapa de las cinco muestras"
+    },
+    {
+      "id": "4",
+      "title": "El laboratorio ambiental"
+    },
+    {
+      "id": "5",
+      "title": "Una respuesta para toda la ciudad"
+    }
+  ],
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Isabel en su oficina.",
+      "description": "Habla con Isabel en su oficina.",
+      "objective": "Habla con Isabel en su oficina.",
+      "npc": "isabel",
+      "items": [
+        "preliminar"
+      ],
+      "event": "inicio"
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Consulta a Rosa, Gabriel, Camila y Esteban.",
+      "description": "Consulta a Rosa, Gabriel, Camila y Esteban.",
+      "objective": "Consulta a Rosa, Gabriel, Camila y Esteban.",
+      "items": [
+        "vecinos",
+        "actividades",
+        "sanitario",
+        "empresa"
+      ],
+      "event": "fuentes"
+    },
+    {
+      "id": "mapa",
+      "chapter": "3",
+      "title": "Explora las cinco estaciones virtuales con Gabriel.",
+      "description": "Explora las cinco estaciones virtuales con Gabriel.",
+      "objective": "Explora las cinco estaciones virtuales con Gabriel.",
+      "items": [
+        "monitoreo"
+      ],
+      "event": "mapa"
+    },
+    {
+      "id": "mariana",
+      "chapter": "4",
+      "title": "Habla con Mariana en Análisis ambiental.",
+      "description": "Habla con Mariana en Análisis ambiental.",
+      "objective": "Habla con Mariana en Análisis ambiental.",
+      "npc": "mariana",
+      "event": "mariana"
+    },
+    {
+      "id": "laboratorio",
+      "chapter": "4",
+      "title": "Compara las muestras en el laboratorio virtual.",
+      "description": "Compara las muestras en el laboratorio virtual.",
+      "objective": "Compara las muestras en el laboratorio virtual.",
+      "items": [
+        "comparativo"
+      ],
+      "event": "laboratorio"
+    },
+    {
+      "id": "metodo",
+      "chapter": "4",
+      "title": "Consulta a Mariana sobre las diferencias.",
+      "description": "Consulta a Mariana sobre las diferencias.",
+      "objective": "Consulta a Mariana sobre las diferencias.",
+      "npc": "mariana",
+      "items": [
+        "condiciones"
+      ],
+      "event": "metodo"
+    },
+    {
+      "id": "red",
+      "chapter": "4",
+      "title": "Diseña la red en Monitoreo territorial.",
+      "description": "Diseña la red en Monitoreo territorial.",
+      "objective": "Diseña la red en Monitoreo territorial.",
+      "event": "red"
+    },
+    {
+      "id": "recuperacion",
+      "chapter": "4",
+      "title": "Combina medidas en Monitoreo territorial.",
+      "description": "Combina medidas en Monitoreo territorial.",
+      "objective": "Combina medidas en Monitoreo territorial.",
+      "event": "recuperacion"
+    },
+    {
+      "id": "reunion",
+      "chapter": "5",
+      "title": "Escucha a Martín en Coordinación.",
+      "description": "Escucha a Martín en Coordinación.",
+      "objective": "Escucha a Martín en Coordinación.",
+      "npc": "martin",
+      "event": "reunion"
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta tu recomendación a Isabel.",
+      "description": "Presenta tu recomendación a Isabel.",
+      "objective": "Presenta tu recomendación a Isabel.",
+      "npc": "isabel",
+      "event": "decision"
+    }
+  ],
+  "items": [
+    {
+      "id": "vecinos",
+      "name": "Observaciones ciudadanas",
+      "body": "Varias familias dejaron de caminar junto al río. Reportaron cambios en el aspecto y el olor.",
+      "kind": "Registro ficticio · Terra",
+      "icon": "document"
+    },
+    {
+      "id": "actividades",
+      "name": "Mapa de actividades cercanas",
+      "body": "El río pasa por zonas naturales, agrícolas, industriales y residenciales. Debemos comparar más de un sector.",
+      "kind": "Registro ficticio · Terra",
+      "icon": "document"
+    },
+    {
+      "id": "sanitario",
+      "name": "Informe sanitario preliminar",
+      "body": "Hay consultas de personas preocupadas. Los datos disponibles no establecen una relación directa con el río.",
+      "kind": "Registro ficticio · Terra",
+      "icon": "document"
+    },
+    {
+      "id": "empresa",
+      "name": "Informe ambiental empresarial",
+      "body": "Meridian afirma cumplir los criterios evaluados. Ofrece revisar los documentos y las condiciones de sus mediciones.",
+      "kind": "Registro ficticio · Terra",
+      "icon": "document"
+    },
+    {
+      "id": "preliminar",
+      "name": "Informe ambiental preliminar",
+      "body": "Cambios en la apariencia, reportes ciudadanos e informes contradictorios. Causa definitiva desconocida.",
+      "kind": "Registro ficticio · Terra",
+      "icon": "document"
+    },
+    {
+      "id": "monitoreo",
+      "name": "Mapa de monitoreo ambiental",
+      "body": "A: natural. B: agrícola. C: industrial. D: residencial. E: salida de la ciudad.",
+      "kind": "Registro ficticio · Terra",
+      "icon": "document"
+    },
+    {
+      "id": "comparativo",
+      "name": "Informe comparativo de calidad ambiental",
+      "body": "A registra turbidez baja, oxígeno alto y nutrientes bajos. B: media, medio y alto. C: alta, bajo y medio. D y E: alta, bajo y alto. Datos ficticios.",
+      "kind": "Registro ficticio · Terra",
+      "icon": "document"
+    },
+    {
+      "id": "condiciones",
+      "name": "Registro de condiciones de monitoreo",
+      "body": "Los informes empresariales y municipales abarcan horarios, lugares y fechas diferentes. Se necesita un seguimiento comparable.",
+      "kind": "Registro ficticio · Terra",
+      "icon": "document"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "isabel",
+      "text": "Los vecinos reportan olores y cambios en el agua. Los informes difieren. La apariencia ofrece una pista, pero no basta para conocer la calidad. ¿Por dónde empezarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Revisar los indicadores del agua.",
+          "reply": "Compara registros de distintos sectores.",
+          "event": "inicio",
+          "items": [
+            "preliminar"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Revisar actividades cercanas.",
+          "reply": "La cercanía ayuda a formular preguntas.",
+          "event": "inicio",
+          "items": [
+            "preliminar"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Escuchar a los habitantes.",
+          "reply": "Distingue lo observado de lo que se supone.",
+          "event": "inicio",
+          "items": [
+            "preliminar"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "rosa",
+      "mission": "fuentes",
+      "speaker": "rosa",
+      "text": "Varias familias dejaron de caminar junto al río. Reportaron cambios en el aspecto y el olor.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Puedo revisar el registro?",
+          "reply": "Aquí está para que el equipo lo contraste.",
+          "event": "fuentes",
+          "items": [
+            "vecinos"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué muestra directamente?",
+          "reply": "El registro describe lo observado en las condiciones anotadas.",
+          "event": "fuentes",
+          "items": [
+            "vecinos"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué falta comprobar?",
+          "reply": "Compara con registros de otros lugares y fechas.",
+          "event": "fuentes",
+          "items": [
+            "vecinos"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "gabriel",
+      "mission": "fuentes",
+      "speaker": "gabriel",
+      "text": "El río pasa por zonas naturales, agrícolas, industriales y residenciales. Debemos comparar más de un sector.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Puedo revisar el registro?",
+          "reply": "Aquí está para que el equipo lo contraste.",
+          "event": "fuentes",
+          "items": [
+            "actividades"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué muestra directamente?",
+          "reply": "El registro describe lo observado en las condiciones anotadas.",
+          "event": "fuentes",
+          "items": [
+            "actividades"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué falta comprobar?",
+          "reply": "Compara con registros de otros lugares y fechas.",
+          "event": "fuentes",
+          "items": [
+            "actividades"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "camila",
+      "mission": "fuentes",
+      "speaker": "camila",
+      "text": "Hay consultas de personas preocupadas. Los datos disponibles no establecen una relación directa con el río.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Puedo revisar el registro?",
+          "reply": "Aquí está para que el equipo lo contraste.",
+          "event": "fuentes",
+          "items": [
+            "sanitario"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué muestra directamente?",
+          "reply": "El registro describe lo observado en las condiciones anotadas.",
+          "event": "fuentes",
+          "items": [
+            "sanitario"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué falta comprobar?",
+          "reply": "Compara con registros de otros lugares y fechas.",
+          "event": "fuentes",
+          "items": [
+            "sanitario"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "esteban",
+      "mission": "fuentes",
+      "speaker": "esteban",
+      "text": "Meridian afirma cumplir los criterios evaluados. Ofrece revisar los documentos y las condiciones de sus mediciones.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Puedo revisar el registro?",
+          "reply": "Aquí está para que el equipo lo contraste.",
+          "event": "fuentes",
+          "items": [
+            "empresa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué muestra directamente?",
+          "reply": "El registro describe lo observado en las condiciones anotadas.",
+          "event": "fuentes",
+          "items": [
+            "empresa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué falta comprobar?",
+          "reply": "Compara con registros de otros lugares y fechas.",
+          "event": "fuentes",
+          "items": [
+            "empresa"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "mariana",
+      "mission": "mariana",
+      "speaker": "mariana",
+      "text": "Los registros representan cinco sectores. Compara turbidez, oxígeno y nutrientes. Un indicador aislado deja preguntas abiertas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Compararé cada estación.",
+          "reply": "Observa dónde empiezan a cambiar los indicadores.",
+          "event": "mariana",
+          "conclude": false
+        },
+        {
+          "label": "¿Puedo saber si es potable?",
+          "reply": "Estos índices ficticios solo sirven para practicar comparaciones.",
+          "event": "mariana",
+          "conclude": false
+        },
+        {
+          "label": "¿Qué cuenta como evidencia?",
+          "reply": "Registra qué se midió y dónde.",
+          "event": "mariana",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "metodo",
+      "mission": "metodo",
+      "speaker": "mariana",
+      "text": "Los informes empresariales se tomaron por la mañana. Los municipales corresponden a otros horarios, lugares y fechas. Isabel pide diseñar un seguimiento comparable.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Compararé condiciones equivalentes.",
+          "reply": "Así podremos contrastar parte de las diferencias.",
+          "event": "metodo",
+          "items": [
+            "condiciones"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Los informes fueron falsificados?",
+          "reply": "Las condiciones distintas explican por qué la comparación es limitada.",
+          "event": "metodo",
+          "items": [
+            "condiciones"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué conviene documentar?",
+          "reply": "Dejemos claras las diferencias en las fechas, los sectores y los horarios.",
+          "event": "metodo",
+          "items": [
+            "condiciones"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "reunion",
+      "mission": "reunion",
+      "speaker": "martin",
+      "text": "Los vecinos quieren saber qué sucede. El Horizonte quiere publicar una investigación. ¿Qué información podemos compartir?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Distingamos hallazgos y preguntas.",
+          "reply": "Contaré también qué queda por verificar.",
+          "next": "voces",
+          "conclude": false
+        },
+        {
+          "label": "Escuchemos a todas las partes.",
+          "reply": "Esteban y Rosa tienen inquietudes que debemos recoger.",
+          "next": "voces",
+          "conclude": false
+        },
+        {
+          "label": "Expliquemos los límites de los registros.",
+          "reply": "Haré explícitas las condiciones de cada informe.",
+          "next": "voces",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "voces",
+      "mission": "reunion",
+      "speaker": "esteban",
+      "text": "Meridian pide que no se atribuya responsabilidad sin evidencia. Rosa recuerda que los vecinos siguen preocupados y necesitan información clara.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Presentemos las incertidumbres y el plan.",
+          "reply": "Isabel espera tu recomendación.",
+          "event": "reunion",
+          "conclude": false
+        },
+        {
+          "label": "Expliquemos qué medidas se pueden evaluar desde ahora.",
+          "reply": "La comunidad podrá seguir el proceso.",
+          "event": "reunion",
+          "conclude": false
+        },
+        {
+          "label": "Mantengamos abiertos los canales de coordinación.",
+          "reply": "Isabel planteará una respuesta junto con los equipos.",
+          "event": "reunion",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "isabel",
+      "text": "Podemos comunicar lo que sabemos, investigar las posibles fuentes y evaluar medidas preventivas. ¿Qué propones?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Señalar públicamente a una empresa por estar cerca del río.",
+          "reply": "La cercanía por sí sola no permite establecer qué causó los cambios.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Publicar hallazgos verificados y coordinar prevención e investigación.",
+          "reply": "Detallaremos lo comprobado y lo pendiente.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Proponer medidas de gestión, mantener el monitoreo e informar a la comunidad.",
+          "reply": "Evaluaremos las medidas y publicaremos actualizaciones con sus límites.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "river": {
+    "map": "mapa",
+    "lab": "laboratorio",
+    "network": "red",
+    "restoration": "recuperacion",
+    "limit": 100,
+    "stations": [
+      {
+        "id": "A",
+        "name": "Zona natural",
+        "detail": "Antes de entrar en la ciudad.",
+        "levels": [
+          0,
+          2,
+          0
+        ],
+        "cost": 15
+      },
+      {
+        "id": "B",
+        "name": "Zona agrícola",
+        "detail": "Cerca de terrenos de cultivo.",
+        "levels": [
+          1,
+          1,
+          2
+        ],
+        "cost": 20
+      },
+      {
+        "id": "C",
+        "name": "Zona industrial",
+        "detail": "Cerca de instalaciones empresariales.",
+        "levels": [
+          2,
+          0,
+          1
+        ],
+        "cost": 25
+      },
+      {
+        "id": "D",
+        "name": "Zona residencial",
+        "detail": "Cerca de viviendas y comercios.",
+        "levels": [
+          2,
+          0,
+          2
+        ],
+        "cost": 20
+      },
+      {
+        "id": "E",
+        "name": "Zona de salida",
+        "detail": "Después de atravesar la ciudad.",
+        "levels": [
+          2,
+          0,
+          2
+        ],
+        "cost": 0
+      }
+    ],
+    "measures": [
+      {
+        "id": "residuos",
+        "title": "Gestión de residuos urbanos",
+        "objective": "Reducir residuos que llegan al entorno ribereño.",
+        "benefit": "Reduce residuos visibles.",
+        "limit": "Necesita continuidad municipal.",
+        "time": "Corto plazo",
+        "partners": "Municipalidad y vecinos",
+        "axes": [
+          "proteccion",
+          "viabilidad"
+        ]
+      },
+      {
+        "id": "tratamiento",
+        "title": "Evaluación del tratamiento de aguas residuales",
+        "objective": "Revisar el desempeño de los sistemas existentes.",
+        "benefit": "Puede orientar mejoras de infraestructura.",
+        "limit": "Depende de inversión y evaluación especializada.",
+        "time": "Largo plazo",
+        "partners": "Operadores y autoridades",
+        "axes": [
+          "proteccion"
+        ]
+      },
+      {
+        "id": "vegetacion",
+        "title": "Recuperación de vegetación",
+        "objective": "Proteger las riberas y hábitats.",
+        "benefit": "Puede favorecer el ecosistema con el tiempo.",
+        "limit": "Requiere espacio y mantenimiento.",
+        "time": "Largo plazo",
+        "partners": "Municipalidad y especialistas",
+        "axes": [
+          "proteccion"
+        ]
+      },
+      {
+        "id": "educacion",
+        "title": "Educación ambiental",
+        "objective": "Involucrar a la comunidad.",
+        "benefit": "Facilita participación y cuidados sostenidos.",
+        "limit": "Depende de acceso y continuidad.",
+        "time": "Corto plazo",
+        "partners": "Escuelas y organizaciones vecinales",
+        "axes": [
+          "participacion",
+          "viabilidad"
+        ]
+      },
+      {
+        "id": "seguimiento",
+        "title": "Seguimiento de actividades productivas",
+        "objective": "Detectar cambios en distintos periodos.",
+        "benefit": "Aporta registros comparables.",
+        "limit": "Requiere coordinación y recursos.",
+        "time": "Mediano plazo",
+        "partners": "Autoridades y empresas",
+        "axes": [
+          "seguimiento"
+        ]
+      },
+      {
+        "id": "coordinacion",
+        "title": "Coordinación territorial",
+        "objective": "Acordar responsabilidades y canales de información.",
+        "benefit": "Facilita el seguimiento y la participación.",
+        "limit": "Depende de compromisos sostenidos.",
+        "time": "Mediano plazo",
+        "partners": "Autoridades, empresas y comunidades",
+        "axes": [
+          "participacion",
+          "seguimiento"
+        ]
+      }
+    ]
+  },
+  "endings": [
+    {
+      "id": "futuro",
+      "title": "Un río con futuro",
+      "flags": [
+        "responsable",
+        "interpretacion",
+        "red-completa",
+        "medidas-integrales"
+      ],
+      "body": "Las autoridades acuerdan evaluar las medidas y coordinar una nueva investigación. Isabel: «Comprender cómo transformamos el entorno requiere comparar evidencia y trabajar con quienes viven aquí». La recuperación es una posibilidad a largo plazo."
+    },
+    {
+      "id": "continua",
+      "title": "Una investigación que continúa",
+      "flags": [
+        "responsable"
+      ],
+      "body": "El equipo organiza nuevas evaluaciones. Isabel pide ampliar la cobertura y revisar qué condiciones faltan por comparar. Puedes volver al mapa y revisar tu propuesta."
+    },
+    {
+      "id": "sin-evidencia",
+      "title": "Una conclusión sin evidencia",
+      "body": "Isabel devuelve el informe para revisión. La cercanía de una actividad al río orienta preguntas, pero no establece responsabilidades. El equipo seguirá comparando los registros."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "8:45 A. M.",
+      "CENTRO DE INVESTIGACIÓN AMBIENTAL TERRA",
+      "Durante generaciones, el río formó parte de la vida de la ciudad.",
+      "Los vecinos exigían respuestas. Los informes contaban historias distintas.",
+      "EL RÍO QUE PERDIÓ SU COLOR"
+    ],
+    "epilogue": [
+      {
+        "title": "CORDILLERA NORTE",
+        "speaker": "gabriel",
+        "body": "Gabriel abre el mapa de una región montañosa: «Quieren evaluar un proyecto de extracción de minerales fuera de la ciudad». Isabel responde: «Estudiaremos sus posibles impactos antes de que comience»."
+      },
+      {
+        "title": "El futuro también depende de lo que decidimos proteger."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Ingeniería Ambiental",
+      "body": "Investigaste cambios en el río, contrastaste indicadores y diseñaste una red y medidas conceptuales. Practicaste gestión de recursos, evaluación de impactos y trabajo con la comunidad.",
+      "questions": [
+        "¿Qué disfrutaste más: investigar, interpretar indicadores o diseñar propuestas?",
+        "¿Qué condiciones cambiarías para comparar los informes?",
+        "¿A quién consultarías antes de evaluar una medida?"
+      ]
+    }
+  }
+}

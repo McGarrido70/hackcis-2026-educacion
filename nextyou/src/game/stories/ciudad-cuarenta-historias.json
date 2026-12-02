@@ -1,0 +1,1160 @@
+{
+  "id": "ciudad-cuarenta-historias",
+  "title": "La ciudad de las cuarenta historias",
+  "profession": "Turismo y Hotelería",
+  "city": "Ciudad Horizonte",
+  "intro": "Proyecto Destino Horizonte · Hotel Gran Horizonte",
+  "guest": "elena",
+  "tourism": true,
+  "characters": {
+    "elena": {
+      "name": "Elena Salazar",
+      "role": "Directora del Proyecto Destino Horizonte",
+      "jacket": "#946995",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "valentina": {
+      "name": "Valentina",
+      "role": "Administración del hotel",
+      "jacket": "#935eaa",
+      "hair": "#423039",
+      "skin": "#ae7b5c",
+      "long": true
+    },
+    "lucia": {
+      "name": "Lucía",
+      "role": "Recepción",
+      "jacket": "#be756f",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "mateo": {
+      "name": "Mateo",
+      "role": "Reservas",
+      "jacket": "#527f85",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": false
+    },
+    "gabriel": {
+      "name": "Gabriel",
+      "role": "Guía turístico",
+      "jacket": "#85996e",
+      "hair": "#423039",
+      "skin": "#ae7b5c",
+      "long": false
+    },
+    "rosa": {
+      "name": "Rosa",
+      "role": "Comerciantes y productores locales",
+      "jacket": "#c18152",
+      "hair": "#392b32",
+      "skin": "#a8674b",
+      "long": true
+    },
+    "amelia": {
+      "name": "Amelia",
+      "role": "Historiadora y artista",
+      "jacket": "#b88569",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "isabel": {
+      "jacket": "#497e55",
+      "hair": "#363344",
+      "skin": "#a76c50",
+      "long": true,
+      "name": "Isabel",
+      "role": "Sostenibilidad ambiental"
+    },
+    "sofia": {
+      "name": "Sofía",
+      "role": "Promoción turística",
+      "jacket": "#9d789e",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "nicolas": {
+      "name": "Nicolás",
+      "role": "Fotografía",
+      "jacket": "#648dab",
+      "hair": "#382c38",
+      "skin": "#c08b65",
+      "long": false
+    },
+    "diego": {
+      "name": "Diego",
+      "role": "Transporte",
+      "jacket": "#4e9191",
+      "hair": "#423039",
+      "skin": "#ae7b5c",
+      "long": false
+    },
+    "bruno": {
+      "jacket": "#6b65b1",
+      "hair": "#34263a",
+      "skin": "#956749",
+      "long": false,
+      "name": "Bruno",
+      "role": "Diseño de materiales"
+    },
+    "fernando": {
+      "name": "Fernando",
+      "role": "Costos y presupuestos",
+      "jacket": "#587e9d",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": false
+    },
+    "victoria": {
+      "name": "Victoria",
+      "role": "Grupo Meridian",
+      "jacket": "#655c88",
+      "hair": "#452f36",
+      "skin": "#b78263",
+      "long": true
+    },
+    "oliver": {
+      "jacket": "#396886",
+      "hair": "#383143",
+      "skin": "#b77857",
+      "long": false,
+      "name": "Oliver",
+      "role": "Visitante"
+    },
+    "andrea": {
+      "jacket": "#b87a8b",
+      "hair": "#3e3345",
+      "skin": "#a87058",
+      "long": true,
+      "name": "Andrea",
+      "role": "Arte e historia"
+    },
+    "carmen": {
+      "name": "Carmen",
+      "role": "Gastronomía y accesibilidad",
+      "jacket": "#b66c50",
+      "hair": "#b0a0a1",
+      "skin": "#be8865",
+      "long": true
+    },
+    "mariana": {
+      "name": "Mariana",
+      "role": "Naturaleza",
+      "jacket": "#247c68",
+      "hair": "#3b2936",
+      "skin": "#b57957",
+      "long": true
+    },
+    "daniel": {
+      "jacket": "#658484",
+      "hair": "#423039",
+      "skin": "#9f6d4b",
+      "long": false,
+      "name": "Daniel",
+      "role": "Visitante de negocios"
+    }
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Una ciudad esperando ser descubierta"
+    },
+    {
+      "id": "2",
+      "title": "Cada visitante tiene una historia"
+    },
+    {
+      "id": "3",
+      "title": "El mapa que nadie había terminado"
+    },
+    {
+      "id": "4",
+      "title": "La ciudad fuera del mapa"
+    },
+    {
+      "id": "5",
+      "title": "La ciudad abre sus puertas"
+    }
+  ],
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Elena en el Hotel Gran Horizonte.",
+      "description": "Habla con Elena en el Hotel Gran Horizonte.",
+      "objective": "Habla con Elena en el Hotel Gran Horizonte.",
+      "event": "inicio",
+      "items": [
+        "inicio"
+      ]
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Consulta a las ocho fuentes del proyecto.",
+      "description": "Consulta a las ocho fuentes del proyecto.",
+      "objective": "Consulta a las ocho fuentes del proyecto.",
+      "event": "fuentes",
+      "items": [
+        "valentina",
+        "lucia",
+        "mateo",
+        "gabriel",
+        "rosa",
+        "amelia",
+        "isabel",
+        "sofia"
+      ]
+    },
+    {
+      "id": "hotel",
+      "chapter": "2",
+      "title": "Revisa el panel de las cuarenta habitaciones.",
+      "description": "Revisa el panel de las cuarenta habitaciones.",
+      "objective": "Revisa el panel de las cuarenta habitaciones.",
+      "event": "hotel",
+      "items": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "reservas",
+      "chapter": "2",
+      "title": "Organiza las solicitudes de alojamiento.",
+      "description": "Organiza las solicitudes de alojamiento.",
+      "objective": "Organiza las solicitudes de alojamiento.",
+      "event": "reservas",
+      "items": [
+        "reservas"
+      ]
+    },
+    {
+      "id": "recepcion",
+      "chapter": "2",
+      "title": "Resuelve tres situaciones de atención al huésped.",
+      "description": "Resuelve tres situaciones de atención al huésped.",
+      "objective": "Resuelve tres situaciones de atención al huésped.",
+      "event": "recepcion",
+      "items": [
+        "recepcion"
+      ]
+    },
+    {
+      "id": "archivo",
+      "chapter": "3",
+      "title": "Investiga los documentos del mapa antiguo.",
+      "description": "Investiga los documentos del mapa antiguo.",
+      "objective": "Investiga los documentos del mapa antiguo.",
+      "event": "archivo",
+      "items": [
+        "archivo"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Presenta tus hallazgos a Elena.",
+      "description": "Presenta tus hallazgos a Elena.",
+      "objective": "Presenta tus hallazgos a Elena.",
+      "event": "giro",
+      "items": []
+    },
+    {
+      "id": "itinerario",
+      "chapter": "4",
+      "title": "Diseña un itinerario para Oliver.",
+      "description": "Diseña un itinerario para Oliver.",
+      "objective": "Diseña un itinerario para Oliver.",
+      "event": "itinerario",
+      "items": [
+        "itinerario"
+      ]
+    },
+    {
+      "id": "paquete",
+      "chapter": "4",
+      "title": "Configura un paquete y calcula sus costos.",
+      "description": "Configura un paquete y calcula sus costos.",
+      "objective": "Configura un paquete y calcula sus costos.",
+      "event": "paquete",
+      "items": [
+        "paquete"
+      ]
+    },
+    {
+      "id": "festival",
+      "chapter": "4",
+      "title": "Programa una actividad del festival.",
+      "description": "Programa una actividad del festival.",
+      "objective": "Programa una actividad del festival.",
+      "event": "festival",
+      "items": [
+        "festival"
+      ]
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta el Proyecto Destino Horizonte.",
+      "description": "Presenta el Proyecto Destino Horizonte.",
+      "objective": "Presenta el Proyecto Destino Horizonte.",
+      "event": "decision",
+      "items": []
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "elena",
+      "text": "El aniversario de Horizonte está cerca. Tenemos visitantes con intereses distintos y un mapa que apenas menciona la plaza. Soy Elena. ¿Por dónde empezamos?",
+      "choices": [
+        {
+          "label": "Revisar el hotel y sus reservas",
+          "reply": "Valentina te enseñará qué habitaciones podemos ofrecer.",
+          "event": "inicio",
+          "items": [
+            "inicio"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Escuchar a visitantes y guías",
+          "reply": "Gabriel ya tiene solicitudes de recorridos muy distintos.",
+          "event": "inicio",
+          "items": [
+            "inicio"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Consultar a quienes viven aquí",
+          "reply": "Rosa y Amelia tienen historias que no aparecen en el mapa.",
+          "event": "inicio",
+          "items": [
+            "inicio"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ],
+      "scene": "valeria",
+      "mode": "cotidiana",
+      "expression": "serena"
+    },
+    {
+      "id": "valentina",
+      "mission": "fuentes",
+      "speaker": "valentina",
+      "text": "El viernes tenemos llegadas y cuatro suites cerradas. Quiero saber qué capacidad podemos ofrecer de verdad.",
+      "choices": [
+        {
+          "label": "Contar habitaciones operativas",
+          "reply": "Lleva este registro. Te ayudará al tomar decisiones.",
+          "event": "fuentes",
+          "items": [
+            "valentina"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Revisar las salidas",
+          "reply": "Te dejo una copia. Así podrás contrastar mi versión con las demás.",
+          "event": "fuentes",
+          "items": [
+            "valentina"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Confirmar qué servicios están activos",
+          "reply": "Consulta el informe antes de prometer algo a los visitantes.",
+          "event": "fuentes",
+          "items": [
+            "valentina"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ],
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena"
+    },
+    {
+      "id": "lucia",
+      "mission": "fuentes",
+      "speaker": "lucia",
+      "text": "Carmen nos preguntó por un acceso sin escalones. Antes de prometerle nada, quiero comprobar la entrada y la habitación.",
+      "choices": [
+        {
+          "label": "Verificar el recorrido",
+          "reply": "Lleva este registro. Te ayudará al tomar decisiones.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué apoyo necesita",
+          "reply": "Te dejo una copia. Así podrás contrastar mi versión con las demás.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Buscar una alternativa accesible",
+          "reply": "Consulta el informe antes de prometer algo a los visitantes.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ],
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena"
+    },
+    {
+      "id": "mateo",
+      "mission": "fuentes",
+      "speaker": "mateo",
+      "text": "Dos solicitudes pueden parecer compatibles hasta que comparas las fechas. Los nombres de la lista son ficticios, pero la coordinación es la misma.",
+      "choices": [
+        {
+          "label": "Comparar llegadas y salidas",
+          "reply": "Lleva este registro. Te ayudará al tomar decisiones.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Revisar capacidad",
+          "reply": "Te dejo una copia. Así podrás contrastar mi versión con las demás.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Consultar qué habitaciones están listas",
+          "reply": "Consulta el informe antes de prometer algo a los visitantes.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ],
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena"
+    },
+    {
+      "id": "gabriel",
+      "mission": "fuentes",
+      "speaker": "gabriel",
+      "text": "Oliver quiere patrimonio. Mariana pregunta por el río. Darles la misma ruta sería fácil, pero quizá ninguno encontraría lo que vino a buscar.",
+      "choices": [
+        {
+          "label": "Preguntar qué les interesa",
+          "reply": "Lleva este registro. Te ayudará al tomar decisiones.",
+          "event": "fuentes",
+          "items": [
+            "gabriel"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Consultar horarios",
+          "reply": "Te dejo una copia. Así podrás contrastar mi versión con las demás.",
+          "event": "fuentes",
+          "items": [
+            "gabriel"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Incluir tiempo para pausas",
+          "reply": "Consulta el informe antes de prometer algo a los visitantes.",
+          "event": "fuentes",
+          "items": [
+            "gabriel"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ],
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena"
+    },
+    {
+      "id": "rosa",
+      "mission": "fuentes",
+      "speaker": "rosa",
+      "text": "A veces un grupo llega cuando ya guardamos los productos. Si conocen nuestro horario, podemos preparar una visita y contar cómo trabajamos.",
+      "choices": [
+        {
+          "label": "Coordinar horarios",
+          "reply": "Lleva este registro. Te ayudará al tomar decisiones.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Consultar el aforo",
+          "reply": "Te dejo una copia. Así podrás contrastar mi versión con las demás.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué quieren mostrar los productores",
+          "reply": "Consulta el informe antes de prometer algo a los visitantes.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ],
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena"
+    },
+    {
+      "id": "amelia",
+      "mission": "fuentes",
+      "speaker": "amelia",
+      "text": "El mapa antiguo dibuja la plaza con cuidado. La biblioteca del barrio y los talleres de los artistas ni siquiera aparecen.",
+      "choices": [
+        {
+          "label": "Consultar el registro cultural",
+          "reply": "Lleva este registro. Te ayudará al tomar decisiones.",
+          "event": "fuentes",
+          "items": [
+            "amelia"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Buscar testimonios locales",
+          "reply": "Te dejo una copia. Así podrás contrastar mi versión con las demás.",
+          "event": "fuentes",
+          "items": [
+            "amelia"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Comparar con el mapa actual",
+          "reply": "Consulta el informe antes de prometer algo a los visitantes.",
+          "event": "fuentes",
+          "items": [
+            "amelia"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ],
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena"
+    },
+    {
+      "id": "isabel",
+      "mission": "fuentes",
+      "speaker": "isabel",
+      "text": "El río es parte de la ciudad. Si los grupos cruzan una zona de recuperación, el festival podría dañar el lugar que quieren conocer.",
+      "choices": [
+        {
+          "label": "Usar recorridos habilitados",
+          "reply": "Lleva este registro. Te ayudará al tomar decisiones.",
+          "event": "fuentes",
+          "items": [
+            "isabel"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Escalonar las visitas",
+          "reply": "Te dejo una copia. Así podrás contrastar mi versión con las demás.",
+          "event": "fuentes",
+          "items": [
+            "isabel"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Consultar al equipo de conservación",
+          "reply": "Consulta el informe antes de prometer algo a los visitantes.",
+          "event": "fuentes",
+          "items": [
+            "isabel"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ],
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena"
+    },
+    {
+      "id": "sofia",
+      "mission": "fuentes",
+      "speaker": "sofia",
+      "text": "Podemos mostrar una plaza preciosa. Si el visitante llega y encuentra la actividad cerrada, la campaña le prometió una experiencia que el equipo no pudo ofrecer.",
+      "choices": [
+        {
+          "label": "Verificar horarios y accesos",
+          "reply": "Lleva este registro. Te ayudará al tomar decisiones.",
+          "event": "fuentes",
+          "items": [
+            "sofia"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Destacar actividades confirmadas",
+          "reply": "Te dejo una copia. Así podrás contrastar mi versión con las demás.",
+          "event": "fuentes",
+          "items": [
+            "sofia"
+          ],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Ajustar el mensaje a lo que sí podemos ofrecer",
+          "reply": "Consulta el informe antes de prometer algo a los visitantes.",
+          "event": "fuentes",
+          "items": [
+            "sofia"
+          ],
+          "flags": [],
+          "conclude": false
+        }
+      ],
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena"
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "elena",
+      "text": "Pensábamos que faltaba un mapa más grande. Amelia encontró lugares omitidos y Gabriel recibió solicitudes incompatibles con un recorrido único. Diseñemos varias formas de visitar Horizonte y comprobaremos qué puede recibir cada lugar.",
+      "choices": [
+        {
+          "label": "Diseñar recorridos con intereses distintos",
+          "reply": "Empieza por Oliver y deja espacio para pausas.",
+          "event": "giro",
+          "items": [],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Acordar accesos y horarios",
+          "reply": "Algunas paradas necesitan una alternativa equivalente.",
+          "event": "giro",
+          "items": [],
+          "flags": [],
+          "conclude": false
+        },
+        {
+          "label": "Dar protagonismo a comerciantes y artistas",
+          "reply": "Coordina con los lugares antes de publicar el programa.",
+          "event": "giro",
+          "items": [],
+          "flags": [],
+          "conclude": false
+        }
+      ],
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "preocupada"
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "elena",
+      "text": "Victoria quiere recibir más visitantes el año próximo. Ya puedes comparar reservas, itinerario, costos y programa. ¿Qué recomiendas después de esta edición?",
+      "choices": [
+        {
+          "label": "Aumentar el número de visitantes de inmediato",
+          "reply": "Volvamos a comprobar aforo, capacidad y servicios antes de anunciarlo.",
+          "event": "decision",
+          "items": [],
+          "flags": [],
+          "conclude": true
+        },
+        {
+          "label": "Ampliar gradualmente con la comunidad",
+          "reply": "Revisaremos accesibilidad, conservación y calidad antes de ampliar cada actividad.",
+          "event": "decision",
+          "items": [],
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Hacer otro piloto y evaluar el resultado",
+          "reply": "Conserva lo que funciona y decide qué revisar con visitantes y vecinos.",
+          "event": "decision",
+          "items": [],
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ],
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena"
+    }
+  ],
+  "items": [
+    {
+      "id": "inicio",
+      "name": "Proyecto Destino Horizonte",
+      "body": "Ciudad Horizonte prepara su aniversario. Revisa capacidad, accesos y horarios antes de invitar a más visitantes.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "hotel",
+      "name": "Panel de gestión hotelera",
+      "body": "Puedes volver a consultar el resultado guardado en las herramientas del proyecto.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "reservas",
+      "name": "Registro de reservas",
+      "body": "Puedes volver a consultar el resultado guardado en las herramientas del proyecto.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "recepcion",
+      "name": "Registro de recepción",
+      "body": "Puedes volver a consultar el resultado guardado en las herramientas del proyecto.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "archivo",
+      "name": "Expediente del mapa antiguo",
+      "body": "El mapa no incluía bibliotecas, espacios naturales ni buena parte de los comercios. Se necesitan recorridos distintos.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "itinerario",
+      "name": "Itinerario de Oliver",
+      "body": "Puedes volver a consultar el resultado guardado en las herramientas del proyecto.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "paquete",
+      "name": "Presupuesto del paquete turístico",
+      "body": "Puedes volver a consultar el resultado guardado en las herramientas del proyecto.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "festival",
+      "name": "Programa del festival",
+      "body": "Puedes volver a consultar el resultado guardado en las herramientas del proyecto.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "areas",
+      "name": "Mapa de servicios hoteleros",
+      "body": "Puedes volver a consultar el resultado guardado en las herramientas del proyecto.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "servicios",
+      "name": "Plan de coordinación",
+      "body": "Puedes volver a consultar el resultado guardado en las herramientas del proyecto.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "indicadores",
+      "name": "Informe de indicadores",
+      "body": "36 habitaciones operativas. 24 vendidas, 66,67 % de ocupación, ADR S/ 200 y RevPAR S/ 133,33.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "rutas",
+      "name": "Recorrido temático",
+      "body": "Puedes volver a consultar el resultado guardado en las herramientas del proyecto.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "guia",
+      "name": "Guion de visita",
+      "body": "Puedes volver a consultar el resultado guardado en las herramientas del proyecto.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "gastronomia",
+      "name": "Guía gastronómica",
+      "body": "Puedes volver a consultar el resultado guardado en las herramientas del proyecto.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "sostenible",
+      "name": "Propuesta de turismo responsable",
+      "body": "Puedes volver a consultar el resultado guardado en las herramientas del proyecto.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "decoracion",
+      "name": "Diseño del hotel",
+      "body": "Puedes volver a consultar el resultado guardado en las herramientas del proyecto.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "jornada",
+      "name": "Informe de jornada hotelera",
+      "body": "Puedes volver a consultar el resultado guardado en las herramientas del proyecto.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "incidencias",
+      "name": "Registro de incidencias",
+      "body": "Puedes volver a consultar el resultado guardado en las herramientas del proyecto.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "folleto",
+      "name": "Folleto Destino Horizonte",
+      "body": "Puedes volver a consultar el resultado guardado en las herramientas del proyecto.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "valentina",
+      "name": "Informe del hotel",
+      "body": "El viernes tenemos llegadas y cuatro suites cerradas. Quiero saber qué capacidad podemos ofrecer de verdad.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "lucia",
+      "name": "Registro de atención al huésped",
+      "body": "Carmen nos preguntó por un acceso sin escalones. Antes de prometerle nada, quiero comprobar la entrada y la habitación.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "mateo",
+      "name": "Registro de reservas",
+      "body": "Dos solicitudes pueden parecer compatibles hasta que comparas las fechas. Los nombres de la lista son ficticios, pero la coordinación es la misma.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "gabriel",
+      "name": "Guía de recorridos",
+      "body": "Oliver quiere patrimonio. Mariana pregunta por el río. Darles la misma ruta sería fácil, pero quizá ninguno encontraría lo que vino a buscar.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "rosa",
+      "name": "Directorio de comerciantes",
+      "body": "A veces un grupo llega cuando ya guardamos los productos. Si conocen nuestro horario, podemos preparar una visita y contar cómo trabajamos.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "amelia",
+      "name": "Archivo histórico",
+      "body": "El mapa antiguo dibuja la plaza con cuidado. La biblioteca del barrio y los talleres de los artistas ni siquiera aparecen.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "isabel",
+      "name": "Informe de turismo responsable",
+      "body": "El río es parte de la ciudad. Si los grupos cruzan una zona de recuperación, el festival podría dañar el lugar que quieren conocer.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "sofia",
+      "name": "Campaña Destino Horizonte",
+      "body": "Podemos mostrar una plaza preciosa. Si el visitante llega y encuentra la actividad cerrada, la campaña le prometió una experiencia que el equipo no pudo ofrecer.",
+      "kind": "Documento ficticio · Hotel Gran Horizonte",
+      "icon": "document"
+    }
+  ],
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "hotel",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Vestíbulo",
+      "waiting": "Recepción y reservas",
+      "valeria": "Dirección turística",
+      "archive": "Archivo de la ciudad",
+      "negotiation": "Salón del festival",
+      "library": "Administración hotelera",
+      "junior": "Punto de información",
+      "interview": "Organización de eventos"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "elena",
+        "node": "inicio",
+        "only": "inicio",
+        "label": "Elena"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "elena",
+        "node": "giro",
+        "only": "giro",
+        "label": "Elena"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "elena",
+        "node": "decision",
+        "only": "decision",
+        "label": "Elena"
+      },
+      {
+        "x": 121,
+        "y": 461,
+        "person": "valentina",
+        "node": "valentina",
+        "only": "fuentes",
+        "label": "Valentina"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "lucia",
+        "node": "lucia",
+        "only": "fuentes",
+        "label": "Lucía"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "mateo",
+        "node": "mateo",
+        "only": "fuentes",
+        "label": "Mateo"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "gabriel",
+        "node": "gabriel",
+        "only": "fuentes",
+        "label": "Gabriel"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "rosa",
+        "node": "rosa",
+        "only": "fuentes",
+        "label": "Rosa"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "amelia",
+        "node": "amelia",
+        "only": "fuentes",
+        "label": "Amelia"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "person": "isabel",
+        "node": "isabel",
+        "only": "fuentes",
+        "label": "Isabel"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "sofia",
+        "node": "sofia",
+        "only": "fuentes",
+        "label": "Sofía"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "only": "hotel",
+        "activity": "tourism",
+        "label": "Revisa el panel de las cuarenta habitaciones."
+      },
+      {
+        "x": 121,
+        "y": 461,
+        "only": "reservas",
+        "activity": "tourism",
+        "label": "Organiza las solicitudes de alojamiento."
+      },
+      {
+        "x": 121,
+        "y": 461,
+        "only": "recepcion",
+        "activity": "tourism",
+        "label": "Resuelve tres situaciones de atención al huésped."
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "only": "archivo",
+        "activity": "tourism",
+        "label": "Investiga los documentos del mapa antiguo."
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "only": "itinerario",
+        "activity": "tourism",
+        "label": "Diseña un itinerario para Oliver."
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "only": "paquete",
+        "activity": "tourism",
+        "label": "Configura un paquete y calcula sus costos."
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "only": "festival",
+        "activity": "tourism",
+        "label": "Programa una actividad del festival."
+      }
+    ]
+  },
+  "endings": [
+    {
+      "id": "historias",
+      "title": "Una ciudad, cuarenta historias",
+      "flags": [
+        "responsable",
+        "verificado"
+      ],
+      "body": "Los grupos encuentran recorridos distintos y los comercios reciben visitas acordadas. Elena propone compartir lo aprendido con la ciudad."
+    },
+    {
+      "id": "aprende",
+      "title": "Una ciudad que sigue aprendiendo",
+      "flags": [
+        "responsable"
+      ],
+      "body": "El proyecto empieza a funcionar. Valentina propone revisar los servicios pendientes antes de preparar una nueva edición."
+    },
+    {
+      "id": "descubrir",
+      "title": "Un destino por descubrir",
+      "body": "Elena conserva tu propuesta. Puedes revisar reservas, itinerario y programa para que la experiencia esté preparada antes de ampliar el festival."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "Hotel Gran Horizonte · Empiezan a llegar los primeros visitantes",
+      "«Vienen por la plaza, pero esta ciudad tiene mucho más que contar»",
+      "PROYECTO DESTINO HORIZONTE",
+      "LA CIUDAD DE LAS CUARENTA HISTORIAS"
+    ],
+    "epilogue": [
+      {
+        "title": "La ciudad abre sus puertas",
+        "speaker": "rosa",
+        "body": "Hoy descubrimos cuántas personas detrás de cada recorrido tienen algo que contar."
+      },
+      {
+        "title": "Tu historia todavía no está escrita",
+        "speaker": "elena",
+        "body": "En Horizonte hay quienes cuidan, construyen, enseñan o crean. Ninguna persona comenzó con todas las respuestas. Puedes seguir aprendiendo y cambiar de opinión."
+      },
+      {
+        "title": "40 profesiones · 40 historias · 40 experiencias",
+        "speaker": "elena",
+        "body": "Una ciudad. Muchos caminos por descubrir."
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Turismo y Hotelería",
+      "body": "Organizaste habitaciones, atendiste huéspedes, propusiste un recorrido y programaste un festival. Puedes seguir explorando según lo que te haya interesado.",
+      "questions": [
+        "¿Qué actividad disfrutaste más?",
+        "¿Qué cambiarías en la próxima edición para mejorar la experiencia de los visitantes?"
+      ]
+    }
+  }
+}

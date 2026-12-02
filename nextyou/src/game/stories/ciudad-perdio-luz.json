@@ -1,0 +1,1023 @@
+{
+  "id": "ciudad-perdio-luz",
+  "title": "La ciudad que perdió su luz",
+  "profession": "Electricidad Industrial",
+  "city": "Ciudad Horizonte",
+  "intro": "Primera jornada en el Centro de Distribución Energética Horizonte.",
+  "guest": "ricardo",
+  "energy": true,
+  "characters": {
+    "ricardo": {
+      "name": "Ricardo Mendoza",
+      "role": "Supervisor",
+      "jacket": "#487ca5",
+      "hair": "#422f38",
+      "skin": "#ae7959",
+      "long": false
+    },
+    "camila": {
+      "name": "Camila Torres",
+      "role": "Ingeniera electrónica",
+      "jacket": "#5363ae",
+      "hair": "#372e43",
+      "skin": "#a9785e",
+      "long": true
+    },
+    "samuel": {
+      "name": "Samuel Mendoza",
+      "role": "Supervisor de automatización",
+      "jacket": "#3b8794",
+      "hair": "#3d2b3d",
+      "skin": "#af785c",
+      "long": false
+    },
+    "gabriela": {
+      "name": "Gabriela",
+      "role": "Ingeniera supervisora",
+      "jacket": "#b07843",
+      "hair": "#372d42",
+      "skin": "#b77d5d",
+      "long": true
+    },
+    "andres": {
+      "name": "Andrés",
+      "role": "Ingeniero supervisor",
+      "jacket": "#436989",
+      "hair": "#392e37",
+      "skin": "#be8964",
+      "long": false
+    },
+    "valeria": {
+      "name": "Valeria",
+      "role": "Visualización",
+      "jacket": "#a079bb",
+      "hair": "#382c3d",
+      "skin": "#b88162",
+      "long": true
+    },
+    "mateo": {
+      "name": "Mateo",
+      "role": "Mantenimiento",
+      "jacket": "#669e81",
+      "hair": "#3d2b3d",
+      "skin": "#af785c",
+      "long": false
+    },
+    "lucia": {
+      "name": "Lucía",
+      "role": "Sensores electrónicos",
+      "jacket": "#786cae",
+      "hair": "#433049",
+      "skin": "#ba816b",
+      "long": true
+    },
+    "clara": {
+      "name": "Clara",
+      "role": "Presupuesto municipal",
+      "jacket": "#8d6794",
+      "hair": "#473042",
+      "skin": "#bb7b5b",
+      "long": true
+    },
+    "elena": {
+      "name": "Elena Morales",
+      "role": "Enfermera supervisora",
+      "jacket": "#61c9bd",
+      "hair": "#422c3d",
+      "skin": "#bd8562",
+      "long": true
+    },
+    "rosa": {
+      "name": "Rosa",
+      "role": "Comerciante y representante vecinal",
+      "jacket": "#c18152",
+      "hair": "#392b32",
+      "skin": "#a8674b",
+      "long": true
+    },
+    "victoria": {
+      "name": "Victoria",
+      "role": "Representante de Grupo Meridian",
+      "jacket": "#a16d89",
+      "hair": "#372d45",
+      "skin": "#d49871",
+      "long": true
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Ricardo en Dirección.",
+      "description": "Habla con Ricardo en Dirección.",
+      "objective": "Habla con Ricardo en Dirección.",
+      "event": "inicio",
+      "items": [
+        "inicio"
+      ]
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Consulta a las siete fuentes.",
+      "description": "Consulta a las siete fuentes.",
+      "objective": "Consulta a las siete fuentes.",
+      "event": "fuentes",
+      "items": [
+        "gabriela",
+        "andres",
+        "elena",
+        "rosa",
+        "clara",
+        "lucia",
+        "valeria"
+      ]
+    },
+    {
+      "id": "componentes",
+      "chapter": "2",
+      "title": "Reconoce los componentes en el taller.",
+      "description": "Reconoce los componentes en el taller.",
+      "objective": "Reconoce los componentes en el taller.",
+      "event": "componentes",
+      "items": [
+        "componentes"
+      ]
+    },
+    {
+      "id": "consumo",
+      "chapter": "2",
+      "title": "Calcula el consumo en el laboratorio.",
+      "description": "Calcula el consumo en el laboratorio.",
+      "objective": "Calcula el consumo en el laboratorio.",
+      "event": "consumo",
+      "items": [
+        "consumo"
+      ]
+    },
+    {
+      "id": "demanda",
+      "chapter": "2",
+      "title": "Compara los edificios en monitoreo.",
+      "description": "Compara los edificios en monitoreo.",
+      "objective": "Compara los edificios en monitoreo.",
+      "event": "demanda",
+      "items": [
+        "demanda"
+      ]
+    },
+    {
+      "id": "archivo",
+      "chapter": "3",
+      "title": "Lee los cinco documentos del repositorio.",
+      "description": "Lee los cinco documentos del repositorio.",
+      "objective": "Lee los cinco documentos del repositorio.",
+      "event": "archivo",
+      "items": [
+        "archivo"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Contrasta el plan con Ricardo.",
+      "description": "Contrasta el plan con Ricardo.",
+      "objective": "Contrasta el plan con Ricardo.",
+      "event": "giro"
+    },
+    {
+      "id": "red",
+      "chapter": "3",
+      "title": "Organiza la red virtual en planificación.",
+      "description": "Organiza la red virtual en planificación.",
+      "objective": "Organiza la red virtual en planificación.",
+      "event": "red",
+      "items": [
+        "red"
+      ]
+    },
+    {
+      "id": "presupuesto",
+      "chapter": "3",
+      "title": "Distribuye los recursos en planificación.",
+      "description": "Distribuye los recursos en planificación.",
+      "objective": "Distribuye los recursos en planificación.",
+      "event": "presupuesto",
+      "items": [
+        "presupuesto"
+      ]
+    },
+    {
+      "id": "pruebas",
+      "chapter": "4",
+      "title": "Ejecuta tres escenarios en monitoreo.",
+      "description": "Ejecuta tres escenarios en monitoreo.",
+      "objective": "Ejecuta tres escenarios en monitoreo.",
+      "event": "pruebas",
+      "items": [
+        "pruebas"
+      ]
+    },
+    {
+      "id": "diagnostico",
+      "chapter": "4",
+      "title": "Revisa inconsistencias en coordinación.",
+      "description": "Revisa inconsistencias en coordinación.",
+      "objective": "Revisa inconsistencias en coordinación.",
+      "event": "diagnostico",
+      "items": [
+        "diagnostico"
+      ]
+    },
+    {
+      "id": "seguridad",
+      "chapter": "4",
+      "title": "Revisa decisiones de seguridad en Dirección.",
+      "description": "Revisa decisiones de seguridad en Dirección.",
+      "objective": "Revisa decisiones de seguridad en Dirección.",
+      "event": "seguridad",
+      "items": [
+        "seguridad"
+      ]
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta el mapa a Ricardo en monitoreo.",
+      "description": "Presenta el mapa a Ricardo en monitoreo.",
+      "objective": "Presenta el mapa a Ricardo en monitoreo.",
+      "event": "decision"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "ricardo",
+      "text": "Ocho instalaciones. Capacidad de 100 unidades y demanda simulada de 145. Cinco instalaciones con observaciones. ¿Por dónde empezarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Revisar los registros",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "inicio",
+          "items": [
+            "inicio"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Escuchar a las instalaciones",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "inicio",
+          "items": [
+            "inicio"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Examinar el mapa",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "inicio",
+          "items": [
+            "inicio"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "gabriela",
+      "mission": "fuentes",
+      "speaker": "gabriela",
+      "text": "La automatización cambió los horarios de demanda en Nova.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la observación",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "gabriela"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué cambió",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "gabriela"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Consultar qué falta verificar",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "gabriela"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "andres",
+      "mission": "fuentes",
+      "speaker": "andres",
+      "text": "Aurora amplió sus pruebas. El plano todavía muestra el alcance anterior.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la observación",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "andres"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué cambió",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "andres"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Consultar qué falta verificar",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "andres"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "elena",
+      "mission": "fuentes",
+      "speaker": "elena",
+      "text": "El centro médico necesita continuidad en los servicios esenciales.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la observación",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "elena"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué cambió",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "elena"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Consultar qué falta verificar",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "elena"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "rosa",
+      "mission": "fuentes",
+      "speaker": "rosa",
+      "text": "Los comercios tienen su mayor actividad por la tarde.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la observación",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué cambió",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Consultar qué falta verificar",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "clara",
+      "mission": "fuentes",
+      "speaker": "clara",
+      "text": "Los proyectos crecieron sin una revisión conjunta.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la observación",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "clara"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué cambió",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "clara"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Consultar qué falta verificar",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "clara"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "lucia",
+      "mission": "fuentes",
+      "speaker": "lucia",
+      "text": "Podemos reducir el consumo de tareas no esenciales manteniendo su servicio.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la observación",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué cambió",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Consultar qué falta verificar",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "lucia"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "valeria",
+      "mission": "fuentes",
+      "speaker": "valeria",
+      "text": "La demanda cambia según el periodo.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar la observación",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué cambió",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Consultar qué falta verificar",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "fuentes",
+          "items": [
+            "valeria"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "ricardo",
+      "text": "Camila y Samuel compararon los planos. Nova, Aurora y Nexus ya no tienen las mismas necesidades. El problema apareció al juntar ampliaciones que se habían revisado por separado.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Actualizar prioridades",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Separar capacidad, ahorro y reserva",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "Comparar varios escenarios",
+          "reply": "Conserva el registro y contrástalo con las otras fuentes.",
+          "event": "giro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "ricardo",
+      "text": "Elena pide proteger los servicios esenciales y Clara quiere una propuesta que tenga en cuenta el crecimiento. Victoria pregunta qué puede anunciar. ¿Qué recomiendas?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Declarar preparada toda la red sin revisar",
+          "reply": "Ricardo mantiene abierta la revisión.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Presentar un plan gradual y documentar lo pendiente",
+          "reply": "El equipo documentará los límites.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Probar un piloto conceptual y comunicar sus límites",
+          "reply": "Compararemos los resultados antes de ampliar la propuesta.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "inicio",
+      "name": "Habla con Ricardo en Dirección",
+      "body": "Ocho instalaciones. Capacidad de 100 unidades y demanda simulada de 145. Cinco instalaciones con observaciones. ¿Por dónde empezarías?",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "gabriela",
+      "name": "Informe de Gabriela",
+      "body": "La automatización cambió los horarios de demanda en Nova.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "andres",
+      "name": "Informe de Andrés",
+      "body": "Aurora amplió sus pruebas. El plano todavía muestra el alcance anterior.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "elena",
+      "name": "Informe de Elena Morales",
+      "body": "El centro médico necesita continuidad en los servicios esenciales.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "rosa",
+      "name": "Informe de Rosa",
+      "body": "Los comercios tienen su mayor actividad por la tarde.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "clara",
+      "name": "Informe de Clara",
+      "body": "Los proyectos crecieron sin una revisión conjunta.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "lucia",
+      "name": "Informe de Lucía",
+      "body": "Podemos reducir el consumo de tareas no esenciales manteniendo su servicio.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "valeria",
+      "name": "Informe de Valeria",
+      "body": "La demanda cambia según el periodo.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "componentes",
+      "name": "Reconoce los componentes en el taller",
+      "body": "Funciones y categorías de doce representaciones.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "consumo",
+      "name": "Calcula el consumo en el laboratorio",
+      "body": "Potencia, tiempo, Wh y kWh.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "demanda",
+      "name": "Compara los edificios en monitoreo",
+      "body": "El plan pasó de 100 a 145 unidades.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "archivo",
+      "name": "Lee los cinco documentos del repositorio",
+      "body": "Las ampliaciones se aprobaron por separado.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "red",
+      "name": "Organiza la red virtual en planificación",
+      "body": "Orden de asignación para ocho instalaciones.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "presupuesto",
+      "name": "Distribuye los recursos en planificación",
+      "body": "100 unidades para elegir mejoras.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "pruebas",
+      "name": "Ejecuta tres escenarios en monitoreo",
+      "body": "Mañana industrial, tarde comercial y noche urbana.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "diagnostico",
+      "name": "Revisa inconsistencias en coordinación",
+      "body": "Diferencias entre datos, documentos y evaluaciones.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "seguridad",
+      "name": "Revisa decisiones de seguridad en Dirección",
+      "body": "Observaciones y autorizaciones supervisadas.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "fundamentos",
+      "name": "Fundamentos eléctricos",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "renovables",
+      "name": "Comparación de fuentes",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "eficiencia",
+      "name": "Informe de eficiencia",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "monitoreo",
+      "name": "Panel energético",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "mantenimiento",
+      "name": "Calendario preventivo",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "centro",
+      "name": "Centro energético personalizado",
+      "body": "Configuración ficticia guardada.",
+      "kind": "Registro ficticio · Energía Horizonte",
+      "icon": "document"
+    }
+  ],
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "industrial",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Entrada del centro energético",
+      "waiting": "Coordinación",
+      "valeria": "Dirección de infraestructura eléctrica",
+      "archive": "Registros energéticos",
+      "negotiation": "Monitoreo energético",
+      "library": "Laboratorio conceptual",
+      "junior": "Taller de componentes",
+      "interview": "Planificación energética"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Ricardo Mendoza",
+        "only": "inicio",
+        "person": "ricardo",
+        "node": "inicio"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Gabriela",
+        "only": "fuentes",
+        "person": "gabriela",
+        "node": "gabriela"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Andrés",
+        "only": "fuentes",
+        "person": "andres",
+        "node": "andres"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "label": "Elena Morales",
+        "only": "fuentes",
+        "person": "elena",
+        "node": "elena"
+      },
+      {
+        "x": 121,
+        "y": 461,
+        "label": "Rosa",
+        "only": "fuentes",
+        "person": "rosa",
+        "node": "rosa"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "label": "Clara",
+        "only": "fuentes",
+        "person": "clara",
+        "node": "clara"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Lucía",
+        "only": "fuentes",
+        "person": "lucia",
+        "node": "lucia"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Valeria",
+        "only": "fuentes",
+        "person": "valeria",
+        "node": "valeria"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Reconoce los componentes en el taller.",
+        "only": "componentes",
+        "activity": "energy"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Calcula el consumo en el laboratorio.",
+        "only": "consumo",
+        "activity": "energy"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Compara los edificios en monitoreo.",
+        "only": "demanda",
+        "activity": "energy"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Lee los cinco documentos del repositorio.",
+        "only": "archivo",
+        "activity": "energy"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Ricardo Mendoza",
+        "only": "giro",
+        "person": "ricardo",
+        "node": "giro"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Organiza la red virtual en planificación.",
+        "only": "red",
+        "activity": "energy"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Distribuye los recursos en planificación.",
+        "only": "presupuesto",
+        "activity": "energy"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Ejecuta tres escenarios en monitoreo.",
+        "only": "pruebas",
+        "activity": "energy"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Revisa inconsistencias en coordinación.",
+        "only": "diagnostico",
+        "activity": "energy"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Revisa decisiones de seguridad en Dirección.",
+        "only": "seguridad",
+        "activity": "energy"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "label": "Ricardo Mendoza",
+        "only": "decision",
+        "person": "ricardo",
+        "node": "decision"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Una ciudad a oscuras"
+    },
+    {
+      "id": "2",
+      "title": "Las luces detrás de cada edificio"
+    },
+    {
+      "id": "3",
+      "title": "El plano de una ciudad que ya no existía"
+    },
+    {
+      "id": "4",
+      "title": "Una ciudad que nunca deja de cambiar"
+    },
+    {
+      "id": "5",
+      "title": "La última luz de Horizonte"
+    }
+  ],
+  "endings": [
+    {
+      "id": "brilla",
+      "title": "La ciudad vuelve a brillar",
+      "flags": [
+        "responsable",
+        "verificado"
+      ],
+      "body": "En la maqueta se iluminan las ocho instalaciones. Ricardo presenta los resultados y documenta qué requiere revisión profesional."
+    },
+    {
+      "id": "transformacion",
+      "title": "Una ciudad en transformación",
+      "flags": [
+        "responsable"
+      ],
+      "body": "Las necesidades esenciales quedan priorizadas. Puedes revisar los recursos y repetir las pruebas."
+    },
+    {
+      "id": "incompleta",
+      "title": "Una planificación incompleta",
+      "body": "El equipo aplaza el anuncio. Ricardo propone contrastar lo observado antes de presentar conclusiones."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE · 7:45 P. M.",
+      "Nova, Aurora y el colegio pierden parte de su iluminación. Elena consulta las prioridades en el centro médico.",
+      "100 UNIDADES PLANIFICADAS · 145 DE DEMANDA SIMULADA",
+      "LA CIUDAD QUE PERDIÓ SU LUZ"
+    ],
+    "epilogue": [
+      {
+        "title": "Centro Médico Horizonte",
+        "speaker": "elena",
+        "body": "48 pacientes registrados y 16 solicitudes de orientación. Tenemos que organizar el apoyo a quienes llegan al centro."
+      },
+      {
+        "title": "PROYECTO CUIDADO HORIZONTE",
+        "speaker": "camila",
+        "body": "Una ciudad necesita energía para funcionar y personas que cuiden de quienes viven en ella."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Electricidad Industrial",
+      "body": "Comparaste consumos y documentos, priorizaste necesidades y probaste una red conceptual.",
+      "questions": [
+        "¿Qué actividad disfrutaste más?",
+        "¿Qué cambia al separar generación de almacenamiento?"
+      ]
+    }
+  }
+}

@@ -1,0 +1,962 @@
+{
+  "id": "senal-perdida",
+  "title": "La señal perdida",
+  "profession": "Ingeniería Electrónica",
+  "city": "Ciudad Horizonte",
+  "intro": "Primera jornada supervisada en el Laboratorio Quantum.",
+  "guest": "daniel",
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "signals",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Entrada de Quantum",
+      "waiting": "Taller de prototipado",
+      "valeria": "Oficina de Camila",
+      "archive": "Análisis de señales",
+      "negotiation": "Simulación electrónica",
+      "library": "Documentación",
+      "junior": "Procesamiento",
+      "interview": "Coordinación"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "camila",
+        "label": "Camila Torres",
+        "nodes": {
+          "inicio": "inicio",
+          "decision": "decision"
+        }
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "person": "lucia",
+        "label": "Lucía",
+        "node": "lucia",
+        "only": "fuentes"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "adrian",
+        "label": "Adrián",
+        "node": "adrian",
+        "only": "fuentes"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "samuel",
+        "label": "Samuel",
+        "node": "samuel",
+        "only": "fuentes"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "daniel",
+        "label": "Daniel",
+        "node": "daniel",
+        "only": "fuentes"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Diagrama electrónico",
+        "only": "recorrido",
+        "activity": "electronics"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "samuel",
+        "label": "Samuel",
+        "node": "samuel",
+        "only": "samuel"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "label": "Comparador de señales",
+        "only": "registros",
+        "activity": "gallery"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "samuel",
+        "label": "Samuel",
+        "node": "patron",
+        "only": "patron"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "elisa",
+        "label": "Elisa",
+        "node": "giro",
+        "only": "giro"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Editor de módulos",
+        "only": "editor",
+        "activity": "electronics"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Laboratorio de señales",
+        "only": "laboratorio",
+        "activity": "electronics"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "elisa",
+        "label": "Elisa",
+        "node": "reunion",
+        "only": "reunion"
+      }
+    ]
+  },
+  "characters": {
+    "daniel": {
+      "name": "Daniel",
+      "role": "Ingeniero supervisor",
+      "jacket": "#355eaa",
+      "hair": "#332a43",
+      "skin": "#b77958",
+      "long": false
+    },
+    "sofia": {
+      "name": "Sofía",
+      "role": "Diseño mecánico",
+      "jacket": "#bb754b",
+      "hair": "#422d39",
+      "skin": "#a77052",
+      "long": true
+    },
+    "camila": {
+      "name": "Camila Torres",
+      "role": "Ingeniera electrónica",
+      "jacket": "#5363ae",
+      "hair": "#372e43",
+      "skin": "#a9785e",
+      "long": true
+    },
+    "adrian": {
+      "name": "Adrián",
+      "role": "Diseño electrónico",
+      "jacket": "#bc6b51",
+      "hair": "#403127",
+      "skin": "#cb956f",
+      "long": false
+    },
+    "lucia": {
+      "name": "Lucía",
+      "role": "Sensores",
+      "jacket": "#478d84",
+      "hair": "#443044",
+      "skin": "#af7659",
+      "long": true
+    },
+    "samuel": {
+      "name": "Samuel",
+      "role": "Comunicaciones",
+      "jacket": "#566996",
+      "hair": "#392f35",
+      "skin": "#ce9a73",
+      "long": false
+    },
+    "elisa": {
+      "name": "Elisa",
+      "role": "Proyecto municipal",
+      "jacket": "#905f91",
+      "hair": "#3a273c",
+      "skin": "#b67f63",
+      "long": true
+    }
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Una ciudad que duda de sus sensores"
+    },
+    {
+      "id": "2",
+      "title": "Dispositivos que funcionan"
+    },
+    {
+      "id": "3",
+      "title": "El viaje de una señal"
+    },
+    {
+      "id": "4",
+      "title": "La información que desaparece"
+    },
+    {
+      "id": "5",
+      "title": "La ciudad necesita una respuesta"
+    }
+  ],
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Camila en su oficina.",
+      "description": "Habla con Camila en su oficina.",
+      "objective": "Habla con Camila en su oficina.",
+      "npc": "camila",
+      "items": [
+        "inicial"
+      ],
+      "event": "inicio"
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Consulta a Lucía, Adrián, Samuel y Daniel en cualquier orden.",
+      "description": "Consulta a Lucía, Adrián, Samuel y Daniel en cualquier orden.",
+      "objective": "Consulta a Lucía, Adrián, Samuel y Daniel en cualquier orden.",
+      "items": [
+        "sensores",
+        "dispositivo",
+        "registro",
+        "recepcion"
+      ],
+      "event": "fuentes"
+    },
+    {
+      "id": "recorrido",
+      "chapter": "3",
+      "title": "Ordena las etapas en Simulación electrónica.",
+      "description": "Ordena las etapas en Simulación electrónica.",
+      "objective": "Ordena las etapas en Simulación electrónica.",
+      "items": [
+        "flujo"
+      ],
+      "event": "recorrido"
+    },
+    {
+      "id": "samuel",
+      "chapter": "4",
+      "title": "Habla con Samuel en Procesamiento.",
+      "description": "Habla con Samuel en Procesamiento.",
+      "objective": "Habla con Samuel en Procesamiento.",
+      "npc": "samuel",
+      "event": "samuel"
+    },
+    {
+      "id": "registros",
+      "chapter": "4",
+      "title": "Compara las tres señales en Procesamiento.",
+      "description": "Compara las tres señales en Procesamiento.",
+      "objective": "Compara las tres señales en Procesamiento.",
+      "items": [
+        "comparacion"
+      ],
+      "event": "registros"
+    },
+    {
+      "id": "patron",
+      "chapter": "4",
+      "title": "Explica lo observado a Samuel.",
+      "description": "Explica lo observado a Samuel.",
+      "objective": "Explica lo observado a Samuel.",
+      "npc": "samuel",
+      "event": "patron"
+    },
+    {
+      "id": "giro",
+      "chapter": "4",
+      "title": "Habla con Elisa en Coordinación.",
+      "description": "Habla con Elisa en Coordinación.",
+      "objective": "Habla con Elisa en Coordinación.",
+      "npc": "elisa",
+      "event": "giro"
+    },
+    {
+      "id": "editor",
+      "chapter": "4",
+      "title": "Construye una cadena conceptual en Simulación electrónica.",
+      "description": "Construye una cadena conceptual en Simulación electrónica.",
+      "objective": "Construye una cadena conceptual en Simulación electrónica.",
+      "event": "editor"
+    },
+    {
+      "id": "laboratorio",
+      "chapter": "4",
+      "title": "Ensaya y revisa los tres escenarios en el laboratorio.",
+      "description": "Ensaya y revisa los tres escenarios en el laboratorio.",
+      "objective": "Ensaya y revisa los tres escenarios en el laboratorio.",
+      "event": "laboratorio"
+    },
+    {
+      "id": "reunion",
+      "chapter": "5",
+      "title": "Escucha a Elisa y Daniel en Coordinación.",
+      "description": "Escucha a Elisa y Daniel en Coordinación.",
+      "objective": "Escucha a Elisa y Daniel en Coordinación.",
+      "npc": "elisa",
+      "event": "reunion"
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta tu propuesta a Camila.",
+      "description": "Presenta tu propuesta a Camila.",
+      "objective": "Presenta tu propuesta a Camila.",
+      "npc": "camila",
+      "event": "decision"
+    }
+  ],
+  "items": [
+    {
+      "id": "inicial",
+      "name": "Informe preliminar",
+      "body": "Pruebas individuales satisfactorias. Comunicación irregular, registros incompletos y contradicciones. La causa sigue abierta.",
+      "kind": "Documento ficticio · Quantum",
+      "icon": "document"
+    },
+    {
+      "id": "sensores",
+      "name": "Informe de sensores",
+      "body": "Las mediciones aisladas son consistentes. Los registros de la plataforma son diferentes.",
+      "kind": "Documento ficticio · Quantum",
+      "icon": "document"
+    },
+    {
+      "id": "dispositivo",
+      "name": "Diagrama del dispositivo",
+      "body": "Cada prototipo combina captación, procesamiento y comunicación. Falta estudiar cómo interactúan.",
+      "kind": "Documento ficticio · Quantum",
+      "icon": "document"
+    },
+    {
+      "id": "registro",
+      "name": "Registro comparativo de señales",
+      "body": "Las señales originales y los registros recibidos difieren en algunos momentos. Falta ubicar cuándo ocurre el cambio.",
+      "kind": "Documento ficticio · Quantum",
+      "icon": "document"
+    },
+    {
+      "id": "recepcion",
+      "name": "Informe de recepción de datos",
+      "body": "La plataforma recibe mensajes incompletos y valores contradictorios. Electrónica y Sistemas deben contrastar los registros.",
+      "kind": "Documento ficticio · Quantum",
+      "icon": "document"
+    },
+    {
+      "id": "flujo",
+      "name": "Diagrama funcional",
+      "body": "Sensor → acondicionamiento → procesamiento → comunicación → visualización.",
+      "kind": "Documento ficticio · Quantum",
+      "icon": "document"
+    },
+    {
+      "id": "comparacion",
+      "name": "Informe de comparación de señales",
+      "body": "La señal original y la procesada conservan el patrón. La recibida presenta huecos y diferencias.",
+      "kind": "Documento ficticio · Quantum",
+      "icon": "document"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "camila",
+      "text": "Las mediciones de tránsito, temperatura y ambiente eran consistentes en pruebas individuales. Al conectar todo aparecen contradicciones. ¿Qué investigarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "El funcionamiento de los sensores.",
+          "reply": "Úsalo como punto de referencia.",
+          "event": "inicio",
+          "items": [
+            "inicial"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "La comunicación entre dispositivos.",
+          "reply": "Comprueba dónde cambian los registros.",
+          "event": "inicio",
+          "items": [
+            "inicial"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "El procesamiento de señales.",
+          "reply": "Compara el antes y el después de cada etapa.",
+          "event": "inicio",
+          "items": [
+            "inicial"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "lucia",
+      "mission": "fuentes",
+      "speaker": "lucia",
+      "text": "Las mediciones aisladas son consistentes. Los registros de la plataforma son diferentes.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Puedo consultar el informe?",
+          "reply": "Aquí tienes una copia para el equipo.",
+          "event": "fuentes",
+          "items": [
+            "sensores"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Sabemos dónde se origina la diferencia?",
+          "reply": "Todavía hay que seguir el recorrido completo.",
+          "event": "fuentes",
+          "items": [
+            "sensores"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Con qué otra fuente lo compararías?",
+          "reply": "Con los registros que llegan a la plataforma y los datos originales.",
+          "event": "fuentes",
+          "items": [
+            "sensores"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "adrian",
+      "mission": "fuentes",
+      "speaker": "adrian",
+      "text": "Cada prototipo combina captación, procesamiento y comunicación. Falta estudiar cómo interactúan.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Puedo consultar el informe?",
+          "reply": "Aquí tienes una copia para el equipo.",
+          "event": "fuentes",
+          "items": [
+            "dispositivo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Sabemos dónde se origina la diferencia?",
+          "reply": "Todavía hay que seguir el recorrido completo.",
+          "event": "fuentes",
+          "items": [
+            "dispositivo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Con qué otra fuente lo compararías?",
+          "reply": "Con los registros que llegan a la plataforma y los datos originales.",
+          "event": "fuentes",
+          "items": [
+            "dispositivo"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "samuel",
+      "mission": "fuentes",
+      "speaker": "samuel",
+      "text": "Las señales originales y los registros recibidos difieren en algunos momentos. Falta ubicar cuándo ocurre el cambio.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Puedo consultar el informe?",
+          "reply": "Aquí tienes una copia para el equipo.",
+          "event": "fuentes",
+          "items": [
+            "registro"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Sabemos dónde se origina la diferencia?",
+          "reply": "Todavía hay que seguir el recorrido completo.",
+          "event": "fuentes",
+          "items": [
+            "registro"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Con qué otra fuente lo compararías?",
+          "reply": "Con los registros que llegan a la plataforma y los datos originales.",
+          "event": "fuentes",
+          "items": [
+            "registro"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "daniel",
+      "mission": "fuentes",
+      "speaker": "daniel",
+      "text": "La plataforma recibe mensajes incompletos y valores contradictorios. Electrónica y Sistemas deben contrastar los registros.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Puedo consultar el informe?",
+          "reply": "Aquí tienes una copia para el equipo.",
+          "event": "fuentes",
+          "items": [
+            "recepcion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Sabemos dónde se origina la diferencia?",
+          "reply": "Todavía hay que seguir el recorrido completo.",
+          "event": "fuentes",
+          "items": [
+            "recepcion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Con qué otra fuente lo compararías?",
+          "reply": "Con los registros que llegan a la plataforma y los datos originales.",
+          "event": "fuentes",
+          "items": [
+            "recepcion"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "samuel",
+      "mission": "samuel",
+      "speaker": "samuel",
+      "text": "Los tres registros corresponden al mismo acontecimiento. Mira dónde se conserva el patrón y dónde aparecen huecos.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Revisaré la señal original.",
+          "reply": "Te servirá de referencia.",
+          "event": "samuel",
+          "conclude": false
+        },
+        {
+          "label": "Compararé los registros.",
+          "reply": "Usa la superposición para cotejar el mismo momento.",
+          "event": "samuel",
+          "conclude": false
+        },
+        {
+          "label": "Buscaré interrupciones.",
+          "reply": "Un dato ausente merece tanta atención como uno contradictorio.",
+          "event": "samuel",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "patron",
+      "mission": "patron",
+      "speaker": "samuel",
+      "text": "La señal original es regular. Los registros finales no coinciden. ¿Qué podemos concluir?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Hay que investigar etapas posteriores a la medición.",
+          "reply": "Es la hipótesis mejor respaldada. Todavía no conocemos la causa.",
+          "flags": [
+            "patron"
+          ],
+          "event": "patron",
+          "conclude": false
+        },
+        {
+          "label": "Todos los sensores están defectuosos.",
+          "reply": "El registro original no respalda esa conclusión.",
+          "event": "patron",
+          "conclude": false
+        },
+        {
+          "label": "Los registros finales siempre reflejan el entorno.",
+          "reply": "Hay valores contradictorios y tramos ausentes por verificar.",
+          "event": "patron",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "elisa",
+      "text": "La ciudad usa estos datos en sus informes. Adrián encontró que cada equipo probó sus dispositivos por separado. Nunca se hizo una evaluación completa del conjunto.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Comparemos las interfaces.",
+          "reply": "Camila propone investigar la compatibilidad de los módulos.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "¿Podemos confirmar un defecto?",
+          "reply": "La integración es una hipótesis. Necesitamos comprobarla.",
+          "event": "giro",
+          "conclude": false
+        },
+        {
+          "label": "¿Quién debería participar?",
+          "reply": "Los equipos de electrónica y sistemas revisarán los resultados juntos.",
+          "event": "giro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "reunion",
+      "mission": "reunion",
+      "speaker": "elisa",
+      "text": "Las autoridades quieren restablecer los indicadores. ¿Podemos garantizar que son confiables?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Compartamos qué verificamos.",
+          "reply": "Daniel tiene el resumen del sistema.",
+          "next": "respuesta",
+          "conclude": false
+        },
+        {
+          "label": "Mantengamos aparte los datos dudosos.",
+          "reply": "Consultemos al equipo de Sistemas.",
+          "next": "respuesta",
+          "conclude": false
+        },
+        {
+          "label": "Revisemos los resultados de conjunto.",
+          "reply": "Daniel puede explicar qué falta comprobar.",
+          "next": "respuesta",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "respuesta",
+      "mission": "reunion",
+      "speaker": "daniel",
+      "text": "Encontramos inconsistencias. Falta comprobar que las mejoras funcionen en conjunto.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Presentaré un plan de evaluación.",
+          "reply": "Camila espera tu recomendación.",
+          "event": "reunion",
+          "conclude": false
+        },
+        {
+          "label": "Revisemos los indicadores disponibles.",
+          "reply": "Distingue cuáles tienen respaldo.",
+          "event": "reunion",
+          "conclude": false
+        },
+        {
+          "label": "Coordinemos con electrónica.",
+          "reply": "Hagamos que cada prueba tenga responsables y criterios.",
+          "event": "reunion",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "camila",
+      "text": "Tenemos evidencia para organizar una evaluación. ¿Qué recomendarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Restablecer todos los indicadores por las pruebas individuales.",
+          "reply": "Todavía hay registros contradictorios.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Validar compatibilidad e información del sistema completo antes de restablecer los indicadores afectados.",
+          "reply": "Prepararemos una evaluación supervisada.",
+          "flags": [
+            "responsable"
+          ],
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Conservar solo los indicadores verificados durante una evaluación progresiva.",
+          "reply": "Mantendremos explícito qué información está en revisión.",
+          "flags": [
+            "responsable"
+          ],
+          "event": "decision",
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "electronics": {
+    "model": "recorrido",
+    "editor": "editor",
+    "lab": "laboratorio",
+    "award": "flujo",
+    "modules": [
+      {
+        "id": "temperatura",
+        "title": "Sensor de temperatura",
+        "kind": "sensor",
+        "icon": "▥"
+      },
+      {
+        "id": "movimiento",
+        "title": "Sensor de movimiento",
+        "kind": "sensor",
+        "icon": "»"
+      },
+      {
+        "id": "luz",
+        "title": "Sensor de iluminación",
+        "kind": "sensor",
+        "icon": "☀"
+      },
+      {
+        "id": "ajuste",
+        "title": "Acondicionamiento",
+        "kind": "conditioning",
+        "icon": "≈"
+      },
+      {
+        "id": "procesador",
+        "title": "Procesador",
+        "kind": "processing",
+        "icon": "▦"
+      },
+      {
+        "id": "comunicacion",
+        "title": "Comunicación",
+        "kind": "communication",
+        "icon": "◉"
+      },
+      {
+        "id": "pantalla",
+        "title": "Pantalla",
+        "kind": "display",
+        "icon": "▣"
+      },
+      {
+        "id": "energia",
+        "title": "Alimentación virtual",
+        "kind": "power",
+        "icon": "✦"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Sensor",
+        "body": "Convierte una característica del entorno en señal."
+      },
+      {
+        "title": "Acondicionamiento",
+        "body": "Adapta la señal para su procesamiento."
+      },
+      {
+        "title": "Procesamiento",
+        "body": "Interpreta y transforma la información."
+      },
+      {
+        "title": "Comunicación",
+        "body": "Transfiere información entre dispositivos."
+      },
+      {
+        "title": "Visualización",
+        "body": "Presenta datos comprensibles."
+      }
+    ],
+    "scenarios": [
+      {
+        "title": "Señal inconsistente",
+        "clue": "Las diferencias aparecen antes del procesamiento.",
+        "answer": 0,
+        "feedback": "Conviene evaluar la calidad desde la captación y el acondicionamiento."
+      },
+      {
+        "title": "Problema de integración",
+        "clue": "Los módulos pasan por separado, pero faltan mensajes al combinarse.",
+        "answer": 1,
+        "feedback": "Compara cómo los módulos interpretan y transfieren los mensajes."
+      },
+      {
+        "title": "Procesamiento insuficiente",
+        "clue": "La captación es estable, pero se acumulan datos cuando aumenta la demanda.",
+        "answer": 2,
+        "feedback": "Contrasta la capacidad conceptual de procesamiento con la demanda."
+      }
+    ]
+  },
+  "gallery": {
+    "mission": "registros",
+    "title": "Señales del mismo acontecimiento",
+    "award": "comparacion",
+    "style": "signals",
+    "photos": [
+      {
+        "id": "a",
+        "title": "A · Señal original",
+        "body": "Registro regular y continuo.",
+        "values": [
+          20,
+          70,
+          25,
+          70,
+          20,
+          70,
+          25
+        ]
+      },
+      {
+        "id": "b",
+        "title": "B · Señal procesada",
+        "body": "Se conserva el patrón después del procesamiento.",
+        "values": [
+          22,
+          65,
+          27,
+          65,
+          22,
+          65,
+          27
+        ]
+      },
+      {
+        "id": "c",
+        "title": "C · Información recibida",
+        "body": "Hay valores contradictorios y un segmento ausente.",
+        "values": [
+          22,
+          65,
+          -1,
+          38,
+          22,
+          80,
+          27
+        ]
+      }
+    ]
+  },
+  "endings": [
+    {
+      "id": "conectada",
+      "title": "Una ciudad conectada",
+      "flags": [
+        "responsable",
+        "patron",
+        "ensayos"
+      ],
+      "body": "Quantum aprueba un programa de validación supervisada. Los indicadores afectados seguirán bajo revisión. Camila: «Diseñar tecnología también significa que las personas puedan confiar en la información»."
+    },
+    {
+      "id": "recuperar",
+      "title": "Una señal por recuperar",
+      "flags": [
+        "responsable"
+      ],
+      "body": "El equipo conserva los indicadores verificados y organiza nuevas pruebas. Puedes volver al laboratorio para comparar condiciones y revisar los escenarios."
+    },
+    {
+      "id": "sin-verificar",
+      "title": "Información sin verificar",
+      "body": "Camila mantiene los registros contradictorios fuera de los informes. Las pruebas individuales fueron útiles, pero la integración todavía debe comprobarse."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "11:15 A. M.",
+      "LABORATORIO QUANTUM",
+      "Los dispositivos inteligentes recopilan miles de datos cada día.",
+      "Todo parecía funcionar. Hasta que los sensores comenzaron a contar historias diferentes.",
+      "LA SEÑAL PERDIDA"
+    ],
+    "epilogue": [
+      {
+        "title": "PROYECTO AURORA",
+        "speaker": "sofia",
+        "art": "electric-vehicle",
+        "body": "Sofía: «Queremos integrar sensores, control y componentes mecánicos en un prototipo de vehículo eléctrico».\n\nCamila: «Parece que tendremos que combinar nuestros conocimientos»."
+      },
+      {
+        "title": "Cada señal puede transformar el futuro."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Ingeniería Electrónica",
+      "body": "Interpretaste diagramas, comparaste señales, diseñaste una cadena conceptual y evaluaste la integración de módulos con un equipo interdisciplinario.",
+      "questions": [
+        "¿Qué disfrutaste más: analizar señales, conectar módulos o ensayar hipótesis?",
+        "¿En qué etapa empezaron a aparecer las diferencias?",
+        "¿Qué verificarías antes de compartir los datos?"
+      ]
+    }
+  }
+}

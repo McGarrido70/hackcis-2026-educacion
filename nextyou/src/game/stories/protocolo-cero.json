@@ -1,0 +1,712 @@
+{
+  "id": "protocolo-cero",
+  "title": "Protocolo cero",
+  "profession": "Ingeniería de Sistemas",
+  "city": "Ciudad Horizonte",
+  "intro": "Tu primera jornada de prácticas en el Centro Tecnológico Nexus.",
+  "guest": "daniel",
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "technology",
+    "startInside": true,
+    "roomNames": {
+      "library": "Sala de proyectos",
+      "archive": "Sala de servidores",
+      "junior": "Oficina de desarrollo",
+      "valeria": "Oficina de Daniel",
+      "reception": "Recepción tecnológica",
+      "waiting": "Espacio colaborativo",
+      "interview": "Sala de comunicaciones",
+      "negotiation": "Centro de monitoreo"
+    },
+    "targets": [
+      {
+        "x": 109,
+        "y": 437,
+        "person": "andrea",
+        "label": "Andrea",
+        "node": "andrea"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "daniel",
+        "label": "Daniel",
+        "nodes": {
+          "incidencia": "daniel",
+          "decision": "decision"
+        }
+      },
+      {
+        "x": 536,
+        "y": 166,
+        "person": "marcos",
+        "label": "Marcos",
+        "node": "marcos",
+        "only": "areas"
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "person": "hugo",
+        "label": "Hugo",
+        "node": "hugo",
+        "only": "areas"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "luciana",
+        "label": "Luciana",
+        "node": "luciana",
+        "only": "areas"
+      },
+      {
+        "x": 800,
+        "y": 428,
+        "label": "Pantalla del sistema",
+        "activity": "diagram",
+        "only": "diagrama"
+      },
+      {
+        "x": 780,
+        "y": 424,
+        "person": "luciana",
+        "label": "Luciana",
+        "node": "compatibilidad",
+        "only": "compatibilidad"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Videollamada del Centro Médico",
+        "node": "camila",
+        "only": "llamada"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Un error imposible"
+    },
+    {
+      "id": "2",
+      "title": "Todos dicen que funciona"
+    },
+    {
+      "id": "3",
+      "title": "La pieza que faltaba"
+    },
+    {
+      "id": "4",
+      "title": "La llamada inesperada"
+    }
+  ],
+  "characters": {
+    "andrea": {
+      "name": "Andrea",
+      "role": "Coordinación de proyectos",
+      "jacket": "#7863b8",
+      "hair": "#49312e",
+      "skin": "#c88969",
+      "long": true
+    },
+    "daniel": {
+      "name": "Daniel",
+      "role": "Ingeniero supervisor",
+      "jacket": "#355eaa",
+      "hair": "#332a43",
+      "skin": "#b77958",
+      "long": false
+    },
+    "marcos": {
+      "name": "Marcos",
+      "role": "Desarrollo de software",
+      "jacket": "#417b90",
+      "hair": "#352729",
+      "skin": "#ddb08a",
+      "long": false
+    },
+    "hugo": {
+      "name": "Hugo",
+      "role": "Infraestructura",
+      "jacket": "#41517e",
+      "hair": "#3b3637",
+      "skin": "#9f694a",
+      "long": false
+    },
+    "luciana": {
+      "name": "Luciana",
+      "role": "Análisis de datos",
+      "jacket": "#8b4f9d",
+      "hair": "#272341",
+      "skin": "#d39271",
+      "long": true
+    },
+    "camila": {
+      "name": "Dra. Camila Torres",
+      "role": "Centro Médico Horizonte",
+      "jacket": "#d4ece9",
+      "hair": "#432d48",
+      "skin": "#ae725c",
+      "long": true
+    }
+  },
+  "missions": [
+    {
+      "id": "andrea",
+      "chapter": "1",
+      "title": "Conoce a Nexus",
+      "description": "Habla con Andrea en recepción.",
+      "objective": "Habla con Andrea en recepción.",
+      "npc": "andrea",
+      "event": "andrea"
+    },
+    {
+      "id": "incidencia",
+      "chapter": "1",
+      "title": "Recibe el informe inicial",
+      "description": "Habla con Daniel en su oficina.",
+      "objective": "Habla con Daniel en su oficina.",
+      "npc": "daniel",
+      "items": [
+        "incidencias"
+      ],
+      "event": "incidencia"
+    },
+    {
+      "id": "areas",
+      "chapter": "2",
+      "title": "Investiga las áreas de Nexus",
+      "description": "Habla con Marcos, Hugo y Luciana en cualquier orden.",
+      "objective": "Habla con Marcos, Hugo y Luciana en cualquier orden.",
+      "items": [
+        "software",
+        "infra",
+        "datos"
+      ],
+      "event": "areas",
+      "completion": "Reuniste los informes de software, infraestructura y datos.",
+      "objectiveByFlag": {
+        "mapa": "Reúne los tres informes. Hugo puede orientarte sobre el recorrido.",
+        "usuarios": "Reúne los tres informes. Luciana tiene ejemplos de los reportes."
+      }
+    },
+    {
+      "id": "diagrama",
+      "chapter": "3",
+      "title": "Sigue el recorrido de los datos",
+      "description": "Inspecciona la pantalla del centro de monitoreo.",
+      "objective": "Inspecciona la pantalla del centro de monitoreo.",
+      "event": "diagrama"
+    },
+    {
+      "id": "compatibilidad",
+      "chapter": "3",
+      "title": "Contrasta las versiones",
+      "description": "Habla con Luciana junto a la pantalla.",
+      "objective": "Habla con Luciana junto a la pantalla.",
+      "npc": "luciana",
+      "items": [
+        "compatibilidad"
+      ],
+      "event": "compatibilidad"
+    },
+    {
+      "id": "llamada",
+      "chapter": "4",
+      "title": "Atiende al Centro Médico",
+      "description": "Abre la videollamada en la sala de comunicaciones.",
+      "objective": "Abre la videollamada en la sala de comunicaciones.",
+      "event": "llamada"
+    },
+    {
+      "id": "tablero",
+      "chapter": "4",
+      "title": "Organiza las evidencias",
+      "description": "Abre el tablero del inventario y relaciona los informes.",
+      "objective": "Abre el tablero del inventario y relaciona los informes.",
+      "event": "tablero"
+    },
+    {
+      "id": "decision",
+      "chapter": "4",
+      "title": "Presenta tu propuesta",
+      "description": "Habla con Daniel en su oficina.",
+      "objective": "Habla con Daniel en su oficina.",
+      "npc": "daniel",
+      "event": "decision"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "andrea",
+      "mission": "andrea",
+      "speaker": "andrea",
+      "text": "Hoy presentamos una plataforma que conecta instituciones de Ciudad Horizonte. Hospitales y centros educativos podrán compartir información autorizada, pero acaban de llegar reportes extraños. Daniel te espera en su oficina.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "neutral",
+      "choices": [
+        {
+          "label": "¿Dónde está Daniel?",
+          "reply": "Al fondo del pasillo.",
+          "event": "andrea",
+          "conclude": false
+        },
+        {
+          "label": "¿Qué instituciones avisaron?",
+          "reply": "Entre ellas, el Centro Médico Horizonte.",
+          "event": "andrea",
+          "conclude": false
+        },
+        {
+          "label": "¿Qué puedo hacer?",
+          "reply": "Pregúntale a Daniel qué conviene comprobar primero.",
+          "event": "andrea",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "daniel",
+      "mission": "incidencia",
+      "speaker": "daniel",
+      "text": "Algunos usuarios ven registros viejos y otros reciben errores. Nuestros monitores muestran que todos los servicios están disponibles. ¿Por dónde empezarías?",
+      "scene": "valeria",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Revisaría cómo se conectan los componentes.",
+          "reply": "Sigue el recorrido de un registro entre los sistemas.",
+          "flags": [
+            "mapa"
+          ],
+          "event": "incidencia",
+          "items": [
+            "incidencias"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Supondría que falla la aplicación principal.",
+          "reply": "Ahí vemos el problema. Comparemos con otros equipos antes de atribuirle la causa.",
+          "event": "incidencia",
+          "items": [
+            "incidencias"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Pediría detalles a las personas afectadas.",
+          "reply": "Separa los reportes por institución y momento. Después compáralos con las pruebas internas.",
+          "flags": [
+            "usuarios"
+          ],
+          "event": "incidencia",
+          "items": [
+            "incidencias"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "marcos",
+      "mission": "areas",
+      "speaker": "marcos",
+      "text": "Las pruebas individuales pasan. Si el problema estuviera en la aplicación, creo que ya lo habríamos visto.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "neutral",
+      "choices": [
+        {
+          "label": "¿Qué cubrieron las pruebas?",
+          "reply": "Probamos cada pantalla con ejemplos. Falta comprobar el recorrido entre instituciones.",
+          "event": "areas",
+          "items": [
+            "software"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Puedes compartir los resultados?",
+          "reply": "Aquí están. Distingue las pruebas locales de las que aún faltan.",
+          "event": "areas",
+          "items": [
+            "software"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Falla el ingreso?",
+          "reply": "Funciona. Algunos errores aparecen en consultas posteriores.",
+          "event": "areas",
+          "items": [
+            "software"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "hugo",
+      "mission": "areas",
+      "speaker": "hugo",
+      "text": "Los servidores están disponibles. No hubo un corte general, pero el intercambio se comporta distinto desde la actualización.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "duda",
+      "choices": [
+        {
+          "label": "¿Cuándo lo notaron?",
+          "reply": "Poco después de la actualización de esta mañana.",
+          "event": "areas",
+          "items": [
+            "infra"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Por qué el monitor sigue en verde?",
+          "reply": "Mide disponibilidad. Un servicio puede responder y devolver datos pendientes de verificación.",
+          "event": "areas",
+          "items": [
+            "infra"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Puedo ver el registro?",
+          "reply": "Sí. Incluye cuándo se notó el cambio y qué comprobamos.",
+          "event": "areas",
+          "items": [
+            "infra"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "luciana",
+      "mission": "areas",
+      "speaker": "luciana",
+      "text": "Hay registros duplicados y otros de versiones anteriores. Cada sistema, revisado por separado, parece funcionar.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "sorpresa",
+      "choices": [
+        {
+          "label": "¿Qué comparten los reportes?",
+          "reply": "Se refieren a registros que pasaron entre Nexus y otra institución.",
+          "event": "areas",
+          "items": [
+            "datos"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Solo hay duplicados?",
+          "reply": "También hay información desactualizada. Incluí ejemplos ficticios.",
+          "event": "areas",
+          "items": [
+            "datos"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Sabemos de dónde viene?",
+          "reply": "El mapa de monitoreo puede ayudarnos a seguir el recorrido.",
+          "event": "areas",
+          "items": [
+            "datos"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "compatibilidad",
+      "mission": "compatibilidad",
+      "speaker": "luciana",
+      "text": "La actualización cambió cómo el servicio de integración interpreta los registros. Algunas instituciones siguen usando la versión anterior. Nadie comprobó si ambas versiones podían trabajar juntas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Por eso pasaron las pruebas individuales?",
+          "reply": "Sí. No cubrieron el intercambio entre versiones. Aquí tienes el informe.",
+          "event": "compatibilidad",
+          "items": [
+            "compatibilidad"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Sabemos qué registros se vieron afectados?",
+          "reply": "Debemos cotejarlos con las instituciones. Lo anoté en el informe.",
+          "event": "compatibilidad",
+          "items": [
+            "compatibilidad"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Podemos probar con datos ficticios?",
+          "reply": "Sí. Así verificamos el intercambio antes de usar datos de las instituciones.",
+          "event": "compatibilidad",
+          "items": [
+            "compatibilidad"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "camila",
+      "mission": "llamada",
+      "speaker": "camila",
+      "text": "Nuestro equipo investiga varios casos médicos que podrían estar relacionados. Algunos registros no coinciden. Necesitamos saber cuáles se han verificado antes de utilizarlos.",
+      "scene": "valeria",
+      "mode": "importante",
+      "expression": "preocupado",
+      "portrait": "preocupado",
+      "choices": [
+        {
+          "label": "Le indicaré a Daniel qué necesitan confirmar.",
+          "reply": "Daniel escucha: «Hay personas que dependen de estos datos. Distingamos lo verificado de lo pendiente».",
+          "event": "llamada",
+          "conclude": false
+        },
+        {
+          "label": "¿Les serviría un resumen del estado de la plataforma?",
+          "reply": "Camila agradece el resumen. Daniel añade: «Aclaremos qué funciones siguen en revisión».",
+          "event": "llamada",
+          "conclude": false
+        },
+        {
+          "label": "¿Podemos coordinar la comprobación con su equipo?",
+          "reply": "Camila ofrece un contacto institucional. Daniel propone organizar primero los informes y asignar responsables.",
+          "event": "llamada",
+          "conclude": false
+        }
+      ],
+      "remote": true
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "daniel",
+      "text": "La dirección quiere hacer la presentación. Sabemos que hay registros pendientes de comprobar. ¿Qué propones?",
+      "scene": "valeria",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Continuar con la plataforma sin más comprobaciones.",
+          "reply": "Detendré esa propuesta. Primero hay que verificar cuáles registros son confiables.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Pausar las funciones afectadas, probar compatibilidad y coordinar la recuperación.",
+          "reply": "Reuniré a los equipos para comprobar el intercambio antes de reactivarlo.",
+          "flags": [
+            "pausa"
+          ],
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Mostrar datos ficticios y funciones verificadas, explicando qué sigue en revisión.",
+          "reply": "Podemos hacerlo. Las funciones afectadas seguirán en pausa mientras las revisamos.",
+          "flags": [
+            "demo"
+          ],
+          "event": "decision",
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "incidencias",
+      "name": "Informe inicial de incidencias",
+      "body": "Una persona ve información desactualizada. Otra no completa una consulta. Una institución recibe duplicados. Los tres reportes se refieren a registros compartidos.",
+      "topic": "exchange",
+      "kind": "Informe ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "software",
+      "name": "Informe de pruebas de software",
+      "body": "Las pruebas locales de la aplicación y del acceso pasaron con datos ficticios. Falta probar intercambios entre versiones de distintas instituciones.",
+      "topic": "app",
+      "kind": "Informe ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "infra",
+      "name": "Registro de infraestructura",
+      "body": "No hubo un corte general. El intercambio cambió después de la actualización. El indicador de disponibilidad no comprueba la coherencia del contenido.",
+      "topic": "infra",
+      "kind": "Informe ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "datos",
+      "name": "Informe de inconsistencias de datos",
+      "body": "La base conserva duplicados y registros de versiones anteriores. Deben cotejarse con su origen antes de volver a usarse.",
+      "topic": "data",
+      "kind": "Informe ficticio · Nexus",
+      "icon": "document"
+    },
+    {
+      "id": "compatibilidad",
+      "name": "Informe de compatibilidad",
+      "body": "El servicio de integración interpreta registros con nuevas reglas. Algunas instituciones aún envían el formato anterior. Se recomienda comprobar ambos formatos juntos con datos ficticios.",
+      "topic": "exchange",
+      "kind": "Informe ficticio · Nexus",
+      "icon": "document"
+    }
+  ],
+  "diagram": {
+    "mission": "diagrama",
+    "title": "Mapa de conexiones de Nexus",
+    "prompt": "Revisa los cinco componentes. Marca los que intervienen directamente en el intercambio entre versiones.",
+    "completeFlag": "flujo",
+    "components": [
+      {
+        "id": "app",
+        "title": "Aplicación de usuarios",
+        "body": "El personal autorizado consulta registros. Aquí aparecen los mensajes de error y los datos desactualizados."
+      },
+      {
+        "id": "auth",
+        "title": "Servicio de autenticación",
+        "body": "Comprueba quién puede acceder. Las pruebas de ingreso siguen funcionando."
+      },
+      {
+        "id": "integration",
+        "title": "Servicio de integración",
+        "body": "Adapta registros para su intercambio. Los reportes empezaron después de una actualización de este servicio."
+      },
+      {
+        "id": "database",
+        "title": "Base de datos",
+        "body": "Guarda las copias recibidas. Hay registros repetidos pendientes de cotejar con su origen."
+      },
+      {
+        "id": "external",
+        "title": "Sistemas de instituciones externas",
+        "body": "Envían y reciben registros. Algunas instituciones aún usan el formato anterior."
+      }
+    ],
+    "connections": [
+      {
+        "from": "app",
+        "to": "auth"
+      },
+      {
+        "from": "app",
+        "to": "integration"
+      },
+      {
+        "from": "integration",
+        "to": "database"
+      },
+      {
+        "from": "integration",
+        "to": "external"
+      }
+    ],
+    "related": [
+      "integration",
+      "external"
+    ]
+  },
+  "board": {
+    "mission": "tablero",
+    "topics": {
+      "app": "Aplicación y autenticación",
+      "infra": "Infraestructura",
+      "data": "Registros en base de datos",
+      "exchange": "Integración con instituciones"
+    },
+    "requires": [
+      "flujo"
+    ],
+    "completeFlag": "informe"
+  },
+  "endings": [
+    {
+      "id": "conectado",
+      "title": "Todo está conectado",
+      "flags": [
+        "informe",
+        "pausa"
+      ],
+      "body": "El equipo pausa las funciones afectadas y comprueba la compatibilidad en un entorno de pruebas. Cotejará los registros antes de restablecer el intercambio.\n\nDaniel: «Las piezas funcionaban por separado. Tú descubriste lo que ocurría cuando trabajaban juntas. Eso es pensar en sistemas»."
+    },
+    {
+      "id": "provisional",
+      "title": "Una solución provisional",
+      "flags": [
+        "informe",
+        "demo"
+      ],
+      "body": "Nexus demuestra las funciones verificadas con datos ficticios y explica qué integración sigue pendiente. El equipo mantiene las funciones afectadas en pausa mientras prepara la recuperación."
+    },
+    {
+      "id": "pendiente",
+      "title": "Un problema sin resolver",
+      "body": "Daniel detiene el uso de datos pendientes de verificar. El equipo debe contrastar los informes y cotejar los registros con las instituciones antes de reactivar el intercambio."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "4:20 P. M.",
+      "CENTRO TECNOLÓGICO NEXUS",
+      "Hoy era tu primer día como practicante.",
+      "En cuarenta minutos se presentaría el proyecto más importante de la empresa.",
+      "Pero algo no estaba funcionando como debía.",
+      "PROTOCOLO CERO"
+    ],
+    "epilogue": [
+      {
+        "title": "Instituciones conectadas",
+        "speaker": "daniel",
+        "file": true,
+        "body": "Daniel: «Centro Médico Horizonte… Universidad Central… Grupo Meridian».\n\nLuciana: «Meridian acaba de solicitar una revisión de sus registros».\n\nDaniel: «Qué extraño. No estaban programados para hoy»."
+      },
+      {
+        "title": "Todo está conectado."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Ingeniería de Sistemas",
+      "body": "Practicaste análisis de sistemas, resolución de problemas, interpretación de información, pensamiento lógico, integración tecnológica, comunicación interdisciplinaria, gestión de riesgos y responsabilidad profesional.",
+      "questions": [
+        "¿Qué disfrutaste más: entrevistar al equipo, leer registros o trazar conexiones?",
+        "¿Qué pista te ayudó a distinguir una falla individual de un problema de integración?",
+        "¿Qué explicarías a una institución antes de reactivar el intercambio?"
+      ]
+    }
+  }
+}

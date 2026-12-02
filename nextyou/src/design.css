@@ -1,0 +1,30 @@
+:root{
+  --rpg-frame:url('./rpg-frame.svg');
+  --font-title:"Press Start 2P";
+  --font-ui:"Pixelify Sans";
+  --font-story:"VT323";
+  --electric:#1545ff;--adventure:#ffde00;--emerald:#00d85a;--violet:#8528ff;--orange:#ff8a00;--deep:#11152d;--cream:#ffffff;
+  --ruby:#ff3030;--cyan:#00d9ff;
+  --pixel-shadow:3px 0 var(--deep),0 3px var(--deep),3px 3px var(--deep),6px 6px #17255458;
+  --mono:var(--font-ui);--pixel-title:var(--font-title);--dialog-font:var(--font-story);
+}
+[hidden]{display:none!important}
+.rumbo-sprite{--sprite-size:48px;position:relative;display:inline-block;width:var(--sprite-size);height:var(--sprite-size);overflow:hidden;flex:none;animation:rumbo-hover 3s steps(4,end) infinite}
+.rumbo-sprite canvas{display:block;width:calc(var(--sprite-size) * 6);max-width:none;height:var(--sprite-size);image-rendering:pixelated}
+.rumbo-sprite:not([data-expression]) canvas,.rumbo-sprite[data-expression="idle"] canvas{animation:rumbo-blink 4s steps(1,end) infinite}
+.rumbo-sprite[data-expression="greeting"]{animation:rumbo-hover .75s steps(4,end) 2}
+.rumbo-sprite[data-expression="thinking"] canvas{transform:translateX(-33.333%);animation:rumbo-think 1s steps(1,end) infinite}
+.rumbo-sprite[data-expression="speaking"] canvas{transform:translateX(-66.667%);animation:rumbo-talk .44s steps(1,end) infinite}
+.rumbo-sprite[data-expression="offline"] canvas{transform:translateX(-50%);filter:saturate(.35)}
+@keyframes rumbo-hover{50%{transform:translateY(-5px)}}
+@keyframes rumbo-blink{94%{transform:translateX(-16.667%)}}
+@keyframes rumbo-think{50%{transform:translateX(-50%)}}
+@keyframes rumbo-talk{50%{transform:translateX(-83.333%)}}
+@media(prefers-reduced-motion:reduce){.rumbo-sprite,.rumbo-sprite canvas{animation:none!important}}
+body,button,input,textarea,select,option,output{font-family:var(--font-ui)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--adventure);outline-offset:3px}
+.rpg-audio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rpg-audio-level{grid-column:1/-1;display:grid;grid-template-columns:1fr auto;gap:2px 10px;color:inherit;font:700 1rem/1.3 var(--font-ui)}
+.rpg-audio-level input{grid-column:1/-1;width:100%;min-height:32px;cursor:pointer;accent-color:var(--adventure)}
+.rpg-audio-level output{color:var(--cream);font-family:var(--font-ui)}
+.rpg-audio button[aria-pressed=true]{border-color:var(--emerald)}

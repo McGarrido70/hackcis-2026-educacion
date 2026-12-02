@@ -1,0 +1,823 @@
+{
+  "id": "fabrica-que-nunca-duerme",
+  "title": "La fábrica que nunca duerme",
+  "profession": "Ingeniería Industrial",
+  "city": "Ciudad Horizonte",
+  "intro": "Tu primera jornada en la Planta Industrial Nova.",
+  "guest": "ramiro",
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "industrial",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Entrada de la planta",
+      "waiting": "Planificación",
+      "valeria": "Oficina de Gabriela",
+      "archive": "Almacén de materiales",
+      "negotiation": "Control de producción",
+      "library": "Sala de calidad",
+      "junior": "Administración",
+      "interview": "Área de operaciones"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Gabriela",
+        "person": "gabriela",
+        "nodes": {
+          "inicio": "inicio",
+          "sintesis": "sintesis"
+        },
+        "hiddenDuring": "decision"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Ramiro",
+        "person": "ramiro",
+        "node": "ramiro",
+        "only": "areas"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Luis",
+        "person": "luis",
+        "node": "luis",
+        "only": "areas"
+      },
+      {
+        "x": 100,
+        "y": 142,
+        "label": "Natalia",
+        "person": "natalia",
+        "node": "natalia",
+        "only": "areas"
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "label": "Diego",
+        "person": "diego",
+        "node": "diego",
+        "only": "areas"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Diagrama de producción",
+        "activity": "process",
+        "only": "capacidad"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Rediseña la fábrica",
+        "activity": "process",
+        "only": "mejoras"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "label": "Mónica",
+        "person": "monica",
+        "node": "monica",
+        "only": "monica"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "label": "Victoria",
+        "person": "victoria",
+        "node": "reunion",
+        "only": "reunion"
+      },
+      {
+        "x": 800,
+        "y": 421,
+        "label": "Gabriela",
+        "person": "gabriela",
+        "node": "decision",
+        "only": "decision"
+      }
+    ]
+  },
+  "characters": {
+    "victoria": {
+      "name": "Victoria",
+      "role": "Representante de Grupo Meridian",
+      "jacket": "#8b6441",
+      "hair": "#453049",
+      "skin": "#cd9376",
+      "long": true
+    },
+    "gabriela": {
+      "name": "Gabriela",
+      "role": "Ingeniera supervisora",
+      "jacket": "#b07843",
+      "hair": "#372d42",
+      "skin": "#b77d5d",
+      "long": true
+    },
+    "ramiro": {
+      "name": "Ramiro",
+      "role": "Gerencia de producción",
+      "jacket": "#616e98",
+      "hair": "#40372f",
+      "skin": "#ce9470",
+      "long": false
+    },
+    "luis": {
+      "name": "Luis",
+      "role": "Operaciones",
+      "jacket": "#b27e42",
+      "hair": "#3c3630",
+      "skin": "#986349",
+      "long": false
+    },
+    "natalia": {
+      "name": "Natalia",
+      "role": "Control de calidad",
+      "jacket": "#5a8b83",
+      "hair": "#4f2f40",
+      "skin": "#d59c72",
+      "long": true
+    },
+    "diego": {
+      "name": "Diego",
+      "role": "Almacén y logística",
+      "jacket": "#55739b",
+      "hair": "#332d31",
+      "skin": "#b87c56",
+      "long": false
+    },
+    "monica": {
+      "name": "Mónica",
+      "role": "Recursos Humanos",
+      "jacket": "#91638f",
+      "hair": "#483033",
+      "skin": "#c88b68",
+      "long": true
+    }
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Producir más, entregar menos"
+    },
+    {
+      "id": "2",
+      "title": "Las máquinas no son el problema"
+    },
+    {
+      "id": "3",
+      "title": "El cuello de botella"
+    },
+    {
+      "id": "4",
+      "title": "El costo invisible"
+    },
+    {
+      "id": "5",
+      "title": "El último pedido"
+    }
+  ],
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Recibe el informe de producción",
+      "description": "Habla con Gabriela en su oficina.",
+      "objective": "Habla con Gabriela en su oficina.",
+      "npc": "gabriela",
+      "items": [
+        "produccion"
+      ],
+      "event": "inicio"
+    },
+    {
+      "id": "areas",
+      "chapter": "2",
+      "title": "Escucha cuatro perspectivas",
+      "description": "Habla con Ramiro, Luis, Natalia y Diego en cualquier orden.",
+      "objective": "Habla con Ramiro, Luis, Natalia y Diego en cualquier orden.",
+      "items": [
+        "pedidos",
+        "personal",
+        "calidad",
+        "inventario"
+      ],
+      "event": "areas",
+      "completion": "Reuniste los registros de pedidos, personal, calidad e inventario."
+    },
+    {
+      "id": "capacidad",
+      "chapter": "3",
+      "title": "Encuentra el cuello de botella",
+      "description": "Abre el diagrama en Control de producción.",
+      "objective": "Abre el diagrama en Control de producción.",
+      "items": [
+        "diagrama"
+      ],
+      "event": "capacidad",
+      "completion": "Identificaste el ensamblaje. El límite teórico inicial es de 700 unidades diarias antes de otras pérdidas."
+    },
+    {
+      "id": "monica",
+      "chapter": "4",
+      "title": "Escucha a Mónica",
+      "description": "Habla con Mónica en Administración.",
+      "objective": "Habla con Mónica en Administración.",
+      "npc": "monica",
+      "items": [
+        "laboral"
+      ],
+      "event": "monica"
+    },
+    {
+      "id": "sintesis",
+      "chapter": "4",
+      "title": "Contrasta el diagnóstico del proceso",
+      "description": "Vuelve a la oficina de Gabriela.",
+      "objective": "Vuelve a la oficina de Gabriela.",
+      "npc": "gabriela",
+      "event": "sintesis"
+    },
+    {
+      "id": "mejoras",
+      "chapter": "4",
+      "title": "Diseña y compara la propuesta",
+      "description": "Usa el simulador en Control de producción.",
+      "objective": "Usa el simulador en Control de producción.",
+      "event": "mejoras"
+    },
+    {
+      "id": "reunion",
+      "chapter": "5",
+      "title": "Atiende el último pedido",
+      "description": "Habla con Victoria en Control de producción.",
+      "objective": "Habla con Victoria en Control de producción.",
+      "npc": "victoria",
+      "event": "reunion"
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta tu recomendación",
+      "description": "Habla con Gabriela en Control de producción.",
+      "objective": "Habla con Gabriela en Control de producción.",
+      "npc": "gabriela",
+      "event": "decision"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "gabriela",
+      "text": "La fábrica trabaja todo el día y entrega cada vez menos. La dirección quiere ampliar las horas. Antes de proponer cambios, sigamos el recorrido de un pedido. ¿Qué investigarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "La capacidad de cada etapa.",
+          "reply": "Compara cuánto puede entregar cada área a la siguiente.",
+          "event": "inicio",
+          "items": [
+            "produccion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Los rechazos y devoluciones.",
+          "reply": "Busca en qué punto vuelven los productos al proceso.",
+          "event": "inicio",
+          "items": [
+            "produccion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Los recursos y condiciones de trabajo.",
+          "reply": "Preguntemos qué obstáculos encuentran quienes hacen el trabajo.",
+          "event": "inicio",
+          "items": [
+            "produccion"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "ramiro",
+      "mission": "areas",
+      "speaker": "ramiro",
+      "text": "Hay pedidos atrasados. Las máquinas trabajan más horas. Si falla el próximo envío, Meridian revisará su contrato.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "preocupado",
+      "choices": [
+        {
+          "label": "¿Cuánto falta entregar?",
+          "reply": "El atraso es de 350 unidades al día.",
+          "event": "areas",
+          "items": [
+            "pedidos"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Podemos ver los pedidos?",
+          "reply": "Aquí tienes el informe.",
+          "event": "areas",
+          "items": [
+            "pedidos"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué pasa si suben los turnos?",
+          "reply": "Espero más entregas, aunque todavía no sé qué etapa las limita.",
+          "event": "areas",
+          "items": [
+            "pedidos"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "luis",
+      "mission": "areas",
+      "speaker": "luis",
+      "text": "Nos piden ir más rápido, pero luego esperamos. En unas áreas sobran cajas y en otras faltan materiales.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "preocupado",
+      "choices": [
+        {
+          "label": "¿Dónde ves más cajas?",
+          "reply": "Antes del ensamblaje.",
+          "event": "areas",
+          "items": [
+            "personal"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué pasa si preparan más piezas?",
+          "reply": "Quedan esperando si la siguiente etapa está ocupada.",
+          "event": "areas",
+          "items": [
+            "personal"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Podemos anotar tus observaciones?",
+          "reply": "Sí. Dejé un registro de los cambios de turno.",
+          "event": "areas",
+          "items": [
+            "personal"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "natalia",
+      "mission": "areas",
+      "speaker": "natalia",
+      "text": "Cuando apuramos el trabajo, aparecen errores y tenemos que revisar algunos productos otra vez.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "preocupado",
+      "choices": [
+        {
+          "label": "¿Qué proporción rechazaron?",
+          "reply": "El informe registra un 12 % de rechazo.",
+          "event": "areas",
+          "items": [
+            "calidad"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué efecto tiene volver a revisar?",
+          "reply": "Ocupa capacidad que podría usarse con otros pedidos.",
+          "event": "areas",
+          "items": [
+            "calidad"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Cómo sabríamos si mejora?",
+          "reply": "Podemos observar los reprocesos durante una prueba.",
+          "event": "areas",
+          "items": [
+            "calidad"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "diego",
+      "mission": "areas",
+      "speaker": "diego",
+      "text": "El almacén está lleno, pero buena parte son productos sin terminar. Ocupan espacio sin completar los pedidos.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "preocupado",
+      "choices": [
+        {
+          "label": "¿Inventario lleno significa stock disponible?",
+          "reply": "Solo los productos terminados sirven para el despacho.",
+          "event": "areas",
+          "items": [
+            "inventario"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué se acumula?",
+          "reply": "Aquí están las entradas, los productos en proceso y las salidas.",
+          "event": "areas",
+          "items": [
+            "inventario"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué necesitamos coordinar?",
+          "reply": "Cuándo preparar lotes y cuándo puede recibirlos el siguiente equipo.",
+          "event": "areas",
+          "items": [
+            "inventario"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "monica",
+      "mission": "monica",
+      "speaker": "monica",
+      "text": "Las horas extra aumentaron. El personal señala cansancio y problemas de coordinación. Varias esperas ocurren entre áreas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "preocupado",
+      "choices": [
+        {
+          "label": "¿Qué necesita el personal?",
+          "reply": "Prioridades claras y tiempos de descanso.",
+          "event": "monica",
+          "items": [
+            "laboral"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Cómo registraron la situación?",
+          "reply": "Con el informe de horas extra y comentarios de cada turno.",
+          "event": "monica",
+          "items": [
+            "laboral"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿A quién debemos escuchar al probar cambios?",
+          "reply": "A las personas de cada etapa. Saben dónde se pierde tiempo.",
+          "event": "monica",
+          "items": [
+            "laboral"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "sintesis",
+      "mission": "sintesis",
+      "speaker": "gabriela",
+      "text": "Tenemos cajas en espera, reprocesos y presión sobre el personal. Alargar turnos sin reorganizar el flujo conserva la limitación. Probemos mejoras conceptuales con presupuesto de 100 unidades.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Voy a priorizar el cuello de botella.",
+          "reply": "Comprueba qué etapa se convierte en el siguiente límite.",
+          "event": "sintesis",
+          "conclude": false
+        },
+        {
+          "label": "Quiero considerar calidad y bienestar.",
+          "reply": "Incluye esos efectos junto a la capacidad.",
+          "event": "sintesis",
+          "conclude": false
+        },
+        {
+          "label": "¿Puedo probar varias combinaciones?",
+          "reply": "Sí. Compara y ajusta cuanto quieras. No estamos cambiando maquinaria real.",
+          "event": "sintesis",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "reunion",
+      "mission": "reunion",
+      "speaker": "victoria",
+      "text": "Meridian necesita mil unidades diarias. Si no pueden cumplir, tendremos que revisar el contrato.",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Expliquemos qué sabemos y qué falta comprobar.",
+          "reply": "Revisemos un calendario realista.",
+          "next": "ramiro-final",
+          "conclude": false
+        },
+        {
+          "label": "Conversemos sobre entregas parciales.",
+          "reply": "Puedo llevar esa propuesta al equipo de compras.",
+          "next": "ramiro-final",
+          "conclude": false
+        },
+        {
+          "label": "Presentemos los resultados como simulación.",
+          "reply": "Necesitaremos comprobarlos antes de comprometernos.",
+          "next": "ramiro-final",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "ramiro-final",
+      "mission": "reunion",
+      "speaker": "ramiro",
+      "text": "Podemos pedir más horas si necesitamos entregar pronto. Gabriela, ¿tu propuesta permite prometer mil unidades?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "preocupado",
+      "choices": [
+        {
+          "label": "Primero hay que verificar los resultados.",
+          "reply": "Gabriela: «Haremos una prueba antes de prometer entregas».",
+          "event": "reunion",
+          "conclude": false
+        },
+        {
+          "label": "Podemos negociar mientras probamos.",
+          "reply": "Gabriela: «Anotemos qué podemos cumplir ahora».",
+          "event": "reunion",
+          "conclude": false
+        },
+        {
+          "label": "Hay que considerar al personal y los reprocesos.",
+          "reply": "Gabriela: «Incluyamos esos indicadores en el piloto».",
+          "event": "reunion",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "gabriela",
+      "text": "Ya comparamos el flujo original y el rediseño. ¿Qué propones para el próximo pedido?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Aumentar las horas sin reorganizar el proceso.",
+          "reply": "Eso mantiene el cuello de botella y puede aumentar la presión sobre el personal.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Implementar mejoras gradualmente y verificar calidad y bienestar.",
+          "reply": "Propondremos una prueba supervisada con objetivos y criterios de seguimiento.",
+          "flags": [
+            "responsable"
+          ],
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Negociar un calendario temporal mientras reorganizamos la producción.",
+          "reply": "Presentaremos un calendario provisional y mediremos los cambios antes de comprometernos.",
+          "flags": [
+            "responsable"
+          ],
+          "event": "decision",
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "produccion",
+      "name": "Informe de producción mensual",
+      "body": "Demanda: 1 000 unidades/día. Terminadas: 650. Pendientes: 350 por día. Rechazos: 12 %. Horas extra y productos sin terminar en aumento.",
+      "kind": "Registro ficticio · Planta Industrial Nova",
+      "icon": "document"
+    },
+    {
+      "id": "pedidos",
+      "name": "Informe de pedidos pendientes",
+      "body": "Faltan 350 unidades por día frente a la demanda. Meridian solicita 1 000 unidades diarias.",
+      "kind": "Registro ficticio · Planta Industrial Nova",
+      "icon": "document"
+    },
+    {
+      "id": "personal",
+      "name": "Registro de observaciones del personal",
+      "body": "Se acumulan cajas antes del ensamblaje. En otras áreas falta material y hay esperas.",
+      "kind": "Registro ficticio · Planta Industrial Nova",
+      "icon": "document"
+    },
+    {
+      "id": "calidad",
+      "name": "Informe de control de calidad",
+      "body": "El 12 % de los productos se rechaza en el registro ficticio. Las correcciones ocupan tiempo de revisión.",
+      "kind": "Registro ficticio · Planta Industrial Nova",
+      "icon": "document"
+    },
+    {
+      "id": "inventario",
+      "name": "Informe de inventario",
+      "body": "El almacén tiene productos en proceso. Los lotes terminados disponibles para despacho son una parte del inventario.",
+      "kind": "Registro ficticio · Planta Industrial Nova",
+      "icon": "document"
+    },
+    {
+      "id": "diagrama",
+      "name": "Diagrama de capacidad productiva",
+      "body": "Recepción: 1 200. Preparación: 1 100. Ensamblaje: 700. Calidad: 900. Empaquetado: 1 000 unidades/día. El menor valor fija el límite teórico: 700 antes de otras pérdidas.",
+      "kind": "Registro ficticio · Planta Industrial Nova",
+      "icon": "document"
+    },
+    {
+      "id": "laboral",
+      "name": "Informe de condiciones laborales",
+      "body": "Aumentaron las horas extra. El personal reporta cansancio, esperas y problemas de coordinación.",
+      "kind": "Registro ficticio · Planta Industrial Nova",
+      "icon": "document"
+    }
+  ],
+  "process": {
+    "inspection": "capacidad",
+    "design": "mejoras",
+    "options": ["recepcion", "ensamblaje", "empaquetado"],
+    "award": "diagrama",
+    "limit": 100,
+    "stages": [
+      {
+        "id": "recepcion",
+        "title": "Recepción de materiales",
+        "capacity": 1200
+      },
+      {
+        "id": "preparacion",
+        "title": "Preparación",
+        "capacity": 1100
+      },
+      {
+        "id": "ensamblaje",
+        "title": "Ensamblaje",
+        "capacity": 700
+      },
+      {
+        "id": "calidad",
+        "title": "Control de calidad",
+        "capacity": 900
+      },
+      {
+        "id": "empaquetado",
+        "title": "Empaquetado",
+        "capacity": 1000
+      }
+    ],
+    "upgrades": [
+      {
+        "id": "ensamblaje",
+        "title": "Reorganización del ensamblaje",
+        "cost": 40,
+        "stage": "ensamblaje",
+        "capacity": 1000,
+        "detail": "Capacidad de ensamblaje de 700 a 1 000 unidades diarias."
+      },
+      {
+        "id": "calidad",
+        "title": "Optimización del control de calidad",
+        "cost": 25,
+        "stage": "calidad",
+        "capacity": 1100,
+        "quality": true,
+        "detail": "Capacidad de revisión de 900 a 1 100 unidades diarias. Menos reprocesos en la representación."
+      },
+      {
+        "id": "almacen",
+        "title": "Coordinación del almacén",
+        "cost": 15,
+        "storage": true,
+        "detail": "Mejor coordinación de materiales y menos acumulación innecesaria."
+      },
+      {
+        "id": "bienestar",
+        "title": "Capacitación y bienestar laboral",
+        "cost": 20,
+        "wellbeing": true,
+        "detail": "Mejor coordinación, aprendizaje y condiciones laborales."
+      },
+      {
+        "id": "empaquetado",
+        "title": "Mejora del empaquetado",
+        "cost": 20,
+        "stage": "empaquetado",
+        "capacity": 1200,
+        "detail": "Capacidad de empaquetado de 1 000 a 1 200 unidades diarias."
+      }
+    ]
+  },
+  "endings": [
+    {
+      "id": "aprende",
+      "title": "Una fábrica que aprende",
+      "flags": [
+        "responsable",
+        "equilibrado"
+      ],
+      "body": "La dirección autoriza una prueba piloto supervisada. Gabriela observará el flujo, los reprocesos y las condiciones laborales antes de ampliar los cambios. «Una buena mejora beneficia al proceso y a quienes forman parte de él»."
+    },
+    {
+      "id": "siguiente",
+      "title": "El siguiente cuello de botella",
+      "flags": [
+        "responsable",
+        "productividad"
+      ],
+      "body": "La propuesta mejora la capacidad teórica, pero quedan límites o necesidades de calidad y bienestar. Gabriela propone volver al simulador, probar otra combinación y verificarla antes de prometer entregas."
+    },
+    {
+      "id": "esfuerzo",
+      "title": "Más esfuerzo, mismo problema",
+      "body": "Gabriela mantiene los compromisos bajo revisión. Aumentar la actividad sin atender la menor capacidad puede elevar la acumulación y el cansancio. «Antes de usar más recursos, averigüemos qué está limitando todo el proceso»."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "6:30 A. M.",
+      "PLANTA INDUSTRIAL NOVA",
+      "Las máquinas nunca dejaban de funcionar.",
+      "Los trabajadores cumplían jornadas cada vez más exigentes.",
+      "Los almacenes estaban llenos. Pero los pedidos seguían sin llegar a tiempo.",
+      "Algo dentro de aquella fábrica no tenía sentido.",
+      "LA FÁBRICA QUE NUNCA DUERME"
+    ],
+    "epilogue": [
+      {
+        "title": "Rutas de Ciudad Horizonte",
+        "speaker": "diego",
+        "file": true,
+        "body": "Diego: «Un proveedor acaba de avisar que sus entregas se retrasarán».\n\nGabriela: «¿Sabemos por qué?»\n\nDiego abre el mapa: «Hay dificultades en las rutas comerciales. El instituto está estudiando los desvíos y aún quedan conexiones viales por habilitar»."
+      },
+      {
+        "title": "Todo proceso forma parte de algo más grande."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Ingeniería Industrial",
+      "body": "Practicaste optimización, identificación de cuellos de botella, productividad, gestión de recursos, control de calidad, planificación, logística, trabajo en equipo, mejora continua y bienestar laboral.",
+      "questions": [
+        "¿Qué disfrutaste más: entrevistar, analizar el flujo o combinar mejoras?",
+        "¿Qué cambió cuando mejoraste el ensamblaje?",
+        "¿Qué observarías durante una prueba piloto?"
+      ]
+    }
+  }
+}

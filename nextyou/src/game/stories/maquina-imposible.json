@@ -1,0 +1,902 @@
+{
+  "id": "maquina-imposible",
+  "title": "La máquina imposible",
+  "profession": "Ingeniería Mecánica",
+  "city": "Ciudad Horizonte",
+  "intro": "Primera jornada supervisada en el Centro de Ingeniería Mecánica Atlas.",
+  "guest": "ramiro",
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "mechanical",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Entrada de Atlas",
+      "waiting": "Taller de diseño mecánico",
+      "valeria": "Oficina de Andrés",
+      "archive": "Laboratorio de análisis mecánico",
+      "negotiation": "Centro de simulación",
+      "library": "Documentación técnica",
+      "junior": "Análisis de datos",
+      "interview": "Sala de coordinación"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "andres",
+        "label": "Andrés",
+        "nodes": {
+          "inicio": "inicio",
+          "equipo": "equipo"
+        },
+        "hiddenDuring": "decision"
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "label": "Mateo",
+        "person": "mateo",
+        "node": "mateo",
+        "only": "fuentes"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Sofía",
+        "person": "sofia",
+        "node": "sofia",
+        "only": "fuentes"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Esteban",
+        "person": "esteban",
+        "node": "esteban",
+        "only": "fuentes"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "label": "Gabriela",
+        "person": "gabriela",
+        "node": "gabriela",
+        "only": "fuentes"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Modelo mecánico virtual",
+        "activity": "mechanics",
+        "only": "modelo"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "label": "Valeria",
+        "person": "valeria",
+        "node": "valeria",
+        "only": "valeria"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "label": "Gráficos de funcionamiento",
+        "activity": "gallery",
+        "only": "registros"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "label": "Valeria",
+        "person": "valeria",
+        "node": "patron",
+        "only": "patron"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Laboratorio virtual",
+        "activity": "mechanics",
+        "only": "laboratorio"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Mesa de propuestas",
+        "activity": "mechanics",
+        "only": "propuesta"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "label": "Ramiro",
+        "person": "ramiro",
+        "node": "ramiro",
+        "only": "ramiro"
+      },
+      {
+        "x": 800,
+        "y": 421,
+        "label": "Andrés",
+        "person": "andres",
+        "node": "decision",
+        "only": "decision"
+      }
+    ]
+  },
+  "characters": {
+    "gabriela": {
+      "name": "Gabriela",
+      "role": "Ingeniera supervisora",
+      "jacket": "#b07843",
+      "hair": "#372d42",
+      "skin": "#b77d5d",
+      "long": true
+    },
+    "ramiro": {
+      "name": "Ramiro",
+      "role": "Gerencia de producción",
+      "jacket": "#616e98",
+      "hair": "#40372f",
+      "skin": "#ce9470",
+      "long": false
+    },
+    "andres": {
+      "name": "Andrés",
+      "role": "Ingeniero supervisor",
+      "jacket": "#436989",
+      "hair": "#392e37",
+      "skin": "#be8964",
+      "long": false
+    },
+    "sofia": {
+      "name": "Sofía",
+      "role": "Diseño mecánico",
+      "jacket": "#bb754b",
+      "hair": "#422d39",
+      "skin": "#a77052",
+      "long": true
+    },
+    "mateo": {
+      "name": "Mateo",
+      "role": "Mantenimiento",
+      "jacket": "#6b7784",
+      "hair": "#362d2d",
+      "skin": "#cd9c72",
+      "long": false
+    },
+    "valeria": {
+      "name": "Valeria",
+      "role": "Análisis de funcionamiento",
+      "jacket": "#845f93",
+      "hair": "#423443",
+      "skin": "#c68160",
+      "long": true
+    },
+    "esteban": {
+      "name": "Esteban",
+      "role": "Fabricante",
+      "jacket": "#645e78",
+      "hair": "#302a35",
+      "skin": "#d3a080",
+      "long": false
+    }
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Una máquina que no debería fallar"
+    },
+    {
+      "id": "2",
+      "title": "Todos tienen una explicación"
+    },
+    {
+      "id": "3",
+      "title": "Las piezas de un sistema"
+    },
+    {
+      "id": "4",
+      "title": "El patrón oculto"
+    },
+    {
+      "id": "5",
+      "title": "Una decisión bajo presión"
+    }
+  ],
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Recibe el informe",
+      "description": "Habla con Andrés en su oficina.",
+      "objective": "Habla con Andrés en su oficina.",
+      "npc": "andres",
+      "items": [
+        "inicial"
+      ],
+      "event": "inicio"
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Escucha cuatro explicaciones",
+      "description": "Habla con Mateo, Sofía, Esteban y Gabriela en cualquier orden.",
+      "objective": "Habla con Mateo, Sofía, Esteban y Gabriela en cualquier orden.",
+      "items": [
+        "historial",
+        "digital",
+        "fabricante",
+        "produccion"
+      ],
+      "event": "fuentes",
+      "completion": "Reuniste las cuatro fuentes para revisar el sistema."
+    },
+    {
+      "id": "modelo",
+      "chapter": "3",
+      "title": "Relaciona piezas y funciones",
+      "description": "Abre el modelo en el Centro de simulación.",
+      "objective": "Abre el modelo en el Centro de simulación.",
+      "items": [
+        "diagrama"
+      ],
+      "event": "modelo",
+      "completion": "Identificaste las funciones y cómo cooperan para mover el sistema."
+    },
+    {
+      "id": "valeria",
+      "chapter": "4",
+      "title": "Consulta el análisis",
+      "description": "Busca a Valeria en Análisis de datos.",
+      "objective": "Busca a Valeria en Análisis de datos.",
+      "npc": "valeria",
+      "event": "valeria"
+    },
+    {
+      "id": "registros",
+      "chapter": "4",
+      "title": "Compara tres registros",
+      "description": "Consulta los gráficos junto a Valeria.",
+      "objective": "Consulta los gráficos junto a Valeria.",
+      "items": [
+        "comparativo"
+      ],
+      "event": "registros"
+    },
+    {
+      "id": "patron",
+      "chapter": "4",
+      "title": "Formula una hipótesis",
+      "description": "Comenta el patrón con Valeria.",
+      "objective": "Comenta el patrón con Valeria.",
+      "npc": "valeria",
+      "event": "patron"
+    },
+    {
+      "id": "equipo",
+      "chapter": "4",
+      "title": "Contrasta el alcance de las pruebas",
+      "description": "Vuelve a la oficina de Andrés.",
+      "objective": "Vuelve a la oficina de Andrés.",
+      "npc": "andres",
+      "event": "equipo"
+    },
+    {
+      "id": "laboratorio",
+      "chapter": "4",
+      "title": "Experimenta con variables",
+      "description": "Abre el laboratorio virtual en el Centro de simulación.",
+      "objective": "Abre el laboratorio virtual en el Centro de simulación.",
+      "event": "laboratorio"
+    },
+    {
+      "id": "propuesta",
+      "chapter": "4",
+      "title": "Distribuye el presupuesto",
+      "description": "Abre la mesa de propuestas del Centro de simulación.",
+      "objective": "Abre la mesa de propuestas del Centro de simulación.",
+      "event": "propuesta"
+    },
+    {
+      "id": "ramiro",
+      "chapter": "5",
+      "title": "Escucha la petición de Nova",
+      "description": "Habla con Ramiro en el Centro de simulación.",
+      "objective": "Habla con Ramiro en el Centro de simulación.",
+      "npc": "ramiro",
+      "event": "ramiro"
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta tu recomendación",
+      "description": "Habla con Andrés en el Centro de simulación.",
+      "objective": "Habla con Andrés en el Centro de simulación.",
+      "npc": "andres",
+      "event": "decision"
+    }
+  ],
+  "items": [
+    {
+      "id": "inicial",
+      "name": "Informe preliminar de funcionamiento",
+      "body": "Pruebas iniciales satisfactorias. Funcionamiento sin carga estable. En producción: temperatura y vibración variables e interrupciones recurrentes.",
+      "kind": "Registro ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "historial",
+      "name": "Historial de mantenimiento",
+      "body": "Pruebas breves estables. Los eventos aparecen después de un periodo prolongado.",
+      "kind": "Registro ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "digital",
+      "name": "Modelo mecánico digital",
+      "body": "Cinco componentes conceptuales. El sistema debe estudiarse como conjunto.",
+      "kind": "Registro ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "fabricante",
+      "name": "Informe de pruebas del fabricante",
+      "body": "Las condiciones evaluadas fueron carga reducida y duración breve.",
+      "kind": "Registro ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "produccion",
+      "name": "Registro de condiciones de producción",
+      "body": "Las interrupciones se concentran en pedidos grandes. Una detención afecta a la línea de Nova.",
+      "kind": "Registro ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "diagrama",
+      "name": "Diagrama funcional del sistema mecánico",
+      "body": "Motor, transmisión, engranajes, gestión térmica y módulo de trabajo. Juntos convierten y transfieren movimiento para una función de producción.",
+      "kind": "Registro ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "comparativo",
+      "name": "Informe comparativo de funcionamiento",
+      "body": "La prueba inicial se mantuvo estable. En producción habitual hubo más variación. En alta demanda las señales fueron más irregulares y se registraron interrupciones.",
+      "kind": "Registro ficticio · Atlas",
+      "icon": "document"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "andres",
+      "text": "Nova compró una máquina para aumentar su capacidad. Al principio pasó las pruebas. En producción empezó a detenerse. ¿Qué investigarías primero?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Diseño e interacción.",
+          "reply": "Compara qué representa el modelo y cómo se relacionan las piezas.",
+          "event": "inicio",
+          "items": [
+            "inicial"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Registros de producción.",
+          "reply": "Busca diferencias entre turnos y pedidos.",
+          "event": "inicio",
+          "items": [
+            "inicial"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Condiciones de prueba y de trabajo.",
+          "reply": "Revisa qué condiciones se reprodujeron antes de la entrega.",
+          "event": "inicio",
+          "items": [
+            "inicial"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "mateo",
+      "mission": "fuentes",
+      "speaker": "mateo",
+      "text": "Las inspecciones no mostraron un problema evidente. Las interrupciones aparecen después de un tiempo. Las pruebas breves no las reproducen.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "preocupado",
+      "choices": [
+        {
+          "label": "¿Cuándo se interrumpió?",
+          "reply": "El historial reúne los turnos prolongados.",
+          "event": "fuentes",
+          "items": [
+            "historial"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué observaste en pruebas breves?",
+          "reply": "Funcionamiento estable durante lo que duró la prueba.",
+          "event": "fuentes",
+          "items": [
+            "historial"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué falta saber?",
+          "reply": "Si el patrón se repite bajo condiciones equivalentes.",
+          "event": "fuentes",
+          "items": [
+            "historial"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "sofia",
+      "mission": "fuentes",
+      "speaker": "sofia",
+      "text": "El modelo representa las piezas. Necesitamos entender qué sucede cuando trabajan juntas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Dónde consulto el modelo?",
+          "reply": "En el banco virtual del Centro de simulación.",
+          "event": "fuentes",
+          "items": [
+            "digital"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Cada componente cumple una función?",
+          "reply": "Sí. En el modelo puedes asociar las cinco funciones.",
+          "event": "fuentes",
+          "items": [
+            "digital"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿El modelo explica el problema?",
+          "reply": "Ayuda a formular hipótesis. Luego revisa los datos.",
+          "event": "fuentes",
+          "items": [
+            "digital"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "esteban",
+      "mission": "fuentes",
+      "speaker": "esteban",
+      "text": "Las pruebas de entrega fueron satisfactorias en las condiciones evaluadas. Compáralas con las de la planta.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué carga usaron?",
+          "reply": "Una carga reducida durante una prueba breve.",
+          "event": "fuentes",
+          "items": [
+            "fabricante"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué midieron?",
+          "reply": "Temperatura, vibración y continuidad en ese periodo.",
+          "event": "fuentes",
+          "items": [
+            "fabricante"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Podemos consultar el informe?",
+          "reply": "Aquí tienes el alcance y los resultados.",
+          "event": "fuentes",
+          "items": [
+            "fabricante"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "gabriela",
+      "mission": "fuentes",
+      "speaker": "gabriela",
+      "text": "La máquina se interrumpe más cuando llegan pedidos grandes. Una detención afecta a toda la línea de Nova.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Pasa igual en todos los turnos?",
+          "reply": "Se repite sobre todo en los turnos de alta demanda.",
+          "event": "fuentes",
+          "items": [
+            "produccion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Cómo lo sabe la planta?",
+          "reply": "Comparamos el volumen pedido y el registro de interrupciones.",
+          "event": "fuentes",
+          "items": [
+            "produccion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Podemos consultar los datos?",
+          "reply": "Sí, aquí están las condiciones de producción.",
+          "event": "fuentes",
+          "items": [
+            "produccion"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "valeria",
+      "mission": "valeria",
+      "speaker": "valeria",
+      "text": "Comparé la prueba inicial con los turnos habituales y los de alta demanda. En la pantalla puedes revisar cómo cambian las señales durante cada registro.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "preocupado",
+      "choices": [
+        {
+          "label": "Revisaré las tres series.",
+          "reply": "Mira el principio, la mitad y el final.",
+          "event": "valeria",
+          "conclude": false
+        },
+        {
+          "label": "¿Dónde aparecen interrupciones?",
+          "reply": "En el registro de alta demanda. Observa qué más cambió.",
+          "event": "valeria",
+          "conclude": false
+        },
+        {
+          "label": "¿La temperatura prueba el origen?",
+          "reply": "Las señales coinciden en el tiempo. Todavía falta probar qué explica el patrón.",
+          "event": "valeria",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "patron",
+      "mission": "patron",
+      "speaker": "valeria",
+      "text": "Comparaste tres condiciones distintas. ¿Qué interpretación está mejor respaldada?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "preocupado",
+      "choices": [
+        {
+          "label": "Las interrupciones parecen relacionarse con el funcionamiento prolongado.",
+          "reply": "El patrón merece investigarse. La coincidencia entre señales todavía no demuestra la causa.",
+          "flags": [
+            "patron"
+          ],
+          "event": "patron",
+          "conclude": false
+        },
+        {
+          "label": "Todos los componentes están defectuosos.",
+          "reply": "Los gráficos no prueban defectos individuales. Compáralos con el alcance de la prueba.",
+          "event": "patron",
+          "conclude": false
+        },
+        {
+          "label": "Las condiciones de prueba y producción eran equivalentes.",
+          "reply": "La duración, la carga y las señales registradas muestran diferencias.",
+          "event": "patron",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "equipo",
+      "mission": "equipo",
+      "speaker": "andres",
+      "text": "Las pruebas iniciales no reprodujeron por completo las condiciones de Nova. Sofía quiere comparar la respuesta conjunta y Esteban ofrece revisar el alcance con el equipo.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Probemos varias combinaciones en el laboratorio.",
+          "reply": "Distingue lo que el modelo sugiere de lo que falta validar.",
+          "event": "equipo",
+          "conclude": false
+        },
+        {
+          "label": "¿Ya sabemos qué componente explica todo?",
+          "reply": "No tenemos evidencia suficiente para atribuirlo a una pieza.",
+          "event": "equipo",
+          "conclude": false
+        },
+        {
+          "label": "¿Podemos pedir apoyo al fabricante?",
+          "reply": "Sí. Compartamos las condiciones de evaluación y los registros.",
+          "event": "equipo",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "ramiro",
+      "mission": "ramiro",
+      "speaker": "ramiro",
+      "text": "Las interrupciones retrasan los pedidos. ¿Podemos garantizar que mañana funcionará correctamente?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "preocupado",
+      "choices": [
+        {
+          "label": "Todavía necesitamos validar la hipótesis.",
+          "reply": "Andrés: «Ya podemos proponer la evaluación y compartir sus límites».",
+          "event": "ramiro",
+          "conclude": false
+        },
+        {
+          "label": "Podemos coordinar entregas mientras evaluamos.",
+          "reply": "Ramiro anota qué pedidos pueden reprogramarse.",
+          "event": "ramiro",
+          "conclude": false
+        },
+        {
+          "label": "Compartamos qué sabemos y qué falta.",
+          "reply": "Andrés comparará las observaciones con la propuesta.",
+          "event": "ramiro",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "andres",
+      "text": "Tenemos información para proponer una investigación supervisada. ¿Qué le recomendarías a la planta?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Declarar resuelto el problema con las pruebas iniciales.",
+          "reply": "Esas pruebas no cubrieron todas las condiciones observadas.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Reproducir las condiciones de producción en evaluaciones supervisadas.",
+          "reply": "Podremos validar las hipótesis antes de autorizar cambios.",
+          "flags": [
+            "responsable"
+          ],
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Coordinar una evaluación progresiva con el fabricante y reorganizar temporalmente la producción.",
+          "reply": "Cada equipo tendrá tareas claras mientras se verifican las hipótesis.",
+          "flags": [
+            "responsable"
+          ],
+          "event": "decision",
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "mechanics": {
+    "model": "modelo",
+    "lab": "laboratorio",
+    "budget": "propuesta",
+    "award": "diagrama",
+    "limit": 100,
+    "components": [
+      {
+        "title": "Motor",
+        "body": "Transforma energía en movimiento mecánico."
+      },
+      {
+        "title": "Transmisión",
+        "body": "Lleva el movimiento entre componentes."
+      },
+      {
+        "title": "Engranajes",
+        "body": "Transmiten el movimiento y cambian sus características."
+      },
+      {
+        "title": "Gestión térmica",
+        "body": "Ayuda a mantener condiciones adecuadas de funcionamiento."
+      },
+      {
+        "title": "Módulo de trabajo",
+        "body": "Realiza la función productiva del sistema."
+      }
+    ],
+    "programs": [
+      {
+        "id": "diseno",
+        "title": "Evaluación especializada del diseño",
+        "cost": 25,
+        "hypothesis": "Interacción de componentes",
+        "detail": "Permite comparar modelos. Falta contrastarlos con los registros."
+      },
+      {
+        "id": "pruebas",
+        "title": "Ampliación de pruebas virtuales",
+        "cost": 20,
+        "hypothesis": "Duración y carga",
+        "detail": "Compara condiciones. El modelo requiere validación profesional."
+      },
+      {
+        "id": "termica",
+        "title": "Evaluación de la gestión térmica",
+        "cost": 30,
+        "hypothesis": "Temperatura y estabilidad",
+        "detail": "Examina la relación. Una coincidencia no establece causalidad."
+      },
+      {
+        "id": "compatibilidad",
+        "title": "Revisión de compatibilidad",
+        "cost": 35,
+        "hypothesis": "Respuesta conjunta de componentes",
+        "detail": "Examinará la adaptación a la demanda. Los resultados deben comprobarse."
+      },
+      {
+        "id": "seguimiento",
+        "title": "Seguimiento del rendimiento",
+        "cost": 15,
+        "hypothesis": "Variación entre turnos",
+        "detail": "Reúne datos. Por sí solo no explica el origen."
+      }
+    ]
+  },
+  "gallery": {
+    "mission": "registros",
+    "title": "Registros comparativos",
+    "award": "comparativo",
+    "style": "mechanical",
+    "photos": [
+      {
+        "id": "a",
+        "title": "A · Prueba inicial",
+        "body": "Carga reducida. Temperatura y vibración estables. Sin interrupciones.",
+        "values": [
+          20,
+          20,
+          21,
+          18,
+          18,
+          18
+        ]
+      },
+      {
+        "id": "b",
+        "title": "B · Producción habitual",
+        "body": "Carga variable. La temperatura crece y la vibración presenta variaciones moderadas.",
+        "values": [
+          25,
+          43,
+          56,
+          22,
+          34,
+          31
+        ]
+      },
+      {
+        "id": "c",
+        "title": "C · Alta demanda",
+        "body": "Carga elevada. Mayor incremento térmico, vibración irregular e interrupciones al final.",
+        "values": [
+          34,
+          63,
+          88,
+          31,
+          66,
+          49
+        ]
+      }
+    ]
+  },
+  "endings": [
+    {
+      "id": "comprendida",
+      "title": "La máquina comprendida",
+      "flags": [
+        "responsable",
+        "patron",
+        "fundamentada"
+      ],
+      "body": "El equipo aprueba una evaluación técnica especializada. Andrés señala que entender las interacciones entre movimiento, energía y condiciones de trabajo requiere comparar hipótesis con evidencia."
+    },
+    {
+      "id": "hipotesis",
+      "title": "Una hipótesis prometedora",
+      "flags": [
+        "responsable",
+        "patron"
+      ],
+      "body": "Andrés programa nuevas evaluaciones. El patrón merece atención y quedan variables por comprobar. Puedes volver al laboratorio y ajustar la propuesta."
+    },
+    {
+      "id": "rapida",
+      "title": "Una respuesta demasiado rápida",
+      "body": "Andrés explica que una explicación posible necesita datos que la respalden. El equipo conserva las hipótesis abiertas antes de autorizar cambios."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "8:20 A. M.",
+      "CENTRO DE INGENIERÍA MECÁNICA ATLAS",
+      "La máquina había superado todas las pruebas del fabricante.",
+      "En producción se detenía una y otra vez.",
+      "Los informes decían que todo estaba bien. Algo seguía sin funcionar.",
+      "LA MÁQUINA IMPOSIBLE"
+    ],
+    "epilogue": [
+      {
+        "title": "Un nuevo proyecto de movilidad",
+        "speaker": "sofia",
+        "art": "electric-vehicle",
+        "body": "Sofía abre un modelo de vehículo eléctrico. «Quieren investigar cómo transportar personas usando menos energía». Andrés responde: «Trabajaremos con especialistas en electrónica y automatización»."
+      },
+      {
+        "title": "Comprender el movimiento es el primer paso para transformar el futuro."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Ingeniería Mecánica",
+      "body": "Interpretaste diagramas y gráficos, analizaste movimiento y energía, formulaste hipótesis, probaste un modelo y coordinaste una propuesta de evaluación.",
+      "questions": [
+        "¿Qué disfrutaste más: interpretar el modelo, comparar los gráficos o experimentar?",
+        "¿Qué diferencia entre pruebas cambió tu hipótesis?",
+        "¿Qué dato pedirías antes de recomendar un cambio?"
+      ]
+    }
+  }
+}

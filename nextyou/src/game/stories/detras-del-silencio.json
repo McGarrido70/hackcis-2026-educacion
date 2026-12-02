@@ -1,0 +1,835 @@
+{
+  "id": "detras-del-silencio",
+  "title": "Detrás del silencio",
+  "profession": "Psicología",
+  "city": "Ciudad Horizonte",
+  "intro": "Tu primera jornada de prácticas en el Centro de Orientación Psicológica Horizonte.",
+  "guest": "adrian",
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "counseling",
+    "startInside": true,
+    "interviewAfter": "entrevista",
+    "roomNames": {
+      "library": "Biblioteca",
+      "archive": "Sala de registros",
+      "junior": "Sala de materiales",
+      "valeria": "Consultorio de Mariana",
+      "reception": "Recepción del centro",
+      "waiting": "Espacio de descanso",
+      "interview": "Consultorio de orientación",
+      "negotiation": "Sala de actividades grupales"
+    },
+    "targets": [
+      {
+        "x": 109,
+        "y": 437,
+        "label": "Laura · Recepción",
+        "person": "laura",
+        "note": "Mariana te espera en su consultorio al fondo del pasillo."
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Dra. Mariana",
+        "person": "mariana",
+        "nodes": {
+          "inicio": "inicio",
+          "supervision": "supervision",
+          "invitacion": "invitacion",
+          "decision": "decision"
+        }
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Adrián",
+        "person": "adrian",
+        "nodes": {
+          "entrevista": "consentimiento",
+          "permiso": "permiso",
+          "compartir": "compartir"
+        },
+        "unlock": "entrevista"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Patricia",
+        "person": "patricia",
+        "node": "patricia",
+        "only": "perspectivas"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "label": "Valentina",
+        "person": "valentina",
+        "node": "valentina",
+        "only": "perspectivas"
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "label": "Gabriel",
+        "person": "gabriel",
+        "node": "gabriel",
+        "only": "perspectivas"
+      },
+      {
+        "x": 604,
+        "y": 428,
+        "label": "Páginas autorizadas del cuaderno",
+        "activity": "gallery",
+        "only": "cuaderno"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "El estudiante perfecto"
+    },
+    {
+      "id": "2",
+      "title": "Una conversación difícil"
+    },
+    {
+      "id": "3",
+      "title": "Las diferentes versiones"
+    },
+    {
+      "id": "4",
+      "title": "El cuaderno olvidado"
+    }
+  ],
+  "characters": {
+    "mariana": {
+      "name": "Dra. Mariana",
+      "role": "Psicóloga supervisora",
+      "jacket": "#7b689f",
+      "hair": "#372c3a",
+      "skin": "#b6785b",
+      "long": true
+    },
+    "laura": {
+      "name": "Laura",
+      "role": "Recepción",
+      "jacket": "#688d72",
+      "hair": "#543637",
+      "skin": "#d2936d",
+      "long": true
+    },
+    "adrian": {
+      "name": "Adrián",
+      "role": "Estudiante",
+      "jacket": "#5d7ea2",
+      "hair": "#332d46",
+      "skin": "#bc835f",
+      "long": false
+    },
+    "valentina": {
+      "name": "Valentina",
+      "role": "Amiga de Adrián",
+      "jacket": "#c47d77",
+      "hair": "#3a2a3a",
+      "skin": "#9d684f",
+      "long": true
+    },
+    "patricia": {
+      "name": "Patricia",
+      "role": "Madre de Adrián",
+      "jacket": "#a46880",
+      "hair": "#4a332d",
+      "skin": "#c48967",
+      "long": true
+    },
+    "gabriel": {
+      "name": "Gabriel",
+      "role": "Orientador educativo",
+      "jacket": "#608977",
+      "hair": "#382a29",
+      "skin": "#c9916b",
+      "long": false
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Recibe la ficha inicial",
+      "description": "Habla con Mariana en su consultorio.",
+      "objective": "Habla con Mariana en su consultorio.",
+      "npc": "mariana",
+      "items": [
+        "ficha"
+      ],
+      "event": "inicio"
+    },
+    {
+      "id": "entrevista",
+      "chapter": "2",
+      "title": "Escucha a Adrián",
+      "description": "Acompaña a Mariana a conversar con Adrián.",
+      "objective": "Acompaña a Mariana a conversar con Adrián.",
+      "npc": "adrian",
+      "items": [
+        "conversacion"
+      ],
+      "event": "entrevista"
+    },
+    {
+      "id": "supervision",
+      "chapter": "2",
+      "title": "Acuerda cómo continuar",
+      "description": "Consulta a Mariana sobre el siguiente paso.",
+      "objective": "Consulta a Mariana sobre el siguiente paso.",
+      "npc": "mariana",
+      "event": "supervision"
+    },
+    {
+      "id": "perspectivas",
+      "chapter": "3",
+      "title": "Escucha tres perspectivas",
+      "description": "Conversa con Patricia, Valentina y Gabriel en cualquier orden.",
+      "objective": "Conversa con Patricia, Valentina y Gabriel en cualquier orden.",
+      "items": [
+        "familia",
+        "social",
+        "educacion"
+      ],
+      "event": "perspectivas",
+      "completion": "Reuniste tres perspectivas. Cada una aporta observaciones y preguntas distintas."
+    },
+    {
+      "id": "invitacion",
+      "chapter": "4",
+      "title": "Escucha la propuesta de Adrián",
+      "description": "Vuelve con Mariana al consultorio.",
+      "objective": "Vuelve con Mariana al consultorio.",
+      "npc": "mariana",
+      "event": "invitacion"
+    },
+    {
+      "id": "permiso",
+      "chapter": "4",
+      "title": "Confirma el permiso de Adrián",
+      "description": "Habla con Adrián antes de abrir el cuaderno.",
+      "objective": "Habla con Adrián antes de abrir el cuaderno.",
+      "npc": "adrian",
+      "event": "permiso"
+    },
+    {
+      "id": "cuaderno",
+      "chapter": "4",
+      "title": "Revisa el material autorizado",
+      "description": "Abre las cuatro páginas que Adrián dejó a su lado.",
+      "objective": "Abre las cuatro páginas que Adrián dejó a su lado.",
+      "items": [
+        "intereses"
+      ],
+      "event": "cuaderno",
+      "completion": "Revisaste las páginas que Adrián eligió compartir."
+    },
+    {
+      "id": "compartir",
+      "chapter": "4",
+      "title": "Devuelve la palabra a Adrián",
+      "description": "Pregúntale qué quiere que el equipo comprenda.",
+      "objective": "Pregúntale qué quiere que el equipo comprenda.",
+      "npc": "adrian",
+      "event": "compartir"
+    },
+    {
+      "id": "organizar",
+      "chapter": "4",
+      "title": "Organiza las perspectivas",
+      "description": "Abre Comprender antes de interpretar desde el inventario.",
+      "objective": "Abre Comprender antes de interpretar desde el inventario.",
+      "event": "organizar"
+    },
+    {
+      "id": "decision",
+      "chapter": "4",
+      "title": "Acompaña su decisión",
+      "description": "Comparte tu propuesta con Mariana.",
+      "objective": "Comparte tu propuesta con Mariana.",
+      "npc": "mariana",
+      "event": "decision"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "mariana",
+      "text": "Adrián tiene 17 años. Ha faltado a clases y dejó varios concursos. Su familia y sus profesores están preocupados. Te comparto la ficha: muestra qué cambió y deja abierta la pregunta de por qué.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "neutral",
+      "choices": [
+        {
+          "label": "¿Qué quiere conversar Adrián?",
+          "reply": "Dejemos que lo cuente con sus propias palabras.",
+          "event": "inicio",
+          "items": [
+            "ficha"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué sabemos por ahora?",
+          "reply": "Tenemos observaciones de asistencia y participación. Primero escuchemos su perspectiva.",
+          "event": "inicio",
+          "items": [
+            "ficha"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Puedo participar en la conversación?",
+          "reply": "Voy a presentarte y él decidirá si se siente cómodo con tu presencia.",
+          "event": "inicio",
+          "items": [
+            "ficha"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "consentimiento",
+      "mission": "entrevista",
+      "speaker": "mariana",
+      "text": "Adrián, hoy me acompaña una persona en prácticas. ¿Te parece bien conversar con ambos? Puedes pedir que sigamos a solas o saltarte cualquier pregunta.",
+      "scene": "interview",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "neutral",
+      "choices": [
+        {
+          "label": "Esperar a que Adrián responda.",
+          "reply": "Adrián: «Sí, está bien. Si necesito parar, se los digo».",
+          "next": "adrian",
+          "flags": [
+            "permiso-entrevista"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Aclarar qué se anotará.",
+          "reply": "Adrián: «De acuerdo con que anoten un resumen para el equipo. Avísenme si necesitan algo más».",
+          "next": "adrian",
+          "flags": [
+            "permiso-entrevista"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Ofrecerle empezar por lo que él elija.",
+          "reply": "Adrián: «Me parece bien que esté aquí. Quiero contar por qué dejé los concursos».",
+          "next": "adrian",
+          "flags": [
+            "permiso-entrevista"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "adrian",
+      "mission": "entrevista",
+      "speaker": "adrian",
+      "text": "No entiendo por qué todos están tan preocupados. Dejé algunas actividades. Supongo que están molestos porque mis notas bajaron.",
+      "scene": "interview",
+      "mode": "importante",
+      "expression": "preocupado",
+      "portrait": "preocupado",
+      "choices": [
+        {
+          "label": "¿Cómo te has sentido con todos estos cambios?",
+          "reply": "Me cuesta descansar cuando siento que queda algo por demostrar. Antes me gustaban los concursos; ahora cada logro parece traer una expectativa nueva.",
+          "event": "entrevista",
+          "items": [
+            "conversacion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué disfrutabas antes y cómo lo vives ahora?",
+          "reply": "Me gustaba concursar y también dibujar. Últimamente siento que tengo que elegir lo que otros esperan antes que lo que disfruto.",
+          "event": "entrevista",
+          "items": [
+            "conversacion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué te gustaría que las personas entendieran?",
+          "reply": "Que todavía me importa mi futuro. Quisiera probar otras cosas, pero temo decepcionar a alguien.",
+          "event": "entrevista",
+          "items": [
+            "conversacion"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "supervision",
+      "mission": "supervision",
+      "speaker": "mariana",
+      "text": "Escuchar lleva tiempo. Adrián autorizó que, bajo mi supervisión, pidamos a Patricia, Valentina y Gabriel sus observaciones. Acordó que podemos preguntar por cambios y actividades, conservando en privado lo hablado aquí.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "neutral",
+      "choices": [
+        {
+          "label": "Preguntaré qué observaron directamente.",
+          "reply": "Distingue lo observado de lo que cada persona supone.",
+          "event": "supervision",
+          "flags": [
+            "permiso-entorno"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntaré qué apoyo podrían ofrecer.",
+          "reply": "Aclara que Adrián decidirá con nosotros si quiere ese apoyo.",
+          "event": "supervision",
+          "flags": [
+            "permiso-entorno"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Comprobaré en qué aspectos coinciden.",
+          "reply": "También registra las diferencias. Cada persona conoce una parte de su experiencia.",
+          "event": "supervision",
+          "flags": [
+            "permiso-entorno"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "patricia",
+      "mission": "perspectivas",
+      "speaker": "patricia",
+      "text": "Siempre le fue bien. Su padre y yo trabajamos para darle oportunidades. Queremos que tenga un futuro estable. Últimamente dejó algunas actividades y me cuesta saber cómo ayudarlo.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "preocupado",
+      "portrait": "preocupado",
+      "choices": [
+        {
+          "label": "¿Qué apoyo le gustaría ofrecerle?",
+          "reply": "Quisiera escucharlo sin que cada conversación termine hablando de notas.",
+          "event": "perspectivas",
+          "items": [
+            "familia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué significa un futuro estable para usted?",
+          "reply": "Que pueda elegir y sostenerse. A veces hablo de una carrera concreta como si fuera la única opción.",
+          "event": "perspectivas",
+          "items": [
+            "familia"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué cambios vio personalmente?",
+          "reply": "Dejó dos concursos. Las demás actividades las conozco por lo que me contaron.",
+          "event": "perspectivas",
+          "items": [
+            "familia"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "valentina",
+      "mission": "perspectivas",
+      "speaker": "valentina",
+      "text": "Hablábamos mucho de música y dibujo. Teníamos una idea para una exposición. Luego dejó de encontrar tiempo. A veces pienso que siente que siempre tiene que demostrar algo.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "duda",
+      "choices": [
+        {
+          "label": "¿Qué solían hacer juntos?",
+          "reply": "Dibujábamos personajes. Hace unas semanas guardó el proyecto para estudiar.",
+          "event": "perspectivas",
+          "items": [
+            "social"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Lo de demostrar algo te lo dijo él?",
+          "reply": "Es una impresión mía. Prefiero que él explique cómo lo vive.",
+          "event": "perspectivas",
+          "items": [
+            "social"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué podrías ofrecerle?",
+          "reply": "Invitarlo a dibujar una tarde. Podemos acordar algo pequeño si le apetece.",
+          "event": "perspectivas",
+          "items": [
+            "social"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "gabriel",
+      "mission": "perspectivas",
+      "speaker": "gabriel",
+      "text": "Adrián recibió varios reconocimientos. Su asistencia y participación cambiaron este trimestre. Algunos docentes hablan de su futuro como si ya estuviera definido. Sus preferencias podrían ser distintas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué consta en el informe?",
+          "reply": "Fechas de asistencia y actividades. Las causas no se registraron.",
+          "event": "perspectivas",
+          "items": [
+            "educacion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Alguien le preguntó qué quería estudiar?",
+          "reply": "En la última reunión se habló de posibles carreras. Vale la pena reservarle espacio para responder por sí mismo.",
+          "event": "perspectivas",
+          "items": [
+            "educacion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué podría hacer el centro educativo?",
+          "reply": "Si él está de acuerdo, podemos hablar de apoyos concretos y revisar juntos la carga actual.",
+          "event": "perspectivas",
+          "items": [
+            "educacion"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "invitacion",
+      "mission": "invitacion",
+      "speaker": "mariana",
+      "text": "Adrián me dijo que quiere compartir algunos dibujos. Pídele que él te muestre qué páginas desea que veas. El resto de su cuaderno es privado.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "neutral",
+      "choices": [
+        {
+          "label": "Le dejaré elegir qué mostrar.",
+          "reply": "Él marcará el alcance del permiso.",
+          "event": "invitacion",
+          "conclude": false
+        },
+        {
+          "label": "¿Podemos anotar lo que nos cuente?",
+          "reply": "Pregúntale primero y conserva solo el resumen que acepte compartir.",
+          "event": "invitacion",
+          "conclude": false
+        },
+        {
+          "label": "¿Qué hacemos si cambia de opinión?",
+          "reply": "Guardamos el cuaderno y seguimos conversando sobre lo que él quiera.",
+          "event": "invitacion",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "permiso",
+      "mission": "permiso",
+      "speaker": "adrian",
+      "text": "Hace tiempo quería mostrar esto. Elegí cuatro páginas. Puedes verlas y anotar un resumen para Mariana. Las otras páginas prefiero guardarlas para mí.",
+      "scene": "interview",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "tranquilo",
+      "choices": [
+        {
+          "label": "Leer solo las cuatro páginas que elegiste.",
+          "reply": "Gracias. Dejé esas páginas juntas.",
+          "event": "permiso",
+          "flags": [
+            "permiso-cuaderno"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Confirmar que el resumen se queda con Mariana.",
+          "reply": "Así me siento cómodo. No necesito que se reproduzcan los dibujos.",
+          "event": "permiso",
+          "flags": [
+            "permiso-cuaderno"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Dejar que decidas cuándo seguimos.",
+          "reply": "Quiero compartirlas ahora. Si cambio de opinión, te aviso.",
+          "event": "permiso",
+          "flags": [
+            "permiso-cuaderno"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "compartir",
+      "mission": "compartir",
+      "speaker": "adrian",
+      "text": "Todos esperan que estudie una carrera exitosa. Nunca me preguntan qué quiero hacer. Sí me interesa mi futuro, pero siento que estoy viviendo uno que otros eligieron por mí.",
+      "scene": "interview",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué te gustaría explorar primero?",
+          "reply": "Quiero probar la exposición y ver qué aprendo.",
+          "event": "compartir",
+          "conclude": false
+        },
+        {
+          "label": "¿Qué te ayudaría a decirlo en casa?",
+          "reply": "Quisiera empezar contando por qué dibujo y que me escuchen antes de opinar.",
+          "event": "compartir",
+          "conclude": false
+        },
+        {
+          "label": "¿Qué apoyo quieres del equipo?",
+          "reply": "Ayuda para ordenar mis pendientes y decidir cuáles ideas quiero probar.",
+          "event": "compartir",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "mariana",
+      "text": "Comprender a Adrián requiere considerar varias perspectivas y escuchar lo que él diga. Ahora podemos pensar qué apoyo ofrecer. ¿Qué propones, bajo supervisión?",
+      "scene": "interview",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "tranquilo",
+      "choices": [
+        {
+          "label": "Pedirle que deje de inmediato todas las actividades que le generan presión.",
+          "reply": "Cambiar todo sin preguntarle podría quitarle cosas que valora. Primero averigüemos qué quiere conservar y qué apoyo necesita.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Abrir un espacio de diálogo y acompañarlo a explorar sus intereses y decisiones.",
+          "reply": "Podemos empezar por lo que él quiera explorar y, si acepta, conversar con su familia.",
+          "event": "decision",
+          "flags": [
+            "dialogo"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Ordenar responsabilidades con él y explorar intereses poco a poco.",
+          "reply": "Acordemos con Adrián qué quiere priorizar y cómo revisaremos juntos los apoyos.",
+          "event": "decision",
+          "flags": [
+            "ritmo"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ficha",
+      "name": "Ficha inicial de orientación",
+      "body": "Rendimiento anterior alto y participación en concursos escolares. La asistencia disminuyó y dejó algunas actividades. La familia expresó preocupación. Las causas todavía se desconocen.",
+      "kind": "Material ficticio · Orientación supervisada",
+      "icon": "document"
+    },
+    {
+      "id": "conversacion",
+      "name": "Conversación con Adrián",
+      "body": "Resumen consentido para el equipo. Adrián quiere que escuchen sus prioridades y poder conversar sobre su futuro a su ritmo.",
+      "topic": "apoyo",
+      "alternateTopics": [
+        "expectativas"
+      ],
+      "kind": "Material ficticio · Orientación supervisada",
+      "icon": "document"
+    },
+    {
+      "id": "familia",
+      "name": "Perspectiva familiar",
+      "body": "Patricia valora la estabilidad y reconoce que suele sugerir una carrera concreta. Quiere apoyar a Adrián y aprender a escucharlo.",
+      "topic": "expectativas",
+      "alternateTopics": [
+        "apoyo"
+      ],
+      "kind": "Material ficticio · Orientación supervisada",
+      "icon": "document"
+    },
+    {
+      "id": "social",
+      "name": "Perspectiva social",
+      "body": "Valentina recuerda el dibujo compartido y observa que Adrián dejó de reservarle tiempo. Distingue su impresión de lo que él contó.",
+      "topic": "intereses",
+      "alternateTopics": [
+        "cambios"
+      ],
+      "kind": "Material ficticio · Orientación supervisada",
+      "icon": "document"
+    },
+    {
+      "id": "educacion",
+      "name": "Informe de orientación educativa",
+      "body": "El centro registra cambios en asistencia y participación. El informe anota que algunos docentes han expresado expectativas sobre su futuro.",
+      "topic": "cambios",
+      "alternateTopics": [
+        "expectativas"
+      ],
+      "kind": "Material ficticio · Orientación supervisada",
+      "icon": "document"
+    },
+    {
+      "id": "intereses",
+      "name": "Intereses personales",
+      "body": "Resumen autorizado. Adrián quiere probar el dibujo, la animación y una exposición a su ritmo. Compartió cuatro páginas; el resto es privado.",
+      "topic": "intereses",
+      "kind": "Material ficticio · Orientación supervisada",
+      "icon": "folder"
+    }
+  ],
+  "gallery": {
+    "mission": "cuaderno",
+    "title": "Páginas que Adrián quiso compartir",
+    "award": "intereses",
+    "requiredFlag": "permiso-cuaderno",
+    "style": "notebook",
+    "photos": [
+      {
+        "id": "characters",
+        "title": "Bocetos de personajes",
+        "body": "Adrián diseñó una exploradora y su compañero. Junto al dibujo anotó ideas para contar una historia sobre la amistad."
+      },
+      {
+        "id": "scenery",
+        "title": "Diseños de escenarios",
+        "body": "Ciudad Horizonte en pixel art. Adrián imaginó una plaza con árboles, casas y lugares para conversar."
+      },
+      {
+        "id": "plan",
+        "title": "Planificación de proyectos artísticos",
+        "body": "Primero un personaje, luego un escenario. Adrián quiere mostrar un pequeño prototipo y pedir comentarios antes de ampliarlo."
+      },
+      {
+        "id": "activities",
+        "title": "Actividades que quiere intentar",
+        "body": "Dibujar con Valentina, aprender animación de videojuegos y participar en la exposición del centro. Son ideas que quiere explorar a su ritmo."
+      }
+    ]
+  },
+  "board": {
+    "mission": "organizar",
+    "title": "Comprender antes de interpretar",
+    "prompt": "Organiza estas perspectivas como puntos para conversar con Adrián. Una tarjeta puede sugerir más de una lectura. Elige la que te gustaría explorar con Mariana.",
+    "topics": {
+      "expectativas": "Expectativas externas",
+      "intereses": "Intereses personales",
+      "cambios": "Cambios observados",
+      "apoyo": "Necesidades de apoyo y comunicación"
+    },
+    "completeFlag": "contexto"
+  },
+  "endings": [
+    {
+      "id": "voz",
+      "title": "Su propia voz",
+      "flags": [
+        "dialogo",
+        "contexto"
+      ],
+      "body": "Adrián acepta seguir explorando sus intereses en orientación. Con su permiso, Mariana propone conversar con su familia.\n\nAdrián: «Todavía no sé qué quiero hacer. Me gustaría tener la oportunidad de descubrirlo».\n\nMariana: «Podemos acompañarte mientras decides»."
+    },
+    {
+      "id": "paso",
+      "title": "Un paso a la vez",
+      "flags": [
+        "ritmo",
+        "contexto"
+      ],
+      "body": "Adrián elige una responsabilidad que quiere ordenar y reserva tiempo para una actividad que disfruta. Mariana acuerda revisar con él qué apoyo necesita en las próximas sesiones.\n\nMariana: «A veces avanzar empieza por tener un lugar donde puedas hablar sin sentirte juzgado»."
+    },
+    {
+      "id": "escuchar",
+      "title": "Escuchar mejor",
+      "body": "Mariana propone volver a escuchar qué espera Adrián del proceso antes de decidir cualquier cambio. Señala qué perspectivas todavía hay que contrastar y le devuelve la palabra a Adrián. El equipo acuerda continuar el acompañamiento."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "3:15 P. M.",
+      "CENTRO DE ORIENTACIÓN PSICOLÓGICA",
+      "Durante meses, todos habían felicitado a Adrián por sus logros.",
+      "Buenas calificaciones. Concursos. Reconocimientos.",
+      "Hasta que un día dejó de participar.",
+      "Todos tenían una explicación.",
+      "Pero nadie le había preguntado qué estaba ocurriendo.",
+      "DETRÁS DEL SILENCIO"
+    ],
+    "epilogue": [
+      {
+        "title": "Un proyecto para la exposición",
+        "speaker": "adrian",
+        "art": "city-sketch",
+        "body": "Valentina se acerca a la computadora de Adrián: «¿Finalmente decidiste participar en la exposición?»\n\nAdrián: «Sí. Quiero intentarlo. No sé hasta dónde llegará, pero esta vez quiero descubrirlo por mí mismo»."
+      },
+      {
+        "title": "Cada persona tiene una historia que merece ser escuchada."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Psicología",
+      "body": "Practicaste escucha activa, observación, empatía, comunicación interpersonal, interpretación del contexto, análisis de perspectivas, ética profesional y respeto por la autonomía.",
+      "questions": [
+        "¿Qué disfrutaste más: escuchar, comparar perspectivas o buscar maneras de acompañar?",
+        "¿Qué pregunta ayudó a que Adrián se expresara con sus propias palabras?",
+        "¿Cómo distinguirías una observación de una interpretación?"
+      ]
+    }
+  }
+}

@@ -1,0 +1,773 @@
+{
+  "id": "los-planos-del-olvido",
+  "title": "Los planos del olvido",
+  "profession": "Arquitectura",
+  "city": "Ciudad Horizonte",
+  "intro": "Es tu primer día como practicante de Arquitectura en el estudio Áurea.",
+  "guest": "victoria",
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "architecture",
+    "startInside": true,
+    "roomNames": {
+      "library": "Biblioteca de materiales",
+      "archive": "Sala de planos históricos",
+      "junior": "Oficina de proyectos",
+      "valeria": "Oficina de Elena",
+      "reception": "Entrada del estudio Áurea",
+      "waiting": "Taller de diseño",
+      "interview": "Sala técnica",
+      "negotiation": "Sala de presentación"
+    },
+    "targets": [
+      {
+        "person": "elena",
+        "x": 775,
+        "y": 139,
+        "label": "Elena Salazar",
+        "nodes": {
+          "inicio": "inicio",
+          "sintesis": "sintesis"
+        }
+      },
+      {
+        "person": "amelia",
+        "x": 784,
+        "y": 431,
+        "label": "Amelia",
+        "nodes": {
+          "memoria": "memoria"
+        }
+      },
+      {
+        "person": "ines",
+        "x": 357,
+        "y": 171,
+        "label": "Inés",
+        "nodes": {
+          "archivo": "archivo",
+          "hallazgo": "hallazgo"
+        }
+      },
+      {
+        "person": "tomas",
+        "x": 572,
+        "y": 431,
+        "label": "Tomás",
+        "nodes": {
+          "consultas": "tomas"
+        }
+      },
+      {
+        "person": "bruno",
+        "x": 319,
+        "y": 426,
+        "label": "Bruno",
+        "nodes": {
+          "consultas": "bruno"
+        }
+      },
+      {
+        "person": "victoria",
+        "x": 847,
+        "y": 401,
+        "label": "Victoria",
+        "nodes": {
+          "cliente": "cliente",
+          "decision": "decision"
+        },
+        "unlock": "cliente"
+      },
+      {
+        "x": 302,
+        "y": 153,
+        "label": "Mesa de comparación de planos",
+        "activity": "plans",
+        "only": "comparacion"
+      },
+      {
+        "x": 356,
+        "y": 435,
+        "label": "Mesa de diseño arquitectónico",
+        "activity": "design",
+        "only": "diseno"
+      }
+    ]
+  },
+  "architecture": {
+    "plans": "comparacion",
+    "design": "diseno",
+    "award": "recuperado"
+  },
+  "presentation": {
+    "edition": {
+      "ending": "integracion",
+      "title": "Maqueta conceptual",
+      "body": "La distribución propuesta pasa a estudios de estructura, accesibilidad, costos y permisos."
+    },
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "10:30 A. M.",
+      "ESTUDIO DE ARQUITECTURA ÁUREA",
+      "Durante más de setenta años, aquel edificio había formado parte de la ciudad.",
+      "Ahora sería reemplazado por un moderno centro comercial.",
+      "Los nuevos planos estaban casi terminados.",
+      "Pero alguien había olvidado revisar los antiguos.",
+      "LOS PLANOS DEL OLVIDO"
+    ],
+    "epilogue": [
+      {
+        "title": "Sala de planos históricos",
+        "body": "Inés abre una caja de fotografías antiguas. Una imagen de la inauguración muestra a un grupo de estudiantes frente a la biblioteca.",
+        "art": "archive-photo"
+      },
+      {
+        "title": "Inés",
+        "speaker": "ines",
+        "body": "Qué curioso… aquí también funcionaba una escuela de arte.",
+        "art": "archive-photo"
+      },
+      {
+        "title": "EXPOSICIÓN DE JÓVENES ARTISTAS DE CIUDAD HORIZONTE",
+        "art": "exhibition"
+      },
+      {
+        "title": "Las ciudades también tienen memoria."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Arquitectura",
+      "body": "¿Qué actividades disfrutaste más?",
+      "questions": [
+        "Interpretación de planos",
+        "Diseño de espacios",
+        "Creatividad",
+        "Visualización espacial",
+        "Análisis del entorno urbano",
+        "Distribución de recursos",
+        "Accesibilidad",
+        "Conservación del patrimonio",
+        "Comunicación de propuestas"
+      ]
+    }
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Una ciudad que cambia"
+    },
+    {
+      "id": "2",
+      "title": "La memoria de un lugar"
+    },
+    {
+      "id": "3",
+      "title": "El patio desaparecido"
+    },
+    {
+      "id": "4",
+      "title": "¿Demoler o transformar?"
+    },
+    {
+      "id": "5",
+      "title": "Un proyecto diferente"
+    },
+    {
+      "id": "6",
+      "title": "El futuro del edificio"
+    }
+  ],
+  "characters": {
+    "elena": {
+      "name": "Elena Salazar",
+      "role": "Arquitecta supervisora",
+      "jacket": "#a65445",
+      "hair": "#432c2a",
+      "skin": "#bd855f",
+      "long": true
+    },
+    "bruno": {
+      "name": "Bruno",
+      "role": "Diseñador arquitectónico",
+      "jacket": "#284e55",
+      "hair": "#282531",
+      "skin": "#d59c72",
+      "long": false
+    },
+    "amelia": {
+      "name": "Amelia",
+      "role": "Vecina de Ciudad Horizonte",
+      "jacket": "#8a733f",
+      "hair": "#c1b9ad",
+      "skin": "#986045",
+      "long": true
+    },
+    "tomas": {
+      "name": "Tomás",
+      "role": "Ingeniero civil",
+      "jacket": "#656d43",
+      "hair": "#513d34",
+      "skin": "#c68f68",
+      "long": false
+    },
+    "ines": {
+      "name": "Inés",
+      "role": "Responsable del archivo histórico municipal",
+      "jacket": "#704b76",
+      "hair": "#2d2430",
+      "skin": "#9b653f",
+      "long": true
+    },
+    "victoria": {
+      "name": "Victoria",
+      "role": "Gerente financiera",
+      "jacket": "#8b6441",
+      "hair": "#453049",
+      "skin": "#cd9376",
+      "long": true
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "El encargo",
+      "description": "Habla con Elena en su oficina.",
+      "objective": "Habla con Elena en su oficina.",
+      "event": "inicio",
+      "npc": "elena"
+    },
+    {
+      "id": "memoria",
+      "chapter": "2",
+      "title": "Una visita inesperada",
+      "description": "Investiga el edificio con Amelia en la sala de presentación.",
+      "objective": "Investiga el edificio con Amelia en la sala de presentación.",
+      "event": "memoria",
+      "npc": "amelia"
+    },
+    {
+      "id": "archivo",
+      "chapter": "2",
+      "title": "Consulta al archivo",
+      "description": "Consulta a Inés en la sala de planos históricos.",
+      "objective": "Consulta a Inés en la sala de planos históricos.",
+      "event": "archivo",
+      "npc": "ines"
+    },
+    {
+      "id": "documentos",
+      "chapter": "2",
+      "title": "Documentos de archivo",
+      "description": "Inspecciona los tres documentos en el inventario.",
+      "objective": "Inspecciona los tres documentos en el inventario.",
+      "event": "documentos",
+      "inspections": [
+        "original",
+        "fotos",
+        "registro"
+      ]
+    },
+    {
+      "id": "comparacion",
+      "chapter": "3",
+      "title": "El patio desaparecido",
+      "description": "Compara los dos planos en la sala de planos históricos.",
+      "objective": "Compara los dos planos en la sala de planos históricos.",
+      "event": "comparacion"
+    },
+    {
+      "id": "hallazgo",
+      "chapter": "3",
+      "title": "Una lectura distinta",
+      "description": "Muestra el plano recuperado a Inés.",
+      "objective": "Muestra el plano recuperado a Inés.",
+      "event": "hallazgo",
+      "npc": "ines"
+    },
+    {
+      "id": "consultas",
+      "chapter": "4",
+      "title": "Dos perspectivas",
+      "description": "Consulta a Tomás en la sala técnica y a Bruno en el taller.",
+      "objective": "Consulta a Tomás en la sala técnica y a Bruno en el taller.",
+      "event": "consultas",
+      "items": [
+        "estructura",
+        "comercio"
+      ]
+    },
+    {
+      "id": "sintesis",
+      "chapter": "4",
+      "title": "De vuelta con Elena",
+      "description": "Presenta los informes a Elena en su oficina.",
+      "objective": "Presenta los informes a Elena en su oficina.",
+      "event": "sintesis",
+      "npc": "elena"
+    },
+    {
+      "id": "cliente",
+      "chapter": "5",
+      "title": "Un proyecto diferente",
+      "description": "Habla con Victoria en la sala de presentación.",
+      "objective": "Habla con Victoria en la sala de presentación.",
+      "event": "cliente",
+      "npc": "victoria"
+    },
+    {
+      "id": "diseno",
+      "chapter": "5",
+      "title": "Construye tu propio espacio",
+      "description": "Diseña una propuesta arquitectónica en el taller.",
+      "objective": "Diseña una propuesta arquitectónica en el taller.",
+      "event": "diseno"
+    },
+    {
+      "id": "decision",
+      "chapter": "6",
+      "title": "El futuro del edificio",
+      "description": "Presenta y justifica tu propuesta en la sala de presentación.",
+      "objective": "Presenta y justifica tu propuesta en la sala de presentación.",
+      "event": "decision",
+      "npc": "victoria"
+    }
+  ],
+  "items": [
+    {
+      "id": "preliminar",
+      "name": "Plano preliminar del proyecto comercial",
+      "body": "Distribución preliminar · Entrada principal conectada a pasillos de circulación. Los pasillos distribuyen el acceso a locales comerciales y zona de restaurantes. El estacionamiento se plantea al fondo.",
+      "kind": "Documento",
+      "icon": "document"
+    },
+    {
+      "id": "foto",
+      "name": "Fotografía histórica del edificio",
+      "body": "En la imagen se ven columnas alrededor de un patio abierto. A través de los ventanales se distinguen estanterías y mesas de lectura.",
+      "kind": "Documento",
+      "icon": "document"
+    },
+    {
+      "id": "original",
+      "name": "Plano arquitectónico original",
+      "body": "Entrada, biblioteca, patio central abierto, salas de actividades, galerías de circulación y ventanales amplios hacia el interior.",
+      "kind": "Documento",
+      "icon": "document"
+    },
+    {
+      "id": "fotos",
+      "name": "Fotografías históricas",
+      "body": "Los vecinos reunidos en las galerías y los lectores junto a las ventanas muestran cómo se utilizaban el patio y la biblioteca.",
+      "kind": "Documento",
+      "icon": "document"
+    },
+    {
+      "id": "registro",
+      "name": "Registro de actividades culturales",
+      "body": "Lectura pública, talleres vecinales y exposiciones. Las actividades se repartían entre la biblioteca y las salas conectadas al patio.",
+      "kind": "Documento",
+      "icon": "document"
+    },
+    {
+      "id": "recuperado",
+      "name": "Plano histórico recuperado",
+      "body": "El patio central permitía la entrada de luz natural y organizaba las salas a su alrededor. Las reformas cubrieron el patio, subdividieron galerías y taparon parte de las ventanas.",
+      "kind": "Documento",
+      "icon": "document"
+    },
+    {
+      "id": "estructura",
+      "name": "Informe estructural preliminar",
+      "body": "Se observan signos de deterioro. Las posibilidades de conservar el patio y las galerías quedan condicionadas a una evaluación especializada.",
+      "kind": "Documento",
+      "icon": "document"
+    },
+    {
+      "id": "comercio",
+      "name": "Informe de necesidades comerciales",
+      "body": "Meridian requiere accesos claros y espacios comercialmente atractivos. Conservar elementos existentes cambia costos y puede aportar identidad al proyecto.",
+      "kind": "Documento",
+      "icon": "document"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "elena",
+      "scene": "valeria",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "tranquilo",
+      "text": "Bienvenido. Hoy trabajarás con nosotros en un proyecto importante.\n\nGrupo Meridian quiere construir un centro comercial en el centro de la ciudad. El terreno está ocupado por un edificio antiguo que actualmente tiene poco uso.\n\nAntes de finalizar nuestra propuesta, debemos revisar las características del lugar. Aquí tienes el plano preliminar.\n\nUn proyecto arquitectónico no comienza dibujando paredes. Comienza comprendiendo el lugar y las necesidades de quienes lo utilizarán.\n\n¿Qué investigarías primero?",
+      "choices": [
+        {
+          "label": "Las características del terreno y del edificio existente.",
+          "reply": "Revisa cómo se usaba el lugar y qué cambió en el espacio.",
+          "event": "inicio",
+          "items": [
+            "preliminar"
+          ]
+        },
+        {
+          "label": "Las necesidades de los futuros usuarios.",
+          "reply": "Escucha a los vecinos y observa qué actividades podrían compartir.",
+          "event": "inicio",
+          "items": [
+            "preliminar"
+          ]
+        },
+        {
+          "label": "La relación del proyecto con su entorno urbano.",
+          "reply": "Investiga cómo se conectaba el edificio con el barrio.",
+          "event": "inicio",
+          "items": [
+            "preliminar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "memoria",
+      "mission": "memoria",
+      "speaker": "amelia",
+      "scene": "negotiation",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "preocupado",
+      "text": "Me enteré de que quieren reemplazar el edificio. Cuando era niña, aquel lugar estaba lleno de vida.\n\nAllí funcionaba una biblioteca, se organizaban exposiciones y los vecinos realizaban actividades culturales. Muchas personas de mi generación aprendieron a leer en ese edificio.\n\nEntiendo que la ciudad necesita cambiar. Pero me pregunto si realmente tenemos que perder todo lo que existía antes.",
+      "choices": [
+        {
+          "label": "Examinar su fotografía.",
+          "reply": "Mira los ventanales que daban hacia el centro del edificio. Quizá el archivo conserve el plano.",
+          "event": "memoria",
+          "items": [
+            "foto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "archivo",
+      "mission": "archivo",
+      "speaker": "ines",
+      "scene": "archive",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "text": "Tenemos algunos documentos sobre ese edificio. Fue construido hace más de setenta años.\n\nSin embargo, muchos de sus planos originales nunca fueron digitalizados.\n\nQuizá encuentres algo interesante entre estos archivos.",
+      "choices": [
+        {
+          "label": "Recibir los tres documentos.",
+          "reply": "Abre cada documento para revisar qué aportan al caso.",
+          "event": "archivo",
+          "items": [
+            "original",
+            "fotos",
+            "registro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hallazgo",
+      "mission": "hallazgo",
+      "speaker": "ines",
+      "scene": "archive",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "sorpresa",
+      "text": "Ahora entiendo por qué los documentos antiguos describían un edificio tan diferente.\n\nGran parte de su diseño original quedó oculta con las modificaciones posteriores.\n\nEl patio central iluminaba la biblioteca y organizaba las galerías. El estado actual solo cuenta una parte de la historia.",
+      "choices": [
+        {
+          "label": "Consultar las posibilidades de recuperación.",
+          "reply": "Tomás puede explicar el estado de la estructura. Bruno conoce las necesidades comerciales.",
+          "event": "hallazgo"
+        }
+      ]
+    },
+    {
+      "id": "tomas",
+      "mission": "consultas",
+      "speaker": "tomas",
+      "scene": "interview",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "text": "El edificio presenta deterioro y necesita una evaluación estructural especializada.\n\nAlgunas zonas podrían recuperarse, pero todavía no podemos garantizarlo.\n\nAntes de intervenir, debemos determinar qué elementos pueden conservarse de manera segura.",
+      "choices": [
+        {
+          "label": "Recibir el informe estructural.",
+          "reply": "Incluye las evaluaciones pendientes al presentar la propuesta.",
+          "event": "consultas",
+          "items": [
+            "estructura"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bruno",
+      "mission": "consultas",
+      "speaker": "bruno",
+      "scene": "waiting",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "duda",
+      "text": "El cliente quiere un proyecto moderno y comercialmente atractivo.\n\nConservar partes del edificio cambiaría nuestros planos y posiblemente los costos.\n\nAunque también podría darle al proyecto una identidad que otros centros comerciales no tienen.",
+      "choices": [
+        {
+          "label": "Recibir las necesidades comerciales.",
+          "reply": "El cliente quiere locales, un acceso claro y espacios que atraigan a los visitantes.",
+          "event": "consultas",
+          "items": [
+            "comercio"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sintesis",
+      "mission": "sintesis",
+      "speaker": "elena",
+      "scene": "valeria",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "tranquilo",
+      "text": "Tenemos un edificio con una historia importante y un cliente que necesita un espacio comercial.\n\nTambién tenemos restricciones económicas, funcionales y técnicas.\n\nQuizá el verdadero desafío no sea elegir entre el pasado y el futuro. Quizá podamos diseñar una manera de relacionarlos.",
+      "choices": [
+        {
+          "label": "Preparar una alternativa.",
+          "reply": "Victoria acaba de llegar. Llevemos los planos recuperados a la sala de presentación.",
+          "event": "sintesis"
+        }
+      ]
+    },
+    {
+      "id": "cliente",
+      "mission": "cliente",
+      "speaker": "victoria",
+      "scene": "negotiation",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "text": "Meridian necesita una propuesta atractiva para sus inversionistas. El proyecto comercial ya estaba prácticamente aprobado internamente. ¿Por qué deberíamos cambiarlo ahora?",
+      "choices": [
+        {
+          "label": "Escuchar a Elena",
+          "reply": "Veamos qué revelaron los planos encontrados.",
+          "next": "cliente-elena"
+        }
+      ]
+    },
+    {
+      "id": "cliente-elena",
+      "mission": "cliente",
+      "speaker": "elena",
+      "scene": "negotiation",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "tranquilo",
+      "text": "Encontramos características que no habían sido consideradas. Existe la posibilidad de recuperar espacios históricos e integrarlos con nuevas actividades.",
+      "choices": [
+        {
+          "label": "Escuchar a Victoria",
+          "reply": "¿Podemos estudiar una propuesta diferente?",
+          "next": "cliente-acuerdo"
+        }
+      ]
+    },
+    {
+      "id": "cliente-acuerdo",
+      "mission": "cliente",
+      "speaker": "victoria",
+      "scene": "negotiation",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "duda",
+      "text": "Si pueden demostrar que la propuesta es funcional y económicamente razonable, estoy dispuesta a revisarla.",
+      "choices": [
+        {
+          "label": "Diseñar en el taller",
+          "reply": "Trabaja con 100 unidades ficticias y trae una propuesta para conversar.",
+          "event": "cliente"
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "elena",
+      "scene": "negotiation",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "text": "Hemos llegado al momento de presentar nuestra propuesta.\n\nTenemos varias posibilidades, pero cada una implica decisiones diferentes.",
+      "choices": [
+        {
+          "label": "Desarrollar una nueva construcción comercial.",
+          "reply": "Documenta el valor histórico del edificio y respeta las evaluaciones y autorizaciones necesarias.",
+          "next": "defensa-nueva"
+        },
+        {
+          "label": "Combinar recuperación histórica y nuevos usos.",
+          "reply": "Integra espacios históricos con actividades comerciales y culturales, sujeto a estudios técnicos y permisos.",
+          "next": "defensa-mixta"
+        },
+        {
+          "label": "Proponer una recuperación principalmente cultural.",
+          "reply": "Identifica opciones de financiamiento y sostenibilidad para la biblioteca y las actividades comunitarias.",
+          "next": "defensa-cultural"
+        }
+      ]
+    },
+    {
+      "id": "defensa-nueva",
+      "mission": "decision",
+      "speaker": "elena",
+      "scene": "negotiation",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "duda",
+      "text": "Documenta el valor histórico del edificio y respeta las evaluaciones y autorizaciones necesarias.\n\n¿Qué evidencia y prioridades guían tu propuesta?",
+      "choices": [
+        {
+          "label": "Priorizar la demanda comercial, documentar la historia y contrastar costos con los informes.",
+          "reply": "Queda registrada tu justificación. Los estudios profesionales y las autorizaciones determinarán qué se puede llevar a cabo.",
+          "event": "decision",
+          "conclude": true,
+          "architecture": {
+            "strategy": "nueva",
+            "reason": "comercio"
+          }
+        },
+        {
+          "label": "Usar el plano recuperado y el testimonio vecinal para combinar luz natural, comercio y cultura.",
+          "reply": "Queda registrada tu justificación. Los estudios profesionales y las autorizaciones determinarán qué se puede llevar a cabo.",
+          "event": "decision",
+          "conclude": true,
+          "architecture": {
+            "strategy": "nueva",
+            "reason": "integracion"
+          }
+        },
+        {
+          "label": "Recuperar servicios culturales y buscar financiamiento según el registro y las necesidades vecinales.",
+          "reply": "Queda registrada tu justificación. Los estudios profesionales y las autorizaciones determinarán qué se puede llevar a cabo.",
+          "event": "decision",
+          "conclude": true,
+          "architecture": {
+            "strategy": "nueva",
+            "reason": "comunidad"
+          }
+        }
+      ]
+    },
+    {
+      "id": "defensa-mixta",
+      "mission": "decision",
+      "speaker": "elena",
+      "scene": "negotiation",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "duda",
+      "text": "Integra espacios históricos con actividades comerciales y culturales, sujeto a estudios técnicos y permisos.\n\n¿Qué evidencia y prioridades guían tu propuesta?",
+      "choices": [
+        {
+          "label": "Priorizar la demanda comercial, documentar la historia y contrastar costos con los informes.",
+          "reply": "Queda registrada tu justificación. Los estudios profesionales y las autorizaciones determinarán qué se puede llevar a cabo.",
+          "event": "decision",
+          "conclude": true,
+          "architecture": {
+            "strategy": "mixta",
+            "reason": "comercio"
+          }
+        },
+        {
+          "label": "Usar el plano recuperado y el testimonio vecinal para combinar luz natural, comercio y cultura.",
+          "reply": "Queda registrada tu justificación. Los estudios profesionales y las autorizaciones determinarán qué se puede llevar a cabo.",
+          "event": "decision",
+          "conclude": true,
+          "architecture": {
+            "strategy": "mixta",
+            "reason": "integracion"
+          }
+        },
+        {
+          "label": "Recuperar servicios culturales y buscar financiamiento según el registro y las necesidades vecinales.",
+          "reply": "Queda registrada tu justificación. Los estudios profesionales y las autorizaciones determinarán qué se puede llevar a cabo.",
+          "event": "decision",
+          "conclude": true,
+          "architecture": {
+            "strategy": "mixta",
+            "reason": "comunidad"
+          }
+        }
+      ]
+    },
+    {
+      "id": "defensa-cultural",
+      "mission": "decision",
+      "speaker": "elena",
+      "scene": "negotiation",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "duda",
+      "text": "Identifica opciones de financiamiento y sostenibilidad para la biblioteca y las actividades comunitarias.\n\n¿Qué evidencia y prioridades guían tu propuesta?",
+      "choices": [
+        {
+          "label": "Priorizar la demanda comercial, documentar la historia y contrastar costos con los informes.",
+          "reply": "Queda registrada tu justificación. Los estudios profesionales y las autorizaciones determinarán qué se puede llevar a cabo.",
+          "event": "decision",
+          "conclude": true,
+          "architecture": {
+            "strategy": "cultural",
+            "reason": "comercio"
+          }
+        },
+        {
+          "label": "Usar el plano recuperado y el testimonio vecinal para combinar luz natural, comercio y cultura.",
+          "reply": "Queda registrada tu justificación. Los estudios profesionales y las autorizaciones determinarán qué se puede llevar a cabo.",
+          "event": "decision",
+          "conclude": true,
+          "architecture": {
+            "strategy": "cultural",
+            "reason": "integracion"
+          }
+        },
+        {
+          "label": "Recuperar servicios culturales y buscar financiamiento según el registro y las necesidades vecinales.",
+          "reply": "Queda registrada tu justificación. Los estudios profesionales y las autorizaciones determinarán qué se puede llevar a cabo.",
+          "event": "decision",
+          "conclude": true,
+          "architecture": {
+            "strategy": "cultural",
+            "reason": "comunidad"
+          }
+        }
+      ]
+    }
+  ],
+  "endings": [
+    {
+      "id": "integracion",
+      "title": "El pasado tiene futuro",
+      "body": "Victoria acepta someter la propuesta a estudios adicionales.\n\nELENA — Hoy comprendiste que diseñar no significa únicamente crear algo nuevo. También significa reconocer el valor de lo que ya existe. La arquitectura puede transformar una ciudad sin borrar necesariamente su memoria."
+    },
+    {
+      "id": "posibilidades",
+      "title": "Una ciudad de posibilidades",
+      "body": "El equipo reconoce las ventajas del enfoque y pide estudiar sus costos, efectos sobre el patrimonio y aportes a la comunidad.\n\nELENA — Cada proyecto tiene prioridades diferentes. Nuestro trabajo consiste en comprender sus consecuencias y encontrar soluciones coherentes."
+    },
+    {
+      "id": "revision",
+      "title": "Un espacio sin propósito",
+      "body": "Elena solicita revisar la distribución antes de continuar.\n\nELENA — Un edificio puede verse impresionante en un dibujo. Pero si las personas no pueden utilizarlo adecuadamente, el diseño necesita mejorar."
+    }
+  ]
+}

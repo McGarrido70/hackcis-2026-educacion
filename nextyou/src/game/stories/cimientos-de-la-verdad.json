@@ -1,0 +1,868 @@
+{
+  "id": "cimientos-de-la-verdad",
+  "title": "Los cimientos de la verdad",
+  "profession": "Ingeniería Civil",
+  "city": "Ciudad Horizonte",
+  "intro": "Tu primera jornada en la Oficina Técnica del Puente Horizonte.",
+  "guest": "clara",
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "civil",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Control de obra",
+      "waiting": "Departamento técnico",
+      "valeria": "Oficina de Tomás",
+      "archive": "Laboratorio y documentación",
+      "negotiation": "Planificación de obra",
+      "library": "Archivo de planos",
+      "junior": "Seguimiento de obra",
+      "interview": "Sala de coordinación"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "label": "Tomás Herrera",
+        "person": "tomas",
+        "nodes": {
+          "inicio": "inicio",
+          "informe": "informe"
+        },
+        "hiddenDuring": "decision"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Marcos",
+        "person": "marcos",
+        "node": "marcos",
+        "only": "equipo"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "label": "Daniela",
+        "person": "daniela",
+        "node": "daniela",
+        "only": "equipo"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "label": "Jorge",
+        "person": "jorge",
+        "node": "jorge",
+        "only": "equipo"
+      },
+      {
+        "x": 350,
+        "y": 190,
+        "label": "Paula",
+        "person": "paula",
+        "node": "paula",
+        "only": "paula"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Expediente técnico",
+        "activity": "gallery",
+        "only": "comparar"
+      },
+      {
+        "x": 380,
+        "y": 190,
+        "label": "Daniela",
+        "person": "daniela",
+        "node": "firma",
+        "only": "firma"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Tablero de revisión",
+        "activity": "planning",
+        "only": "plan"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "label": "Clara",
+        "person": "clara",
+        "node": "reunion",
+        "only": "reunion"
+      },
+      {
+        "x": 800,
+        "y": 421,
+        "label": "Tomás Herrera",
+        "person": "tomas",
+        "node": "decision",
+        "only": "decision"
+      }
+    ]
+  },
+  "characters": {
+    "tomas": {
+      "name": "Tomás Herrera",
+      "role": "Ingeniero civil",
+      "jacket": "#656d43",
+      "hair": "#513d34",
+      "skin": "#c68f68",
+      "long": false
+    },
+    "clara": {
+      "name": "Clara",
+      "role": "Presupuesto municipal",
+      "jacket": "#8d6794",
+      "hair": "#473042",
+      "skin": "#bb7b5b",
+      "long": true
+    },
+    "victoria": {
+      "name": "Victoria",
+      "role": "Representante de Grupo Meridian",
+      "jacket": "#8b6441",
+      "hair": "#453049",
+      "skin": "#cd9376",
+      "long": true
+    },
+    "marcos": {
+      "name": "Marcos",
+      "role": "Residente de obra",
+      "jacket": "#b37c41",
+      "hair": "#46372f",
+      "skin": "#be845b",
+      "long": false
+    },
+    "daniela": {
+      "name": "Daniela",
+      "role": "Control de calidad",
+      "jacket": "#e4a453",
+      "hair": "#392a3d",
+      "skin": "#9c634e",
+      "long": true
+    },
+    "jorge": {
+      "name": "Jorge",
+      "role": "Trabajador de construcción",
+      "jacket": "#597f90",
+      "hair": "#43372f",
+      "skin": "#bd8664",
+      "long": false
+    },
+    "paula": {
+      "name": "Paula",
+      "role": "Documentación técnica",
+      "jacket": "#5d739d",
+      "hair": "#3e2939",
+      "skin": "#d39672",
+      "long": true
+    }
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "La última inspección"
+    },
+    {
+      "id": "2",
+      "title": "Tres versiones de una misma obra"
+    },
+    {
+      "id": "3",
+      "title": "Los documentos contradictorios"
+    },
+    {
+      "id": "4",
+      "title": "La firma que faltaba"
+    },
+    {
+      "id": "5",
+      "title": "Tres días para la inauguración"
+    }
+  ],
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Recibe el informe preliminar",
+      "description": "Habla con Tomás en su oficina.",
+      "objective": "Habla con Tomás en su oficina.",
+      "npc": "tomas",
+      "items": [
+        "inspeccion"
+      ],
+      "event": "inicio"
+    },
+    {
+      "id": "equipo",
+      "chapter": "2",
+      "title": "Escucha al equipo de obra",
+      "description": "Entrevista a Marcos, Daniela y Jorge en cualquier orden.",
+      "objective": "Entrevista a Marcos, Daniela y Jorge en cualquier orden.",
+      "items": [
+        "cronograma",
+        "calidad-registro",
+        "incidencias"
+      ],
+      "event": "equipo",
+      "completion": "Reuniste el cronograma, el registro de calidad y las incidencias."
+    },
+    {
+      "id": "paula",
+      "chapter": "3",
+      "title": "Consulta a Paula",
+      "description": "Habla con Paula en el laboratorio y documentación.",
+      "objective": "Habla con Paula en el laboratorio y documentación.",
+      "npc": "paula",
+      "event": "paula"
+    },
+    {
+      "id": "comparar",
+      "chapter": "3",
+      "title": "Compara cuatro documentos",
+      "description": "Abre el expediente del laboratorio.",
+      "objective": "Abre el expediente del laboratorio.",
+      "items": [
+        "expediente"
+      ],
+      "event": "comparar",
+      "completion": "Contrastaste las fechas y versiones y guardaste el expediente técnico comparativo."
+    },
+    {
+      "id": "firma",
+      "chapter": "4",
+      "title": "Revisa la firma que falta",
+      "description": "Habla con Daniela junto al laboratorio.",
+      "objective": "Habla con Daniela junto al laboratorio.",
+      "npc": "daniela",
+      "event": "firma"
+    },
+    {
+      "id": "informe",
+      "chapter": "4",
+      "title": "Presenta el expediente",
+      "description": "Lleva los documentos a Tomás.",
+      "objective": "Lleva los documentos a Tomás.",
+      "npc": "tomas",
+      "event": "informe"
+    },
+    {
+      "id": "calidad",
+      "chapter": "4",
+      "title": "Clasifica las evidencias",
+      "description": "Abre la mesa de control de calidad desde el inventario.",
+      "objective": "Abre la mesa de control de calidad desde el inventario.",
+      "event": "calidad"
+    },
+    {
+      "id": "plan",
+      "chapter": "4",
+      "title": "Organiza la revisión",
+      "description": "Abre el plan en la sala de planificación.",
+      "objective": "Abre el plan en la sala de planificación.",
+      "event": "plan"
+    },
+    {
+      "id": "reunion",
+      "chapter": "5",
+      "title": "Escucha a Clara y a Victoria",
+      "description": "Ve a planificación y escucha la petición de Clara.",
+      "objective": "Ve a planificación y escucha la petición de Clara.",
+      "npc": "clara",
+      "event": "reunion"
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta tu recomendación",
+      "description": "Habla con Tomás en Planificación de obra.",
+      "objective": "Habla con Tomás en Planificación de obra.",
+      "npc": "tomas",
+      "event": "decision"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "tomas",
+      "text": "El puente conectará dos sectores con dificultades de transporte. La inauguración se anunció para dentro de tres días. En la inspección vimos señales que requieren evaluación. ¿Por dónde empezarías?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Comparar planos y especificaciones.",
+          "reply": "Identifica primero la versión aprobada.",
+          "event": "inicio",
+          "items": [
+            "inspeccion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Consultar los registros de calidad.",
+          "reply": "Comprueba quién validó cada resultado y qué sigue pendiente.",
+          "event": "inicio",
+          "items": [
+            "inspeccion"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Hablar con el equipo de ejecución.",
+          "reply": "Recoge su experiencia y luego contrástala con el archivo.",
+          "event": "inicio",
+          "items": [
+            "inspeccion"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "marcos",
+      "mission": "equipo",
+      "speaker": "marcos",
+      "text": "Hubo retrasos y presión por cumplir. Los informes muestran trabajos completos, aunque todavía hay verificaciones pendientes.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "duda",
+      "choices": [
+        {
+          "label": "¿Qué indica el cronograma?",
+          "reply": "Fechas programadas y ejecutadas.",
+          "event": "equipo",
+          "items": [
+            "cronograma"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué sigue abierto?",
+          "reply": "El cierre administrativo y varias verificaciones.",
+          "event": "equipo",
+          "items": [
+            "cronograma"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Quién coordinó los cambios?",
+          "reply": "Lo revisaremos con el equipo y sus registros.",
+          "event": "equipo",
+          "items": [
+            "cronograma"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "daniela",
+      "mission": "equipo",
+      "speaker": "daniela",
+      "text": "Encontré resultados de materiales y procedimientos que aún esperan validación. Los informes indican qué comprobaciones están abiertas.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿Qué falta comprobar?",
+          "reply": "Que cada certificado corresponda a la entrega anotada.",
+          "event": "equipo",
+          "items": [
+            "calidad-registro"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué respaldo tenemos?",
+          "reply": "Parte ya se verificó. Los anexos separan lo pendiente.",
+          "event": "equipo",
+          "items": [
+            "calidad-registro"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿A quién consultar?",
+          "reply": "Paula conserva las versiones y los certificados.",
+          "event": "equipo",
+          "items": [
+            "calidad-registro"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "jorge",
+      "mission": "equipo",
+      "speaker": "jorge",
+      "text": "Algunas entregas cambiaron y reorganizamos trabajos. Lo informamos, pero no sé si todo quedó registrado en la última versión.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "duda",
+      "choices": [
+        {
+          "label": "¿Qué cambió en las entregas?",
+          "reply": "Las fechas de dos lotes. Lo anoté aquí.",
+          "event": "equipo",
+          "items": [
+            "incidencias"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Qué observaste directamente?",
+          "reply": "Vi que se reordenaron actividades después del cambio.",
+          "event": "equipo",
+          "items": [
+            "incidencias"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "¿Con quién podemos cotejarlo?",
+          "reply": "Con recepción de materiales y con Paula.",
+          "event": "equipo",
+          "items": [
+            "incidencias"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "paula",
+      "mission": "paula",
+      "speaker": "paula",
+      "text": "Aquí están el proyecto aprobado, los cambios, los certificados y el informe de recepción. Tenemos documentos de distintas etapas. Compara su fecha, versión y estado.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "duda",
+      "choices": [
+        {
+          "label": "Empezaré por la versión aprobada.",
+          "reply": "Úsala como referencia para los cambios.",
+          "event": "paula",
+          "conclude": false
+        },
+        {
+          "label": "¿Los certificados corresponden al último registro?",
+          "reply": "Algunos aún deben cotejarse.",
+          "event": "paula",
+          "conclude": false
+        },
+        {
+          "label": "¿Qué significa recepción?",
+          "reply": "Que constan actividades completadas. Revisa las comprobaciones pendientes.",
+          "event": "paula",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "firma",
+      "mission": "firma",
+      "speaker": "daniela",
+      "text": "El anuncio se basó en un borrador. Hay actividades registradas como completas, pero faltan las aprobaciones técnicas y la evaluación de las observaciones.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "¿El borrador autoriza la apertura?",
+          "reply": "La autorización depende de las evaluaciones y aprobaciones correspondientes.",
+          "event": "firma",
+          "conclude": false
+        },
+        {
+          "label": "¿Sabemos si existe un problema estructural?",
+          "reply": "Los documentos no permiten concluirlo. Corresponde evaluarlo a los especialistas.",
+          "event": "firma",
+          "conclude": false
+        },
+        {
+          "label": "¿Quién debe conocer esto?",
+          "reply": "Tomás debe recibir las versiones y el registro de pendientes.",
+          "event": "firma",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "informe",
+      "mission": "informe",
+      "speaker": "tomas",
+      "text": "Tenemos diferencias documentales y observaciones pendientes. Organiza el expediente en la mesa de calidad. Después armaremos un orden de revisión.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Separaré las verificaciones de las aprobaciones.",
+          "reply": "Así sabremos qué puede revisar cada equipo.",
+          "event": "informe",
+          "conclude": false
+        },
+        {
+          "label": "¿Podemos preparar tareas en paralelo?",
+          "reply": "Sí. Validar certificados y evaluar observaciones pueden correr en paralelo después de revisar el expediente.",
+          "event": "informe",
+          "conclude": false
+        },
+        {
+          "label": "¿Y la fecha de apertura?",
+          "reply": "La decisión depende de las evaluaciones y de los responsables de autorizarla.",
+          "event": "informe",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "reunion",
+      "mission": "reunion",
+      "speaker": "clara",
+      "text": "Ya anunciamos la apertura. Retrasarla complica el transporte y genera costos. ¿Qué podemos explicar a la ciudadanía?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "duda",
+      "choices": [
+        {
+          "label": "Podemos explicar qué evaluaciones faltan.",
+          "reply": "Quiero que las personas sepan por qué todavía no pueden usar el puente.",
+          "next": "victoria",
+          "conclude": false
+        },
+        {
+          "label": "Compartamos un cronograma cuando se confirme.",
+          "reply": "Podemos anunciar cuándo habrá otra actualización.",
+          "next": "victoria",
+          "conclude": false
+        },
+        {
+          "label": "Busquemos una alternativa para informar.",
+          "reply": "Escuchemos también qué compromisos tiene la empresa.",
+          "next": "victoria",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "victoria",
+      "mission": "reunion",
+      "speaker": "victoria",
+      "text": "Tenemos compromisos económicos con la entrega. Necesitamos saber si podemos continuar con lo previsto.",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "duda",
+      "choices": [
+        {
+          "label": "La apertura sigue condicionada.",
+          "reply": "Tomás: «El informe debe decirlo con claridad».",
+          "event": "reunion",
+          "conclude": false
+        },
+        {
+          "label": "Podemos separar la comunicación de la apertura.",
+          "reply": "Tomás: «Expliquemos también las verificaciones que siguen abiertas».",
+          "event": "reunion",
+          "conclude": false
+        },
+        {
+          "label": "Elevemos los resultados a quienes autorizan.",
+          "reply": "Tomás: «Dejemos constancia de los pasos pendientes».",
+          "event": "reunion",
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "tomas",
+      "text": "El anuncio tiene consecuencias para los vecinos y el equipo. Aún hay verificaciones pendientes. ¿Qué recomendarías?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "portrait": "serio",
+      "choices": [
+        {
+          "label": "Mantener la inauguración sin comunicar las observaciones pendientes.",
+          "reply": "Las personas necesitan conocer las condiciones pendientes. Volveremos a revisar el informe.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Posponer la apertura al tránsito hasta completar evaluaciones y autorizaciones.",
+          "reply": "Revisaremos el cronograma y comunicaremos el alcance de la evaluación.",
+          "flags": [
+            "posponer"
+          ],
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Hacer una presentación informativa, mantener el puente cerrado y publicar otro cronograma técnico.",
+          "reply": "Podemos informar ahora y condicionar la apertura a las aprobaciones.",
+          "flags": [
+            "informar"
+          ],
+          "event": "decision",
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "inspeccion",
+      "name": "Informe preliminar de inspección",
+      "body": "Observaciones visuales pendientes de evaluación especializada, controles incompletos y fechas que requieren cotejo.",
+      "topic": "especialista",
+      "feedback": "Las observaciones visuales deben ser evaluadas por el equipo especializado.",
+      "kind": "Documento ficticio · Puente Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "cronograma",
+      "name": "Cronograma de construcción",
+      "body": "Registro validado de fechas previstas y ejecutadas. La validación del calendario solo acredita esas fechas.",
+      "topic": "verificado",
+      "feedback": "El calendario está cotejado, aunque no acredita que la obra pueda abrir.",
+      "kind": "Documento ficticio · Puente Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "calidad-registro",
+      "name": "Registro de control de calidad",
+      "body": "Separa los resultados validados de los que esperan firma.",
+      "kind": "Documento ficticio · Puente Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "incidencias",
+      "name": "Registro de incidencias de obra",
+      "body": "Jorge anotó cambios de entregas y de actividades. Aún deben cotejarse con los registros de recepción.",
+      "topic": "validacion",
+      "feedback": "Los cambios anotados deben cotejarse con los registros de entrega.",
+      "kind": "Documento ficticio · Puente Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "expediente",
+      "name": "Expediente técnico comparativo",
+      "body": "Cuatro documentos de distintas etapas. Compáralos en el archivo o vuelve a leerlos aquí.",
+      "kind": "Documento ficticio · Puente Horizonte",
+      "icon": "folder"
+    },
+    {
+      "id": "planos",
+      "name": "Proyecto aprobado",
+      "body": "Versión 1 · Fecha 3 de marzo. Contiene los planos de referencia y los requisitos de calidad. El archivo confirma su aprobación.",
+      "topic": "verificado",
+      "feedback": "La versión de referencia tiene aprobación registrada.",
+      "kind": "Documento ficticio · Puente Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "modificaciones",
+      "name": "Registro de modificaciones",
+      "body": "Versión 2 · Fecha 15 de agosto. Enumera cambios de ejecución. Falta conciliar la versión y registrar la aprobación de los cambios.",
+      "topic": "validacion",
+      "feedback": "La versión posterior aún debe conciliarse y aprobarse.",
+      "kind": "Documento ficticio · Puente Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "certificados",
+      "name": "Certificados de materiales",
+      "body": "Anexo de agosto. Hay certificados completos, y dos entregas todavía deben cotejarse con sus documentos.",
+      "topic": "validacion",
+      "feedback": "Falta vincular los certificados con las entregas.",
+      "kind": "Documento ficticio · Puente Horizonte",
+      "icon": "document"
+    },
+    {
+      "id": "recepcion",
+      "name": "Informe de recepción",
+      "body": "Borrador de septiembre. Declara actividades completadas. Faltan aprobaciones para cerrar la recepción.",
+      "topic": "administrativo",
+      "feedback": "La recepción requiere completar el trámite de aprobaciones.",
+      "kind": "Documento ficticio · Puente Horizonte",
+      "icon": "document"
+    }
+  ],
+  "gallery": {
+    "mission": "comparar",
+    "title": "Compara las versiones del expediente",
+    "compare": true,
+    "award": "expediente",
+    "style": "records",
+    "photos": [
+      {
+        "id": "planos",
+        "title": "Proyecto aprobado",
+        "body": "Versión 1 · Fecha 3 de marzo. Contiene los planos de referencia y los requisitos de calidad. El archivo confirma su aprobación."
+      },
+      {
+        "id": "modificaciones",
+        "title": "Registro de modificaciones",
+        "body": "Versión 2 · Fecha 15 de agosto. Enumera cambios de ejecución. Falta conciliar la versión y registrar la aprobación de los cambios."
+      },
+      {
+        "id": "certificados",
+        "title": "Certificados de materiales",
+        "body": "Anexo de agosto. Hay certificados completos, y dos entregas todavía deben cotejarse con sus documentos."
+      },
+      {
+        "id": "recepcion",
+        "title": "Informe de recepción",
+        "body": "Borrador de septiembre. Declara actividades completadas. Faltan aprobaciones para cerrar la recepción."
+      }
+    ]
+  },
+  "board": {
+    "mission": "calidad",
+    "title": "Mesa de control de calidad",
+    "prompt": "Abre cada tarjeta y decide qué tipo de seguimiento requiere. Puedes cambiar tus asignaciones antes de guardar.",
+    "feedback": true,
+    "topics": {
+      "verificado": "Documentación verificada",
+      "validacion": "Documentación pendiente de validación",
+      "especialista": "Observaciones que requieren evaluación especializada",
+      "administrativo": "Actividades administrativas pendientes"
+    },
+    "completeFlag": "calidad"
+  },
+  "planning": {
+    "mission": "plan",
+    "title": "Planifica la revisión",
+    "stages": [
+      "Primera etapa",
+      "Segunda etapa",
+      "Tercera etapa",
+      "Cuarta etapa"
+    ],
+    "tasks": [
+      {
+        "id": "documentos",
+        "title": "Revisión documental",
+        "detail": "Establece qué versión corresponde a cada registro."
+      },
+      {
+        "id": "evaluacion",
+        "title": "Evaluación especializada",
+        "detail": "Deriva las observaciones al equipo responsable.",
+        "after": [
+          "documentos"
+        ]
+      },
+      {
+        "id": "certificados",
+        "title": "Validación de certificados",
+        "detail": "Comprueba el respaldo y concilia las entregas.",
+        "after": [
+          "documentos"
+        ]
+      },
+      {
+        "id": "equipo",
+        "title": "Coordinación entre profesionales",
+        "detail": "Acuerda responsables y organiza el intercambio de hallazgos."
+      },
+      {
+        "id": "informe",
+        "title": "Actualización del informe técnico",
+        "detail": "Incorpora los resultados y las aprobaciones que siguen pendientes.",
+        "after": [
+          "evaluacion",
+          "certificados",
+          "equipo"
+        ]
+      },
+      {
+        "id": "autoridades",
+        "title": "Comunicación con las autoridades",
+        "detail": "Entrega el informe actualizado y explica las condiciones de apertura.",
+        "after": [
+          "informe"
+        ]
+      }
+    ]
+  },
+  "endings": [
+    {
+      "id": "responsabilidad",
+      "title": "Construir con responsabilidad",
+      "flags": [
+        "calidad",
+        "posponer"
+      ],
+      "body": "Las autoridades aceptan revisar el cronograma de apertura. Tomás deriva las observaciones y conserva el informe con sus aprobaciones pendientes.\n\n«Un proyecto termina cuando cumple las condiciones necesarias para su utilización. Esa confianza exige precisión y responsabilidad»."
+    },
+    {
+      "id": "tiempo",
+      "title": "Una obra que necesita tiempo",
+      "flags": [
+        "calidad",
+        "informar"
+      ],
+      "body": "La municipalidad celebra una sesión informativa y explica el nuevo cronograma. El puente permanece cerrado al tránsito mientras los profesionales completan la evaluación.\n\nTomás: «Una decisión técnica también tiene consecuencias sociales y económicas. Hay que saber explicarlas»."
+    },
+    {
+      "id": "apresurada",
+      "title": "Una decisión apresurada",
+      "body": "Tomás devuelve el informe para que el equipo corrija las clasificaciones y confirme las aprobaciones pendientes. La apertura sigue condicionada a la evaluación de los profesionales responsables.\n\n«Reconocer que falta información forma parte de nuestra responsabilidad»."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE",
+      "7:40 A. M.",
+      "PROYECTO PUENTE HORIZONTE",
+      "Después de dos años de construcción, la obra estaba casi terminada.",
+      "Las autoridades habían anunciado la inauguración.",
+      "Durante una última inspección, alguien encontró algo inesperado.",
+      "LOS CIMIENTOS DE LA VERDAD"
+    ],
+    "epilogue": [
+      {
+        "title": "Grupo Meridian · Departamento Financiero",
+        "speaker": "paula",
+        "file": true,
+        "body": "Paula: «Encontré un informe sobre unos cambios solicitados durante una revisión presupuestaria».\n\nTomás: «¿Quién autorizó esa revisión?»\n\nPaula abre el documento. El encabezado dice: GRUPO MERIDIAN — DEPARTAMENTO FINANCIERO."
+      },
+      {
+        "title": "La confianza también se construye."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Ingeniería Civil",
+      "body": "Interpretaste planos y registros, contrastaste versiones, clasificaste evidencias y organizaste una revisión con distintos profesionales. Practicaste planificación, gestión de recursos y responsabilidad por la seguridad pública.",
+      "questions": [
+        "¿Qué disfrutaste más: leer planos, contrastar versiones o planificar la revisión?",
+        "¿Qué dato te hizo cuestionar que el informe estuviera listo?",
+        "¿Cómo explicarías a la ciudadanía qué queda por comprobar?"
+      ]
+    }
+  }
+}

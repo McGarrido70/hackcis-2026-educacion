@@ -1,0 +1,962 @@
+{
+  "id": "ciudad-desconectada",
+  "title": "La ciudad desconectada",
+  "profession": "Redes y Computación en la Nube",
+  "city": "Ciudad Horizonte",
+  "intro": "Primera jornada en el Centro de Infraestructura Tecnológica Atlas.",
+  "guest": "hugo",
+  "cloud": true,
+  "characters": {
+    "hugo": {
+      "name": "Hugo Mendoza",
+      "role": "Supervisor de infraestructura",
+      "jacket": "#5787ac",
+      "hair": "#42313c",
+      "skin": "#a76c53",
+      "long": false
+    },
+    "andrea": {
+      "name": "Andrea",
+      "role": "Coordinación de incidentes",
+      "jacket": "#627eae",
+      "hair": "#432d3b",
+      "skin": "#895e4d",
+      "long": true
+    },
+    "adrian": {
+      "name": "Adrián",
+      "role": "Desarrollador supervisor",
+      "jacket": "#5d7ea2",
+      "hair": "#332d46",
+      "skin": "#bc835f",
+      "long": false
+    },
+    "rosa": {
+      "name": "Rosa",
+      "role": "Comerciante y representante vecinal",
+      "jacket": "#c18152",
+      "hair": "#392b32",
+      "skin": "#a8674b",
+      "long": true
+    },
+    "daniel": {
+      "name": "Daniel",
+      "role": "Ingeniero supervisor",
+      "jacket": "#355eaa",
+      "hair": "#332a43",
+      "skin": "#b77958",
+      "long": false
+    },
+    "samuel": {
+      "name": "Samuel Vega",
+      "role": "Supervisor de Ciberseguridad",
+      "jacket": "#5da59d",
+      "hair": "#382d42",
+      "skin": "#ae7a60",
+      "long": false
+    },
+    "victoria": {
+      "name": "Victoria",
+      "role": "Representante de Grupo Meridian",
+      "jacket": "#a16d89",
+      "hair": "#372d45",
+      "skin": "#d49871",
+      "long": true
+    },
+    "mateo": {
+      "name": "Mateo",
+      "role": "Técnico de redes",
+      "jacket": "#517ea0",
+      "hair": "#392b38",
+      "skin": "#af785a",
+      "long": false
+    },
+    "valentina": {
+      "name": "Valentina",
+      "role": "Servicios en la nube",
+      "jacket": "#d99362",
+      "hair": "#3b2c44",
+      "skin": "#b68162",
+      "long": true
+    },
+    "diego": {
+      "name": "Diego",
+      "role": "Almacenamiento digital",
+      "jacket": "#6b9b8f",
+      "hair": "#3c343c",
+      "skin": "#a36f53",
+      "long": false
+    }
+  },
+  "missions": [
+    {
+      "id": "inicio",
+      "chapter": "1",
+      "title": "Habla con Hugo en Dirección de Infraestructura.",
+      "description": "Habla con Hugo en Dirección de Infraestructura.",
+      "objective": "Habla con Hugo en Dirección de Infraestructura.",
+      "event": "inicio",
+      "npc": "hugo",
+      "items": [
+        "informe"
+      ]
+    },
+    {
+      "id": "fuentes",
+      "chapter": "2",
+      "title": "Consulta a Andrea, Mateo, Valentina, Diego, Adrián y Rosa.",
+      "description": "Consulta a Andrea, Mateo, Valentina, Diego, Adrián y Rosa.",
+      "objective": "Consulta a Andrea, Mateo, Valentina, Diego, Adrián y Rosa.",
+      "event": "fuentes",
+      "items": [
+        "andrea",
+        "mateo",
+        "valentina",
+        "diego",
+        "adrian",
+        "rosa"
+      ]
+    },
+    {
+      "id": "dispositivos",
+      "chapter": "2",
+      "title": "Reconoce ocho dispositivos en el laboratorio de redes.",
+      "description": "Reconoce ocho dispositivos en el laboratorio de redes.",
+      "objective": "Reconoce ocho dispositivos en el laboratorio de redes.",
+      "event": "dispositivos",
+      "items": [
+        "dispositivos"
+      ]
+    },
+    {
+      "id": "red",
+      "chapter": "2",
+      "title": "Construye una red virtual en el laboratorio.",
+      "description": "Construye una red virtual en el laboratorio.",
+      "objective": "Construye una red virtual en el laboratorio.",
+      "event": "red",
+      "items": [
+        "red"
+      ]
+    },
+    {
+      "id": "diagnostico",
+      "chapter": "2",
+      "title": "Investiga cinco interrupciones en monitoreo.",
+      "description": "Investiga cinco interrupciones en monitoreo.",
+      "objective": "Investiga cinco interrupciones en monitoreo.",
+      "event": "diagnostico",
+      "items": [
+        "diagnostico"
+      ]
+    },
+    {
+      "id": "archivo",
+      "chapter": "3",
+      "title": "Compara cinco documentos en el repositorio.",
+      "description": "Compara cinco documentos en el repositorio.",
+      "objective": "Compara cinco documentos en el repositorio.",
+      "event": "archivo",
+      "items": [
+        "archivo"
+      ]
+    },
+    {
+      "id": "giro",
+      "chapter": "3",
+      "title": "Contrasta la migración con Hugo en Dirección.",
+      "description": "Contrasta la migración con Hugo en Dirección.",
+      "objective": "Contrasta la migración con Hugo en Dirección.",
+      "event": "giro",
+      "npc": "hugo",
+      "items": [
+        "hibrida"
+      ]
+    },
+    {
+      "id": "nube",
+      "chapter": "3",
+      "title": "Elige los modelos de servicio en el laboratorio de nube.",
+      "description": "Elige los modelos de servicio en el laboratorio de nube.",
+      "objective": "Elige los modelos de servicio en el laboratorio de nube.",
+      "event": "nube",
+      "items": [
+        "nube"
+      ]
+    },
+    {
+      "id": "centro",
+      "chapter": "3",
+      "title": "Construye tu centro de datos con 100 unidades.",
+      "description": "Construye tu centro de datos con 100 unidades.",
+      "objective": "Construye tu centro de datos con 100 unidades.",
+      "event": "centro",
+      "items": [
+        "centro"
+      ]
+    },
+    {
+      "id": "carga",
+      "chapter": "4",
+      "title": "Prueba tres niveles de carga en el laboratorio de nube.",
+      "description": "Prueba tres niveles de carga en el laboratorio de nube.",
+      "objective": "Prueba tres niveles de carga en el laboratorio de nube.",
+      "event": "carga",
+      "items": [
+        "carga"
+      ]
+    },
+    {
+      "id": "disponibilidad",
+      "chapter": "4",
+      "title": "Prueba tres eventos en la sala de servidores.",
+      "description": "Prueba tres eventos en la sala de servidores.",
+      "objective": "Prueba tres eventos en la sala de servidores.",
+      "event": "disponibilidad",
+      "items": [
+        "disponibilidad"
+      ]
+    },
+    {
+      "id": "ciudad",
+      "chapter": "4",
+      "title": "Comprueba los ocho servicios en la sala de coordinación.",
+      "description": "Comprueba los ocho servicios en la sala de coordinación.",
+      "objective": "Comprueba los ocho servicios en la sala de coordinación.",
+      "event": "ciudad",
+      "items": [
+        "ciudad"
+      ]
+    },
+    {
+      "id": "decision",
+      "chapter": "5",
+      "title": "Presenta tus resultados a Hugo en el centro de coordinación.",
+      "description": "Presenta tus resultados a Hugo en el centro de coordinación.",
+      "objective": "Presenta tus resultados a Hugo en el centro de coordinación.",
+      "event": "decision",
+      "npc": "hugo"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "inicio",
+      "mission": "inicio",
+      "speaker": "hugo",
+      "text": "Los doce servidores están operativos, pero seis servicios presentan dificultades. ¿Qué comprobarías primero?",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Revisar el mapa",
+          "reply": "Compara qué instituciones dependen de cada enlace.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Escuchar los reportes",
+          "reply": "El punto desde el que se consulta cambia lo que se observa.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Revisar servicios y dependencias",
+          "reply": "Un servidor encendido puede seguir sin acceso a los datos.",
+          "event": "inicio",
+          "items": [
+            "informe"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "andrea",
+      "mission": "fuentes",
+      "speaker": "andrea",
+      "text": "Desde Atlas puedo abrir la aplicación. Rosa no ve los mismos pedidos desde su otro dispositivo.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar esta información",
+          "reply": "Consérvala para contrastarla con las pruebas.",
+          "event": "fuentes",
+          "items": [
+            "andrea"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué se comprobó",
+          "reply": "Anotemos desde qué lugar y en qué condiciones.",
+          "event": "fuentes",
+          "items": [
+            "andrea"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Buscar otra fuente",
+          "reply": "Un informe muestra solo parte del recorrido.",
+          "event": "fuentes",
+          "items": [
+            "andrea"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "mateo",
+      "mission": "fuentes",
+      "speaker": "mateo",
+      "text": "Hubo varios cambios. Todavía necesito contrastar el dibujo con la documentación.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar esta información",
+          "reply": "Consérvala para contrastarla con las pruebas.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué se comprobó",
+          "reply": "Anotemos desde qué lugar y en qué condiciones.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Buscar otra fuente",
+          "reply": "Un informe muestra solo parte del recorrido.",
+          "event": "fuentes",
+          "items": [
+            "mateo"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "valentina",
+      "mission": "fuentes",
+      "speaker": "valentina",
+      "text": "Trasladamos aplicaciones, pero algunas dependen de servicios que quedaron en el centro anterior.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar esta información",
+          "reply": "Consérvala para contrastarla con las pruebas.",
+          "event": "fuentes",
+          "items": [
+            "valentina"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué se comprobó",
+          "reply": "Anotemos desde qué lugar y en qué condiciones.",
+          "event": "fuentes",
+          "items": [
+            "valentina"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Buscar otra fuente",
+          "reply": "Un informe muestra solo parte del recorrido.",
+          "event": "fuentes",
+          "items": [
+            "valentina"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "diego",
+      "mission": "fuentes",
+      "speaker": "diego",
+      "text": "Los archivos siguen almacenados. Algunas aplicaciones no consiguen consultarlos.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar esta información",
+          "reply": "Consérvala para contrastarla con las pruebas.",
+          "event": "fuentes",
+          "items": [
+            "diego"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué se comprobó",
+          "reply": "Anotemos desde qué lugar y en qué condiciones.",
+          "event": "fuentes",
+          "items": [
+            "diego"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Buscar otra fuente",
+          "reply": "Un informe muestra solo parte del recorrido.",
+          "event": "fuentes",
+          "items": [
+            "diego"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "adrian",
+      "mission": "fuentes",
+      "speaker": "adrian",
+      "text": "Mercado Digital supera las pruebas locales. Falta comprobar el acceso autorizado desde otros lugares.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar esta información",
+          "reply": "Consérvala para contrastarla con las pruebas.",
+          "event": "fuentes",
+          "items": [
+            "adrian"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué se comprobó",
+          "reply": "Anotemos desde qué lugar y en qué condiciones.",
+          "event": "fuentes",
+          "items": [
+            "adrian"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Buscar otra fuente",
+          "reply": "Un informe muestra solo parte del recorrido.",
+          "event": "fuentes",
+          "items": [
+            "adrian"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "rosa",
+      "mission": "fuentes",
+      "speaker": "rosa",
+      "text": "En mi tienda veo algunos pedidos. En otro dispositivo no encuentro el historial actualizado.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Guardar esta información",
+          "reply": "Consérvala para contrastarla con las pruebas.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Preguntar qué se comprobó",
+          "reply": "Anotemos desde qué lugar y en qué condiciones.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Buscar otra fuente",
+          "reply": "Un informe muestra solo parte del recorrido.",
+          "event": "fuentes",
+          "items": [
+            "rosa"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "mission": "giro",
+      "speaker": "hugo",
+      "text": "Valentina confirmó que el servicio de aplicación se trasladó. Diego encontró los archivos en el centro anterior. Daniel y Samuel ayudarán a revisar la documentación y los accesos autorizados. El problema aparecía cuando la aplicación necesitaba datos del otro lado.",
+      "scene": "reception",
+      "mode": "cotidiana",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Documentar la arquitectura híbrida",
+          "reply": "Dejemos claro qué permanece local y qué se trasladó.",
+          "event": "giro",
+          "items": [
+            "hibrida"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Verificar las dependencias con el equipo",
+          "reply": "Comprobaremos cada servicio antes de declararlo disponible.",
+          "event": "giro",
+          "items": [
+            "hibrida"
+          ],
+          "conclude": false
+        },
+        {
+          "label": "Contrastar el resultado con Rosa",
+          "reply": "Incluyamos las comprobaciones del usuario al probar.",
+          "event": "giro",
+          "items": [
+            "hibrida"
+          ],
+          "conclude": false
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "mission": "decision",
+      "speaker": "hugo",
+      "text": "Andrea documentó las interrupciones. Adrián comprobó el acceso a los pedidos con Rosa y Victoria pregunta cuándo abrir todos los servicios. ¿Qué recomendarías?",
+      "scene": "negotiation",
+      "mode": "importante",
+      "expression": "serena",
+      "choices": [
+        {
+          "label": "Restablecer todos los servicios de inmediato",
+          "reply": "El equipo detiene la apertura. Todavía hay dependencias sin comprobar.",
+          "event": "decision",
+          "conclude": true
+        },
+        {
+          "label": "Restablecer progresivamente los servicios verificados",
+          "reply": "Registraremos qué funciona y qué necesita más revisión.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        },
+        {
+          "label": "Hacer una prueba piloto y ampliar después de documentarla",
+          "reply": "Acordemos con las instituciones qué observar en el piloto.",
+          "event": "decision",
+          "flags": [
+            "responsable"
+          ],
+          "conclude": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "informe",
+      "name": "Informe preliminar de conectividad",
+      "body": "8 instituciones, 12 servidores supervisados y operativos, 9 de 15 servicios disponibles, 6 con dificultades y 24 reportes. Origen no confirmado.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "andrea",
+      "name": "Registro de monitoreo de servicios",
+      "body": "Desde Atlas puedo abrir la aplicación. Rosa no ve los mismos pedidos desde su otro dispositivo.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "mateo",
+      "name": "Mapa de conexiones tecnológicas",
+      "body": "Hubo varios cambios. Todavía necesito contrastar el dibujo con la documentación.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "valentina",
+      "name": "Informe de migración a la nube",
+      "body": "Trasladamos aplicaciones, pero algunas dependen de servicios que quedaron en el centro anterior.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "diego",
+      "name": "Informe de almacenamiento digital",
+      "body": "Los archivos siguen almacenados. Algunas aplicaciones no consiguen consultarlos.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "adrian",
+      "name": "Informe de dependencias de aplicaciones",
+      "body": "Mercado Digital supera las pruebas locales. Falta comprobar el acceso autorizado desde otros lugares.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "rosa",
+      "name": "Reporte de experiencia del usuario",
+      "body": "En mi tienda veo algunos pedidos. En otro dispositivo no encuentro el historial actualizado.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "dispositivos",
+      "name": "Catálogo de dispositivos",
+      "body": "Funciones de equipos de red y de los dispositivos que utilizan los servicios.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "red",
+      "name": "Primera red virtual",
+      "body": "Dispositivos conectados y rutas comprobables mediante un grafo local.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "diagnostico",
+      "name": "Registro de diagnóstico",
+      "body": "Resultados de las comprobaciones conceptuales del escenario.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "archivo",
+      "name": "Informe de dependencias no documentadas",
+      "body": "La aplicación se trasladó. El almacenamiento y varias rutas autorizadas siguen en la infraestructura anterior.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "hibrida",
+      "name": "Descubrimiento de la infraestructura híbrida",
+      "body": "La infraestructura combina servicios locales y virtuales. El equipo necesita verificar sus conexiones y dependencias.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "nube",
+      "name": "Catálogo de servicios en la nube",
+      "body": "IaaS, PaaS y SaaS con ejemplos de responsabilidades.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "centro",
+      "name": "Centro de datos virtual",
+      "body": "Recursos, dependencias, capacidad educativa y presupuesto.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "carga",
+      "name": "Informe de capacidad",
+      "body": "Solicitudes procesadas y pendientes según los recursos compartidos.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "disponibilidad",
+      "name": "Informe de continuidad",
+      "body": "Disponibilidad durante fallos, aumentos de demanda y mantenimiento.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "ciudad",
+      "name": "Mapa de conectividad",
+      "body": "Verificación por institución, con resultados pendientes visibles.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "topologias",
+      "name": "Informe de topologías",
+      "body": "Resultados guardados de la actividad ficticia.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "monitoreo",
+      "name": "Panel de monitoreo",
+      "body": "Resultados guardados de la actividad ficticia.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "copias",
+      "name": "Plan de recuperación",
+      "body": "Resultados guardados de la actividad ficticia.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    },
+    {
+      "id": "seguridad",
+      "name": "Notas de seguridad",
+      "body": "Resultados guardados de la actividad ficticia.",
+      "kind": "Documento ficticio · Atlas",
+      "icon": "document"
+    }
+  ],
+  "scenario": {
+    "street": "horizonte",
+    "office": "estudio",
+    "theme": "technology",
+    "startInside": true,
+    "roomNames": {
+      "reception": "Entrada de Atlas",
+      "waiting": "Centro de monitoreo",
+      "valeria": "Dirección de Infraestructura",
+      "archive": "Repositorio técnico",
+      "negotiation": "Coordinación de servicios",
+      "library": "Laboratorio de redes",
+      "junior": "Sala de servidores",
+      "interview": "Laboratorio de nube"
+    },
+    "targets": [
+      {
+        "x": 775,
+        "y": 139,
+        "person": "hugo",
+        "node": "inicio",
+        "only": "inicio",
+        "label": "Hugo Mendoza"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "person": "andrea",
+        "node": "andrea",
+        "only": "fuentes",
+        "label": "Andrea"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "person": "mateo",
+        "node": "mateo",
+        "only": "fuentes",
+        "label": "Mateo"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "person": "valentina",
+        "node": "valentina",
+        "only": "fuentes",
+        "label": "Valentina"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "person": "diego",
+        "node": "diego",
+        "only": "fuentes",
+        "label": "Diego"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "adrian",
+        "node": "adrian",
+        "only": "fuentes",
+        "label": "Adrián"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "rosa",
+        "node": "rosa",
+        "only": "fuentes",
+        "label": "Rosa"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Reconoce ocho dispositivos en el laboratorio de redes.",
+        "only": "dispositivos",
+        "activity": "cloud"
+      },
+      {
+        "x": 100,
+        "y": 175,
+        "label": "Construye una red virtual en el laboratorio.",
+        "only": "red",
+        "activity": "cloud"
+      },
+      {
+        "x": 319,
+        "y": 426,
+        "label": "Investiga cinco interrupciones en monitoreo.",
+        "only": "diagnostico",
+        "activity": "cloud"
+      },
+      {
+        "x": 357,
+        "y": 133,
+        "label": "Compara cinco documentos en el repositorio.",
+        "only": "archivo",
+        "activity": "cloud"
+      },
+      {
+        "x": 775,
+        "y": 139,
+        "person": "hugo",
+        "node": "giro",
+        "only": "giro",
+        "label": "Hugo Mendoza"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Elige los modelos de servicio en el laboratorio de nube.",
+        "only": "nube",
+        "activity": "cloud"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Construye tu centro de datos con 100 unidades.",
+        "only": "centro",
+        "activity": "cloud"
+      },
+      {
+        "x": 567,
+        "y": 435,
+        "label": "Prueba tres niveles de carga en el laboratorio de nube.",
+        "only": "carga",
+        "activity": "cloud"
+      },
+      {
+        "x": 536,
+        "y": 176,
+        "label": "Prueba tres eventos en la sala de servidores.",
+        "only": "disponibilidad",
+        "activity": "cloud"
+      },
+      {
+        "x": 793,
+        "y": 418,
+        "label": "Comprueba los ocho servicios en la sala de coordinación.",
+        "only": "ciudad",
+        "activity": "cloud"
+      },
+      {
+        "x": 784,
+        "y": 431,
+        "person": "hugo",
+        "node": "decision",
+        "only": "decision",
+        "label": "Hugo Mendoza"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Una conexión desaparecida"
+    },
+    {
+      "id": "2",
+      "title": "Las conexiones invisibles"
+    },
+    {
+      "id": "3",
+      "title": "Los planos que no coincidían"
+    },
+    {
+      "id": "4",
+      "title": "Cuando llegan demasiados usuarios"
+    },
+    {
+      "id": "5",
+      "title": "La última conexión"
+    }
+  ],
+  "endings": [
+    {
+      "id": "conectada",
+      "title": "Ciudad Horizonte vuelve a conectarse",
+      "flags": [
+        "responsable",
+        "verificado"
+      ],
+      "body": "Rosa consulta pedidos desde distintos dispositivos y el equipo abre los servicios verificados. Las condiciones que todavía requieren seguimiento quedan documentadas."
+    },
+    {
+      "id": "transformacion",
+      "title": "Una infraestructura en transformación",
+      "flags": [
+        "responsable"
+      ],
+      "body": "Hugo mantiene pendientes los servicios que aún no superan las comprobaciones. Puedes ajustar el centro de datos y volver a verificar la ciudad."
+    },
+    {
+      "id": "desaparecieron",
+      "title": "Las conexiones que volvieron a desaparecer",
+      "body": "Durante la demostración reaparecen interrupciones. Hugo conserva las configuraciones y propone revisar las dependencias antes de ampliar la disponibilidad."
+    }
+  ],
+  "presentation": {
+    "opening": [
+      "CIUDAD HORIZONTE · AMANECER",
+      "Rosa ve sus pedidos en la tienda. Desde otro dispositivo, el historial no se actualiza.",
+      "PROYECTO NUBE HORIZONTE · SERVIDORES OPERATIVOS · SERVICIOS PARCIALMENTE DISPONIBLES",
+      "6:40 A. M. · CENTRO DE INFRAESTRUCTURA ATLAS",
+      "LA CIUDAD DESCONECTADA"
+    ],
+    "epilogue": [
+      {
+        "title": "Una oficina pide ayuda",
+        "speaker": "andrea",
+        "body": "La infraestructura principal funciona, pero una impresora dejó de responder y varias personas necesitan ayuda con aplicaciones autorizadas."
+      },
+      {
+        "title": "PROYECTO MESA DE AYUDA HORIZONTE",
+        "speaker": "hugo",
+        "body": "37 solicitudes pendientes. Conectar la tecnología es importante. Ayudar a las personas a utilizarla también lo es."
+      },
+      {
+        "title": "CIUDAD HORIZONTE"
+      }
+    ],
+    "reflection": {
+      "title": "Tu experiencia en Redes y Computación en la Nube",
+      "body": "Construiste rutas virtuales, investigaste dependencias y comprobaste cómo los recursos afectan la capacidad y disponibilidad.",
+      "questions": [
+        "¿Qué actividad disfrutaste más?",
+        "¿Qué descubriste al comparar un servidor operativo con un servicio realmente disponible?"
+      ]
+    }
+  }
+}
