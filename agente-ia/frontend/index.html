@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="claro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Rumbo: orientador vocacional conversacional para estudiantes de secundaria. Descubre tu propio camino.">
+<title>Rumbo — Descubre tu propio camino</title>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<a class="saltar" href="#entrada">Saltar al chat</a>
+
+<svg class="iconos" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-rumbo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.4 8.6l-2.1 4.7-4.7 2.1 2.1-4.7z" fill="currentColor"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-tarjetas" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 3.5h10.5A2.5 2.5 0 0 1 21 6v10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-perfil" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-comparar" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20V8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+  <symbol id="i-sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-luna" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-llave" viewBox="0 0 24 24"><path d="M10.5 4.5 6 9v3H3v3h3v3h3v-3h2l4.5-4.5a4 4 0 1 0-5-4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="16.5" cy="7.5" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-cerrar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+  <symbol id="i-reiniciar" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 3-6.2M4 4v5h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chispa" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z" fill="currentColor"/></symbol>
+</svg>
+
+<header class="barra">
+  <div class="barra-interior">
+  <a class="marca" href="#bienvenida" aria-label="Rumbo, inicio">
+    <span class="marca-icono"><svg class="icono" aria-hidden="true"><use href="#i-rumbo"></use></svg></span>
+    <span class="marca-texto">
+      <strong>Rumbo</strong>
+      <small>Descubre tu propio camino</small>
+    </span>
+  </a>
+  <div class="barra-acciones">
+    <button class="boton-fantasma" id="btn-tarjetas-movil" type="button" aria-label="Ir a las tarjetas vocacionales" hidden>
+      <svg class="icono" aria-hidden="true"><use href="#i-tarjetas"></use></svg>
+      <span id="btn-tarjetas-texto">Tarjetas</span>
+    </button>
+    <button class="boton-fantasma" id="btn-jurado" type="button" aria-expanded="false" aria-controls="jurado" aria-label="Abrir modo jurado">
+      <svg class="icono" aria-hidden="true"><use href="#i-llave"></use></svg>
+      <span>Modo jurado</span>
+    </button>
+    <button class="boton-icono" id="btn-tema" type="button" aria-label="Cambiar a modo oscuro" aria-pressed="false">
+      <svg class="icono" aria-hidden="true"><use href="#i-luna"></use></svg>
+    </button>
+  </div>
+  </div>
+</header>
+
+
+<main>
+  <!-- ============ BIENVENIDA ============ -->
+  <section class="bienvenida" id="bienvenida" aria-labelledby="titulo-bienvenida">
+    <div class="bienvenida-texto">
+      <p class="etiqueta"><svg class="icono" aria-hidden="true"><use href="#i-chispa"></use></svg> Orientación vocacional conversacional</p>
+      <h1 id="titulo-bienvenida">Descubre tu propio<br><span class="degradado">camino</span></h1>
+      <p class="entradilla">
+        Soy <strong>Rumbo</strong>, tu orientador vocacional. Conversamos un rato sobre lo que te gusta,
+        lo que se te da bien y lo que te preocupa, y te muestro carreras del catálogo peruano con sus
+        costos reales de referencia. No decido por ti: te doy criterios para elegir.
+      </p>
+      <ul class="ventajas">
+        <li><svg class="icono" aria-hidden="true"><use href="#i-tarjetas"></use></svg><span>Afinidad explicada por componentes, sin cajas negras.</span></li>
+        <li><svg class="icono" aria-hidden="true"><use href="#i-perfil"></use></svg><span>Costos y viabilidad económica aparte de la afinidad.</span></li>
+        <li><svg class="icono" aria-hidden="true"><use href="#i-comparar"></use></svg><span>Compara carreras y simula tu presupuesto.</span></li>
+      </ul>
+      <div class="bienvenida-acciones">
+        <button class="boton-principal" id="btn-comenzar" type="button">
+          Comenzar mi aventura
+          <svg class="icono" aria-hidden="true"><use href="#i-flecha"></use></svg>
+        </button>
+        <button class="boton-secundario" id="btn-reiniciar-bienvenida" type="button" hidden>
+          <svg class="icono" aria-hidden="true"><use href="#i-reiniciar"></use></svg>
+          Reiniciar experiencia
+        </button>
+      </div>
+      <p class="nota-privacidad">
+        No pedimos nombres, DNI, teléfonos ni datos personales. Los perfiles de abajo son
+        <strong>ficticios</strong> y sirven para la demostración.
+      </p>
+    </div>
+
+    <aside class="bienvenida-perfiles" aria-labelledby="titulo-perfiles">
+      <h2 id="titulo-perfiles">Prueba con un perfil de ejemplo</h2>
+      <p class="ayuda">Opcional: carga intereses ya definidos y observa cómo cambia la conversación.</p>
+      <div class="perfiles" id="lista-perfiles" role="list">
+        <p class="cargando-mini">Cargando perfiles…</p>
+      </div>
+      <p class="error-mini" id="error-perfiles" role="status" hidden></p>
+    </aside>
+  </section>
+
+  <!-- ============ EXPERIENCIA ============ -->
+  <section class="experiencia" id="experiencia" hidden aria-label="Conversación con Rumbo">
+    <div class="rejilla">
+      <div class="columna-chat">
+        <div class="cabecera-chat">
+          <div class="agente-avatar" aria-hidden="true"><svg class="icono"><use href="#i-rumbo"></use></svg></div>
+          <div class="agente-quien">
+            <p class="agente-nombre">Rumbo <span class="punto-estado" id="estado-conexion" title="Conectado"></span></p>
+            <p class="agente-rol" id="perfil-activo">Orientador vocacional</p>
+          </div>
+          <button class="boton-icono" id="btn-reiniciar" type="button" aria-label="Reiniciar la conversación" title="Reiniciar la conversación">
+            <svg class="icono" aria-hidden="true"><use href="#i-reiniciar"></use></svg>
+          </button>
+        </div>
+
+        <div class="chat" id="chat" role="log" aria-live="polite" aria-relevant="additions text" aria-label="Conversación"></div>
+
+        <div class="pregunta-pendiente" id="pregunta-pendiente" hidden>
+          <p class="pregunta-texto" id="pregunta-texto"></p>
+          <div class="opciones" id="pregunta-opciones" role="group" aria-label="Opciones de respuesta"></div>
+          <p class="pregunta-pista">También puedes responder con tus propias palabras.</p>
+        </div>
+
+        <form class="compositor" id="formulario-chat" autocomplete="off">
+          <label class="sr-only" for="entrada">Escribe tu mensaje para Rumbo</label>
+          <textarea id="entrada" name="entrada" rows="1" maxlength="2000" placeholder="Cuéntame qué te gusta…" aria-describedby="ayuda-entrada"></textarea>
+          <button class="boton-enviar" id="btn-enviar" type="submit" aria-label="Enviar mensaje">
+            <svg class="icono" aria-hidden="true"><use href="#i-flecha"></use></svg>
+          </button>
+          <p class="ayuda-entrada" id="ayuda-entrada">Enter envía · Shift + Enter hace un salto de línea</p>
+        </form>
+
+        <div class="aviso-turno" id="aviso-turno" role="status" hidden></div>
+      </div>
+
+      <aside class="columna-panel" id="columna-panel" aria-label="Panel de Rumbo">
+        <div class="pestanas" role="tablist" aria-label="Secciones del panel">
+          <button class="pestana activa" id="tab-tarjetas" role="tab" aria-selected="true" aria-controls="panel-tarjetas" aria-label="Tarjetas vocacionales" type="button">
+            <svg class="icono" aria-hidden="true"><use href="#i-tarjetas"></use></svg><span>Tarjetas</span><span class="contador" id="contador-tarjetas" hidden>0</span>
+          </button>
+          <button class="pestana" id="tab-perfil" role="tab" aria-selected="false" aria-controls="panel-perfil" aria-label="Mi perfil" type="button">
+            <svg class="icono" aria-hidden="true"><use href="#i-perfil"></use></svg><span>Mi perfil</span>
+          </button>
+          <button class="pestana" id="tab-comparar" role="tab" aria-selected="false" aria-controls="panel-comparar" aria-label="Comparar carreras" type="button">
+            <svg class="icono" aria-hidden="true"><use href="#i-comparar"></use></svg><span>Comparar</span>
+          </button>
+        </div>
+
+        <div class="panel" id="panel-tarjetas" role="tabpanel" aria-labelledby="tab-tarjetas">
+          <div class="vacio" id="vacio-tarjetas">
+            <svg class="icono grande" aria-hidden="true"><use href="#i-tarjetas"></use></svg>
+            <p>Aquí aparecerán tus tarjetas vocacionales en cuanto tengamos intereses registrados.</p>
+          </div>
+          <div class="tarjetas" id="tarjetas"></div>
+        </div>
+
+        <div class="panel" id="panel-perfil" role="tabpanel" aria-labelledby="tab-perfil" hidden>
+          <div id="perfil-contenido"></div>
+        </div>
+
+        <div class="panel" id="panel-comparar" role="tabpanel" aria-labelledby="tab-comparar" hidden>
+          <div id="comparar-contenido"></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ MODO JURADO ============ -->
+  <section class="jurado" id="jurado" hidden aria-labelledby="titulo-jurado">
+    <div class="jurado-cabecera">
+      <div>
+        <h2 id="titulo-jurado">Modo jurado</h2>
+        <p class="ayuda">Trazabilidad técnica del último turno. Todos los valores vienen de la API, no se simulan.</p>
+      </div>
+      <button class="boton-icono" id="btn-cerrar-jurado" type="button" aria-label="Cerrar modo jurado">
+        <svg class="icono" aria-hidden="true"><use href="#i-cerrar"></use></svg>
+      </button>
+    </div>
+    <div class="jurado-rejilla" id="jurado-contenido"></div>
+  </section>
+</main>
+
+<!-- ============ FICHA DE CARRERA ============ -->
+<dialog class="dialogo" id="dialogo-carrera" aria-labelledby="dialogo-titulo">
+  <div class="dialogo-cabecera">
+    <div>
+      <p class="dialogo-etiqueta" id="dialogo-etiqueta"></p>
+      <h2 id="dialogo-titulo"></h2>
+    </div>
+    <button class="boton-icono" id="btn-cerrar-dialogo" type="button" aria-label="Cerrar ficha">
+      <svg class="icono" aria-hidden="true"><use href="#i-cerrar"></use></svg>
+    </button>
+  </div>
+  <div class="dialogo-cuerpo" id="dialogo-cuerpo"></div>
+</dialog>
+
+<!-- ============ COMPARACIÓN AMPLIA ============ -->
+<dialog class="dialogo dialogo-comparar" id="dialogo-comparar" aria-labelledby="comparar-titulo">
+  <div class="dialogo-cabecera">
+    <div>
+      <p class="dialogo-etiqueta">Datos del motor</p>
+      <h2 id="comparar-titulo">Comparación de carreras</h2>
+    </div>
+    <button class="boton-icono" id="btn-cerrar-comparacion" type="button" aria-label="Cerrar comparación">
+      <svg class="icono" aria-hidden="true"><use href="#i-cerrar"></use></svg>
+    </button>
+  </div>
+  <div class="dialogo-cuerpo" id="dialogo-comparar-cuerpo"></div>
+</dialog>
+
+<!-- ============ ACCESO DE DEMOSTRACIÓN ============ -->
+<dialog class="dialogo dialogo-acceso" id="dialogo-acceso" aria-labelledby="acceso-titulo">
+  <h2 id="acceso-titulo">Acceso de demostración</h2>
+  <p class="ayuda">Esta instancia está protegida. Pide el código al equipo de Rumbo para la demostración.</p>
+  <form id="formulario-acceso">
+    <label class="sr-only" for="codigo-acceso">Código de acceso</label>
+    <input id="codigo-acceso" type="password" autocomplete="current-password" placeholder="Código de acceso" required>
+    <p class="error-mini" id="error-acceso" role="alert" hidden></p>
+    <div class="dialogo-acciones">
+      <button class="boton-principal" type="submit">Entrar</button>
+    </div>
+  </form>
+</dialog>
+
+<footer class="pie">
+  <p>
+    Rumbo · prototipo educativo con <strong>perfiles ficticios</strong>. Las cifras de afinidad son relativas
+    (no probabilidades de éxito) y los costos son referenciales. Para usar el agente con menores reales
+    hacen falta las garantías de evaluación y consentimiento correspondientes.
+    <a href="/docs" target="_blank" rel="noopener">Documentación para desarrolladores</a>.
+  </p>
+</footer>
+
+<script src="/static/app.js" defer></script>
+</body>
+</html>
+

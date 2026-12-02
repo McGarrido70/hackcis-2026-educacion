@@ -1,0 +1,30 @@
+# Entornos y secretos
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# IDEs / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Artefactos
+*.log
+htmlcov/
+.coverage
+
+# Temporales de sesiones de auditoría (no forman parte de la entrega)
+qa_*.json
+qa_*.txt
+uv_*.txt
+repro_*.py
+repro_*.txt
+*.tmp
+

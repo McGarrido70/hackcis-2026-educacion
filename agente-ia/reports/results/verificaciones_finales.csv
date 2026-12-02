@@ -1,0 +1,100 @@
+﻿perfil,politica,paso,pregunta_id,tipo,clase_respuesta,ganancia_esperada_bits,ganancia_realizada_bits,cambio_entropia_candidatas_bits,consideradas,dentro,fuera,candidatas_antes,candidatas_despues,entropia_top3_antes,entropia_top3_despues,margen_antes,margen_despues,top3_antes,top3_despues
+P01,afin,1,interes:crear aplicaciones,interes,no,0.8113,0.0,0.0,8,2,6,15,15,1.5831,1.5831,0.9104,0.9104,C28;C27;C30,C28;C27;C30
+P01,afin,2,interes:datos,interes,no,0.8113,0.0,0.0,8,2,6,15,15,1.5831,1.5831,0.9104,0.9104,C28;C27;C30,C28;C27;C30
+P01,afin,3,interes:investigar,interes,no,0.8113,0.0,0.0,8,2,6,15,15,1.5831,1.5831,0.9104,0.9104,C28;C27;C30,C28;C27;C30
+P01,afin,4,interes:analizar,interes,no,0.5436,0.0,0.0,8,1,7,15,15,1.5831,1.5831,0.9104,0.9104,C28;C27;C30,C28;C27;C30
+P01,afin,5,interes:armar cosas,interes,si,0.5436,0.0,-0.6167,8,1,7,15,23,1.5831,1.5715,0.9104,14.798,C28;C27;C30,C28;C27;C30
+P02,afin,1,interes:investigar,interes,no,0.8113,0.0,0.0,8,2,6,13,13,1.5849,1.5849,1.3479,1.3479,C12;C11;C15,C12;C11;C15
+P02,afin,2,interes:alimentación,interes,no,0.5436,0.0,0.0,8,1,7,13,13,1.5849,1.5849,1.3479,1.3479,C12;C11;C15,C12;C11;C15
+P02,afin,3,interes:comunidad,interes,no,0.5436,0.0,0.0,8,1,7,13,13,1.5849,1.5849,1.3479,1.3479,C12;C11;C15,C12;C11;C15
+P02,afin,4,interes:enseñar,interes,no,0.5436,0.0,0.0,8,1,7,13,13,1.5849,1.5849,1.3479,1.3479,C12;C11;C15,C12;C11;C15
+P02,afin,5,interes:escuchar,interes,no,0.5436,0.0,0.0,8,1,7,13,13,1.5849,1.5849,1.3479,1.3479,C12;C11;C15,C12;C11;C15
+P03,afin,1,interes:creatividad,interes,si,0.9544,0.0,0.0,8,5,3,9,9,1.5837,1.5843,6.7773,5.1021,C26;C39;C19,C26;C39;C19
+P03,afin,2,interes:construcción,interes,no,0.8113,0.0,0.0,8,2,6,9,9,1.5843,1.5843,5.1021,5.1021,C26;C39;C19,C26;C39;C19
+P03,afin,3,interes:cocinar,interes,no,0.5436,0.0,0.0,8,1,7,9,9,1.5843,1.5843,5.1021,5.1021,C26;C39;C19,C26;C39;C19
+P03,afin,4,interes:contar historias,interes,no,0.5436,0.0,0.0,8,1,7,9,9,1.5843,1.5843,5.1021,5.1021,C26;C39;C19,C26;C39;C19
+P03,afin,5,interes:emprender,interes,no,0.5436,0.0,0.0,8,1,7,9,9,1.5843,1.5843,5.1021,5.1021,C26;C39;C19,C26;C39;C19
+P04,afin,1,interes:ayudar a personas,interes,no,0.9544,0.0,0.0,8,5,3,12,12,1.5526,1.5526,23.5063,23.5063,C40;C20;C22,C40;C20;C22
+P04,afin,2,interes:investigar,interes,no,0.8113,0.0,0.0,8,2,6,12,12,1.5526,1.5526,23.5063,23.5063,C40;C20;C22,C40;C20;C22
+P05,afin,1,interes:organizar,interes,si,1.0,0.0,0.0,8,4,4,10,10,1.5825,1.5824,8.3873,10.0311,C36;C35;C16,C36;C38;C16
+P05,afin,2,interes:creatividad,interes,no,0.8113,0.0,0.0,8,2,6,10,10,1.5824,1.5824,10.0311,10.0311,C36;C38;C16,C36;C38;C16
+P06,afin,1,interes:armar cosas,interes,no,1.0,0.0,0.0,8,4,4,12,12,1.5677,1.5677,15.5558,15.5558,C32;C29;C31,C32;C29;C31
+P06,afin,2,interes:robótica,interes,no,0.8113,0.0,0.0,8,2,6,12,12,1.5677,1.5677,15.5558,15.5558,C32;C29;C31,C32;C29;C31
+P07,afin,1,interes:ayudar a personas,interes,no,0.8113,0.0,0.0,8,2,6,13,13,1.5787,1.5787,13.4489,13.4489,C09;C02;C10,C09;C02;C10
+P07,afin,2,interes:datos,interes,no,0.8113,0.0,0.0,8,2,6,13,13,1.5787,1.5787,13.4489,13.4489,C09;C02;C10,C09;C02;C10
+P08,afin,1,interes:ayudar a personas,interes,no,0.9544,0.0,0.0,8,5,3,14,14,1.5781,1.5781,16.0749,16.0749,C21;C18;C24,C21;C18;C24
+P08,afin,2,interes:investigar,interes,no,0.8113,0.0,0.0,8,2,6,14,14,1.5781,1.5781,16.0749,16.0749,C21;C18;C24,C21;C18;C24
+P09,afin,1,interes:negocios,interes,no,1.0,0.0,0.0,8,4,4,16,16,1.583,1.583,0.0,0.0,C17;C37;C18,C17;C37;C18
+P09,afin,2,interes:organizar,interes,no,1.0,0.0,0.0,8,4,4,16,16,1.583,1.583,0.0,0.0,C17;C37;C18,C17;C37;C18
+P09,afin,3,interes:datos,interes,no,0.5436,0.0,0.0,8,1,7,16,16,1.583,1.583,0.0,0.0,C17;C37;C18,C17;C37;C18
+P09,afin,4,interes:emprender,interes,no,0.5436,0.0931,0.0931,8,1,7,16,15,1.583,1.583,0.0,0.0,C17;C37;C18,C17;C37;C18
+P09,afin,5,interes:cocinar,interes,no,0.5436,0.0,0.0,8,1,7,15,15,1.583,1.583,0.0,0.0,C17;C37;C18,C17;C37;C18
+P10,afin,1,interes:diseño,interes,si,1.0,0.0,0.0,8,4,4,15,15,1.5841,1.5838,1.8592,4.0904,C30;C22;C35,C30;C26;C25
+P10,afin,2,interes:creatividad,interes,no,0.9544,0.0,0.0,8,5,3,15,15,1.5838,1.5838,4.0904,4.0904,C30;C26;C25,C30;C26;C25
+P10,afin,3,interes:construcción,interes,no,0.8113,0.0,0.0,8,2,6,15,15,1.5838,1.5838,4.0904,4.0904,C30;C26;C25,C30;C26;C25
+P10,afin,4,interes:dibujar,interes,no,0.8113,0.0,0.0,8,2,6,15,15,1.5838,1.5838,4.0904,4.0904,C30;C26;C25,C30;C26;C25
+P10,afin,5,interes:redes sociales,interes,no,0.8113,0.0995,0.0995,8,2,6,15,14,1.5838,1.5838,4.0904,4.0904,C30;C26;C25,C30;C26;C25
+P01,no_se,1,interes:crear aplicaciones,interes,no_se,0.8113,0.0,0.0,8,2,6,15,15,1.5831,1.5831,0.9104,0.9104,C28;C27;C30,C28;C27;C30
+P01,no_se,2,interes:datos,interes,no_se,0.8113,0.0,0.0,8,2,6,15,15,1.5831,1.5831,0.9104,0.9104,C28;C27;C30,C28;C27;C30
+P01,no_se,3,interes:investigar,interes,no_se,0.8113,0.0,0.0,8,2,6,15,15,1.5831,1.5831,0.9104,0.9104,C28;C27;C30,C28;C27;C30
+P02,no_se,1,interes:investigar,interes,no_se,0.8113,0.0,0.0,8,2,6,13,13,1.5849,1.5849,1.3479,1.3479,C12;C11;C15,C12;C11;C15
+P02,no_se,2,interes:alimentación,interes,no_se,0.5436,0.0,0.0,8,1,7,13,13,1.5849,1.5849,1.3479,1.3479,C12;C11;C15,C12;C11;C15
+P02,no_se,3,interes:comunidad,interes,no_se,0.5436,0.0,0.0,8,1,7,13,13,1.5849,1.5849,1.3479,1.3479,C12;C11;C15,C12;C11;C15
+P03,no_se,1,interes:creatividad,interes,no_se,0.9544,0.0,0.0,8,5,3,9,9,1.5837,1.5837,6.7773,6.7773,C26;C39;C19,C26;C39;C19
+P03,no_se,2,interes:construcción,interes,no_se,0.8113,0.0,0.0,8,2,6,9,9,1.5837,1.5837,6.7773,6.7773,C26;C39;C19,C26;C39;C19
+P03,no_se,3,interes:cocinar,interes,no_se,0.5436,0.0,0.0,8,1,7,9,9,1.5837,1.5837,6.7773,6.7773,C26;C39;C19,C26;C39;C19
+P04,no_se,1,interes:ayudar a personas,interes,no_se,0.9544,0.0,0.0,8,5,3,12,12,1.5526,1.5526,23.5063,23.5063,C40;C20;C22,C40;C20;C22
+P04,no_se,2,interes:investigar,interes,no_se,0.8113,0.0,0.0,8,2,6,12,12,1.5526,1.5526,23.5063,23.5063,C40;C20;C22,C40;C20;C22
+P05,no_se,1,interes:organizar,interes,no_se,1.0,0.0,0.0,8,4,4,10,10,1.5825,1.5825,8.3873,8.3873,C36;C35;C16,C36;C35;C16
+P05,no_se,2,interes:creatividad,interes,no_se,0.8113,0.0,0.0,8,2,6,10,10,1.5825,1.5825,8.3873,8.3873,C36;C35;C16,C36;C35;C16
+P05,no_se,3,interes:cocinar,interes,no_se,0.5436,0.0,0.0,8,1,7,10,10,1.5825,1.5825,8.3873,8.3873,C36;C35;C16,C36;C35;C16
+P06,no_se,1,interes:armar cosas,interes,no_se,1.0,0.0,0.0,8,4,4,12,12,1.5677,1.5677,15.5558,15.5558,C32;C29;C31,C32;C29;C31
+P06,no_se,2,interes:robótica,interes,no_se,0.8113,0.0,0.0,8,2,6,12,12,1.5677,1.5677,15.5558,15.5558,C32;C29;C31,C32;C29;C31
+P07,no_se,1,interes:ayudar a personas,interes,no_se,0.8113,0.0,0.0,8,2,6,13,13,1.5787,1.5787,13.4489,13.4489,C09;C02;C10,C09;C02;C10
+P07,no_se,2,interes:datos,interes,no_se,0.8113,0.0,0.0,8,2,6,13,13,1.5787,1.5787,13.4489,13.4489,C09;C02;C10,C09;C02;C10
+P08,no_se,1,interes:ayudar a personas,interes,no_se,0.9544,0.0,0.0,8,5,3,14,14,1.5781,1.5781,16.0749,16.0749,C21;C18;C24,C21;C18;C24
+P08,no_se,2,interes:investigar,interes,no_se,0.8113,0.0,0.0,8,2,6,14,14,1.5781,1.5781,16.0749,16.0749,C21;C18;C24,C21;C18;C24
+P09,no_se,1,interes:negocios,interes,no_se,1.0,0.0,0.0,8,4,4,16,16,1.583,1.583,0.0,0.0,C17;C37;C18,C17;C37;C18
+P09,no_se,2,interes:organizar,interes,no_se,1.0,0.0,0.0,8,4,4,16,16,1.583,1.583,0.0,0.0,C17;C37;C18,C17;C37;C18
+P09,no_se,3,interes:datos,interes,no_se,0.5436,0.0,0.0,8,1,7,16,16,1.583,1.583,0.0,0.0,C17;C37;C18,C17;C37;C18
+P10,no_se,1,interes:diseño,interes,no_se,1.0,0.0,0.0,8,4,4,15,15,1.5841,1.5841,1.8592,1.8592,C30;C22;C35,C30;C22;C35
+P10,no_se,2,interes:creatividad,interes,no_se,0.9544,0.0,0.0,8,5,3,15,15,1.5841,1.5841,1.8592,1.8592,C30;C22;C35,C30;C22;C35
+P10,no_se,3,interes:construcción,interes,no_se,0.8113,0.0,0.0,8,2,6,15,15,1.5841,1.5841,1.8592,1.8592,C30;C22;C35,C30;C22;C35
+P01,rechazo,1,interes:crear aplicaciones,interes,no,0.8113,0.0,0.0,8,2,6,15,15,1.5831,1.5831,0.9104,0.9104,C28;C27;C30,C28;C27;C30
+P01,rechazo,2,interes:datos,interes,no,0.8113,0.0,0.0,8,2,6,15,15,1.5831,1.5831,0.9104,0.9104,C28;C27;C30,C28;C27;C30
+P01,rechazo,3,interes:investigar,interes,no,0.8113,0.0,0.0,8,2,6,15,15,1.5831,1.5831,0.9104,0.9104,C28;C27;C30,C28;C27;C30
+P01,rechazo,4,interes:analizar,interes,no,0.5436,0.0,0.0,8,1,7,15,15,1.5831,1.5831,0.9104,0.9104,C28;C27;C30,C28;C27;C30
+P01,rechazo,5,interes:armar cosas,interes,no,0.5436,0.0,0.0,8,1,7,15,15,1.5831,1.5831,0.9104,0.9104,C28;C27;C30,C28;C27;C30
+P02,rechazo,1,interes:investigar,interes,no,0.8113,0.0,0.0,8,2,6,13,13,1.5849,1.5849,1.3479,1.3479,C12;C11;C15,C12;C11;C15
+P02,rechazo,2,interes:alimentación,interes,no,0.5436,0.0,0.0,8,1,7,13,13,1.5849,1.5849,1.3479,1.3479,C12;C11;C15,C12;C11;C15
+P02,rechazo,3,interes:comunidad,interes,no,0.5436,0.0,0.0,8,1,7,13,13,1.5849,1.5849,1.3479,1.3479,C12;C11;C15,C12;C11;C15
+P02,rechazo,4,interes:enseñar,interes,no,0.5436,0.0,0.0,8,1,7,13,13,1.5849,1.5849,1.3479,1.3479,C12;C11;C15,C12;C11;C15
+P02,rechazo,5,interes:escuchar,interes,no,0.5436,0.0,0.0,8,1,7,13,13,1.5849,1.5849,1.3479,1.3479,C12;C11;C15,C12;C11;C15
+P03,rechazo,1,interes:creatividad,interes,no,0.9544,0.0,0.0,8,5,3,9,9,1.5837,1.5837,6.7773,6.7773,C26;C39;C19,C26;C39;C19
+P03,rechazo,2,interes:construcción,interes,no,0.8113,0.0,0.0,8,2,6,9,9,1.5837,1.5837,6.7773,6.7773,C26;C39;C19,C26;C39;C19
+P03,rechazo,3,interes:cocinar,interes,no,0.5436,0.0,0.0,8,1,7,9,9,1.5837,1.5837,6.7773,6.7773,C26;C39;C19,C26;C39;C19
+P03,rechazo,4,interes:contar historias,interes,no,0.5436,0.0,0.0,8,1,7,9,9,1.5837,1.5837,6.7773,6.7773,C26;C39;C19,C26;C39;C19
+P03,rechazo,5,interes:emprender,interes,no,0.5436,0.1699,0.1699,8,1,7,9,8,1.5837,1.5837,6.7773,6.7773,C26;C39;C19,C26;C39;C19
+P04,rechazo,1,interes:ayudar a personas,interes,no,0.9544,0.0,0.0,8,5,3,12,12,1.5526,1.5526,23.5063,23.5063,C40;C20;C22,C40;C20;C22
+P04,rechazo,2,interes:investigar,interes,no,0.8113,0.0,0.0,8,2,6,12,12,1.5526,1.5526,23.5063,23.5063,C40;C20;C22,C40;C20;C22
+P05,rechazo,1,interes:organizar,interes,no,1.0,0.0,0.0,8,4,4,10,10,1.5825,1.5825,8.3873,8.3873,C36;C35;C16,C36;C35;C16
+P05,rechazo,2,interes:creatividad,interes,no,0.8113,0.0,0.0,8,2,6,10,10,1.5825,1.5825,8.3873,8.3873,C36;C35;C16,C36;C35;C16
+P05,rechazo,3,interes:cocinar,interes,no,0.5436,0.0,0.0,8,1,7,10,10,1.5825,1.5825,8.3873,8.3873,C36;C35;C16,C36;C35;C16
+P05,rechazo,4,interes:idiomas,interes,no,0.5436,0.0,0.0,8,1,7,10,10,1.5825,1.5825,8.3873,8.3873,C36;C35;C16,C36;C35;C16
+P05,rechazo,5,interes:mejorar procesos,interes,no,0.5436,0.0,0.0,8,1,7,10,10,1.5825,1.5825,8.3873,8.3873,C36;C35;C16,C36;C35;C16
+P06,rechazo,1,interes:armar cosas,interes,no,1.0,0.0,0.0,8,4,4,12,12,1.5677,1.5677,15.5558,15.5558,C32;C29;C31,C32;C29;C31
+P06,rechazo,2,interes:robótica,interes,no,0.8113,0.0,0.0,8,2,6,12,12,1.5677,1.5677,15.5558,15.5558,C32;C29;C31,C32;C29;C31
+P07,rechazo,1,interes:ayudar a personas,interes,no,0.8113,0.0,0.0,8,2,6,13,13,1.5787,1.5787,13.4489,13.4489,C09;C02;C10,C09;C02;C10
+P07,rechazo,2,interes:datos,interes,no,0.8113,0.0,0.0,8,2,6,13,13,1.5787,1.5787,13.4489,13.4489,C09;C02;C10,C09;C02;C10
+P08,rechazo,1,interes:ayudar a personas,interes,no,0.9544,0.0,0.0,8,5,3,14,14,1.5781,1.5781,16.0749,16.0749,C21;C18;C24,C21;C18;C24
+P08,rechazo,2,interes:investigar,interes,no,0.8113,0.0,0.0,8,2,6,14,14,1.5781,1.5781,16.0749,16.0749,C21;C18;C24,C21;C18;C24
+P09,rechazo,1,interes:negocios,interes,no,1.0,0.0,0.0,8,4,4,16,16,1.583,1.583,0.0,0.0,C17;C37;C18,C17;C37;C18
+P09,rechazo,2,interes:organizar,interes,no,1.0,0.0,0.0,8,4,4,16,16,1.583,1.583,0.0,0.0,C17;C37;C18,C17;C37;C18
+P09,rechazo,3,interes:datos,interes,no,0.5436,0.0,0.0,8,1,7,16,16,1.583,1.583,0.0,0.0,C17;C37;C18,C17;C37;C18
+P09,rechazo,4,interes:emprender,interes,no,0.5436,0.0931,0.0931,8,1,7,16,15,1.583,1.583,0.0,0.0,C17;C37;C18,C17;C37;C18
+P09,rechazo,5,interes:cocinar,interes,no,0.5436,0.0,0.0,8,1,7,15,15,1.583,1.583,0.0,0.0,C17;C37;C18,C17;C37;C18
+P10,rechazo,1,interes:diseño,interes,no,1.0,0.0,0.0,8,4,4,15,15,1.5841,1.5841,1.8592,1.8592,C30;C22;C35,C30;C22;C35
+P10,rechazo,2,interes:creatividad,interes,no,0.9544,0.0,0.0,8,5,3,15,15,1.5841,1.5841,1.8592,1.8592,C30;C22;C35,C30;C22;C35
+P10,rechazo,3,interes:construcción,interes,no,0.8113,0.0,0.0,8,2,6,15,15,1.5841,1.5841,1.8592,1.8592,C30;C22;C35,C30;C22;C35
+P10,rechazo,4,interes:dibujar,interes,no,0.8113,0.2065,0.2065,8,2,6,15,13,1.5841,1.5841,1.8592,1.8592,C30;C22;C35,C30;C22;C35
+P10,rechazo,5,interes:datos,interes,no,0.8113,0.0,0.0,8,2,6,13,13,1.5841,1.5841,1.8592,1.8592,C30;C22;C35,C30;C22;C35

@@ -1,0 +1,176 @@
+[
+  {
+    "perfil": "P01",
+    "M0_n": 7,
+    "M0_top3": [
+      "C01",
+      "C02",
+      "C03"
+    ],
+    "M1_n": 15,
+    "M1_top3": [
+      "C28",
+      "C27",
+      "C30"
+    ],
+    "M1_n_debil": 0,
+    "M1_top1": 74.13,
+    "coincide_top3": false
+  },
+  {
+    "perfil": "P02",
+    "M0_n": 9,
+    "M0_top3": [
+      "C15",
+      "C34",
+      "C11"
+    ],
+    "M1_n": 13,
+    "M1_top3": [
+      "C12",
+      "C11",
+      "C15"
+    ],
+    "M1_n_debil": 0,
+    "M1_top1": 87.45,
+    "coincide_top3": false
+  },
+  {
+    "perfil": "P03",
+    "M0_n": 6,
+    "M0_top3": [
+      "C26",
+      "C25",
+      "C19"
+    ],
+    "M1_n": 9,
+    "M1_top3": [
+      "C26",
+      "C39",
+      "C19"
+    ],
+    "M1_n_debil": 0,
+    "M1_top1": 84.29,
+    "coincide_top3": false
+  },
+  {
+    "perfil": "P04",
+    "M0_n": 2,
+    "M0_top3": [
+      "C40",
+      "C20"
+    ],
+    "M1_n": 12,
+    "M1_top3": [
+      "C40",
+      "C20",
+      "C22"
+    ],
+    "M1_n_debil": 1,
+    "M1_top1": 96.3,
+    "coincide_top3": false
+  },
+  {
+    "perfil": "P05",
+    "M0_n": 6,
+    "M0_top3": [
+      "C16",
+      "C36",
+      "C35"
+    ],
+    "M1_n": 10,
+    "M1_top3": [
+      "C36",
+      "C35",
+      "C16"
+    ],
+    "M1_n_debil": 0,
+    "M1_top1": 82.7,
+    "coincide_top3": false
+  },
+  {
+    "perfil": "P06",
+    "M0_n": 5,
+    "M0_top3": [
+      "C32",
+      "C29",
+      "C08"
+    ],
+    "M1_n": 12,
+    "M1_top3": [
+      "C32",
+      "C29",
+      "C31"
+    ],
+    "M1_n_debil": 0,
+    "M1_top1": 85.0,
+    "coincide_top3": false
+  },
+  {
+    "perfil": "P07",
+    "M0_n": 6,
+    "M0_top3": [
+      "C09",
+      "C02",
+      "C10"
+    ],
+    "M1_n": 13,
+    "M1_top3": [
+      "C09",
+      "C02",
+      "C10"
+    ],
+    "M1_n_debil": 0,
+    "M1_top1": 90.83,
+    "coincide_top3": true
+  },
+  {
+    "perfil": "P08",
+    "M0_n": 2,
+    "M0_top3": [
+      "C21",
+      "C18"
+    ],
+    "M1_n": 14,
+    "M1_top3": [
+      "C21",
+      "C18",
+      "C24"
+    ],
+    "M1_n_debil": 1,
+    "M1_top1": 90.32,
+    "coincide_top3": false
+  },
+  {
+    "perfil": "P09",
+    "M0_n": 3,
+    "M0_top3": [
+      "C17",
+      "C37",
+      "C18"
+    ],
+    "M1_n": 16,
+    "M1_top3": [
+      "C17",
+      "C37",
+      "C18"
+    ],
+    "M1_n_debil": 0,
+    "M1_top1": 85.29,
+    "coincide_top3": true
+  },
+  {
+    "perfil": "P10",
+    "M0_n": 0,
+    "M0_top3": [],
+    "M1_n": 15,
+    "M1_top3": [
+      "C30",
+      "C22",
+      "C35"
+    ],
+    "M1_n_debil": 3,
+    "M1_top1": 42.12,
+    "coincide_top3": false
+  }
+]
