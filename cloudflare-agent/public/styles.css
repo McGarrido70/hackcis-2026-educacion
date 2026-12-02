@@ -1020,6 +1020,63 @@ dialog::backdrop {
   cursor: pointer;
 }
 
+.deepen-cta-wrap {
+  margin-top: 22px;
+}
+
+.deepen-cta-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  padding: 20px 24px;
+  border-radius: 18px;
+  text-decoration: none;
+  color: #fff;
+  background: linear-gradient(135deg, var(--crimson) 0%, #6f1219 100%);
+  box-shadow: 0 12px 28px rgba(158, 27, 36, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.deepen-cta-btn:hover,
+.deepen-cta-btn:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 34px rgba(158, 27, 36, 0.28);
+}
+
+.deepen-cta-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.deepen-cta-kicker {
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  opacity: 0.92;
+}
+
+.deepen-cta-title {
+  font-family: "Plus Jakarta Sans", inherit;
+  font-size: clamp(17px, 2.2vw, 22px);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.deepen-cta-action {
+  flex-shrink: 0;
+  background: #fff;
+  color: var(--crimson);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 11px 18px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
 .hidden {
   display: none !important;
 }
@@ -1234,6 +1291,18 @@ dialog::backdrop {
   .launcher-callout,
   .launcher-arrow {
     animation: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .deepen-cta-btn {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px 18px;
+  }
+  .deepen-cta-action {
+    align-self: stretch;
+    text-align: center;
   }
 }
 
