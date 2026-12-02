@@ -1,0 +1,1535 @@
+{
+  "configuracion": {
+    "distribucion": "Dirichlet(alpha = kappa * pesos_configurados)",
+    "pesos_base": {
+      "intereses": 0.55,
+      "academico": 0.25,
+      "fortalezas": 0.1,
+      "preferencias": 0.1
+    },
+    "kappas": [
+      50,
+      200,
+      1000
+    ],
+    "simulaciones_por_perfil_y_kappa": 10000,
+    "semilla": 20260101,
+    "desviacion_tipica_teorica_intereses": {
+      "50": 0.0697,
+      "200": 0.0351,
+      "1000": 0.0157
+    },
+    "advertencia": "Las frecuencias miden robustez frente a pesos simulados; no son probabilidades de éxito profesional."
+  },
+  "estabilidad_por_perfil": [
+    {
+      "kappa": 50,
+      "perfil": "P01",
+      "n_candidatas": 15,
+      "jaccard_top3_media": 0.82515,
+      "jaccard_top3_sd": 0.2384494984610612,
+      "perfil_estable_top3": 0.6503,
+      "prob_conserva_top1": 0.9999,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 50,
+      "perfil": "P02",
+      "n_candidatas": 13,
+      "jaccard_top3_media": 0.8531,
+      "jaccard_top3_sd": 0.22776210737907165,
+      "perfil_estable_top3": 0.7062,
+      "prob_conserva_top1": 0.8004,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 50,
+      "perfil": "P03",
+      "n_candidatas": 9,
+      "jaccard_top3_media": 0.9046,
+      "jaccard_top3_sd": 0.19647569892998726,
+      "perfil_estable_top3": 0.8092,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 50,
+      "perfil": "P04",
+      "n_candidatas": 12,
+      "jaccard_top3_media": 1.0,
+      "jaccard_top3_sd": 0.0,
+      "perfil_estable_top3": 1.0,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 50,
+      "perfil": "P05",
+      "n_candidatas": 10,
+      "jaccard_top3_media": 0.86805,
+      "jaccard_top3_sd": 0.22038387964059564,
+      "perfil_estable_top3": 0.7361,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 50,
+      "perfil": "P06",
+      "n_candidatas": 12,
+      "jaccard_top3_media": 0.9999,
+      "jaccard_top3_sd": 0.007070714214274962,
+      "perfil_estable_top3": 0.9998,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 50,
+      "perfil": "P07",
+      "n_candidatas": 13,
+      "jaccard_top3_media": 0.9619,
+      "jaccard_top3_sd": 0.13266555700332133,
+      "perfil_estable_top3": 0.9238,
+      "prob_conserva_top1": 0.9992,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 50,
+      "perfil": "P08",
+      "n_candidatas": 14,
+      "jaccard_top3_media": 0.833,
+      "jaccard_top3_sd": 0.23583163836976076,
+      "perfil_estable_top3": 0.666,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 50,
+      "perfil": "P09",
+      "n_candidatas": 16,
+      "jaccard_top3_media": 1.0,
+      "jaccard_top3_sd": 0.0,
+      "perfil_estable_top3": 1.0,
+      "prob_conserva_top1": 0.9922,
+      "empates_en_base": 2,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 50,
+      "perfil": "P10",
+      "n_candidatas": 15,
+      "jaccard_top3_media": 0.99987,
+      "jaccard_top3_sd": 0.00943355708097004,
+      "perfil_estable_top3": 0.9998,
+      "prob_conserva_top1": 0.8806,
+      "empates_en_base": 2,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 200,
+      "perfil": "P01",
+      "n_candidatas": 15,
+      "jaccard_top3_media": 0.9025,
+      "jaccard_top3_sd": 0.19811025911718136,
+      "perfil_estable_top3": 0.805,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 200,
+      "perfil": "P02",
+      "n_candidatas": 13,
+      "jaccard_top3_media": 0.95555,
+      "jaccard_top3_sd": 0.14230679049947767,
+      "perfil_estable_top3": 0.9111,
+      "prob_conserva_top1": 0.9851,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 200,
+      "perfil": "P03",
+      "n_candidatas": 9,
+      "jaccard_top3_media": 0.98305,
+      "jaccard_top3_sd": 0.09049042132532681,
+      "perfil_estable_top3": 0.9661,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 200,
+      "perfil": "P04",
+      "n_candidatas": 12,
+      "jaccard_top3_media": 1.0,
+      "jaccard_top3_sd": 0.0,
+      "perfil_estable_top3": 1.0,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 200,
+      "perfil": "P05",
+      "n_candidatas": 10,
+      "jaccard_top3_media": 0.94025,
+      "jaccard_top3_sd": 0.16219607965923738,
+      "perfil_estable_top3": 0.8805,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 200,
+      "perfil": "P06",
+      "n_candidatas": 12,
+      "jaccard_top3_media": 1.0,
+      "jaccard_top3_sd": 0.0,
+      "perfil_estable_top3": 1.0,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 200,
+      "perfil": "P07",
+      "n_candidatas": 13,
+      "jaccard_top3_media": 0.9985,
+      "jaccard_top3_sd": 0.027346385181194387,
+      "perfil_estable_top3": 0.997,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 200,
+      "perfil": "P08",
+      "n_candidatas": 14,
+      "jaccard_top3_media": 0.89135,
+      "jaccard_top3_sd": 0.206214524083524,
+      "perfil_estable_top3": 0.7827,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 200,
+      "perfil": "P09",
+      "n_candidatas": 16,
+      "jaccard_top3_media": 1.0,
+      "jaccard_top3_sd": 0.0,
+      "perfil_estable_top3": 1.0,
+      "prob_conserva_top1": 0.9999,
+      "empates_en_base": 2,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 200,
+      "perfil": "P10",
+      "n_candidatas": 15,
+      "jaccard_top3_media": 1.0,
+      "jaccard_top3_sd": 0.0,
+      "perfil_estable_top3": 1.0,
+      "prob_conserva_top1": 0.9948,
+      "empates_en_base": 2,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 1000,
+      "perfil": "P01",
+      "n_candidatas": 15,
+      "jaccard_top3_media": 0.9887,
+      "jaccard_top3_sd": 0.07431596252642242,
+      "perfil_estable_top3": 0.9774,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 1000,
+      "perfil": "P02",
+      "n_candidatas": 13,
+      "jaccard_top3_media": 0.9995,
+      "jaccard_top3_sd": 0.015804270862578566,
+      "perfil_estable_top3": 0.999,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 1000,
+      "perfil": "P03",
+      "n_candidatas": 9,
+      "jaccard_top3_media": 1.0,
+      "jaccard_top3_sd": 0.0,
+      "perfil_estable_top3": 1.0,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 1000,
+      "perfil": "P04",
+      "n_candidatas": 12,
+      "jaccard_top3_media": 1.0,
+      "jaccard_top3_sd": 0.0,
+      "perfil_estable_top3": 1.0,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 1000,
+      "perfil": "P05",
+      "n_candidatas": 10,
+      "jaccard_top3_media": 0.99795,
+      "jaccard_top3_sd": 0.03195151936855266,
+      "perfil_estable_top3": 0.9959,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 1000,
+      "perfil": "P06",
+      "n_candidatas": 12,
+      "jaccard_top3_media": 1.0,
+      "jaccard_top3_sd": 0.0,
+      "perfil_estable_top3": 1.0,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 1000,
+      "perfil": "P07",
+      "n_candidatas": 13,
+      "jaccard_top3_media": 1.0,
+      "jaccard_top3_sd": 0.0,
+      "perfil_estable_top3": 1.0,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 1000,
+      "perfil": "P08",
+      "n_candidatas": 14,
+      "jaccard_top3_media": 0.97945,
+      "jaccard_top3_sd": 0.09926571849478967,
+      "perfil_estable_top3": 0.9589,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 0,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 1000,
+      "perfil": "P09",
+      "n_candidatas": 16,
+      "jaccard_top3_media": 1.0,
+      "jaccard_top3_sd": 0.0,
+      "perfil_estable_top3": 1.0,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 2,
+      "simulaciones": 10000
+    },
+    {
+      "kappa": 1000,
+      "perfil": "P10",
+      "n_candidatas": 15,
+      "jaccard_top3_media": 1.0,
+      "jaccard_top3_sd": 0.0,
+      "perfil_estable_top3": 1.0,
+      "prob_conserva_top1": 1.0,
+      "empates_en_base": 2,
+      "simulaciones": 10000
+    }
+  ],
+  "carreras": {
+    "C01": {
+      "nombre": "Ingeniería de Sistemas",
+      "freq_top3_media_kappa200": 0.0,
+      "pos_sd_media_kappa200": 0.1868
+    },
+    "C02": {
+      "nombre": "Ciencia de Datos",
+      "freq_top3_media_kappa200": 0.239,
+      "pos_sd_media_kappa200": 0.2083
+    },
+    "C03": {
+      "nombre": "Ingeniería de Software",
+      "freq_top3_media_kappa200": 0.0,
+      "pos_sd_media_kappa200": 0.1674
+    },
+    "C04": {
+      "nombre": "Ciberseguridad",
+      "freq_top3_media_kappa200": 0.0006,
+      "pos_sd_media_kappa200": 0.2091
+    },
+    "C05": {
+      "nombre": "Ingeniería Electrónica",
+      "freq_top3_media_kappa200": 0.0,
+      "pos_sd_media_kappa200": 0.0
+    },
+    "C06": {
+      "nombre": "Ingeniería Industrial",
+      "freq_top3_media_kappa200": 0.0,
+      "pos_sd_media_kappa200": 0.0223
+    },
+    "C07": {
+      "nombre": "Ingeniería Civil",
+      "freq_top3_media_kappa200": 0.0,
+      "pos_sd_media_kappa200": 0.1592
+    },
+    "C08": {
+      "nombre": "Ingeniería Mecánica",
+      "freq_top3_media_kappa200": 0.0,
+      "pos_sd_media_kappa200": 0.4551
+    },
+    "C09": {
+      "nombre": "Ingeniería Ambiental",
+      "freq_top3_media_kappa200": 0.25,
+      "pos_sd_media_kappa200": 0.1108
+    },
+    "C10": {
+      "nombre": "Ingeniería de Minas",
+      "freq_top3_media_kappa200": 0.2492,
+      "pos_sd_media_kappa200": 0.3252
+    },
+    "C11": {
+      "nombre": "Medicina Humana",
+      "freq_top3_media_kappa200": 0.1992,
+      "pos_sd_media_kappa200": 0.0964
+    },
+    "C12": {
+      "nombre": "Enfermería",
+      "freq_top3_media_kappa200": 0.3333,
+      "pos_sd_media_kappa200": 0.0404
+    },
+    "C13": {
+      "nombre": "Psicología",
+      "freq_top3_media_kappa200": 0.0435,
+      "pos_sd_media_kappa200": 0.2524
+    },
+    "C14": {
+      "nombre": "Odontología",
+      "freq_top3_media_kappa200": 0.0,
+      "pos_sd_media_kappa200": 0.3657
+    },
+    "C15": {
+      "nombre": "Nutrición y Dietética",
+      "freq_top3_media_kappa200": 0.4576,
+      "pos_sd_media_kappa200": 0.266
+    },
+    "C16": {
+      "nombre": "Administración",
+      "freq_top3_media_kappa200": 0.4402,
+      "pos_sd_media_kappa200": 0.295
+    },
+    "C17": {
+      "nombre": "Contabilidad",
+      "freq_top3_media_kappa200": 0.5,
+      "pos_sd_media_kappa200": 0.005
+    },
+    "C18": {
+      "nombre": "Economía",
+      "freq_top3_media_kappa200": 0.2547,
+      "pos_sd_media_kappa200": 0.2268
+    },
+    "C19": {
+      "nombre": "Marketing",
+      "freq_top3_media_kappa200": 0.1932,
+      "pos_sd_media_kappa200": 0.3931
+    },
+    "C20": {
+      "nombre": "Negocios Internacionales",
+      "freq_top3_media_kappa200": 0.3333,
+      "pos_sd_media_kappa200": 0.0205
+    },
+    "C21": {
+      "nombre": "Derecho",
+      "freq_top3_media_kappa200": 0.5,
+      "pos_sd_media_kappa200": 0.0809
+    },
+    "C22": {
+      "nombre": "Ciencias de la Comunicación",
+      "freq_top3_media_kappa200": 0.3333,
+      "pos_sd_media_kappa200": 0.0174
+    },
+    "C23": {
+      "nombre": "Educación",
+      "freq_top3_media_kappa200": 0.0,
+      "pos_sd_media_kappa200": 0.2811
+    },
+    "C24": {
+      "nombre": "Trabajo Social",
+      "freq_top3_media_kappa200": 0.3333,
+      "pos_sd_media_kappa200": 0.284
+    },
+    "C25": {
+      "nombre": "Arquitectura",
+      "freq_top3_media_kappa200": 0.0068,
+      "pos_sd_media_kappa200": 0.3086
+    },
+    "C26": {
+      "nombre": "Diseño Gráfico",
+      "freq_top3_media_kappa200": 0.3333,
+      "pos_sd_media_kappa200": 0.0
+    },
+    "C27": {
+      "nombre": "Desarrollo de Software",
+      "freq_top3_media_kappa200": 0.5,
+      "pos_sd_media_kappa200": 0.0
+    },
+    "C28": {
+      "nombre": "Redes y Computación en la Nube",
+      "freq_top3_media_kappa200": 0.25,
+      "pos_sd_media_kappa200": 0.4218
+    },
+    "C29": {
+      "nombre": "Soporte de Tecnologías de la Información",
+      "freq_top3_media_kappa200": 0.25,
+      "pos_sd_media_kappa200": 0.0
+    },
+    "C30": {
+      "nombre": "Diseño y Desarrollo Web",
+      "freq_top3_media_kappa200": 0.6017,
+      "pos_sd_media_kappa200": 0.4646
+    },
+    "C31": {
+      "nombre": "Electrónica y Automatización Industrial",
+      "freq_top3_media_kappa200": 0.5,
+      "pos_sd_media_kappa200": 0.2198
+    },
+    "C32": {
+      "nombre": "Mecatrónica Automotriz",
+      "freq_top3_media_kappa200": 0.5,
+      "pos_sd_media_kappa200": 0.0141
+    },
+    "C33": {
+      "nombre": "Electricidad Industrial",
+      "freq_top3_media_kappa200": 0.0,
+      "pos_sd_media_kappa200": 0.6827
+    },
+    "C34": {
+      "nombre": "Enfermería Técnica",
+      "freq_top3_media_kappa200": 0.0296,
+      "pos_sd_media_kappa200": 0.1515
+    },
+    "C35": {
+      "nombre": "Gastronomía",
+      "freq_top3_media_kappa200": 0.4,
+      "pos_sd_media_kappa200": 0.2767
+    },
+    "C36": {
+      "nombre": "Administración de Empresas (técnica)",
+      "freq_top3_media_kappa200": 0.5,
+      "pos_sd_media_kappa200": 0.0
+    },
+    "C37": {
+      "nombre": "Contabilidad (técnica)",
+      "freq_top3_media_kappa200": 0.5,
+      "pos_sd_media_kappa200": 0.0826
+    },
+    "C38": {
+      "nombre": "Logística y Operaciones",
+      "freq_top3_media_kappa200": 0.0597,
+      "pos_sd_media_kappa200": 0.1622
+    },
+    "C39": {
+      "nombre": "Marketing Digital y Publicidad",
+      "freq_top3_media_kappa200": 0.3333,
+      "pos_sd_media_kappa200": 0.234
+    },
+    "C40": {
+      "nombre": "Turismo y Hotelería",
+      "freq_top3_media_kappa200": 0.5,
+      "pos_sd_media_kappa200": 0.0868
+    }
+  },
+  "por_kappa": {
+    "50": {
+      "n_carreras_evaluadas": 40,
+      "carreras": {
+        "C01": {
+          "nombre": "Ingeniería de Sistemas",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 10.0,
+          "pos_sd_media": 0.2392
+        },
+        "C02": {
+          "nombre": "Ciencia de Datos",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.2697,
+          "freq_top1_media": 0.0002,
+          "pos_mediana_media": 9.0,
+          "pos_sd_media": 0.364
+        },
+        "C03": {
+          "nombre": "Ingeniería de Software",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 9.5,
+          "pos_sd_media": 0.2333
+        },
+        "C04": {
+          "nombre": "Ciberseguridad",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.0152,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 11.0,
+          "pos_sd_media": 0.4348
+        },
+        "C05": {
+          "nombre": "Ingeniería Electrónica",
+          "perfiles_elegible": 1,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 8.0,
+          "pos_sd_media": 0.0874
+        },
+        "C06": {
+          "nombre": "Ingeniería Industrial",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 5.5,
+          "pos_sd_media": 0.2294
+        },
+        "C07": {
+          "nombre": "Ingeniería Civil",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 9.0,
+          "pos_sd_media": 0.3109
+        },
+        "C08": {
+          "nombre": "Ingeniería Mecánica",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 6.5,
+          "pos_sd_media": 0.4665
+        },
+        "C09": {
+          "nombre": "Ingeniería Ambiental",
+          "perfiles_elegible": 4,
+          "freq_top3_media": 0.25,
+          "freq_top1_media": 0.2498,
+          "pos_mediana_media": 11.5,
+          "pos_sd_media": 0.2191
+        },
+        "C10": {
+          "nombre": "Ingeniería de Minas",
+          "perfiles_elegible": 4,
+          "freq_top3_media": 0.2309,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 9.5,
+          "pos_sd_media": 0.5177
+        },
+        "C11": {
+          "nombre": "Medicina Humana",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.1859,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 7.0,
+          "pos_sd_media": 0.2097
+        },
+        "C12": {
+          "nombre": "Enfermería",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.3333,
+          "freq_top1_media": 0.2668,
+          "pos_mediana_media": 7.0,
+          "pos_sd_media": 0.1554
+        },
+        "C13": {
+          "nombre": "Psicología",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.0668,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 6.0,
+          "pos_sd_media": 0.3522
+        },
+        "C14": {
+          "nombre": "Odontología",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 9.0,
+          "pos_sd_media": 0.4947
+        },
+        "C15": {
+          "nombre": "Nutrición y Dietética",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.3882,
+          "freq_top1_media": 0.0672,
+          "pos_mediana_media": 7.0,
+          "pos_sd_media": 0.4812
+        },
+        "C16": {
+          "nombre": "Administración",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.3684,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 4.5,
+          "pos_sd_media": 0.4764
+        },
+        "C17": {
+          "nombre": "Contabilidad",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.4961,
+          "pos_mediana_media": 5.5,
+          "pos_sd_media": 0.2615
+        },
+        "C18": {
+          "nombre": "Economía",
+          "perfiles_elegible": 7,
+          "freq_top3_media": 0.2382,
+          "freq_top1_media": 0.0011,
+          "pos_mediana_media": 8.0,
+          "pos_sd_media": 0.4983
+        },
+        "C19": {
+          "nombre": "Marketing",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.1618,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 8.0,
+          "pos_sd_media": 0.6593
+        },
+        "C20": {
+          "nombre": "Negocios Internacionales",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.3333,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 6.0,
+          "pos_sd_media": 0.2228
+        },
+        "C21": {
+          "nombre": "Derecho",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.5,
+          "pos_mediana_media": 6.0,
+          "pos_sd_media": 0.1908
+        },
+        "C22": {
+          "nombre": "Ciencias de la Comunicación",
+          "perfiles_elegible": 6,
+          "freq_top3_media": 0.3333,
+          "freq_top1_media": 0.0199,
+          "pos_mediana_media": 6.5,
+          "pos_sd_media": 0.1474
+        },
+        "C23": {
+          "nombre": "Educación",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.0001,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 5.0,
+          "pos_sd_media": 0.3484
+        },
+        "C24": {
+          "nombre": "Trabajo Social",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.3333,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 5.0,
+          "pos_sd_media": 0.3475
+        },
+        "C25": {
+          "nombre": "Arquitectura",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.0382,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 10.0,
+          "pos_sd_media": 0.5534
+        },
+        "C26": {
+          "nombre": "Diseño Gráfico",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.3333,
+          "freq_top1_media": 0.3333,
+          "pos_mediana_media": 5.0,
+          "pos_sd_media": 0.0311
+        },
+        "C27": {
+          "nombre": "Desarrollo de Software",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 8.0,
+          "pos_sd_media": 0.007
+        },
+        "C28": {
+          "nombre": "Redes y Computación en la Nube",
+          "perfiles_elegible": 4,
+          "freq_top3_media": 0.25,
+          "freq_top1_media": 0.25,
+          "pos_mediana_media": 7.0,
+          "pos_sd_media": 0.614
+        },
+        "C29": {
+          "nombre": "Soporte de Tecnologías de la Información",
+          "perfiles_elegible": 4,
+          "freq_top3_media": 0.25,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 9.5,
+          "pos_sd_media": 0.1244
+        },
+        "C30": {
+          "nombre": "Diseño y Desarrollo Web",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.5501,
+          "freq_top1_media": 0.2935,
+          "pos_mediana_media": 3.0,
+          "pos_sd_media": 0.7611
+        },
+        "C31": {
+          "nombre": "Electrónica y Automatización Industrial",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.4999,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 7.5,
+          "pos_sd_media": 0.2521
+        },
+        "C32": {
+          "nombre": "Mecatrónica Automotriz",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.5,
+          "pos_mediana_media": 7.0,
+          "pos_sd_media": 0.1323
+        },
+        "C33": {
+          "nombre": "Electricidad Industrial",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 8.0,
+          "pos_sd_media": 0.7785
+        },
+        "C34": {
+          "nombre": "Enfermería Técnica",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.0978,
+          "freq_top1_media": 0.0217,
+          "pos_mediana_media": 9.0,
+          "pos_sd_media": 0.6088
+        },
+        "C35": {
+          "nombre": "Gastronomía",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.3998,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 6.0,
+          "pos_sd_media": 0.5773
+        },
+        "C36": {
+          "nombre": "Administración de Empresas (técnica)",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.5,
+          "pos_mediana_media": 4.0,
+          "pos_sd_media": 0.0
+        },
+        "C37": {
+          "nombre": "Contabilidad (técnica)",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 3.5,
+          "pos_sd_media": 0.5023
+        },
+        "C38": {
+          "nombre": "Logística y Operaciones",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.132,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 4.5,
+          "pos_sd_media": 0.2759
+        },
+        "C39": {
+          "nombre": "Marketing Digital y Publicidad",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.3333,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 6.0,
+          "pos_sd_media": 0.4526
+        },
+        "C40": {
+          "nombre": "Turismo y Hotelería",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.5,
+          "pos_mediana_media": 5.5,
+          "pos_sd_media": 0.3364
+        }
+      }
+    },
+    "200": {
+      "n_carreras_evaluadas": 40,
+      "carreras": {
+        "C01": {
+          "nombre": "Ingeniería de Sistemas",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 10.0,
+          "pos_sd_media": 0.1868
+        },
+        "C02": {
+          "nombre": "Ciencia de Datos",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.239,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 9.0,
+          "pos_sd_media": 0.2083
+        },
+        "C03": {
+          "nombre": "Ingeniería de Software",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 9.5,
+          "pos_sd_media": 0.1674
+        },
+        "C04": {
+          "nombre": "Ciberseguridad",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.0006,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 11.0,
+          "pos_sd_media": 0.2091
+        },
+        "C05": {
+          "nombre": "Ingeniería Electrónica",
+          "perfiles_elegible": 1,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 8.0,
+          "pos_sd_media": 0.0
+        },
+        "C06": {
+          "nombre": "Ingeniería Industrial",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 5.5,
+          "pos_sd_media": 0.0223
+        },
+        "C07": {
+          "nombre": "Ingeniería Civil",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 9.0,
+          "pos_sd_media": 0.1592
+        },
+        "C08": {
+          "nombre": "Ingeniería Mecánica",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 7.0,
+          "pos_sd_media": 0.4551
+        },
+        "C09": {
+          "nombre": "Ingeniería Ambiental",
+          "perfiles_elegible": 4,
+          "freq_top3_media": 0.25,
+          "freq_top1_media": 0.25,
+          "pos_mediana_media": 11.5,
+          "pos_sd_media": 0.1108
+        },
+        "C10": {
+          "nombre": "Ingeniería de Minas",
+          "perfiles_elegible": 4,
+          "freq_top3_media": 0.2492,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 9.5,
+          "pos_sd_media": 0.3252
+        },
+        "C11": {
+          "nombre": "Medicina Humana",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.1992,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 7.0,
+          "pos_sd_media": 0.0964
+        },
+        "C12": {
+          "nombre": "Enfermería",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.3333,
+          "freq_top1_media": 0.3284,
+          "pos_mediana_media": 7.0,
+          "pos_sd_media": 0.0404
+        },
+        "C13": {
+          "nombre": "Psicología",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.0435,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 6.0,
+          "pos_sd_media": 0.2524
+        },
+        "C14": {
+          "nombre": "Odontología",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 9.0,
+          "pos_sd_media": 0.3657
+        },
+        "C15": {
+          "nombre": "Nutrición y Dietética",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.4576,
+          "freq_top1_media": 0.007,
+          "pos_mediana_media": 7.0,
+          "pos_sd_media": 0.266
+        },
+        "C16": {
+          "nombre": "Administración",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.4402,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 4.5,
+          "pos_sd_media": 0.295
+        },
+        "C17": {
+          "nombre": "Contabilidad",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.5,
+          "pos_mediana_media": 5.5,
+          "pos_sd_media": 0.005
+        },
+        "C18": {
+          "nombre": "Economía",
+          "perfiles_elegible": 7,
+          "freq_top3_media": 0.2547,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 8.0,
+          "pos_sd_media": 0.2268
+        },
+        "C19": {
+          "nombre": "Marketing",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.1932,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 8.0,
+          "pos_sd_media": 0.3931
+        },
+        "C20": {
+          "nombre": "Negocios Internacionales",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.3333,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 6.0,
+          "pos_sd_media": 0.0205
+        },
+        "C21": {
+          "nombre": "Derecho",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.5,
+          "pos_mediana_media": 6.0,
+          "pos_sd_media": 0.0809
+        },
+        "C22": {
+          "nombre": "Ciencias de la Comunicación",
+          "perfiles_elegible": 6,
+          "freq_top3_media": 0.3333,
+          "freq_top1_media": 0.0009,
+          "pos_mediana_media": 6.5,
+          "pos_sd_media": 0.0174
+        },
+        "C23": {
+          "nombre": "Educación",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 5.0,
+          "pos_sd_media": 0.2811
+        },
+        "C24": {
+          "nombre": "Trabajo Social",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.3333,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 5.0,
+          "pos_sd_media": 0.284
+        },
+        "C25": {
+          "nombre": "Arquitectura",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.0068,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 10.0,
+          "pos_sd_media": 0.3086
+        },
+        "C26": {
+          "nombre": "Diseño Gráfico",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.3333,
+          "freq_top1_media": 0.3333,
+          "pos_mediana_media": 5.0,
+          "pos_sd_media": 0.0
+        },
+        "C27": {
+          "nombre": "Desarrollo de Software",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 8.0,
+          "pos_sd_media": 0.0
+        },
+        "C28": {
+          "nombre": "Redes y Computación en la Nube",
+          "perfiles_elegible": 4,
+          "freq_top3_media": 0.25,
+          "freq_top1_media": 0.25,
+          "pos_mediana_media": 7.0,
+          "pos_sd_media": 0.4218
+        },
+        "C29": {
+          "nombre": "Soporte de Tecnologías de la Información",
+          "perfiles_elegible": 4,
+          "freq_top3_media": 0.25,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 9.5,
+          "pos_sd_media": 0.0
+        },
+        "C30": {
+          "nombre": "Diseño y Desarrollo Web",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.6017,
+          "freq_top1_media": 0.3316,
+          "pos_mediana_media": 3.0,
+          "pos_sd_media": 0.4646
+        },
+        "C31": {
+          "nombre": "Electrónica y Automatización Industrial",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 7.5,
+          "pos_sd_media": 0.2198
+        },
+        "C32": {
+          "nombre": "Mecatrónica Automotriz",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.5,
+          "pos_mediana_media": 7.0,
+          "pos_sd_media": 0.0141
+        },
+        "C33": {
+          "nombre": "Electricidad Industrial",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 8.0,
+          "pos_sd_media": 0.6827
+        },
+        "C34": {
+          "nombre": "Enfermería Técnica",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.0296,
+          "freq_top1_media": 0.0003,
+          "pos_mediana_media": 9.0,
+          "pos_sd_media": 0.1515
+        },
+        "C35": {
+          "nombre": "Gastronomía",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.4,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 6.0,
+          "pos_sd_media": 0.2767
+        },
+        "C36": {
+          "nombre": "Administración de Empresas (técnica)",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.5,
+          "pos_mediana_media": 4.0,
+          "pos_sd_media": 0.0
+        },
+        "C37": {
+          "nombre": "Contabilidad (técnica)",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 3.5,
+          "pos_sd_media": 0.0826
+        },
+        "C38": {
+          "nombre": "Logística y Operaciones",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.0597,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 4.5,
+          "pos_sd_media": 0.1622
+        },
+        "C39": {
+          "nombre": "Marketing Digital y Publicidad",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.3333,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 6.0,
+          "pos_sd_media": 0.234
+        },
+        "C40": {
+          "nombre": "Turismo y Hotelería",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.5,
+          "pos_mediana_media": 5.5,
+          "pos_sd_media": 0.0868
+        }
+      }
+    },
+    "1000": {
+      "n_carreras_evaluadas": 40,
+      "carreras": {
+        "C01": {
+          "nombre": "Ingeniería de Sistemas",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 10.0,
+          "pos_sd_media": 0.0551
+        },
+        "C02": {
+          "nombre": "Ciencia de Datos",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.2045,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 9.0,
+          "pos_sd_media": 0.0787
+        },
+        "C03": {
+          "nombre": "Ingeniería de Software",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 9.5,
+          "pos_sd_media": 0.0319
+        },
+        "C04": {
+          "nombre": "Ciberseguridad",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 11.0,
+          "pos_sd_media": 0.0883
+        },
+        "C05": {
+          "nombre": "Ingeniería Electrónica",
+          "perfiles_elegible": 1,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 8.0,
+          "pos_sd_media": 0.0
+        },
+        "C06": {
+          "nombre": "Ingeniería Industrial",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 5.5,
+          "pos_sd_media": 0.0
+        },
+        "C07": {
+          "nombre": "Ingeniería Civil",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 9.0,
+          "pos_sd_media": 0.0664
+        },
+        "C08": {
+          "nombre": "Ingeniería Mecánica",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 7.0,
+          "pos_sd_media": 0.3973
+        },
+        "C09": {
+          "nombre": "Ingeniería Ambiental",
+          "perfiles_elegible": 4,
+          "freq_top3_media": 0.25,
+          "freq_top1_media": 0.25,
+          "pos_mediana_media": 11.5,
+          "pos_sd_media": 0.0587
+        },
+        "C10": {
+          "nombre": "Ingeniería de Minas",
+          "perfiles_elegible": 4,
+          "freq_top3_media": 0.25,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 9.5,
+          "pos_sd_media": 0.1713
+        },
+        "C11": {
+          "nombre": "Medicina Humana",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.2,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 7.0,
+          "pos_sd_media": 0.0217
+        },
+        "C12": {
+          "nombre": "Enfermería",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.3333,
+          "freq_top1_media": 0.3333,
+          "pos_mediana_media": 7.0,
+          "pos_sd_media": 0.0
+        },
+        "C13": {
+          "nombre": "Psicología",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.0082,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 6.0,
+          "pos_sd_media": 0.1337
+        },
+        "C14": {
+          "nombre": "Odontología",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 9.0,
+          "pos_sd_media": 0.1441
+        },
+        "C15": {
+          "nombre": "Nutrición y Dietética",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.4995,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 7.0,
+          "pos_sd_media": 0.0566
+        },
+        "C16": {
+          "nombre": "Administración",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.498,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 4.5,
+          "pos_sd_media": 0.0972
+        },
+        "C17": {
+          "nombre": "Contabilidad",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.5,
+          "pos_mediana_media": 5.5,
+          "pos_sd_media": 0.0
+        },
+        "C18": {
+          "nombre": "Economía",
+          "perfiles_elegible": 7,
+          "freq_top3_media": 0.2798,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 8.0,
+          "pos_sd_media": 0.088
+        },
+        "C19": {
+          "nombre": "Marketing",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.2,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 8.0,
+          "pos_sd_media": 0.1728
+        },
+        "C20": {
+          "nombre": "Negocios Internacionales",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.3333,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 6.0,
+          "pos_sd_media": 0.0
+        },
+        "C21": {
+          "nombre": "Derecho",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.5,
+          "pos_mediana_media": 6.0,
+          "pos_sd_media": 0.0
+        },
+        "C22": {
+          "nombre": "Ciencias de la Comunicación",
+          "perfiles_elegible": 6,
+          "freq_top3_media": 0.3333,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 6.5,
+          "pos_sd_media": 0.0
+        },
+        "C23": {
+          "nombre": "Educación",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 5.0,
+          "pos_sd_media": 0.1439
+        },
+        "C24": {
+          "nombre": "Trabajo Social",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.3333,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 5.0,
+          "pos_sd_media": 0.1506
+        },
+        "C25": {
+          "nombre": "Arquitectura",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 10.0,
+          "pos_sd_media": 0.132
+        },
+        "C26": {
+          "nombre": "Diseño Gráfico",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.3333,
+          "freq_top1_media": 0.3333,
+          "pos_mediana_media": 5.0,
+          "pos_sd_media": 0.0
+        },
+        "C27": {
+          "nombre": "Desarrollo de Software",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 8.0,
+          "pos_sd_media": 0.0
+        },
+        "C28": {
+          "nombre": "Redes y Computación en la Nube",
+          "perfiles_elegible": 4,
+          "freq_top3_media": 0.25,
+          "freq_top1_media": 0.25,
+          "pos_mediana_media": 7.0,
+          "pos_sd_media": 0.2031
+        },
+        "C29": {
+          "nombre": "Soporte de Tecnologías de la Información",
+          "perfiles_elegible": 4,
+          "freq_top3_media": 0.25,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 9.5,
+          "pos_sd_media": 0.0
+        },
+        "C30": {
+          "nombre": "Diseño y Desarrollo Web",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.6591,
+          "freq_top1_media": 0.3333,
+          "pos_mediana_media": 3.0,
+          "pos_sd_media": 0.1005
+        },
+        "C31": {
+          "nombre": "Electrónica y Automatización Industrial",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 7.5,
+          "pos_sd_media": 0.1245
+        },
+        "C32": {
+          "nombre": "Mecatrónica Automotriz",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.5,
+          "pos_mediana_media": 7.0,
+          "pos_sd_media": 0.0
+        },
+        "C33": {
+          "nombre": "Electricidad Industrial",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.0,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 7.5,
+          "pos_sd_media": 0.3981
+        },
+        "C34": {
+          "nombre": "Enfermería Técnica",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.0003,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 9.0,
+          "pos_sd_media": 0.0105
+        },
+        "C35": {
+          "nombre": "Gastronomía",
+          "perfiles_elegible": 5,
+          "freq_top3_media": 0.4,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 6.0,
+          "pos_sd_media": 0.0997
+        },
+        "C36": {
+          "nombre": "Administración de Empresas (técnica)",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.5,
+          "pos_mediana_media": 4.0,
+          "pos_sd_media": 0.0
+        },
+        "C37": {
+          "nombre": "Contabilidad (técnica)",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 3.5,
+          "pos_sd_media": 0.0
+        },
+        "C38": {
+          "nombre": "Logística y Operaciones",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.0021,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 4.5,
+          "pos_sd_media": 0.0319
+        },
+        "C39": {
+          "nombre": "Marketing Digital y Publicidad",
+          "perfiles_elegible": 3,
+          "freq_top3_media": 0.3333,
+          "freq_top1_media": 0.0,
+          "pos_mediana_media": 6.0,
+          "pos_sd_media": 0.1057
+        },
+        "C40": {
+          "nombre": "Turismo y Hotelería",
+          "perfiles_elegible": 2,
+          "freq_top3_media": 0.5,
+          "freq_top1_media": 0.5,
+          "pos_mediana_media": 5.5,
+          "pos_sd_media": 0.0
+        }
+      }
+    }
+  }
+}

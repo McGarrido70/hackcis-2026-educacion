@@ -1,0 +1,4477 @@
+{
+  "fecha_utc": "2026-12-02T17:56:34+00:00",
+  "t1_brecha_ganancia": {
+    "resumen": {
+      "esperada_total_afin_bits": 26.699,
+      "realizada_total_afin_bits": 0.1926,
+      "cambio_entropia_total_afin_bits": -0.4241,
+      "techo_filtro_total_afin_bits": 16.7996,
+      "preguntas_afin": 35,
+      "conclusion": "26.70 bits esperados y 0.19 bits de reducción recortada no son comparables: el primero es una suma de heurísticas de exploración no aditivas; el segundo mide reducción del conjunto de candidatas, que el producto no hace por diseño. El cambio firmado de entropía (-0.42 bits) es la lectura correcta e incluye los pasos en los que el conjunto CRECE. La comparación correcta es contra el techo de filtro y contra el efecto en el orden (margen y top-3)."
+    },
+    "formulas_verificadas": [
+      {
+        "descripcion": "H(prior uniforme, 8 candidatas)",
+        "calculado_a_mano": 3.0,
+        "implementado": 3.0
+      },
+      {
+        "descripcion": "Ganancia esperada partición 4/4",
+        "calculado_a_mano": 1.0,
+        "implementado": 1.0
+      },
+      {
+        "descripcion": "Ganancia esperada partición 6/2",
+        "calculado_a_mano": 0.8113,
+        "implementado": 0.8113
+      },
+      {
+        "descripcion": "Ganancia esperada partición degenerada 8/0",
+        "calculado_a_mano": 0.0,
+        "implementado": 0.0
+      },
+      {
+        "descripcion": "Ganancia realizada = log2(15) - log2(12)",
+        "calculado_a_mano": 0.3219,
+        "implementado": 0.3219
+      },
+      {
+        "descripcion": "question_gain sobre 8 candidatas con la etiqueta en 3",
+        "calculado_a_mano": 0.9544,
+        "implementado": 0.9544
+      }
+    ],
+    "causas": [
+      {
+        "id": "c1_objeto_de_la_medida",
+        "titulo": "Las dos cifras miden objetos distintos",
+        "detalle": "La ganancia esperada mide información sobre QUÉ CARRERA es la correcta bajo un prior uniforme sobre las candidatas de la pregunta. La ganancia realizada implementada mide cuánto se redujo el NÚMERO de candidatas elegibles. Una pregunta que reordena sin eliminar tiene ganancia realizada 0 por construcción, aunque cambie el top-3.",
+        "evidencia": {
+          "pasos_afin": 35,
+          "pasos_sin_cambio_de_candidatas": 32,
+          "pasos_que_reducen": 2,
+          "pasos_que_aumentan": 1
+        }
+      },
+      {
+        "id": "c2_el_conjunto_puede_crecer",
+        "titulo": "Responder intereses puede AMPLIAR el conjunto elegible",
+        "detalle": "Una carrera entra al ranking solo si su evidencia de intereses supera el umbral. Añadir intereses activa carreras que antes no eran candidatas, así que el conjunto puede crecer y la 'reducción' ser negativa. Por eso la suma de candidatas de la política `afin` es negativa aunque su ganancia realizada sea positiva.",
+        "evidencia": {
+          "delta_candidatas_total_afin": 6,
+          "cambio_entropia_total_afin_bits": -0.4241,
+          "pasos_afin_con_cambio_negativo": 1,
+          "perfiles_que_crecen": [
+            "P01"
+          ]
+        }
+      },
+      {
+        "id": "c3_no_aditividad",
+        "titulo": "La ganancia esperada NO es aditiva",
+        "detalle": "Cada pregunta se puntúa con un prior uniforme nuevo sobre las 8 mejores candidatas de ese momento (máximo 3 bits por pregunta). Sumar esas ganancias como información acumulada sobre la misma variable infla el total: la misma incertidumbre se cuenta varias veces. El techo realista es la reducción de entropía que un filtro lograría con esas mismas respuestas.",
+        "evidencia": {
+          "techo_por_pregunta_bits": 3.0,
+          "esperada_suma_afin": 26.699,
+          "techo_filtro_afin": 16.7996,
+          "esperada_sobre_techo_filtro": 1.59,
+          "esperada_sobre_techo_por_pregunta": 0.89
+        }
+      },
+      {
+        "id": "c4_respuestas_no_informativas",
+        "titulo": "El 'no sé' cobra esperanza y no paga realidad",
+        "detalle": "La ganancia esperada supone una respuesta sí/no cooperativa. Si el estudiante responde 'no estoy seguro/a' no se actualiza nada, pero la ganancia esperada de esa pregunta ya se había contado. Con la política todo 'no sé' se suman 21.27 bits esperados, no se aplica ningún filtro y el cambio de entropía es 0.00.",
+        "evidencia": {
+          "pasos_afin_con_respuesta_no_informativa": 0,
+          "esperada_de_esos_pasos_bits": 0.0,
+          "politica_no_se_esperada_bits": 21.2712,
+          "politica_no_se_realizada_bits": 0.0,
+          "politica_no_se_techo_filtro_bits": 0.0
+        }
+      },
+      {
+        "id": "c5_beneficio_real_esta_en_el_orden",
+        "titulo": "El beneficio medido del producto está en el ORDEN, no en el filtrado",
+        "detalle": "Con la política `afin` el margen top-1/top-2 crece y el top-3 cambia en algunos perfiles. Esa es la mejora visible para el estudiante; en bits de reducción de candidatas no se ve porque el producto no descarta carreras por una sola etiqueta.",
+        "evidencia": {
+          "margen_delta_total": 16.0874,
+          "perfiles_con_top3_distinto": 2,
+          "entropia_top3_delta_total": -0.0115
+        }
+      }
+    ],
+    "por_politica": {
+      "afin": {
+        "preguntas": 35,
+        "esperada_suma_bits": 26.699,
+        "realizada_suma_bits": 0.1926,
+        "cambio_entropia_suma_bits": -0.4241,
+        "techo_filtro_bits_suma": 16.7996,
+        "perfiles": [
+          {
+            "perfil": "P01",
+            "preguntas": 5,
+            "motivo_fin": "limite_de_preguntas",
+            "esperada_suma_bits": 3.5211,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": -0.6167,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 3.9069,
+            "filtros_aplicados": 5,
+            "supervivientes_si_filtrara": 1,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 15,
+            "candidatas_final": 23,
+            "delta_candidatas": 8,
+            "margen_delta": 13.8876,
+            "entropia_top3_delta": -0.0116,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no": 4,
+              "si": 1
+            }
+          },
+          {
+            "perfil": "P02",
+            "preguntas": 5,
+            "motivo_fin": "limite_de_preguntas",
+            "esperada_suma_bits": 2.9857,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 0.7004,
+            "filtros_aplicados": 5,
+            "supervivientes_si_filtrara": 8,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 13,
+            "candidatas_final": 13,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no": 5
+            }
+          },
+          {
+            "perfil": "P03",
+            "preguntas": 5,
+            "motivo_fin": "limite_de_preguntas",
+            "esperada_suma_bits": 3.3965,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 1.585,
+            "filtros_aplicados": 5,
+            "supervivientes_si_filtrara": 3,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 9,
+            "candidatas_final": 9,
+            "delta_candidatas": 0,
+            "margen_delta": -1.6752,
+            "entropia_top3_delta": 0.0006,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no": 4,
+              "si": 1
+            }
+          },
+          {
+            "perfil": "P04",
+            "preguntas": 2,
+            "motivo_fin": "ranking_estable",
+            "esperada_suma_bits": 1.7657,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 1.263,
+            "filtros_aplicados": 2,
+            "supervivientes_si_filtrara": 5,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 12,
+            "candidatas_final": 12,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no": 2
+            }
+          },
+          {
+            "perfil": "P05",
+            "preguntas": 2,
+            "motivo_fin": "ranking_estable",
+            "esperada_suma_bits": 1.8113,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 1.3219,
+            "filtros_aplicados": 2,
+            "supervivientes_si_filtrara": 4,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 10,
+            "candidatas_final": 10,
+            "delta_candidatas": 0,
+            "margen_delta": 1.6438,
+            "entropia_top3_delta": -0.0002,
+            "top3_cambia": true,
+            "clases_respuesta": {
+              "no": 1,
+              "si": 1
+            }
+          },
+          {
+            "perfil": "P06",
+            "preguntas": 2,
+            "motivo_fin": "ranking_estable",
+            "esperada_suma_bits": 1.8113,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 0.585,
+            "filtros_aplicados": 2,
+            "supervivientes_si_filtrara": 8,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 12,
+            "candidatas_final": 12,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no": 2
+            }
+          },
+          {
+            "perfil": "P07",
+            "preguntas": 2,
+            "motivo_fin": "ranking_estable",
+            "esperada_suma_bits": 1.6226,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 0.5305,
+            "filtros_aplicados": 2,
+            "supervivientes_si_filtrara": 9,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 13,
+            "candidatas_final": 13,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no": 2
+            }
+          },
+          {
+            "perfil": "P08",
+            "preguntas": 2,
+            "motivo_fin": "ranking_estable",
+            "esperada_suma_bits": 1.7657,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 1.8074,
+            "filtros_aplicados": 2,
+            "supervivientes_si_filtrara": 4,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 14,
+            "candidatas_final": 14,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no": 2
+            }
+          },
+          {
+            "perfil": "P09",
+            "preguntas": 5,
+            "motivo_fin": "limite_de_preguntas",
+            "esperada_suma_bits": 3.6308,
+            "realizada_suma_bits": 0.0931,
+            "cambio_entropia_suma_bits": 0.0931,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 1.1926,
+            "filtros_aplicados": 5,
+            "supervivientes_si_filtrara": 7,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 16,
+            "candidatas_final": 15,
+            "delta_candidatas": -1,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no": 5
+            }
+          },
+          {
+            "perfil": "P10",
+            "preguntas": 5,
+            "motivo_fin": "limite_de_preguntas",
+            "esperada_suma_bits": 4.3883,
+            "realizada_suma_bits": 0.0995,
+            "cambio_entropia_suma_bits": 0.0995,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 3.9069,
+            "filtros_aplicados": 5,
+            "supervivientes_si_filtrara": 1,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 15,
+            "candidatas_final": 14,
+            "delta_candidatas": -1,
+            "margen_delta": 2.2312,
+            "entropia_top3_delta": -0.0003,
+            "top3_cambia": true,
+            "clases_respuesta": {
+              "no": 4,
+              "si": 1
+            }
+          }
+        ]
+      },
+      "no_se": {
+        "preguntas": 26,
+        "esperada_suma_bits": 21.2712,
+        "realizada_suma_bits": 0.0,
+        "cambio_entropia_suma_bits": 0.0,
+        "techo_filtro_bits_suma": 0.0,
+        "perfiles": [
+          {
+            "perfil": "P01",
+            "preguntas": 3,
+            "motivo_fin": "estudiante_no_brinda_mas_informacion",
+            "esperada_suma_bits": 2.4339,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 0.0,
+            "filtros_aplicados": 0,
+            "supervivientes_si_filtrara": 15,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 15,
+            "candidatas_final": 15,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no_se": 3
+            }
+          },
+          {
+            "perfil": "P02",
+            "preguntas": 3,
+            "motivo_fin": "estudiante_no_brinda_mas_informacion",
+            "esperada_suma_bits": 1.8985,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 0.0,
+            "filtros_aplicados": 0,
+            "supervivientes_si_filtrara": 13,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 13,
+            "candidatas_final": 13,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no_se": 3
+            }
+          },
+          {
+            "perfil": "P03",
+            "preguntas": 3,
+            "motivo_fin": "estudiante_no_brinda_mas_informacion",
+            "esperada_suma_bits": 2.3093,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 0.0,
+            "filtros_aplicados": 0,
+            "supervivientes_si_filtrara": 9,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 9,
+            "candidatas_final": 9,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no_se": 3
+            }
+          },
+          {
+            "perfil": "P04",
+            "preguntas": 2,
+            "motivo_fin": "ranking_estable",
+            "esperada_suma_bits": 1.7657,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 0.0,
+            "filtros_aplicados": 0,
+            "supervivientes_si_filtrara": 12,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 12,
+            "candidatas_final": 12,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no_se": 2
+            }
+          },
+          {
+            "perfil": "P05",
+            "preguntas": 3,
+            "motivo_fin": "estudiante_no_brinda_mas_informacion",
+            "esperada_suma_bits": 2.3549,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 0.0,
+            "filtros_aplicados": 0,
+            "supervivientes_si_filtrara": 10,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 10,
+            "candidatas_final": 10,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no_se": 3
+            }
+          },
+          {
+            "perfil": "P06",
+            "preguntas": 2,
+            "motivo_fin": "ranking_estable",
+            "esperada_suma_bits": 1.8113,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 0.0,
+            "filtros_aplicados": 0,
+            "supervivientes_si_filtrara": 12,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 12,
+            "candidatas_final": 12,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no_se": 2
+            }
+          },
+          {
+            "perfil": "P07",
+            "preguntas": 2,
+            "motivo_fin": "ranking_estable",
+            "esperada_suma_bits": 1.6226,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 0.0,
+            "filtros_aplicados": 0,
+            "supervivientes_si_filtrara": 13,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 13,
+            "candidatas_final": 13,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no_se": 2
+            }
+          },
+          {
+            "perfil": "P08",
+            "preguntas": 2,
+            "motivo_fin": "ranking_estable",
+            "esperada_suma_bits": 1.7657,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 0.0,
+            "filtros_aplicados": 0,
+            "supervivientes_si_filtrara": 14,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 14,
+            "candidatas_final": 14,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no_se": 2
+            }
+          },
+          {
+            "perfil": "P09",
+            "preguntas": 3,
+            "motivo_fin": "estudiante_no_brinda_mas_informacion",
+            "esperada_suma_bits": 2.5436,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 0.0,
+            "filtros_aplicados": 0,
+            "supervivientes_si_filtrara": 16,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 16,
+            "candidatas_final": 16,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no_se": 3
+            }
+          },
+          {
+            "perfil": "P10",
+            "preguntas": 3,
+            "motivo_fin": "estudiante_no_brinda_mas_informacion",
+            "esperada_suma_bits": 2.7657,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 0.0,
+            "filtros_aplicados": 0,
+            "supervivientes_si_filtrara": 15,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 15,
+            "candidatas_final": 15,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no_se": 3
+            }
+          }
+        ]
+      },
+      "rechazo": {
+        "preguntas": 38,
+        "esperada_suma_bits": 28.3298,
+        "realizada_suma_bits": 0.4695,
+        "cambio_entropia_suma_bits": 0.4695,
+        "techo_filtro_bits_suma": 12.3078,
+        "perfiles": [
+          {
+            "perfil": "P01",
+            "preguntas": 5,
+            "motivo_fin": "limite_de_preguntas",
+            "esperada_suma_bits": 3.5211,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 0.737,
+            "filtros_aplicados": 5,
+            "supervivientes_si_filtrara": 9,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 15,
+            "candidatas_final": 15,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no": 5
+            }
+          },
+          {
+            "perfil": "P02",
+            "preguntas": 5,
+            "motivo_fin": "limite_de_preguntas",
+            "esperada_suma_bits": 2.9857,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 0.7004,
+            "filtros_aplicados": 5,
+            "supervivientes_si_filtrara": 8,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 13,
+            "candidatas_final": 13,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no": 5
+            }
+          },
+          {
+            "perfil": "P03",
+            "preguntas": 5,
+            "motivo_fin": "limite_de_preguntas",
+            "esperada_suma_bits": 3.3965,
+            "realizada_suma_bits": 0.1699,
+            "cambio_entropia_suma_bits": 0.1699,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 2.1699,
+            "filtros_aplicados": 5,
+            "supervivientes_si_filtrara": 2,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 9,
+            "candidatas_final": 8,
+            "delta_candidatas": -1,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no": 5
+            }
+          },
+          {
+            "perfil": "P04",
+            "preguntas": 2,
+            "motivo_fin": "ranking_estable",
+            "esperada_suma_bits": 1.7657,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 1.263,
+            "filtros_aplicados": 2,
+            "supervivientes_si_filtrara": 5,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 12,
+            "candidatas_final": 12,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no": 2
+            }
+          },
+          {
+            "perfil": "P05",
+            "preguntas": 5,
+            "motivo_fin": "limite_de_preguntas",
+            "esperada_suma_bits": 3.4421,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 1.737,
+            "filtros_aplicados": 5,
+            "supervivientes_si_filtrara": 3,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 10,
+            "candidatas_final": 10,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no": 5
+            }
+          },
+          {
+            "perfil": "P06",
+            "preguntas": 2,
+            "motivo_fin": "ranking_estable",
+            "esperada_suma_bits": 1.8113,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 0.585,
+            "filtros_aplicados": 2,
+            "supervivientes_si_filtrara": 8,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 12,
+            "candidatas_final": 12,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no": 2
+            }
+          },
+          {
+            "perfil": "P07",
+            "preguntas": 2,
+            "motivo_fin": "ranking_estable",
+            "esperada_suma_bits": 1.6226,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 0.5305,
+            "filtros_aplicados": 2,
+            "supervivientes_si_filtrara": 9,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 13,
+            "candidatas_final": 13,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no": 2
+            }
+          },
+          {
+            "perfil": "P08",
+            "preguntas": 2,
+            "motivo_fin": "ranking_estable",
+            "esperada_suma_bits": 1.7657,
+            "realizada_suma_bits": 0.0,
+            "cambio_entropia_suma_bits": 0.0,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 1.8074,
+            "filtros_aplicados": 2,
+            "supervivientes_si_filtrara": 4,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 14,
+            "candidatas_final": 14,
+            "delta_candidatas": 0,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no": 2
+            }
+          },
+          {
+            "perfil": "P09",
+            "preguntas": 5,
+            "motivo_fin": "limite_de_preguntas",
+            "esperada_suma_bits": 3.6308,
+            "realizada_suma_bits": 0.0931,
+            "cambio_entropia_suma_bits": 0.0931,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 1.1926,
+            "filtros_aplicados": 5,
+            "supervivientes_si_filtrara": 7,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 16,
+            "candidatas_final": 15,
+            "delta_candidatas": -1,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no": 5
+            }
+          },
+          {
+            "perfil": "P10",
+            "preguntas": 5,
+            "motivo_fin": "limite_de_preguntas",
+            "esperada_suma_bits": 4.3883,
+            "realizada_suma_bits": 0.2065,
+            "cambio_entropia_suma_bits": 0.2065,
+            "techo_pregunta_bits": 3.0,
+            "techo_filtro_bits": 1.585,
+            "filtros_aplicados": 5,
+            "supervivientes_si_filtrara": 5,
+            "filtro_colapsa": false,
+            "candidatas_inicial": 15,
+            "candidatas_final": 13,
+            "delta_candidatas": -2,
+            "margen_delta": 0.0,
+            "entropia_top3_delta": 0.0,
+            "top3_cambia": false,
+            "clases_respuesta": {
+              "no": 5
+            }
+          }
+        ]
+      }
+    },
+    "integridad_vs_csv_publicado": {
+      "discrepancias": [],
+      "filas_comparadas": 99
+    },
+    "traza": [
+      {
+        "perfil": "P01",
+        "politica": "afin",
+        "paso": 1,
+        "pregunta_id": "interes:crear aplicaciones",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5831,
+        "entropia_top3_despues": 1.5831,
+        "margen_antes": 0.9104,
+        "margen_despues": 0.9104,
+        "top3_antes": [
+          "C28",
+          "C27",
+          "C30"
+        ],
+        "top3_despues": [
+          "C28",
+          "C27",
+          "C30"
+        ]
+      },
+      {
+        "perfil": "P01",
+        "politica": "afin",
+        "paso": 2,
+        "pregunta_id": "interes:datos",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5831,
+        "entropia_top3_despues": 1.5831,
+        "margen_antes": 0.9104,
+        "margen_despues": 0.9104,
+        "top3_antes": [
+          "C28",
+          "C27",
+          "C30"
+        ],
+        "top3_despues": [
+          "C28",
+          "C27",
+          "C30"
+        ]
+      },
+      {
+        "perfil": "P01",
+        "politica": "afin",
+        "paso": 3,
+        "pregunta_id": "interes:investigar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5831,
+        "entropia_top3_despues": 1.5831,
+        "margen_antes": 0.9104,
+        "margen_despues": 0.9104,
+        "top3_antes": [
+          "C28",
+          "C27",
+          "C30"
+        ],
+        "top3_despues": [
+          "C28",
+          "C27",
+          "C30"
+        ]
+      },
+      {
+        "perfil": "P01",
+        "politica": "afin",
+        "paso": 4,
+        "pregunta_id": "interes:analizar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5831,
+        "entropia_top3_despues": 1.5831,
+        "margen_antes": 0.9104,
+        "margen_despues": 0.9104,
+        "top3_antes": [
+          "C28",
+          "C27",
+          "C30"
+        ],
+        "top3_despues": [
+          "C28",
+          "C27",
+          "C30"
+        ]
+      },
+      {
+        "perfil": "P01",
+        "politica": "afin",
+        "paso": 5,
+        "pregunta_id": "interes:armar cosas",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": -0.6167,
+        "clase_respuesta": "si",
+        "candidatas_antes": 15,
+        "candidatas_despues": 23,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5831,
+        "entropia_top3_despues": 1.5715,
+        "margen_antes": 0.9104,
+        "margen_despues": 14.798,
+        "top3_antes": [
+          "C28",
+          "C27",
+          "C30"
+        ],
+        "top3_despues": [
+          "C28",
+          "C27",
+          "C30"
+        ]
+      },
+      {
+        "perfil": "P02",
+        "politica": "afin",
+        "paso": 1,
+        "pregunta_id": "interes:investigar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 13,
+        "candidatas_despues": 13,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5849,
+        "entropia_top3_despues": 1.5849,
+        "margen_antes": 1.3479,
+        "margen_despues": 1.3479,
+        "top3_antes": [
+          "C12",
+          "C11",
+          "C15"
+        ],
+        "top3_despues": [
+          "C12",
+          "C11",
+          "C15"
+        ]
+      },
+      {
+        "perfil": "P02",
+        "politica": "afin",
+        "paso": 2,
+        "pregunta_id": "interes:alimentación",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 13,
+        "candidatas_despues": 13,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5849,
+        "entropia_top3_despues": 1.5849,
+        "margen_antes": 1.3479,
+        "margen_despues": 1.3479,
+        "top3_antes": [
+          "C12",
+          "C11",
+          "C15"
+        ],
+        "top3_despues": [
+          "C12",
+          "C11",
+          "C15"
+        ]
+      },
+      {
+        "perfil": "P02",
+        "politica": "afin",
+        "paso": 3,
+        "pregunta_id": "interes:comunidad",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 13,
+        "candidatas_despues": 13,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5849,
+        "entropia_top3_despues": 1.5849,
+        "margen_antes": 1.3479,
+        "margen_despues": 1.3479,
+        "top3_antes": [
+          "C12",
+          "C11",
+          "C15"
+        ],
+        "top3_despues": [
+          "C12",
+          "C11",
+          "C15"
+        ]
+      },
+      {
+        "perfil": "P02",
+        "politica": "afin",
+        "paso": 4,
+        "pregunta_id": "interes:enseñar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 13,
+        "candidatas_despues": 13,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5849,
+        "entropia_top3_despues": 1.5849,
+        "margen_antes": 1.3479,
+        "margen_despues": 1.3479,
+        "top3_antes": [
+          "C12",
+          "C11",
+          "C15"
+        ],
+        "top3_despues": [
+          "C12",
+          "C11",
+          "C15"
+        ]
+      },
+      {
+        "perfil": "P02",
+        "politica": "afin",
+        "paso": 5,
+        "pregunta_id": "interes:escuchar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 13,
+        "candidatas_despues": 13,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5849,
+        "entropia_top3_despues": 1.5849,
+        "margen_antes": 1.3479,
+        "margen_despues": 1.3479,
+        "top3_antes": [
+          "C12",
+          "C11",
+          "C15"
+        ],
+        "top3_despues": [
+          "C12",
+          "C11",
+          "C15"
+        ]
+      },
+      {
+        "perfil": "P03",
+        "politica": "afin",
+        "paso": 1,
+        "pregunta_id": "interes:creatividad",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.9544,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "si",
+        "candidatas_antes": 9,
+        "candidatas_despues": 9,
+        "consideradas": 8,
+        "dentro": 5,
+        "fuera": 3,
+        "entropia_top3_antes": 1.5837,
+        "entropia_top3_despues": 1.5843,
+        "margen_antes": 6.7773,
+        "margen_despues": 5.1021,
+        "top3_antes": [
+          "C26",
+          "C39",
+          "C19"
+        ],
+        "top3_despues": [
+          "C26",
+          "C39",
+          "C19"
+        ]
+      },
+      {
+        "perfil": "P03",
+        "politica": "afin",
+        "paso": 2,
+        "pregunta_id": "interes:construcción",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 9,
+        "candidatas_despues": 9,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5843,
+        "entropia_top3_despues": 1.5843,
+        "margen_antes": 5.1021,
+        "margen_despues": 5.1021,
+        "top3_antes": [
+          "C26",
+          "C39",
+          "C19"
+        ],
+        "top3_despues": [
+          "C26",
+          "C39",
+          "C19"
+        ]
+      },
+      {
+        "perfil": "P03",
+        "politica": "afin",
+        "paso": 3,
+        "pregunta_id": "interes:cocinar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 9,
+        "candidatas_despues": 9,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5843,
+        "entropia_top3_despues": 1.5843,
+        "margen_antes": 5.1021,
+        "margen_despues": 5.1021,
+        "top3_antes": [
+          "C26",
+          "C39",
+          "C19"
+        ],
+        "top3_despues": [
+          "C26",
+          "C39",
+          "C19"
+        ]
+      },
+      {
+        "perfil": "P03",
+        "politica": "afin",
+        "paso": 4,
+        "pregunta_id": "interes:contar historias",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 9,
+        "candidatas_despues": 9,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5843,
+        "entropia_top3_despues": 1.5843,
+        "margen_antes": 5.1021,
+        "margen_despues": 5.1021,
+        "top3_antes": [
+          "C26",
+          "C39",
+          "C19"
+        ],
+        "top3_despues": [
+          "C26",
+          "C39",
+          "C19"
+        ]
+      },
+      {
+        "perfil": "P03",
+        "politica": "afin",
+        "paso": 5,
+        "pregunta_id": "interes:emprender",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 9,
+        "candidatas_despues": 9,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5843,
+        "entropia_top3_despues": 1.5843,
+        "margen_antes": 5.1021,
+        "margen_despues": 5.1021,
+        "top3_antes": [
+          "C26",
+          "C39",
+          "C19"
+        ],
+        "top3_despues": [
+          "C26",
+          "C39",
+          "C19"
+        ]
+      },
+      {
+        "perfil": "P04",
+        "politica": "afin",
+        "paso": 1,
+        "pregunta_id": "interes:ayudar a personas",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.9544,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 12,
+        "candidatas_despues": 12,
+        "consideradas": 8,
+        "dentro": 5,
+        "fuera": 3,
+        "entropia_top3_antes": 1.5526,
+        "entropia_top3_despues": 1.5526,
+        "margen_antes": 23.5063,
+        "margen_despues": 23.5063,
+        "top3_antes": [
+          "C40",
+          "C20",
+          "C22"
+        ],
+        "top3_despues": [
+          "C40",
+          "C20",
+          "C22"
+        ]
+      },
+      {
+        "perfil": "P04",
+        "politica": "afin",
+        "paso": 2,
+        "pregunta_id": "interes:investigar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 12,
+        "candidatas_despues": 12,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5526,
+        "entropia_top3_despues": 1.5526,
+        "margen_antes": 23.5063,
+        "margen_despues": 23.5063,
+        "top3_antes": [
+          "C40",
+          "C20",
+          "C22"
+        ],
+        "top3_despues": [
+          "C40",
+          "C20",
+          "C22"
+        ]
+      },
+      {
+        "perfil": "P05",
+        "politica": "afin",
+        "paso": 1,
+        "pregunta_id": "interes:organizar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 1.0,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "si",
+        "candidatas_antes": 10,
+        "candidatas_despues": 10,
+        "consideradas": 8,
+        "dentro": 4,
+        "fuera": 4,
+        "entropia_top3_antes": 1.5825,
+        "entropia_top3_despues": 1.5824,
+        "margen_antes": 8.3873,
+        "margen_despues": 10.0311,
+        "top3_antes": [
+          "C36",
+          "C35",
+          "C16"
+        ],
+        "top3_despues": [
+          "C36",
+          "C38",
+          "C16"
+        ]
+      },
+      {
+        "perfil": "P05",
+        "politica": "afin",
+        "paso": 2,
+        "pregunta_id": "interes:creatividad",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 10,
+        "candidatas_despues": 10,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5824,
+        "entropia_top3_despues": 1.5824,
+        "margen_antes": 10.0311,
+        "margen_despues": 10.0311,
+        "top3_antes": [
+          "C36",
+          "C38",
+          "C16"
+        ],
+        "top3_despues": [
+          "C36",
+          "C38",
+          "C16"
+        ]
+      },
+      {
+        "perfil": "P06",
+        "politica": "afin",
+        "paso": 1,
+        "pregunta_id": "interes:armar cosas",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 1.0,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 12,
+        "candidatas_despues": 12,
+        "consideradas": 8,
+        "dentro": 4,
+        "fuera": 4,
+        "entropia_top3_antes": 1.5677,
+        "entropia_top3_despues": 1.5677,
+        "margen_antes": 15.5558,
+        "margen_despues": 15.5558,
+        "top3_antes": [
+          "C32",
+          "C29",
+          "C31"
+        ],
+        "top3_despues": [
+          "C32",
+          "C29",
+          "C31"
+        ]
+      },
+      {
+        "perfil": "P06",
+        "politica": "afin",
+        "paso": 2,
+        "pregunta_id": "interes:robótica",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 12,
+        "candidatas_despues": 12,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5677,
+        "entropia_top3_despues": 1.5677,
+        "margen_antes": 15.5558,
+        "margen_despues": 15.5558,
+        "top3_antes": [
+          "C32",
+          "C29",
+          "C31"
+        ],
+        "top3_despues": [
+          "C32",
+          "C29",
+          "C31"
+        ]
+      },
+      {
+        "perfil": "P07",
+        "politica": "afin",
+        "paso": 1,
+        "pregunta_id": "interes:ayudar a personas",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 13,
+        "candidatas_despues": 13,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5787,
+        "entropia_top3_despues": 1.5787,
+        "margen_antes": 13.4489,
+        "margen_despues": 13.4489,
+        "top3_antes": [
+          "C09",
+          "C02",
+          "C10"
+        ],
+        "top3_despues": [
+          "C09",
+          "C02",
+          "C10"
+        ]
+      },
+      {
+        "perfil": "P07",
+        "politica": "afin",
+        "paso": 2,
+        "pregunta_id": "interes:datos",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 13,
+        "candidatas_despues": 13,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5787,
+        "entropia_top3_despues": 1.5787,
+        "margen_antes": 13.4489,
+        "margen_despues": 13.4489,
+        "top3_antes": [
+          "C09",
+          "C02",
+          "C10"
+        ],
+        "top3_despues": [
+          "C09",
+          "C02",
+          "C10"
+        ]
+      },
+      {
+        "perfil": "P08",
+        "politica": "afin",
+        "paso": 1,
+        "pregunta_id": "interes:ayudar a personas",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.9544,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 14,
+        "candidatas_despues": 14,
+        "consideradas": 8,
+        "dentro": 5,
+        "fuera": 3,
+        "entropia_top3_antes": 1.5781,
+        "entropia_top3_despues": 1.5781,
+        "margen_antes": 16.0749,
+        "margen_despues": 16.0749,
+        "top3_antes": [
+          "C21",
+          "C18",
+          "C24"
+        ],
+        "top3_despues": [
+          "C21",
+          "C18",
+          "C24"
+        ]
+      },
+      {
+        "perfil": "P08",
+        "politica": "afin",
+        "paso": 2,
+        "pregunta_id": "interes:investigar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 14,
+        "candidatas_despues": 14,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5781,
+        "entropia_top3_despues": 1.5781,
+        "margen_antes": 16.0749,
+        "margen_despues": 16.0749,
+        "top3_antes": [
+          "C21",
+          "C18",
+          "C24"
+        ],
+        "top3_despues": [
+          "C21",
+          "C18",
+          "C24"
+        ]
+      },
+      {
+        "perfil": "P09",
+        "politica": "afin",
+        "paso": 1,
+        "pregunta_id": "interes:negocios",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 1.0,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 16,
+        "candidatas_despues": 16,
+        "consideradas": 8,
+        "dentro": 4,
+        "fuera": 4,
+        "entropia_top3_antes": 1.583,
+        "entropia_top3_despues": 1.583,
+        "margen_antes": 0.0,
+        "margen_despues": 0.0,
+        "top3_antes": [
+          "C17",
+          "C37",
+          "C18"
+        ],
+        "top3_despues": [
+          "C17",
+          "C37",
+          "C18"
+        ]
+      },
+      {
+        "perfil": "P09",
+        "politica": "afin",
+        "paso": 2,
+        "pregunta_id": "interes:organizar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 1.0,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 16,
+        "candidatas_despues": 16,
+        "consideradas": 8,
+        "dentro": 4,
+        "fuera": 4,
+        "entropia_top3_antes": 1.583,
+        "entropia_top3_despues": 1.583,
+        "margen_antes": 0.0,
+        "margen_despues": 0.0,
+        "top3_antes": [
+          "C17",
+          "C37",
+          "C18"
+        ],
+        "top3_despues": [
+          "C17",
+          "C37",
+          "C18"
+        ]
+      },
+      {
+        "perfil": "P09",
+        "politica": "afin",
+        "paso": 3,
+        "pregunta_id": "interes:datos",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 16,
+        "candidatas_despues": 16,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.583,
+        "entropia_top3_despues": 1.583,
+        "margen_antes": 0.0,
+        "margen_despues": 0.0,
+        "top3_antes": [
+          "C17",
+          "C37",
+          "C18"
+        ],
+        "top3_despues": [
+          "C17",
+          "C37",
+          "C18"
+        ]
+      },
+      {
+        "perfil": "P09",
+        "politica": "afin",
+        "paso": 4,
+        "pregunta_id": "interes:emprender",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0931,
+        "cambio_entropia_candidatas_bits": 0.0931,
+        "clase_respuesta": "no",
+        "candidatas_antes": 16,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.583,
+        "entropia_top3_despues": 1.583,
+        "margen_antes": 0.0,
+        "margen_despues": 0.0,
+        "top3_antes": [
+          "C17",
+          "C37",
+          "C18"
+        ],
+        "top3_despues": [
+          "C17",
+          "C37",
+          "C18"
+        ]
+      },
+      {
+        "perfil": "P09",
+        "politica": "afin",
+        "paso": 5,
+        "pregunta_id": "interes:cocinar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.583,
+        "entropia_top3_despues": 1.583,
+        "margen_antes": 0.0,
+        "margen_despues": 0.0,
+        "top3_antes": [
+          "C17",
+          "C37",
+          "C18"
+        ],
+        "top3_despues": [
+          "C17",
+          "C37",
+          "C18"
+        ]
+      },
+      {
+        "perfil": "P10",
+        "politica": "afin",
+        "paso": 1,
+        "pregunta_id": "interes:diseño",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 1.0,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "si",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 4,
+        "fuera": 4,
+        "entropia_top3_antes": 1.5841,
+        "entropia_top3_despues": 1.5838,
+        "margen_antes": 1.8592,
+        "margen_despues": 4.0904,
+        "top3_antes": [
+          "C30",
+          "C22",
+          "C35"
+        ],
+        "top3_despues": [
+          "C30",
+          "C26",
+          "C25"
+        ]
+      },
+      {
+        "perfil": "P10",
+        "politica": "afin",
+        "paso": 2,
+        "pregunta_id": "interes:creatividad",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.9544,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 5,
+        "fuera": 3,
+        "entropia_top3_antes": 1.5838,
+        "entropia_top3_despues": 1.5838,
+        "margen_antes": 4.0904,
+        "margen_despues": 4.0904,
+        "top3_antes": [
+          "C30",
+          "C26",
+          "C25"
+        ],
+        "top3_despues": [
+          "C30",
+          "C26",
+          "C25"
+        ]
+      },
+      {
+        "perfil": "P10",
+        "politica": "afin",
+        "paso": 3,
+        "pregunta_id": "interes:construcción",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5838,
+        "entropia_top3_despues": 1.5838,
+        "margen_antes": 4.0904,
+        "margen_despues": 4.0904,
+        "top3_antes": [
+          "C30",
+          "C26",
+          "C25"
+        ],
+        "top3_despues": [
+          "C30",
+          "C26",
+          "C25"
+        ]
+      },
+      {
+        "perfil": "P10",
+        "politica": "afin",
+        "paso": 4,
+        "pregunta_id": "interes:dibujar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5838,
+        "entropia_top3_despues": 1.5838,
+        "margen_antes": 4.0904,
+        "margen_despues": 4.0904,
+        "top3_antes": [
+          "C30",
+          "C26",
+          "C25"
+        ],
+        "top3_despues": [
+          "C30",
+          "C26",
+          "C25"
+        ]
+      },
+      {
+        "perfil": "P10",
+        "politica": "afin",
+        "paso": 5,
+        "pregunta_id": "interes:redes sociales",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0995,
+        "cambio_entropia_candidatas_bits": 0.0995,
+        "clase_respuesta": "no",
+        "candidatas_antes": 15,
+        "candidatas_despues": 14,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5838,
+        "entropia_top3_despues": 1.5838,
+        "margen_antes": 4.0904,
+        "margen_despues": 4.0904,
+        "top3_antes": [
+          "C30",
+          "C26",
+          "C25"
+        ],
+        "top3_despues": [
+          "C30",
+          "C26",
+          "C25"
+        ]
+      },
+      {
+        "perfil": "P01",
+        "politica": "no_se",
+        "paso": 1,
+        "pregunta_id": "interes:crear aplicaciones",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5831,
+        "entropia_top3_despues": 1.5831,
+        "margen_antes": 0.9104,
+        "margen_despues": 0.9104,
+        "top3_antes": [
+          "C28",
+          "C27",
+          "C30"
+        ],
+        "top3_despues": [
+          "C28",
+          "C27",
+          "C30"
+        ]
+      },
+      {
+        "perfil": "P01",
+        "politica": "no_se",
+        "paso": 2,
+        "pregunta_id": "interes:datos",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5831,
+        "entropia_top3_despues": 1.5831,
+        "margen_antes": 0.9104,
+        "margen_despues": 0.9104,
+        "top3_antes": [
+          "C28",
+          "C27",
+          "C30"
+        ],
+        "top3_despues": [
+          "C28",
+          "C27",
+          "C30"
+        ]
+      },
+      {
+        "perfil": "P01",
+        "politica": "no_se",
+        "paso": 3,
+        "pregunta_id": "interes:investigar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5831,
+        "entropia_top3_despues": 1.5831,
+        "margen_antes": 0.9104,
+        "margen_despues": 0.9104,
+        "top3_antes": [
+          "C28",
+          "C27",
+          "C30"
+        ],
+        "top3_despues": [
+          "C28",
+          "C27",
+          "C30"
+        ]
+      },
+      {
+        "perfil": "P02",
+        "politica": "no_se",
+        "paso": 1,
+        "pregunta_id": "interes:investigar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 13,
+        "candidatas_despues": 13,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5849,
+        "entropia_top3_despues": 1.5849,
+        "margen_antes": 1.3479,
+        "margen_despues": 1.3479,
+        "top3_antes": [
+          "C12",
+          "C11",
+          "C15"
+        ],
+        "top3_despues": [
+          "C12",
+          "C11",
+          "C15"
+        ]
+      },
+      {
+        "perfil": "P02",
+        "politica": "no_se",
+        "paso": 2,
+        "pregunta_id": "interes:alimentación",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 13,
+        "candidatas_despues": 13,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5849,
+        "entropia_top3_despues": 1.5849,
+        "margen_antes": 1.3479,
+        "margen_despues": 1.3479,
+        "top3_antes": [
+          "C12",
+          "C11",
+          "C15"
+        ],
+        "top3_despues": [
+          "C12",
+          "C11",
+          "C15"
+        ]
+      },
+      {
+        "perfil": "P02",
+        "politica": "no_se",
+        "paso": 3,
+        "pregunta_id": "interes:comunidad",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 13,
+        "candidatas_despues": 13,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5849,
+        "entropia_top3_despues": 1.5849,
+        "margen_antes": 1.3479,
+        "margen_despues": 1.3479,
+        "top3_antes": [
+          "C12",
+          "C11",
+          "C15"
+        ],
+        "top3_despues": [
+          "C12",
+          "C11",
+          "C15"
+        ]
+      },
+      {
+        "perfil": "P03",
+        "politica": "no_se",
+        "paso": 1,
+        "pregunta_id": "interes:creatividad",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.9544,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 9,
+        "candidatas_despues": 9,
+        "consideradas": 8,
+        "dentro": 5,
+        "fuera": 3,
+        "entropia_top3_antes": 1.5837,
+        "entropia_top3_despues": 1.5837,
+        "margen_antes": 6.7773,
+        "margen_despues": 6.7773,
+        "top3_antes": [
+          "C26",
+          "C39",
+          "C19"
+        ],
+        "top3_despues": [
+          "C26",
+          "C39",
+          "C19"
+        ]
+      },
+      {
+        "perfil": "P03",
+        "politica": "no_se",
+        "paso": 2,
+        "pregunta_id": "interes:construcción",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 9,
+        "candidatas_despues": 9,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5837,
+        "entropia_top3_despues": 1.5837,
+        "margen_antes": 6.7773,
+        "margen_despues": 6.7773,
+        "top3_antes": [
+          "C26",
+          "C39",
+          "C19"
+        ],
+        "top3_despues": [
+          "C26",
+          "C39",
+          "C19"
+        ]
+      },
+      {
+        "perfil": "P03",
+        "politica": "no_se",
+        "paso": 3,
+        "pregunta_id": "interes:cocinar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 9,
+        "candidatas_despues": 9,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5837,
+        "entropia_top3_despues": 1.5837,
+        "margen_antes": 6.7773,
+        "margen_despues": 6.7773,
+        "top3_antes": [
+          "C26",
+          "C39",
+          "C19"
+        ],
+        "top3_despues": [
+          "C26",
+          "C39",
+          "C19"
+        ]
+      },
+      {
+        "perfil": "P04",
+        "politica": "no_se",
+        "paso": 1,
+        "pregunta_id": "interes:ayudar a personas",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.9544,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 12,
+        "candidatas_despues": 12,
+        "consideradas": 8,
+        "dentro": 5,
+        "fuera": 3,
+        "entropia_top3_antes": 1.5526,
+        "entropia_top3_despues": 1.5526,
+        "margen_antes": 23.5063,
+        "margen_despues": 23.5063,
+        "top3_antes": [
+          "C40",
+          "C20",
+          "C22"
+        ],
+        "top3_despues": [
+          "C40",
+          "C20",
+          "C22"
+        ]
+      },
+      {
+        "perfil": "P04",
+        "politica": "no_se",
+        "paso": 2,
+        "pregunta_id": "interes:investigar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 12,
+        "candidatas_despues": 12,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5526,
+        "entropia_top3_despues": 1.5526,
+        "margen_antes": 23.5063,
+        "margen_despues": 23.5063,
+        "top3_antes": [
+          "C40",
+          "C20",
+          "C22"
+        ],
+        "top3_despues": [
+          "C40",
+          "C20",
+          "C22"
+        ]
+      },
+      {
+        "perfil": "P05",
+        "politica": "no_se",
+        "paso": 1,
+        "pregunta_id": "interes:organizar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 1.0,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 10,
+        "candidatas_despues": 10,
+        "consideradas": 8,
+        "dentro": 4,
+        "fuera": 4,
+        "entropia_top3_antes": 1.5825,
+        "entropia_top3_despues": 1.5825,
+        "margen_antes": 8.3873,
+        "margen_despues": 8.3873,
+        "top3_antes": [
+          "C36",
+          "C35",
+          "C16"
+        ],
+        "top3_despues": [
+          "C36",
+          "C35",
+          "C16"
+        ]
+      },
+      {
+        "perfil": "P05",
+        "politica": "no_se",
+        "paso": 2,
+        "pregunta_id": "interes:creatividad",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 10,
+        "candidatas_despues": 10,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5825,
+        "entropia_top3_despues": 1.5825,
+        "margen_antes": 8.3873,
+        "margen_despues": 8.3873,
+        "top3_antes": [
+          "C36",
+          "C35",
+          "C16"
+        ],
+        "top3_despues": [
+          "C36",
+          "C35",
+          "C16"
+        ]
+      },
+      {
+        "perfil": "P05",
+        "politica": "no_se",
+        "paso": 3,
+        "pregunta_id": "interes:cocinar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 10,
+        "candidatas_despues": 10,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5825,
+        "entropia_top3_despues": 1.5825,
+        "margen_antes": 8.3873,
+        "margen_despues": 8.3873,
+        "top3_antes": [
+          "C36",
+          "C35",
+          "C16"
+        ],
+        "top3_despues": [
+          "C36",
+          "C35",
+          "C16"
+        ]
+      },
+      {
+        "perfil": "P06",
+        "politica": "no_se",
+        "paso": 1,
+        "pregunta_id": "interes:armar cosas",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 1.0,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 12,
+        "candidatas_despues": 12,
+        "consideradas": 8,
+        "dentro": 4,
+        "fuera": 4,
+        "entropia_top3_antes": 1.5677,
+        "entropia_top3_despues": 1.5677,
+        "margen_antes": 15.5558,
+        "margen_despues": 15.5558,
+        "top3_antes": [
+          "C32",
+          "C29",
+          "C31"
+        ],
+        "top3_despues": [
+          "C32",
+          "C29",
+          "C31"
+        ]
+      },
+      {
+        "perfil": "P06",
+        "politica": "no_se",
+        "paso": 2,
+        "pregunta_id": "interes:robótica",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 12,
+        "candidatas_despues": 12,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5677,
+        "entropia_top3_despues": 1.5677,
+        "margen_antes": 15.5558,
+        "margen_despues": 15.5558,
+        "top3_antes": [
+          "C32",
+          "C29",
+          "C31"
+        ],
+        "top3_despues": [
+          "C32",
+          "C29",
+          "C31"
+        ]
+      },
+      {
+        "perfil": "P07",
+        "politica": "no_se",
+        "paso": 1,
+        "pregunta_id": "interes:ayudar a personas",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 13,
+        "candidatas_despues": 13,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5787,
+        "entropia_top3_despues": 1.5787,
+        "margen_antes": 13.4489,
+        "margen_despues": 13.4489,
+        "top3_antes": [
+          "C09",
+          "C02",
+          "C10"
+        ],
+        "top3_despues": [
+          "C09",
+          "C02",
+          "C10"
+        ]
+      },
+      {
+        "perfil": "P07",
+        "politica": "no_se",
+        "paso": 2,
+        "pregunta_id": "interes:datos",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 13,
+        "candidatas_despues": 13,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5787,
+        "entropia_top3_despues": 1.5787,
+        "margen_antes": 13.4489,
+        "margen_despues": 13.4489,
+        "top3_antes": [
+          "C09",
+          "C02",
+          "C10"
+        ],
+        "top3_despues": [
+          "C09",
+          "C02",
+          "C10"
+        ]
+      },
+      {
+        "perfil": "P08",
+        "politica": "no_se",
+        "paso": 1,
+        "pregunta_id": "interes:ayudar a personas",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.9544,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 14,
+        "candidatas_despues": 14,
+        "consideradas": 8,
+        "dentro": 5,
+        "fuera": 3,
+        "entropia_top3_antes": 1.5781,
+        "entropia_top3_despues": 1.5781,
+        "margen_antes": 16.0749,
+        "margen_despues": 16.0749,
+        "top3_antes": [
+          "C21",
+          "C18",
+          "C24"
+        ],
+        "top3_despues": [
+          "C21",
+          "C18",
+          "C24"
+        ]
+      },
+      {
+        "perfil": "P08",
+        "politica": "no_se",
+        "paso": 2,
+        "pregunta_id": "interes:investigar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 14,
+        "candidatas_despues": 14,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5781,
+        "entropia_top3_despues": 1.5781,
+        "margen_antes": 16.0749,
+        "margen_despues": 16.0749,
+        "top3_antes": [
+          "C21",
+          "C18",
+          "C24"
+        ],
+        "top3_despues": [
+          "C21",
+          "C18",
+          "C24"
+        ]
+      },
+      {
+        "perfil": "P09",
+        "politica": "no_se",
+        "paso": 1,
+        "pregunta_id": "interes:negocios",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 1.0,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 16,
+        "candidatas_despues": 16,
+        "consideradas": 8,
+        "dentro": 4,
+        "fuera": 4,
+        "entropia_top3_antes": 1.583,
+        "entropia_top3_despues": 1.583,
+        "margen_antes": 0.0,
+        "margen_despues": 0.0,
+        "top3_antes": [
+          "C17",
+          "C37",
+          "C18"
+        ],
+        "top3_despues": [
+          "C17",
+          "C37",
+          "C18"
+        ]
+      },
+      {
+        "perfil": "P09",
+        "politica": "no_se",
+        "paso": 2,
+        "pregunta_id": "interes:organizar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 1.0,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 16,
+        "candidatas_despues": 16,
+        "consideradas": 8,
+        "dentro": 4,
+        "fuera": 4,
+        "entropia_top3_antes": 1.583,
+        "entropia_top3_despues": 1.583,
+        "margen_antes": 0.0,
+        "margen_despues": 0.0,
+        "top3_antes": [
+          "C17",
+          "C37",
+          "C18"
+        ],
+        "top3_despues": [
+          "C17",
+          "C37",
+          "C18"
+        ]
+      },
+      {
+        "perfil": "P09",
+        "politica": "no_se",
+        "paso": 3,
+        "pregunta_id": "interes:datos",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 16,
+        "candidatas_despues": 16,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.583,
+        "entropia_top3_despues": 1.583,
+        "margen_antes": 0.0,
+        "margen_despues": 0.0,
+        "top3_antes": [
+          "C17",
+          "C37",
+          "C18"
+        ],
+        "top3_despues": [
+          "C17",
+          "C37",
+          "C18"
+        ]
+      },
+      {
+        "perfil": "P10",
+        "politica": "no_se",
+        "paso": 1,
+        "pregunta_id": "interes:diseño",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 1.0,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 4,
+        "fuera": 4,
+        "entropia_top3_antes": 1.5841,
+        "entropia_top3_despues": 1.5841,
+        "margen_antes": 1.8592,
+        "margen_despues": 1.8592,
+        "top3_antes": [
+          "C30",
+          "C22",
+          "C35"
+        ],
+        "top3_despues": [
+          "C30",
+          "C22",
+          "C35"
+        ]
+      },
+      {
+        "perfil": "P10",
+        "politica": "no_se",
+        "paso": 2,
+        "pregunta_id": "interes:creatividad",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.9544,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 5,
+        "fuera": 3,
+        "entropia_top3_antes": 1.5841,
+        "entropia_top3_despues": 1.5841,
+        "margen_antes": 1.8592,
+        "margen_despues": 1.8592,
+        "top3_antes": [
+          "C30",
+          "C22",
+          "C35"
+        ],
+        "top3_despues": [
+          "C30",
+          "C22",
+          "C35"
+        ]
+      },
+      {
+        "perfil": "P10",
+        "politica": "no_se",
+        "paso": 3,
+        "pregunta_id": "interes:construcción",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no_se",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5841,
+        "entropia_top3_despues": 1.5841,
+        "margen_antes": 1.8592,
+        "margen_despues": 1.8592,
+        "top3_antes": [
+          "C30",
+          "C22",
+          "C35"
+        ],
+        "top3_despues": [
+          "C30",
+          "C22",
+          "C35"
+        ]
+      },
+      {
+        "perfil": "P01",
+        "politica": "rechazo",
+        "paso": 1,
+        "pregunta_id": "interes:crear aplicaciones",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5831,
+        "entropia_top3_despues": 1.5831,
+        "margen_antes": 0.9104,
+        "margen_despues": 0.9104,
+        "top3_antes": [
+          "C28",
+          "C27",
+          "C30"
+        ],
+        "top3_despues": [
+          "C28",
+          "C27",
+          "C30"
+        ]
+      },
+      {
+        "perfil": "P01",
+        "politica": "rechazo",
+        "paso": 2,
+        "pregunta_id": "interes:datos",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5831,
+        "entropia_top3_despues": 1.5831,
+        "margen_antes": 0.9104,
+        "margen_despues": 0.9104,
+        "top3_antes": [
+          "C28",
+          "C27",
+          "C30"
+        ],
+        "top3_despues": [
+          "C28",
+          "C27",
+          "C30"
+        ]
+      },
+      {
+        "perfil": "P01",
+        "politica": "rechazo",
+        "paso": 3,
+        "pregunta_id": "interes:investigar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5831,
+        "entropia_top3_despues": 1.5831,
+        "margen_antes": 0.9104,
+        "margen_despues": 0.9104,
+        "top3_antes": [
+          "C28",
+          "C27",
+          "C30"
+        ],
+        "top3_despues": [
+          "C28",
+          "C27",
+          "C30"
+        ]
+      },
+      {
+        "perfil": "P01",
+        "politica": "rechazo",
+        "paso": 4,
+        "pregunta_id": "interes:analizar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5831,
+        "entropia_top3_despues": 1.5831,
+        "margen_antes": 0.9104,
+        "margen_despues": 0.9104,
+        "top3_antes": [
+          "C28",
+          "C27",
+          "C30"
+        ],
+        "top3_despues": [
+          "C28",
+          "C27",
+          "C30"
+        ]
+      },
+      {
+        "perfil": "P01",
+        "politica": "rechazo",
+        "paso": 5,
+        "pregunta_id": "interes:armar cosas",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5831,
+        "entropia_top3_despues": 1.5831,
+        "margen_antes": 0.9104,
+        "margen_despues": 0.9104,
+        "top3_antes": [
+          "C28",
+          "C27",
+          "C30"
+        ],
+        "top3_despues": [
+          "C28",
+          "C27",
+          "C30"
+        ]
+      },
+      {
+        "perfil": "P02",
+        "politica": "rechazo",
+        "paso": 1,
+        "pregunta_id": "interes:investigar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 13,
+        "candidatas_despues": 13,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5849,
+        "entropia_top3_despues": 1.5849,
+        "margen_antes": 1.3479,
+        "margen_despues": 1.3479,
+        "top3_antes": [
+          "C12",
+          "C11",
+          "C15"
+        ],
+        "top3_despues": [
+          "C12",
+          "C11",
+          "C15"
+        ]
+      },
+      {
+        "perfil": "P02",
+        "politica": "rechazo",
+        "paso": 2,
+        "pregunta_id": "interes:alimentación",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 13,
+        "candidatas_despues": 13,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5849,
+        "entropia_top3_despues": 1.5849,
+        "margen_antes": 1.3479,
+        "margen_despues": 1.3479,
+        "top3_antes": [
+          "C12",
+          "C11",
+          "C15"
+        ],
+        "top3_despues": [
+          "C12",
+          "C11",
+          "C15"
+        ]
+      },
+      {
+        "perfil": "P02",
+        "politica": "rechazo",
+        "paso": 3,
+        "pregunta_id": "interes:comunidad",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 13,
+        "candidatas_despues": 13,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5849,
+        "entropia_top3_despues": 1.5849,
+        "margen_antes": 1.3479,
+        "margen_despues": 1.3479,
+        "top3_antes": [
+          "C12",
+          "C11",
+          "C15"
+        ],
+        "top3_despues": [
+          "C12",
+          "C11",
+          "C15"
+        ]
+      },
+      {
+        "perfil": "P02",
+        "politica": "rechazo",
+        "paso": 4,
+        "pregunta_id": "interes:enseñar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 13,
+        "candidatas_despues": 13,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5849,
+        "entropia_top3_despues": 1.5849,
+        "margen_antes": 1.3479,
+        "margen_despues": 1.3479,
+        "top3_antes": [
+          "C12",
+          "C11",
+          "C15"
+        ],
+        "top3_despues": [
+          "C12",
+          "C11",
+          "C15"
+        ]
+      },
+      {
+        "perfil": "P02",
+        "politica": "rechazo",
+        "paso": 5,
+        "pregunta_id": "interes:escuchar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 13,
+        "candidatas_despues": 13,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5849,
+        "entropia_top3_despues": 1.5849,
+        "margen_antes": 1.3479,
+        "margen_despues": 1.3479,
+        "top3_antes": [
+          "C12",
+          "C11",
+          "C15"
+        ],
+        "top3_despues": [
+          "C12",
+          "C11",
+          "C15"
+        ]
+      },
+      {
+        "perfil": "P03",
+        "politica": "rechazo",
+        "paso": 1,
+        "pregunta_id": "interes:creatividad",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.9544,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 9,
+        "candidatas_despues": 9,
+        "consideradas": 8,
+        "dentro": 5,
+        "fuera": 3,
+        "entropia_top3_antes": 1.5837,
+        "entropia_top3_despues": 1.5837,
+        "margen_antes": 6.7773,
+        "margen_despues": 6.7773,
+        "top3_antes": [
+          "C26",
+          "C39",
+          "C19"
+        ],
+        "top3_despues": [
+          "C26",
+          "C39",
+          "C19"
+        ]
+      },
+      {
+        "perfil": "P03",
+        "politica": "rechazo",
+        "paso": 2,
+        "pregunta_id": "interes:construcción",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 9,
+        "candidatas_despues": 9,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5837,
+        "entropia_top3_despues": 1.5837,
+        "margen_antes": 6.7773,
+        "margen_despues": 6.7773,
+        "top3_antes": [
+          "C26",
+          "C39",
+          "C19"
+        ],
+        "top3_despues": [
+          "C26",
+          "C39",
+          "C19"
+        ]
+      },
+      {
+        "perfil": "P03",
+        "politica": "rechazo",
+        "paso": 3,
+        "pregunta_id": "interes:cocinar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 9,
+        "candidatas_despues": 9,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5837,
+        "entropia_top3_despues": 1.5837,
+        "margen_antes": 6.7773,
+        "margen_despues": 6.7773,
+        "top3_antes": [
+          "C26",
+          "C39",
+          "C19"
+        ],
+        "top3_despues": [
+          "C26",
+          "C39",
+          "C19"
+        ]
+      },
+      {
+        "perfil": "P03",
+        "politica": "rechazo",
+        "paso": 4,
+        "pregunta_id": "interes:contar historias",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 9,
+        "candidatas_despues": 9,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5837,
+        "entropia_top3_despues": 1.5837,
+        "margen_antes": 6.7773,
+        "margen_despues": 6.7773,
+        "top3_antes": [
+          "C26",
+          "C39",
+          "C19"
+        ],
+        "top3_despues": [
+          "C26",
+          "C39",
+          "C19"
+        ]
+      },
+      {
+        "perfil": "P03",
+        "politica": "rechazo",
+        "paso": 5,
+        "pregunta_id": "interes:emprender",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.1699,
+        "cambio_entropia_candidatas_bits": 0.1699,
+        "clase_respuesta": "no",
+        "candidatas_antes": 9,
+        "candidatas_despues": 8,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5837,
+        "entropia_top3_despues": 1.5837,
+        "margen_antes": 6.7773,
+        "margen_despues": 6.7773,
+        "top3_antes": [
+          "C26",
+          "C39",
+          "C19"
+        ],
+        "top3_despues": [
+          "C26",
+          "C39",
+          "C19"
+        ]
+      },
+      {
+        "perfil": "P04",
+        "politica": "rechazo",
+        "paso": 1,
+        "pregunta_id": "interes:ayudar a personas",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.9544,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 12,
+        "candidatas_despues": 12,
+        "consideradas": 8,
+        "dentro": 5,
+        "fuera": 3,
+        "entropia_top3_antes": 1.5526,
+        "entropia_top3_despues": 1.5526,
+        "margen_antes": 23.5063,
+        "margen_despues": 23.5063,
+        "top3_antes": [
+          "C40",
+          "C20",
+          "C22"
+        ],
+        "top3_despues": [
+          "C40",
+          "C20",
+          "C22"
+        ]
+      },
+      {
+        "perfil": "P04",
+        "politica": "rechazo",
+        "paso": 2,
+        "pregunta_id": "interes:investigar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 12,
+        "candidatas_despues": 12,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5526,
+        "entropia_top3_despues": 1.5526,
+        "margen_antes": 23.5063,
+        "margen_despues": 23.5063,
+        "top3_antes": [
+          "C40",
+          "C20",
+          "C22"
+        ],
+        "top3_despues": [
+          "C40",
+          "C20",
+          "C22"
+        ]
+      },
+      {
+        "perfil": "P05",
+        "politica": "rechazo",
+        "paso": 1,
+        "pregunta_id": "interes:organizar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 1.0,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 10,
+        "candidatas_despues": 10,
+        "consideradas": 8,
+        "dentro": 4,
+        "fuera": 4,
+        "entropia_top3_antes": 1.5825,
+        "entropia_top3_despues": 1.5825,
+        "margen_antes": 8.3873,
+        "margen_despues": 8.3873,
+        "top3_antes": [
+          "C36",
+          "C35",
+          "C16"
+        ],
+        "top3_despues": [
+          "C36",
+          "C35",
+          "C16"
+        ]
+      },
+      {
+        "perfil": "P05",
+        "politica": "rechazo",
+        "paso": 2,
+        "pregunta_id": "interes:creatividad",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 10,
+        "candidatas_despues": 10,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5825,
+        "entropia_top3_despues": 1.5825,
+        "margen_antes": 8.3873,
+        "margen_despues": 8.3873,
+        "top3_antes": [
+          "C36",
+          "C35",
+          "C16"
+        ],
+        "top3_despues": [
+          "C36",
+          "C35",
+          "C16"
+        ]
+      },
+      {
+        "perfil": "P05",
+        "politica": "rechazo",
+        "paso": 3,
+        "pregunta_id": "interes:cocinar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 10,
+        "candidatas_despues": 10,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5825,
+        "entropia_top3_despues": 1.5825,
+        "margen_antes": 8.3873,
+        "margen_despues": 8.3873,
+        "top3_antes": [
+          "C36",
+          "C35",
+          "C16"
+        ],
+        "top3_despues": [
+          "C36",
+          "C35",
+          "C16"
+        ]
+      },
+      {
+        "perfil": "P05",
+        "politica": "rechazo",
+        "paso": 4,
+        "pregunta_id": "interes:idiomas",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 10,
+        "candidatas_despues": 10,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5825,
+        "entropia_top3_despues": 1.5825,
+        "margen_antes": 8.3873,
+        "margen_despues": 8.3873,
+        "top3_antes": [
+          "C36",
+          "C35",
+          "C16"
+        ],
+        "top3_despues": [
+          "C36",
+          "C35",
+          "C16"
+        ]
+      },
+      {
+        "perfil": "P05",
+        "politica": "rechazo",
+        "paso": 5,
+        "pregunta_id": "interes:mejorar procesos",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 10,
+        "candidatas_despues": 10,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.5825,
+        "entropia_top3_despues": 1.5825,
+        "margen_antes": 8.3873,
+        "margen_despues": 8.3873,
+        "top3_antes": [
+          "C36",
+          "C35",
+          "C16"
+        ],
+        "top3_despues": [
+          "C36",
+          "C35",
+          "C16"
+        ]
+      },
+      {
+        "perfil": "P06",
+        "politica": "rechazo",
+        "paso": 1,
+        "pregunta_id": "interes:armar cosas",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 1.0,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 12,
+        "candidatas_despues": 12,
+        "consideradas": 8,
+        "dentro": 4,
+        "fuera": 4,
+        "entropia_top3_antes": 1.5677,
+        "entropia_top3_despues": 1.5677,
+        "margen_antes": 15.5558,
+        "margen_despues": 15.5558,
+        "top3_antes": [
+          "C32",
+          "C29",
+          "C31"
+        ],
+        "top3_despues": [
+          "C32",
+          "C29",
+          "C31"
+        ]
+      },
+      {
+        "perfil": "P06",
+        "politica": "rechazo",
+        "paso": 2,
+        "pregunta_id": "interes:robótica",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 12,
+        "candidatas_despues": 12,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5677,
+        "entropia_top3_despues": 1.5677,
+        "margen_antes": 15.5558,
+        "margen_despues": 15.5558,
+        "top3_antes": [
+          "C32",
+          "C29",
+          "C31"
+        ],
+        "top3_despues": [
+          "C32",
+          "C29",
+          "C31"
+        ]
+      },
+      {
+        "perfil": "P07",
+        "politica": "rechazo",
+        "paso": 1,
+        "pregunta_id": "interes:ayudar a personas",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 13,
+        "candidatas_despues": 13,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5787,
+        "entropia_top3_despues": 1.5787,
+        "margen_antes": 13.4489,
+        "margen_despues": 13.4489,
+        "top3_antes": [
+          "C09",
+          "C02",
+          "C10"
+        ],
+        "top3_despues": [
+          "C09",
+          "C02",
+          "C10"
+        ]
+      },
+      {
+        "perfil": "P07",
+        "politica": "rechazo",
+        "paso": 2,
+        "pregunta_id": "interes:datos",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 13,
+        "candidatas_despues": 13,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5787,
+        "entropia_top3_despues": 1.5787,
+        "margen_antes": 13.4489,
+        "margen_despues": 13.4489,
+        "top3_antes": [
+          "C09",
+          "C02",
+          "C10"
+        ],
+        "top3_despues": [
+          "C09",
+          "C02",
+          "C10"
+        ]
+      },
+      {
+        "perfil": "P08",
+        "politica": "rechazo",
+        "paso": 1,
+        "pregunta_id": "interes:ayudar a personas",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.9544,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 14,
+        "candidatas_despues": 14,
+        "consideradas": 8,
+        "dentro": 5,
+        "fuera": 3,
+        "entropia_top3_antes": 1.5781,
+        "entropia_top3_despues": 1.5781,
+        "margen_antes": 16.0749,
+        "margen_despues": 16.0749,
+        "top3_antes": [
+          "C21",
+          "C18",
+          "C24"
+        ],
+        "top3_despues": [
+          "C21",
+          "C18",
+          "C24"
+        ]
+      },
+      {
+        "perfil": "P08",
+        "politica": "rechazo",
+        "paso": 2,
+        "pregunta_id": "interes:investigar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 14,
+        "candidatas_despues": 14,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5781,
+        "entropia_top3_despues": 1.5781,
+        "margen_antes": 16.0749,
+        "margen_despues": 16.0749,
+        "top3_antes": [
+          "C21",
+          "C18",
+          "C24"
+        ],
+        "top3_despues": [
+          "C21",
+          "C18",
+          "C24"
+        ]
+      },
+      {
+        "perfil": "P09",
+        "politica": "rechazo",
+        "paso": 1,
+        "pregunta_id": "interes:negocios",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 1.0,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 16,
+        "candidatas_despues": 16,
+        "consideradas": 8,
+        "dentro": 4,
+        "fuera": 4,
+        "entropia_top3_antes": 1.583,
+        "entropia_top3_despues": 1.583,
+        "margen_antes": 0.0,
+        "margen_despues": 0.0,
+        "top3_antes": [
+          "C17",
+          "C37",
+          "C18"
+        ],
+        "top3_despues": [
+          "C17",
+          "C37",
+          "C18"
+        ]
+      },
+      {
+        "perfil": "P09",
+        "politica": "rechazo",
+        "paso": 2,
+        "pregunta_id": "interes:organizar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 1.0,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 16,
+        "candidatas_despues": 16,
+        "consideradas": 8,
+        "dentro": 4,
+        "fuera": 4,
+        "entropia_top3_antes": 1.583,
+        "entropia_top3_despues": 1.583,
+        "margen_antes": 0.0,
+        "margen_despues": 0.0,
+        "top3_antes": [
+          "C17",
+          "C37",
+          "C18"
+        ],
+        "top3_despues": [
+          "C17",
+          "C37",
+          "C18"
+        ]
+      },
+      {
+        "perfil": "P09",
+        "politica": "rechazo",
+        "paso": 3,
+        "pregunta_id": "interes:datos",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 16,
+        "candidatas_despues": 16,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.583,
+        "entropia_top3_despues": 1.583,
+        "margen_antes": 0.0,
+        "margen_despues": 0.0,
+        "top3_antes": [
+          "C17",
+          "C37",
+          "C18"
+        ],
+        "top3_despues": [
+          "C17",
+          "C37",
+          "C18"
+        ]
+      },
+      {
+        "perfil": "P09",
+        "politica": "rechazo",
+        "paso": 4,
+        "pregunta_id": "interes:emprender",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0931,
+        "cambio_entropia_candidatas_bits": 0.0931,
+        "clase_respuesta": "no",
+        "candidatas_antes": 16,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.583,
+        "entropia_top3_despues": 1.583,
+        "margen_antes": 0.0,
+        "margen_despues": 0.0,
+        "top3_antes": [
+          "C17",
+          "C37",
+          "C18"
+        ],
+        "top3_despues": [
+          "C17",
+          "C37",
+          "C18"
+        ]
+      },
+      {
+        "perfil": "P09",
+        "politica": "rechazo",
+        "paso": 5,
+        "pregunta_id": "interes:cocinar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.5436,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 1,
+        "fuera": 7,
+        "entropia_top3_antes": 1.583,
+        "entropia_top3_despues": 1.583,
+        "margen_antes": 0.0,
+        "margen_despues": 0.0,
+        "top3_antes": [
+          "C17",
+          "C37",
+          "C18"
+        ],
+        "top3_despues": [
+          "C17",
+          "C37",
+          "C18"
+        ]
+      },
+      {
+        "perfil": "P10",
+        "politica": "rechazo",
+        "paso": 1,
+        "pregunta_id": "interes:diseño",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 1.0,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 4,
+        "fuera": 4,
+        "entropia_top3_antes": 1.5841,
+        "entropia_top3_despues": 1.5841,
+        "margen_antes": 1.8592,
+        "margen_despues": 1.8592,
+        "top3_antes": [
+          "C30",
+          "C22",
+          "C35"
+        ],
+        "top3_despues": [
+          "C30",
+          "C22",
+          "C35"
+        ]
+      },
+      {
+        "perfil": "P10",
+        "politica": "rechazo",
+        "paso": 2,
+        "pregunta_id": "interes:creatividad",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.9544,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 5,
+        "fuera": 3,
+        "entropia_top3_antes": 1.5841,
+        "entropia_top3_despues": 1.5841,
+        "margen_antes": 1.8592,
+        "margen_despues": 1.8592,
+        "top3_antes": [
+          "C30",
+          "C22",
+          "C35"
+        ],
+        "top3_despues": [
+          "C30",
+          "C22",
+          "C35"
+        ]
+      },
+      {
+        "perfil": "P10",
+        "politica": "rechazo",
+        "paso": 3,
+        "pregunta_id": "interes:construcción",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 15,
+        "candidatas_despues": 15,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5841,
+        "entropia_top3_despues": 1.5841,
+        "margen_antes": 1.8592,
+        "margen_despues": 1.8592,
+        "top3_antes": [
+          "C30",
+          "C22",
+          "C35"
+        ],
+        "top3_despues": [
+          "C30",
+          "C22",
+          "C35"
+        ]
+      },
+      {
+        "perfil": "P10",
+        "politica": "rechazo",
+        "paso": 4,
+        "pregunta_id": "interes:dibujar",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.2065,
+        "cambio_entropia_candidatas_bits": 0.2065,
+        "clase_respuesta": "no",
+        "candidatas_antes": 15,
+        "candidatas_despues": 13,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5841,
+        "entropia_top3_despues": 1.5841,
+        "margen_antes": 1.8592,
+        "margen_despues": 1.8592,
+        "top3_antes": [
+          "C30",
+          "C22",
+          "C35"
+        ],
+        "top3_despues": [
+          "C30",
+          "C22",
+          "C35"
+        ]
+      },
+      {
+        "perfil": "P10",
+        "politica": "rechazo",
+        "paso": 5,
+        "pregunta_id": "interes:datos",
+        "tipo": "interes",
+        "ganancia_esperada_bits": 0.8113,
+        "ganancia_realizada_bits": 0.0,
+        "cambio_entropia_candidatas_bits": 0.0,
+        "clase_respuesta": "no",
+        "candidatas_antes": 13,
+        "candidatas_despues": 13,
+        "consideradas": 8,
+        "dentro": 2,
+        "fuera": 6,
+        "entropia_top3_antes": 1.5841,
+        "entropia_top3_despues": 1.5841,
+        "margen_antes": 1.8592,
+        "margen_despues": 1.8592,
+        "top3_antes": [
+          "C30",
+          "C22",
+          "C35"
+        ],
+        "top3_despues": [
+          "C30",
+          "C22",
+          "C35"
+        ]
+      }
+    ]
+  },
+  "t3_pareto_sin_candidatas": {
+    "catalogo": {
+      "carreras": 40,
+      "con_costo_min_cero": 33,
+      "de_esas_con_costo_max_positivo": 33,
+      "lectura": "costo_min = 0 con costo_max > 0 no es gratuidad: es un mínimo no registrado. La regla del escenario principal es no inventar ese dato.",
+      "ids": [
+        "C01",
+        "C02",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C21",
+        "C22",
+        "C23",
+        "C24",
+        "C25",
+        "C27",
+        "C28",
+        "C29",
+        "C31",
+        "C32",
+        "C33",
+        "C34",
+        "C35",
+        "C36",
+        "C37",
+        "C38",
+        "C40"
+      ]
+    },
+    "perfiles": {
+      "P02": {
+        "presupuesto_declarado": 1500.0,
+        "intereses": [
+          "ayudar a personas",
+          "deporte",
+          "salud"
+        ],
+        "elegibles": 13,
+        "elegibles_con_costo_min_cero": 13,
+        "carreras": [
+          {
+            "id": "C12",
+            "nombre": "Enfermería",
+            "tipo": "Carrera universitaria",
+            "costo_min": 0.0,
+            "costo_max": 1800.0
+          },
+          {
+            "id": "C11",
+            "nombre": "Medicina Humana",
+            "tipo": "Carrera universitaria",
+            "costo_min": 0.0,
+            "costo_max": 4500.0
+          },
+          {
+            "id": "C15",
+            "nombre": "Nutrición y Dietética",
+            "tipo": "Carrera universitaria",
+            "costo_min": 0.0,
+            "costo_max": 1900.0
+          },
+          {
+            "id": "C34",
+            "nombre": "Enfermería Técnica",
+            "tipo": "Programa técnico",
+            "costo_min": 0.0,
+            "costo_max": 700.0
+          },
+          {
+            "id": "C14",
+            "nombre": "Odontología",
+            "tipo": "Carrera universitaria",
+            "costo_min": 0.0,
+            "costo_max": 3000.0
+          },
+          {
+            "id": "C23",
+            "nombre": "Educación",
+            "tipo": "Carrera universitaria",
+            "costo_min": 0.0,
+            "costo_max": 1200.0
+          },
+          {
+            "id": "C24",
+            "nombre": "Trabajo Social",
+            "tipo": "Carrera universitaria",
+            "costo_min": 0.0,
+            "costo_max": 1300.0
+          },
+          {
+            "id": "C13",
+            "nombre": "Psicología",
+            "tipo": "Carrera universitaria",
+            "costo_min": 0.0,
+            "costo_max": 2000.0
+          },
+          {
+            "id": "C29",
+            "nombre": "Soporte de Tecnologías de la Información",
+            "tipo": "Programa técnico",
+            "costo_min": 0.0,
+            "costo_max": 700.0
+          },
+          {
+            "id": "C40",
+            "nombre": "Turismo y Hotelería",
+            "tipo": "Programa técnico",
+            "costo_min": 0.0,
+            "costo_max": 900.0
+          },
+          {
+            "id": "C21",
+            "nombre": "Derecho",
+            "tipo": "Carrera universitaria",
+            "costo_min": 0.0,
+            "costo_max": 2200.0
+          },
+          {
+            "id": "C22",
+            "nombre": "Ciencias de la Comunicación",
+            "tipo": "Carrera universitaria",
+            "costo_min": 0.0,
+            "costo_max": 2200.0
+          },
+          {
+            "id": "C18",
+            "nombre": "Economía",
+            "tipo": "Carrera universitaria",
+            "costo_min": 0.0,
+            "costo_max": 2500.0
+          }
+        ]
+      },
+      "P06": {
+        "presupuesto_declarado": 400.0,
+        "intereses": [
+          "autos",
+          "máquinas",
+          "reparar equipos"
+        ],
+        "elegibles": 12,
+        "elegibles_con_costo_min_cero": 12,
+        "carreras": [
+          {
+            "id": "C32",
+            "nombre": "Mecatrónica Automotriz",
+            "tipo": "Programa técnico",
+            "costo_min": 0.0,
+            "costo_max": 1100.0
+          },
+          {
+            "id": "C29",
+            "nombre": "Soporte de Tecnologías de la Información",
+            "tipo": "Programa técnico",
+            "costo_min": 0.0,
+            "costo_max": 700.0
+          },
+          {
+            "id": "C31",
+            "nombre": "Electrónica y Automatización Industrial",
+            "tipo": "Programa técnico",
+            "costo_min": 0.0,
+            "costo_max": 1000.0
+          },
+          {
+            "id": "C33",
+            "nombre": "Electricidad Industrial",
+            "tipo": "Programa técnico",
+            "costo_min": 0.0,
+            "costo_max": 900.0
+          },
+          {
+            "id": "C28",
+            "nombre": "Redes y Computación en la Nube",
+            "tipo": "Programa técnico",
+            "costo_min": 0.0,
+            "costo_max": 900.0
+          },
+          {
+            "id": "C08",
+            "nombre": "Ingeniería Mecánica",
+            "tipo": "Carrera universitaria",
+            "costo_min": 0.0,
+            "costo_max": 2200.0
+          },
+          {
+            "id": "C10",
+            "nombre": "Ingeniería de Minas",
+            "tipo": "Carrera universitaria",
+            "costo_min": 0.0,
+            "costo_max": 2300.0
+          },
+          {
+            "id": "C05",
+            "nombre": "Ingeniería Electrónica",
+            "tipo": "Carrera universitaria",
+            "costo_min": 0.0,
+            "costo_max": 2200.0
+          },
+          {
+            "id": "C14",
+            "nombre": "Odontología",
+            "tipo": "Carrera universitaria",
+            "costo_min": 0.0,
+            "costo_max": 3000.0
+          },
+          {
+            "id": "C25",
+            "nombre": "Arquitectura",
+            "tipo": "Carrera universitaria",
+            "costo_min": 0.0,
+            "costo_max": 2700.0
+          },
+          {
+            "id": "C09",
+            "nombre": "Ingeniería Ambiental",
+            "tipo": "Carrera universitaria",
+            "costo_min": 0.0,
+            "costo_max": 1900.0
+          },
+          {
+            "id": "C07",
+            "nombre": "Ingeniería Civil",
+            "tipo": "Carrera universitaria",
+            "costo_min": 0.0,
+            "costo_max": 2400.0
+          }
+        ]
+      }
+    },
+    "fronteras_publicadas": {
+      "P02": {
+        "costo_min_registrado": [],
+        "costo_max": [
+          "C12",
+          "C34"
+        ],
+        "costo_min_literal": [
+          "C12"
+        ]
+      },
+      "P06": {
+        "costo_min_registrado": [],
+        "costo_max": [
+          "C29",
+          "C32"
+        ],
+        "costo_min_literal": [
+          "C32"
+        ]
+      }
+    },
+    "candidatas_publicadas": {
+      "P02": {
+        "costo_min_registrado": 0,
+        "costo_max": 13,
+        "costo_min_literal": 13
+      },
+      "P06": {
+        "costo_min_registrado": 0,
+        "costo_max": 12,
+        "costo_min_literal": 12
+      }
+    },
+    "elegibles_publicadas": {
+      "P02": 13,
+      "P06": 12
+    },
+    "escenario_literal": [
+      {
+        "perfil": "P02",
+        "carrera": "C12",
+        "costo_ref": "0.0",
+        "afinidad": "87.4479",
+        "no_dominado": "True"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C11",
+        "costo_ref": "0.0",
+        "afinidad": "86.1",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C15",
+        "costo_ref": "0.0",
+        "afinidad": "84.8636",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C34",
+        "costo_ref": "0.0",
+        "afinidad": "81.6145",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C14",
+        "costo_ref": "0.0",
+        "afinidad": "75.6065",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C23",
+        "costo_ref": "0.0",
+        "afinidad": "74.4293",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C24",
+        "costo_ref": "0.0",
+        "afinidad": "74.2515",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C13",
+        "costo_ref": "0.0",
+        "afinidad": "73.7599",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C29",
+        "costo_ref": "0.0",
+        "afinidad": "59.8053",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C40",
+        "costo_ref": "0.0",
+        "afinidad": "47.1486",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C21",
+        "costo_ref": "0.0",
+        "afinidad": "41.1457",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C22",
+        "costo_ref": "0.0",
+        "afinidad": "36.9312",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C18",
+        "costo_ref": "0.0",
+        "afinidad": "36.9075",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C32",
+        "costo_ref": "0.0",
+        "afinidad": "85.0",
+        "no_dominado": "True"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C29",
+        "costo_ref": "0.0",
+        "afinidad": "69.4442",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C31",
+        "costo_ref": "0.0",
+        "afinidad": "58.1753",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C33",
+        "costo_ref": "0.0",
+        "afinidad": "49.7311",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C28",
+        "costo_ref": "0.0",
+        "afinidad": "49.0585",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C08",
+        "costo_ref": "0.0",
+        "afinidad": "48.8146",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C10",
+        "costo_ref": "0.0",
+        "afinidad": "47.8284",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C05",
+        "costo_ref": "0.0",
+        "afinidad": "40.0619",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C14",
+        "costo_ref": "0.0",
+        "afinidad": "39.7343",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C25",
+        "costo_ref": "0.0",
+        "afinidad": "17.7318",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C09",
+        "costo_ref": "0.0",
+        "afinidad": "17.7243",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C07",
+        "costo_ref": "0.0",
+        "afinidad": "17.7112",
+        "no_dominado": "False"
+      }
+    ],
+    "escenario_costo_max": [
+      {
+        "perfil": "P02",
+        "carrera": "C12",
+        "costo_ref": "1800.0",
+        "afinidad": "87.4479",
+        "no_dominado": "True"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C11",
+        "costo_ref": "4500.0",
+        "afinidad": "86.1",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C15",
+        "costo_ref": "1900.0",
+        "afinidad": "84.8636",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C34",
+        "costo_ref": "700.0",
+        "afinidad": "81.6145",
+        "no_dominado": "True"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C14",
+        "costo_ref": "3000.0",
+        "afinidad": "75.6065",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C23",
+        "costo_ref": "1200.0",
+        "afinidad": "74.4293",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C24",
+        "costo_ref": "1300.0",
+        "afinidad": "74.2515",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C13",
+        "costo_ref": "2000.0",
+        "afinidad": "73.7599",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C29",
+        "costo_ref": "700.0",
+        "afinidad": "59.8053",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C40",
+        "costo_ref": "900.0",
+        "afinidad": "47.1486",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C21",
+        "costo_ref": "2200.0",
+        "afinidad": "41.1457",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C22",
+        "costo_ref": "2200.0",
+        "afinidad": "36.9312",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P02",
+        "carrera": "C18",
+        "costo_ref": "2500.0",
+        "afinidad": "36.9075",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C32",
+        "costo_ref": "1100.0",
+        "afinidad": "85.0",
+        "no_dominado": "True"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C29",
+        "costo_ref": "700.0",
+        "afinidad": "69.4442",
+        "no_dominado": "True"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C31",
+        "costo_ref": "1000.0",
+        "afinidad": "58.1753",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C33",
+        "costo_ref": "900.0",
+        "afinidad": "49.7311",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C28",
+        "costo_ref": "900.0",
+        "afinidad": "49.0585",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C08",
+        "costo_ref": "2200.0",
+        "afinidad": "48.8146",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C10",
+        "costo_ref": "2300.0",
+        "afinidad": "47.8284",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C05",
+        "costo_ref": "2200.0",
+        "afinidad": "40.0619",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C14",
+        "costo_ref": "3000.0",
+        "afinidad": "39.7343",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C25",
+        "costo_ref": "2700.0",
+        "afinidad": "17.7318",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C09",
+        "costo_ref": "1900.0",
+        "afinidad": "17.7243",
+        "no_dominado": "False"
+      },
+      {
+        "perfil": "P06",
+        "carrera": "C07",
+        "costo_ref": "2400.0",
+        "afinidad": "17.7112",
+        "no_dominado": "False"
+      }
+    ],
+    "explicacion": "En P02 las 13 carreras con evidencia suficiente tienen costo mínimo no registrado; en P06 las 12. El escenario principal excluye del eje de costo a toda carrera con mínimo no registrado, así que no queda ninguna candidata que graficar. No es un error del cálculo: es el resultado de no imputar un costo. Los escenarios alternativos sí tienen frontera y muestran el efecto perverso de tomar el 0 al pie de la letra."
+  },
+  "t4_programas_tecnicos": {
+    "total_carreras": 40,
+    "tecnicas_identificadas": 14,
+    "universitarias_identificadas": 26,
+    "distribucion_por_tipo_declarado": {
+      "Carrera universitaria": 26,
+      "Programa técnico": 14
+    },
+    "ids_tecnicas": [
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40"
+    ],
+    "nombres_tecnicas": [
+      "C27 Desarrollo de Software",
+      "C28 Redes y Computación en la Nube",
+      "C29 Soporte de Tecnologías de la Información",
+      "C30 Diseño y Desarrollo Web",
+      "C31 Electrónica y Automatización Industrial",
+      "C32 Mecatrónica Automotriz",
+      "C33 Electricidad Industrial",
+      "C34 Enfermería Técnica",
+      "C35 Gastronomía",
+      "C36 Administración de Empresas (técnica)",
+      "C37 Contabilidad (técnica)",
+      "C38 Logística y Operaciones",
+      "C39 Marketing Digital y Publicidad",
+      "C40 Turismo y Hotelería"
+    ],
+    "demostracion_del_defecto": {
+      "tipo_crudo": "Programa técnico",
+      "normalize_conserva_tilde": "programa técnico",
+      "contiene_tecnico_sin_tilde": false,
+      "normalize_ascii": "programa tecnico",
+      "contiene_tecnico_con_normalize_ascii": true,
+      "lectura": "Con `normalize` la comparación daba False para «Programa técnico»: 0 de 40 carreras técnicas y componente de preferencias constante. Con `normalize_ascii` da True."
+    },
+    "efecto_en_preferencias": {
+      "perfil": "P06",
+      "preferencias_tipo": [],
+      "flags": {
+        "tecnico": true
+      },
+      "carrera_tecnica": "C27",
+      "score_componente_tecnica": 1.0,
+      "carrera_universitaria": "C01",
+      "score_componente_universitaria": 0.0
+    },
+    "verificacion_parseo_respuesta": {
+      "entrada": "quiero un programa técnico",
+      "salida": [
+        "tecnico"
+      ]
+    }
+  }
+}
