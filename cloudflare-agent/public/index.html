@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#9e1b24" />
+    <title>Rumbo — Descubre tu camino vocacional</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%239e1b24'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='36' font-weight='800' fill='white' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./data.js" defer></script>
+    <script src="./scoring.js" defer></script>
+    <script src="./storage.js" defer></script>
+    <script src="./markdown.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">R</div>
+          <div>
+            <h1 class="brand-title">Rumbo</h1>
+            <p class="brand-sub">Tu orientador vocacional · 4.° y 5.° de secundaria</p>
+          </div>
+        </div>
+        <div class="topbar-controls">
+          <div class="segmented" role="group" aria-label="Modo de visualización">
+            <button id="btnViewExplore" type="button" aria-pressed="true">Explorar (Tinder)</button>
+            <button id="btnViewCompare" type="button" aria-pressed="false">Comparar (Top 3)</button>
+            <button id="btnViewFamily" type="button" aria-pressed="false">Vista Familia</button>
+          </div>
+          <button id="btnOpenProfileModal" type="button" class="btn-outline">Crear mi perfil</button>
+          <button id="btnInstallApp" type="button" class="btn-outline">📲 Instalar app</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-wrap">
+      <section class="panel profile-strip">
+        <div id="profilePills" class="profile-pills" aria-label="Perfiles de ejemplo P01 a P10"></div>
+        <div id="profileInfoLine" class="profile-info-line"></div>
+      </section>
+
+      <div id="filterBanner" class="filter-banner hidden">
+        <span id="filterBannerText"></span>
+        <button id="btnClearFilter" type="button" class="btn-outline">Volver a todas</button>
+      </div>
+
+      <!-- 1. Vista Principal: Tinder de Carreras -->
+      <section id="exploreView" class="tinder-stage">
+        <div id="guidanceBanner" class="panel tinder-banner"></div>
+        <div class="tinder-topbar">
+          <span id="deckCounter" class="badge">Opción 1 de 6</span>
+          <div class="badges-row">
+            <span id="likedCounter" class="badge heart">♥ Guardadas: 0</span>
+            <button id="btnResetDeck" type="button" class="btn-outline">Reiniciar mazo</button>
+          </div>
+        </div>
+
+        <div id="deckShell" class="deck-shell"></div>
+
+        <div id="tinderActions" class="tinder-actions">
+          <button id="btnPass" type="button" class="btn-swipe-pass">✕ Pasar</button>
+          <button id="btnAskCard" type="button" class="btn-swipe-ask">💬 Preguntar</button>
+          <button id="btnLike" type="button" class="btn-swipe-like">♥ Me interesa</button>
+        </div>
+        <p id="swipeHint" class="swipe-hint">
+          Desliza la tarjeta, usa las flechas ← / → o pulsa los botones para armar tu Top 3.
+        </p>
+      </section>
+
+      <!-- 2. Vista Comparar (3 lado a lado) -->
+      <section id="compareView" class="hidden">
+        <div id="compareGrid" class="cards-grid-3"></div>
+        <div id="extraCards" class="extra-grid"></div>
+      </section>
+
+      <!-- 3. Vista Familia -->
+      <section id="familyView" class="hidden"></section>
+    </main>
+
+    <!-- Launcher flotante izquierdo: Profundizar en NextYou -->
+    <div class="deepen-cta-wrap no-print" aria-label="Profundizar exploración vocacional">
+      <div class="deepen-cta-callout">¿Quieres profundizar?</div>
+      <a
+        id="btnDeepenNextYou"
+        class="deepen-cta-btn"
+        href="https://11-three-pi.vercel.app/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="deepen-cta-icon" aria-hidden="true">🚀</span>
+        <span>
+          <span class="deepen-cta-title">NextYou ↗</span>
+          <span class="deepen-cta-sub">Desbloquea tu próxima versión.</span>
+        </span>
+      </a>
+    </div>
+
+    <!-- Launcher lateral pulsante + flecha animada -->
+    <div class="chat-launcher-wrap no-print">
+      <div class="launcher-callout">¡Pregúntame tus dudas aquí!</div>
+      <svg class="launcher-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 4v14" />
+        <path d="m6 13 6 6 6-6" />
+      </svg>
+      <button id="btnOpenChatModal" type="button" class="chat-launcher-btn">
+        <span class="chat-launcher-icon" aria-hidden="true">💬</span>
+        <span>
+          <span class="chat-launcher-title">¡Chatea con Rumbo!</span>
+          <span class="chat-launcher-sub">Costos, becas, pública S/ 0 o qué decir en casa</span>
+        </span>
+      </button>
+    </div>
+
+    <footer class="footer-bar">
+      <span>Rumbo orienta, no decide por ti · Costos referenciales · Sin datos reales de menores</span>
+      <div style="display:flex;gap:14px;align-items:center">
+        <button id="btnClearLocalState" type="button" class="link-subtle">Borrar datos locales</button>
+        <button id="btnOpenJuryModal" type="button" class="link-subtle">Info técnica y seguridad (jurado)</button>
+      </div>
+    </footer>
+
+    <!-- Modal de Chat con el Agente -->
+    <dialog id="chatModal">
+      <div class="modal-inner">
+        <div class="modal-head">
+          <div>
+            <h3 style="margin: 0; font-size: 17px">Conversa con Rumbo</h3>
+            <p style="margin: 2px 0 0; font-size: 12px; color: var(--ink-muted)">
+              Orientación clara sobre carreras, costos en S/ y conversación familiar.
+            </p>
+          </div>
+          <button id="btnCloseChatModal" type="button" class="btn-outline">Cerrar</button>
+        </div>
+
+        <div id="chatStream" class="chat-stream" aria-live="polite"></div>
+
+        <div class="quick-chips" id="chatQuickChips">
+          <button type="button" class="chip" data-q="¿Y si solo busco opción pública (S/ 0)?">¿Solo pública S/ 0?</button>
+          <button type="button" class="chip" data-q="¿Cuál es más rápida para trabajar?">¿Más rápida?</button>
+          <button type="button" class="chip" data-q="¿Cómo hablo de esto con mis papás?">Hablar en casa</button>
+          <button type="button" class="chip" data-q="Compara las 3 opciones">Comparar Top 3</button>
+        </div>
+
+        <form id="chatForm" class="chat-form">
+          <input
+            id="chatInput"
+            class="input-text"
+            type="text"
+            maxlength="600"
+            placeholder="Pregunta sobre una carrera, pensión o duda..."
+          />
+          <button type="submit" class="btn-primary">Enviar</button>
+        </form>
+      </div>
+    </dialog>
+
+    <!-- Modal Crear Perfil Anónimo -->
+    <dialog id="profileModal">
+      <form id="guidedForm" class="modal-inner">
+        <div class="modal-head">
+          <div>
+            <h3 style="margin: 0; font-size: 17px">Arma tu perfil anónimo</h3>
+            <p style="margin: 2px 0 0; font-size: 12px; color: var(--ink-muted)">
+              Sin nombre ni datos personales reales.
+            </p>
+          </div>
+          <button id="btnCloseProfileModal" type="button" class="btn-outline">Cerrar</button>
+        </div>
+
+        <div>
+          <span class="field-label">1. ¿Qué te gusta hacer?</span>
+          <div id="interestChips" class="quick-chips"></div>
+          <input
+            id="customInterest"
+            class="input-text"
+            style="margin-top: 6px"
+            type="text"
+            placeholder="Ej. videojuegos, robots, enseñar..."
+          />
+        </div>
+
+        <div>
+          <span class="field-label">2. Tus notas referenciales (AD, A, B, C)</span>
+          <div id="gradesGrid" class="grades-grid"></div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px">
+          <div>
+            <span class="field-label">3. Presupuesto mensual (S/)</span>
+            <input id="inputBudget" class="input-text" type="number" min="0" max="5000" step="50" value="600" />
+          </div>
+          <div>
+            <span class="field-label">4. ¿Qué prefieres?</span>
+            <select id="inputPref" class="select-input">
+              <option value="todavía no sabe">Todavía no lo sé</option>
+              <option value="carrera corta para trabajar pronto">Carrera corta</option>
+              <option value="programa técnico">Programa técnico (3 años)</option>
+              <option value="universidad pública">Universidad pública (S/ 0)</option>
+              <option value="universidad">Universidad (5 años)</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <span class="field-label">5. Mayor preocupación (opcional)</span>
+          <input
+            id="inputWorry"
+            class="input-text"
+            type="text"
+            placeholder="Ej. no poder pagar pensión, presión familiar..."
+          />
+        </div>
+
+        <button type="submit" class="btn-primary">Explorar mis caminos</button>
+      </form>
+    </dialog>
+
+    <!-- Modal Instalar / Compartir App -->
+    <dialog id="installModal">
+      <div class="modal-inner">
+        <div class="modal-head">
+          <h3 style="margin: 0; font-size: 16px">Instala o comparte Rumbo</h3>
+          <button id="btnCloseInstallModal" type="button" class="btn-outline">Cerrar</button>
+        </div>
+        <p style="margin: 0; font-size: 13px; color: var(--ink-muted)">
+          Puedes llevar <strong>Rumbo</strong> como app en tu celular o PC sin ocupar espacio ni descargar tiendas:
+        </p>
+        <ul class="calc-list" style="margin: 0 0 4px 16px; font-size: 13px">
+          <li><strong>Android / Chrome:</strong> menú ⋮ → <em>Agregar a la pantalla principal</em> o <em>Instalar aplicación</em>.</li>
+          <li><strong>iPhone / Safari:</strong> botón Compartir → <em>Agregar a inicio</em>.</li>
+          <li><strong>PC (Chrome / Edge):</strong> ícono de instalar en la barra de dirección.</li>
+        </ul>
+        <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center">
+          <button id="btnCopyAppUrl" type="button" class="btn-primary">Copiar enlace</button>
+          <span id="copyUrlFeedback" style="font-size: 12.5px; color: var(--emerald); font-weight: 600"></span>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Modal Info Técnica (solo para jurado) -->
+    <dialog id="juryModal">
+      <div class="modal-inner">
+        <div class="modal-head">
+          <h3 style="margin: 0; font-size: 16px">Arquitectura, IA y Ciberseguridad (Jurado)</h3>
+          <button id="btnCloseJuryModal" type="button" class="btn-outline">Cerrar</button>
+        </div>
+        <p id="agentStatusDesc" style="margin: 0; font-size: 13px; color: var(--ink-muted)">
+          Verificando estado del Worker...
+        </p>
+        <div class="alerts-mini">
+          <strong>Guardrails de 3 capas + Ciberseguridad Edge:</strong>
+          <ul style="margin: 4px 0 0 16px; padding: 0">
+            <li>Catálogo oficial <code>C01–C40</code> validado en servidor (defensa contra Indirect Prompt Injection).</li>
+            <li>Bloqueo pre-LLM de consultas fuera de tema, prompt injection y PII de menores.</li>
+            <li>CSP estricta, Same-Origin en <code>/api/chat</code> y Rate Limit (20 req/min por IP).</li>
+          </ul>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>
