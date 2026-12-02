@@ -3,14 +3,14 @@
 > **HACK[CIS] UNI 2026 · Track Educación** (Reto **Manantial**)  
 > Experiencia gamificada e inteligente para que estudiantes de 4.° y 5.° de secundaria en Perú (junto con sus familias) descubran y comparen caminos reales de estudio sin presiones ni sesgos.
 
-- **Videojuego interactivo (NextYou):** [https://11-three-pi.vercel.app/](https://11-three-pi.vercel.app/)
+- **Videojuego interactivo (NextYou):** [https://nextyou20.vercel.app/](https://nextyou20.vercel.app/)
 - **Orientador vocacional web (Rumbo):** [https://rumbo-orientador-ia.rumbo-edu.workers.dev/](https://rumbo-orientador-ia.rumbo-edu.workers.dev/)
 
 ---
 
 ## Previsualización
 
-### 1. Videojuego interactivo — [NextYou](https://11-three-pi.vercel.app/)
+### 1. Videojuego interactivo — [NextYou](https://nextyou20.vercel.app/)
 Experiencia pixel-art donde el estudiante conversa con **Nova**, explora profesiones y desbloquea su perfil vocacional de forma inmersiva.
 
 ![NextYou — Pantalla principal](docs/preview/00-nextyou-inicio.png)
